@@ -68,3 +68,12 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Každý level má mít úkol: něco sebrat, rozbít něco určitého, něco neporušit. Věci nemusí padat, můžou na scéně stát.
 - Hráč má přemýšlet a dávat pozor, level musí jít prohrát.
 - Hotovo: pět zkušebních typů mimo hru (Loupež, Jedním tahem, Tři hody, Klíč, Vitríny), každý lehčí a těžší. Teď se vybírá, pak se předělají všechny světy.
+
+## Návrh: levely na hody (26. 12., čeká na schválení)
+
+- Ze zkušebních typů zaujaly Tři hody. Ostatní čtyři zatím nepoužívat.
+- Yoyo nezačíná uprostřed. Položím prst kamkoli do spodního pásu, odtud házím a tam se vrátí. Další hod můžu z jiného místa.
+- Provázek určuje, jak daleko yoyo doletí. Vlastnosti yoya mění hod: síla, velikost, rychlost, otáčky.
+- Během letu jde jednou klepnout a spustit trik. Speciál se nabíjí rozbíjením.
+- Každý level má úkol a omezený počet hodů. Hvězdy: splněno, hod navíc, vedlejší úkol.
+- Každý svět přidá jednu novou věc na scéně, jeden trik a bosse na hody.
