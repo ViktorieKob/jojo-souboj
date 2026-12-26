@@ -74,6 +74,10 @@ Všechny světy visí na jedné dlouhé šňůře (`drawMap`, `mAt`). Tažení z
 
 Provázky se upravují stejně (`typ: 's'`, u původních `o` = jejich id), stopy, světla a zrcadla mají `typ: 'k'` a `k` = `st`, `sv` nebo `po`. Kostka (`losuj`) vymyslí celou věc v dané raritě, `cenaSama` spočítá cenu z hodnot, materiálu a vlastnosti (`au` = cena se počítá sama).
 
+## Levely na hody
+
+Data jsou v `LVH`, novinky a jejich ukázky v `HNV`, triky v `HT`. Jeden krok letu počítá `hKr` a nic nekreslí, takže se dá level ověřit i bez obrazovky. Co dělají vlastnosti yoya, je v `hSt`, speciály v `ABH` a `hSpec`, stálé vlastnosti v `PASH`. Hvězdy se ukládají do `sv.sh`. Původní levely na volné točení jsou v `LVT` a zapnou se v Nastavení (`sv.sl`).
+
 ## Arkáda
 
 Nekonečná hra, pravidla světů jsou v `ARK`, bonusy v `BON`. Stopy, světla a zrcadla do společného obchodu jsou v `KOS`, ceny podle rarity v `KCEN`; yoya za diamanty mají u sebe `ar`. Švihy, Záře, obří střep, můry a zrcadlový odraz jsou ve funkcích `arSvih`, `arZare`, `arObr`, `arMury` a `arOdraz`. Rekordy, diamanty a koupené věci leží v `sv.ar` a ukládají se do účtu s ostatním postupem.

@@ -69,11 +69,11 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Hráč má přemýšlet a dávat pozor, level musí jít prohrát.
 - Hotovo: pět zkušebních typů mimo hru (Loupež, Jedním tahem, Tři hody, Klíč, Vitríny), každý lehčí a těžší. Teď se vybírá, pak se předělají všechny světy.
 
-## Návrh: levely na hody (26. 12., čeká na schválení)
+## Levely na hody (hotovo 27. 12., 30 levelů ve třech světech)
 
-- Ze zkušebních typů zaujaly Tři hody. Ostatní čtyři zatím nepoužívat.
-- Yoyo nezačíná uprostřed. Položím prst kamkoli do spodního pásu, odtud házím a tam se vrátí. Další hod můžu z jiného místa.
-- Provázek určuje, jak daleko yoyo doletí. Vlastnosti yoya mění hod: síla, velikost, rychlost, otáčky.
-- Během letu jde jednou klepnout a spustit trik. Speciál se nabíjí rozbíjením.
-- Každý level má úkol a omezený počet hodů. Hvězdy: splněno, hod navíc, vedlejší úkol.
-- Každý svět přidá jednu novou věc na scéně, jeden trik a bosse na hody.
+- Prst položím kamkoli dolů, zatáhnu směrem, kam má yoyo letět, a pustím. Vrátí se tam, odkud letělo.
+- Provázek určuje dolet, yoyo sílu, záběr, ztrátu při odrazu, počet klepnutí a speciál. Pružný provázek vrací hody.
+- Úkoly: všechny střepy, zlaté střepy, lampy, klíč a zámek, boss. Hvězdy: dokončit, ušetřit hod, sebrat hvězdu.
+- Triky na klepnutí: Zatáčka (Svět 1), Dvojník (Svět 2), Mráz (Svět 3).
+- Původní levely jsou v záloze: přepínač v Nastavení, větev `zaloha-levely-toceni` a soubor `zaloha/levely-toceni.html`.
+- Dál: Svět 4 Strojovna (kola, pásy, magnety, trik Smyčka), Svět 5 Ohňostroj (řetězové výbuchy), Svět 6 Podmořský sál (bubliny, proudy, trik Kotva).
