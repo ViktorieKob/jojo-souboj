@@ -61,6 +61,8 @@ Provázek: `cm` délka tahu, `pev` kolik naříznutí vydrží, `pru` pružnost 
 
 Po zadání tajného kódu přibude jako dlaždice na hlavní stránce. Rozdělané yoyo se při odchodu samo uloží a návrat pokračuje na stejném místě (`edSchovej`, `edOpen`). Yoyo se skládá z tvaru, materiálu, podkladu, až tří vrstev vzoru a tahů prstem (`cistN`, `texV`). Návrhy jsou v zařízení a na webu v tabulce `yoyo_navrhy` (`supabase/07_yoyo_navrhy.sql`). Ukládat a pouštět je do hry smí jen účet s právem `tvurce` v tabulce `yoyo_hraci`, číst vystavená yoya může každý.
 
+Editor ukazuje všechna yoya ve hře. Vlastní návrh nese všechna data v sobě. Původní yoyo má „úpravu" (`typ: 'u'`, řádek `n_zz…` ve stejné tabulce), která přepíše data z `J(…)`. Další pole obou: `h` ručně nastavené hodnoty, `ob` obchod (0 ne, 1 coiny, 2 diamanty), `di` cena v diamantech, `om`/`on` odměna za level nebo svět, `bl` balíčky, `kd` období (od, do, každý rok), `smz` smazané, `jm` platí jen u mě. „Jen u mě" změní hru jen v mém zařízení, „Pustit všem" ji pošle všem hráčům.
+
 ## Výstavka
 
 Vlastní sbírka na otočném pódiu (`vUI`, `drawVys`): jen to, co hráč opravdu vlastní (půjčené testovacími kódy ne). Porovnává s tím, s čím hraje, a říká, k čemu se kousek hodí. `NA` a `MEZ` určují, co rozhoduje v kterém světě; pro Svět 1 je to síla a pevnost, změřeno hrou s robotem. Každý nový svět dostane svůj řádek.
