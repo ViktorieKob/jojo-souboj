@@ -1,0 +1,17 @@
+# YOYO: plán
+
+Cíl: 100 světů po 10 levelech. Každý svět má vlastní yoyo (tvar z hotových tvarů, vlastní barvy a vzor), jednu až dvě novinky a jinou vlastnost, která v něm rozhoduje.
+
+## Pravidla pro všechny levely
+- Ukázka jen před levelem, kde je něco nového. Jinak se jde rovnou hrát.
+- Každý level je o kus těžší: rychlejší střepy, víc střepů, míň času na hvězdu.
+- Za level coiny a hvězdy, za celý svět jeho yoyo.
+- Všechno ve stylu Reflektor: tma, světlo, broušené plošky, tenké linky.
+
+## Pořadí
+1. **Svět 2, Zrcadlová síň** (levely 11 až 20): velký střep, dvojčata, trik Kolem světa, závěrečné Dvojité zrcadlo. Rozhoduje velikost yoya a délka provázku. Yoyo Zrcadlovka.
+2. **Arkáda** pro Světy 1 a 2: nekonečná hra s vlastním pravidlem světa, bonusy, vlastní měna, obchod se speciály, rekordy a žebříček. Nahradí Volné vystoupení.
+3. **Svět 3, Ledový sál** (levely 21 až 30): namrzlé střepy, pohyblivá světla, trik Střela. Rozhoduje rychlost a pružnost. Yoyo Vločka.
+4. **Zvuky**: každý materiál, provázek, střep, trik i balíček zní jinak.
+5. **Schopnosti yoyí podle rarity**: běžné 1 vlastnost a speciál, ultra 4 vlastnosti a 2 speciály.
+6. **Další světy** po třech, každá trojice s novým nepřítelem, trikem a Arkádou.
