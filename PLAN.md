@@ -46,12 +46,15 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 ## Arkáda dál (domluveno 26. 12.)
 
 - Arkáda nebude ke každému světu. Bude jich pár a každá je opravdu jiná hra: jiné pravidlo, vzhled, nepřátelé i odměny.
-- Výběr: visící yoya na provázku, každá hra má svoje. Přejetím prstu se přejde na další a s ním se změní celá scéna. Po stranách jsou vidět sousedé.
+- Hotovo: výběr. Visící yoya na provázku, každá hra má svoje. Přejetím prstu se přejde na další a s ním se změní celá scéna. Po stranách jsou vidět sousedé.
 
-## Velký editor (26. 12., čeká na upřesnění)
+## Velký editor (26. 12., odsouhlaseno)
 
 - Vidět všechna yoya ve hře, i ta původní. Dělená podle rarity a pak na původní a moje.
 - Každé jde upravit, uložit a smazat: vzhled, hodnoty, síla, speciál a co umí pořád.
 - Kde se získá: obchod za coiny nebo za diamanty, odměna za level nebo svět, vybraný balíček, nebo nikde.
 - Jméno vlastní, nebo náhodné kostkou.
+- Období: od kdy do kdy se dá získat (třeba vánoční od 12. 12. do 6. 1.), i každý rok. Kdo ho má, tomu zůstane.
+- Změny si nejdřív vyzkouším jen já, pak je pustím všem. Smazané zmizí z obchodu a balíčků, kdo ho má, tomu zůstane. Moc silné yoyo editor jen ohlásí.
+- Začínáme yoyi, pak provázky, stopy, světla a zrcadla.
 - Přehledně, skoro bez posouvání.
