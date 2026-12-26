@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Jojo souboj</title>
+<meta name="claude:search" content="Zkušební verze jednoduché mobilní arkády s jojem. Jojo je uprostřed, hráč švihne prstem nebo klepne a jojo tím směrem vyletí na provázku, sestřelí nůžky, uzly, moly a klubka a vrátí se. Nakreslený kruh smete všechno okolo. Dvanáct joj s různým tvarem a schopností, tři světy s bossy a zkušebna s pohledem z boku. Velmi jednoduchý plochý vzhled: jednobarevné kruhy a čáry na skoro černém pozadí. Yo-yo arcade game.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#fff;--mut:#ffffffb8;--c:#e0a060;--r:#aaa}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;background:#121317;color:var(--ink);font:400 16px/1.35 Outfit,Arial,sans-serif}
+body{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:none}
+#stage{position:relative;height:100%;max-width:520px;margin:auto;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+button{font:inherit;color:inherit;border:0;background:#ffffff12;cursor:pointer;min-height:44px;border-radius:12px;padding:0 14px}
+button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div id="stage">
+<canvas id="c" aria-label="Herní plocha"></canvas>
+<style>
+#hud{position:absolute;inset:0;pointer-events:none;padding:calc(12px + env(safe-area-inset-top,0px)) 16px calc(18px + env(safe-area-inset-bottom,0px));text-align:center}
+#hud button{pointer-events:auto;font-size:14px}
+#hud .r{display:grid;grid-template-columns:1fr auto 1fr;align-items:start}#hud .r button:first-child{justify-self:start}#hud .r button:last-child{justify-self:end}
+#score{font-size:44px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+#lives{display:flex;gap:7px;justify-content:center;margin-top:8px}#lives i{width:12px;height:12px;border-radius:50%;border:2px solid #ffffff59}#lives .on{background:#fff;border-color:#fff}
+#info{margin-top:6px;color:var(--mut);font-size:15px}
+#msg{position:absolute;left:16px;right:16px;top:24%;font-size:27px;font-weight:600;line-height:1.15;opacity:0;transition:opacity .2s;pointer-events:none}
+#foot{position:absolute;left:16px;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px))}
+#pips{display:flex;gap:8px;justify-content:center;margin-bottom:6px}#pips i{width:40px;height:4px;border-radius:0;background:#ffffff2b;overflow:hidden}#pips i::after{content:'';display:block;height:100%;width:var(--w);background:var(--c)}
+#foot span{color:var(--mut);font-size:14px}
+.ov{position:absolute;inset:0;display:flex;flex-direction:column;gap:9px;padding:calc(14px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px));overflow:auto;touch-action:pan-y}
+.ov h1{font-size:32px;font-weight:600;line-height:1;margin:0}.ov p{margin:0;color:var(--mut)}
+#pv{flex:1 0 130px;touch-action:pan-y;cursor:grab}
+#yos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+#yos button{background:none;border-radius:12px;padding:9px 2px 7px;display:grid;justify-items:center;gap:5px;font-size:13px;color:var(--mut)}
+#yos button[aria-pressed=true]{background:#ffffff12;color:#fff}
+#yos canvas{position:static;width:34px;height:34px}
+.nm{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.nm b{font-size:26px;font-weight:600;line-height:1}.nm span{color:var(--r)}
+#txt{min-height:43px;line-height:1.3}
+#st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;font-size:14px;color:var(--mut)}#st i{display:block;height:3px;background:#ffffff26;margin-top:6px;overflow:hidden}#st i::after{content:'';display:block;height:100%;width:var(--w);background:var(--c)}
+.go{background:var(--c);color:#121317;font-size:21px;font-weight:600;min-height:54px}
+.bt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:5px}.bt .go{grid-column:1/-1}
+#over{justify-content:center;background:#121317e8}#final{font-size:76px;font-weight:600;line-height:1;color:var(--c)}
+</style>
+<div id="hud" hidden>
+ <div class="r"><button id="quit">Zpět</button><div id="score">0</div><button id="snd">Zvuk</button></div>
+ <div id="lives"></div><div id="info"></div><button id="view" hidden style="margin-top:8px"></button>
+ <div id="msg" role="status"></div>
+ <div id="foot"><div id="pips"><i></i><i></i><i></i></div><span id="tip"></span></div>
+</div>
+<div class="ov" id="menu"><h1>Jojo souboj</h1><div id="pv"></div><div id="yos"></div>
+ <div class="nm"><b id="yn"></b><span id="yr"></span></div><p id="txt"></p><div id="st"></div>
+ <div class="bt"><button class="go" id="play">Hrát</button><button id="lab">Zkušebna</button><button id="learn">Jak se hraje</button></div></div>
+<div class="ov" id="over" hidden><h1>Konec hry</h1><div id="final">0</div><p id="best"></p>
+ <button class="go" id="again">Ještě jednou</button><button id="back">Vybrat jojo</button></div>
+</div>
+<script>
+{
+const $=s=>document.querySelector(s),cv=$('#c'),g=cv.getContext('2d'),TAU=Math.PI*2;
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('jojo-'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('jojo-'+k,JSON.stringify(v))}catch{}}};
+const rnd=(a,b)=>a+Math.random()*(b-a),cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+
+/* ---------- Data hry: tady se ladí vlastnosti ---------- */
+// rng = dosah, spd = rychlost, size = velikost, ab = schopnost, pr = tvar z boku
+const RAR=[['Běžné','#c8c0bc'],['Neobvyklé','#a6e36a'],['Vzácné','#7dbbff'],['Epické','#c3a2ff'],['Legendární','#ffe066'],['Ultra','#ff8fdc']];
+const YO=[
+ {id:'drevo',n:'Dřevo',r:0,d:'Hodné na začátek. Máš o jeden život víc.',a:'#e0a060',rng:1,spd:.9,size:18,ab:'life',pr:'kulate'},
+ {id:'pruhy',n:'Pruhy',r:0,d:'Nic navíc, jen je hodně rychlé.',a:'#6fe3ea',rng:1,spd:1.35,size:17,pr:'puk'},
+ {id:'ocel',n:'Ocel',r:1,d:'Dlouhý provázek. Dosáhne dál než ostatní.',a:'#d5e0e8',rng:1.25,spd:1,size:16,pr:'schod'},
+ {id:'motyl',n:'Motýl',r:1,d:'Široká křídla trefí i to, co by jiné jojo minulo.',a:'#ff8ac2',rng:.95,spd:.95,size:27,pr:'kridla'},
+ {id:'neon',n:'Neon',r:1,d:'Nechává stopu, která ještě chvíli pálí.',a:'#a8ff5c',rng:1,spd:1,size:17,ab:'trail',pr:'misa'},
+ {id:'magnet',n:'Magnet',r:2,d:'Přitahuje žluté body z celé plochy.',a:'#ff6b63',rng:1,spd:1.05,size:18,ab:'magnet',pr:'vecko'},
+ {id:'led',n:'Led',r:2,d:'Každý zásah na chvíli všechny zpomalí.',a:'#a5e4ff',rng:1,spd:1,size:17,ab:'freeze',pr:'schod'},
+ {id:'satelit',n:'Satelit',r:2,d:'Nemá provázek. Cestou zpátky ještě obletí kolem tebe.',a:'#ffb02e',rng:1,spd:.95,size:17,ab:'orbit',pr:'kridla'},
+ {id:'blesk',n:'Blesk',r:3,d:'Zásah přeskočí i na nejbližšího dalšího.',a:'#ffe94a',rng:1,spd:1.1,size:17,ab:'chain',pr:'vecko'},
+ {id:'dvojce',n:'Dvojče',r:3,d:'Dvě joja. Druhé letí vždycky na opačnou stranu.',a:'#c59bff',rng:1,spd:1,size:16,ab:'twin',pr:'misa'},
+ {id:'kometa',n:'Kometa',r:4,d:'Obří, letí daleko a nechává za sebou hořící ohon.',a:'#ff8a3c',rng:1.25,spd:1.05,size:23,ab:'comet',pr:'vecko'},
+ {id:'chaos',n:'Chaos',r:5,d:'Při každém hodu má jinou náhodnou schopnost.',a:'#ff8fdc',rng:1.1,spd:1.15,size:19,ab:'chaos',pr:'kridla'}];
+const RANDOM=['trail','magnet','freeze','orbit','chain','twin','comet'];
+const WORLDS=[{n:'Šuplík',bg:'#17151a',need:14,boss:'Cívka'},{n:'Skříň',bg:'#12161f',need:18,boss:'Vřeteno'},{n:'Krejčovna',bg:'#111917',need:22,boss:'Šicí stroj'}];
+// Nepřátelé: v = rychlost, hp = počet zásahů, w = od kterého světa chodí
+const FOES={nuzky:{c:'#ff7a6b',v:40,hp:1,w:0,pts:10},uzel:{c:'#ffd9a8',v:27,hp:1,w:0,pts:10},mol:{c:'#c9a6ff',v:44,hp:1,w:1,pts:15},klubko:{c:'#7fe0a8',v:25,hp:2,w:2,pts:20}};
+
+/* ---------- Zvuk ---------- */
+let ac,mute=store.get('mute',false);
+function snd(f,t=.1,type='triangle',to=f,v=.12){if(mute||!ac)return;const o=ac.createOscillator(),a=ac.createGain(),n=ac.currentTime;o.type=type;o.frequency.setValueAtTime(f,n);o.frequency.exponentialRampToValueAtTime(Math.max(30,to),n+t);a.gain.setValueAtTime(v,n);a.gain.exponentialRampToValueAtTime(.001,n+t);o.connect(a).connect(ac.destination);o.start();o.stop(n+t)}
+function wake(){try{ac??=new AudioContext();if(ac.state!=='running')ac.resume().catch(()=>{})}catch{}}
+/* ---------- Stav ---------- */
+let W=0,H=0,C={x:0,y:0},S=null,T=0,ptr=null,hk='',yi=Math.max(0,YO.findIndex(y=>y.id===store.get('yoid','drevo')));
+const Y=()=>YO[yi],ab=k=>Y().ab===k||S?.ab===k,range=()=>Math.min(W*.4,190)*Y().rng*(S?.ab==='comet'?1.2:1);
+function fresh(mode){S={mode,score:0,lives:Y().ab==='life'?4:3,max:Y().ab==='life'?4:3,world:0,lvl:0,kills:0,combo:0,pip:1,en:[],items:[],fx:[],tx:[],trail:[],bolts:[],spawn:1,item:4,inv:0,shake:0,slow:0,boss:null,ab:null,over:false,step:0,wait:0,
+ j:{st:'idle',p:0,a:0,dir:1,hits:0,x:C.x,y:C.y,px:C.x,py:C.y,rot:0,th:0,next:null}}}
+function resize(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1),o={...C};W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);C={x:W/2,y:H*.53};if(S)for(const e of[...S.en,...S.items]){e.x+=C.x-o.x;e.y+=C.y-o.y}}
+function say(t,ms=1300){const m=$('#msg');m.textContent=t;m.style.opacity=1;clearTimeout(say.t);if(ms)say.t=setTimeout(()=>m.style.opacity=0,ms)}
+const pop=(x,y,t,c='#fff')=>S.tx.push({x:cl(x,40,W-40),y,t,c,l:1});
+function burst(x,y,c,n=8){for(let i=0;i<n;i++){const a=rnd(0,TAU),v=rnd(50,190);S.fx.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:rnd(.25,.5),c})}}
+
+/* ---------- Hod a kruh ---------- */
+// Míření lehce pomáhá: když je nepřítel skoro ve směru, jojo letí přesně na něj
+function throwTo(a){if(!S||S.over)return;const j=S.j;if(j.st!=='idle'){j.next=a;return}
+ let best=.38,t=a;const d=q=>{let z=(q-a)%TAU;if(z>Math.PI)z-=TAU;if(z<-Math.PI)z+=TAU;return z};
+ const aims=S.boss?.lit!=null&&S.boss.wait<=0?[node(S.boss.lit),...S.en]:S.en;
+ for(const e of aims){if(Math.hypot(e.x-C.x,e.y-C.y)>range()+45)continue;const z=d(Math.atan2(e.y-C.y,e.x-C.x));if(Math.abs(z)<best){best=Math.abs(z);t=a+z}}
+ if(Y().ab==='chaos'){S.ab=RANDOM[Math.random()*RANDOM.length|0];pop(C.x,C.y-40,YO.find(y=>y.ab===S.ab).n,Y().a)}
+ Object.assign(j,{st:'out',p:0,a:t,hits:0});snd(300,.14,'triangle',560)}
+function circle(dir){if(!S||S.over||S.j.st==='spin')return;if(S.pip<1&&S.mode==='run')return pop(C.x,C.y-44,'Kruh ještě není nabitý');if(S.mode==='run')S.pip-=1;Object.assign(S.j,{st:'spin',p:0,dir,hits:0,next:null});snd(260,.6,'triangle',900)}
+function landed(){const j=S.j;if(!j.hits&&S.mode==='run'&&j.st==='out')S.combo=0;if(j.hits>1){S.score+=j.hits*10;pop(C.x,C.y-44,j.hits+' najednou!','#ffe066')}j.st='idle';if(j.next!=null){const a=j.next;j.next=null;throwTo(a)}}
+function score(x,y,n){S.combo++;const m=1+Math.min(4,Math.floor(S.combo/5)),v=n*m;S.score+=v;S.pip=Math.min(3,S.pip+.17);pop(x,y-14,'+'+v)}
+function kill(e,far){if(e.dead||e.cd>0)return;S.j.hits++;if(--e.hp>0){e.cd=.3;burst(e.x,e.y,FOES[e.t].c,5);snd(300,.07,'square',220,.04);return}
+ e.dead=true;S.kills++;score(e.x,e.y,FOES[e.t].pts);burst(e.x,e.y,FOES[e.t].c);snd(520+Math.min(S.combo,12)*35,.09,'triangle',800);if(ab('freeze'))S.slow=1.5;
+ if(ab('chain')&&!far){const n=S.en.filter(o=>!o.dead).map(o=>[Math.hypot(o.x-e.x,o.y-e.y),o]).sort((a,b)=>a[0]-b[0])[0];if(n&&n[0]<240){S.bolts.push({x:e.x,y:e.y,X:n[1].x,Y:n[1].y,l:.25});kill(n[1],1)}}}
+function hurt(e){e.dead=true;if(S.mode!=='run'||S.inv>0)return;S.lives--;S.combo=0;S.inv=1.2;S.shake=.3;burst(C.x,C.y,'#ff7a6b',16);snd(150,.35,'sawtooth',50,.15);if(S.lives<=0)end()}
+function end(){S.over=true;const o=store.get('best',0),b=Math.max(o,S.score),me=S;store.set('best',b);$('#final').textContent=S.score.toLocaleString('cs');$('#best').textContent=(S.score>o?'Nový rekord!':'Rekord '+b.toLocaleString('cs')+'.')+' Svět: '+WORLDS[S.world%3].n;setTimeout(()=>{if(S!==me)return;$('#over').hidden=false;$('#hud').hidden=true},700)}
+
+/* ---------- Nepřátelé ---------- */
+function add(t,a,o={}){const f=FOES[t],L=Math.min((W/2+22)/Math.max(.001,Math.abs(Math.cos(a))),(H/2+30)/Math.max(.001,Math.abs(Math.sin(a))));S.en.push({t,x:C.x+Math.cos(a)*L,y:C.y+Math.sin(a)*L,hp:f.hp,v:f.v*(S.mode==='lab'?.7:1+S.lvl*.13+S.kills*.012),ph:rnd(0,9),cd:0,...o})}
+function spawn(){const q=Object.keys(FOES).filter(k=>S.mode==='lab'||FOES[k].w<=S.world);add(q[Math.random()*q.length|0],rnd(0,TAU))}
+
+/* ---------- Boss: kolo s body, trefuješ ten, který svítí ---------- */
+const node=i=>{const b=S.boss,a=b.a+i*TAU/b.n,r=Math.min(range()*.92,W*.4);return{x:C.x+Math.cos(a)*r,y:C.y+Math.sin(a)*r}};
+function bossStart(){S.boss={n:[6,7,8][S.world%3],a:-Math.PI/2,hp:8+S.lvl*2,max:8+S.lvl*2,lit:null,t:0,wait:1.8};S.en=[];S.items=[];say(WORLDS[S.world%3].boss+'! Trefuj svítící bod',2000);snd(110,.6,'sawtooth',220)}
+function light(){const b=S.boss;let i;do i=Math.random()*b.n|0;while(i===b.lit);b.lit=i;b.t=b.tm=Math.max(1.3,2.6-S.lvl*.2)}
+function bossStep(dt){const b=S.boss;b.a+=dt*[.0,.35,-.5][S.world%3];if(b.wait>0){b.wait-=dt;if(b.wait<=0)light();return}b.t-=dt;if(b.t<=0){const q=node(b.lit);add('nuzky',0,{x:q.x,y:q.y,v:62});light()}}
+function bossHit(){const b=S.boss,q=node(b.lit);S.j.hits++;b.hp--;score(q.x,q.y,25);burst(q.x,q.y,'#ffe066',12);snd(600,.12,'triangle',1000);if(b.hp>0)return light();
+ S.boss=null;S.score+=300;S.world++;S.lvl++;S.kills=0;S.lives=Math.min(S.max,S.lives+1);S.spawn=2;S.shake=.3;S.en.forEach(e=>burst(e.x,e.y,FOES[e.t].c));S.en=[];say('Poražen! Další svět: '+WORLDS[S.world%3].n,2000);[392,523,659,784].forEach((f,i)=>setTimeout(()=>snd(f,.25),i*110))}
+
+/* ---------- Jak se hraje ---------- */
+const TUT=[['Jdou po tobě nůžky. Švihni prstem směrem k nim.',()=>add('nuzky',-.7,{stop:.72})],['Super! Teď tyhle. Můžeš na ně i jen klepnout.',()=>{add('uzel',2.4,{stop:.75});add('nuzky',.5,{stop:.75})}],['Je jich moc? Nakresli prstem kruh.',()=>{for(let i=0;i<7;i++)add(i%2?'uzel':'nuzky',i*TAU/7,{stop:.8})}]];
+function tutStep(dt){if(S.en.length)return;S.wait-=dt;if(S.wait>0)return;if(S.step>=TUT.length){store.set('tut5',1);start('run');return}const t=TUT[S.step++];say(t[0],0);t[1]();S.wait=.6}
+
+/* ---------- Krok hry ---------- */
+const seg=(px,py,ax,ay,bx,by)=>{const dx=bx-ax,dy=by-ay,l=dx*dx+dy*dy,t=l?cl(((px-ax)*dx+(py-ay)*dy)/l,0,1):0;return Math.hypot(px-ax-dx*t,py-ay-dy*t)};
+function step(dt){T+=dt;const j=S.j,y=Y(),R=range(),z=y.size*(S.ab==='comet'?1.35:1);for(const k of['inv','shake','slow'])S[k]=Math.max(0,S[k]-dt);
+ j.px=j.x;j.py=j.y;let r=0,a=j.a,done=false;
+ if(j.st==='out'){const o=ab('orbit');j.p+=dt*y.spd/(o?.85:.5);const p=Math.min(1,j.p);r=o?R*Math.pow(Math.sin(Math.PI*p),.55):R*Math.sin(Math.PI*p);if(o)a+=Math.max(0,p-.35)/.65*TAU*.85;done=p>=1}
+ else if(j.st==='spin'){j.p+=dt/.85;const p=Math.min(1,j.p);r=R*Math.min(1,p*6,(1-p)*8);a+=j.dir*p*TAU*1.25;done=p>=1}
+ j.x=C.x+Math.cos(a)*r;j.y=C.y+Math.sin(a)*r;j.rot+=dt*(j.st==='idle'?5:26);const live=j.st!=='idle',tw=ab('twin')&&live;
+ if((ab('trail')||ab('comet'))&&live)S.trail.push({x:j.x,y:j.y,l:ab('trail')?1.2:.4});S.trail=S.trail.filter(t=>(t.l-=dt)>0);
+ const near=o=>Math.min(seg(o.x,o.y,j.px,j.py,j.x,j.y),tw?seg(2*C.x-o.x,2*C.y-o.y,j.px,j.py,j.x,j.y):1e9),sl=S.slow>0?.35:1;
+ for(const e of S.en){e.cd-=dt;e.ph+=dt;const q=Math.atan2(C.y-e.y,C.x-e.x),d=Math.hypot(C.x-e.x,C.y-e.y);if(!e.stop||d>e.stop*Math.min(R,W*.42)){const v=e.v*(e.stop?4:1)*sl*dt,s=e.t==='mol'?Math.sin(e.ph*4)*70*dt*sl:0;e.x+=Math.cos(q)*v-Math.sin(q)*s;e.y+=Math.sin(q)*v+Math.cos(q)*s}
+  if(live&&(near(e)<z+13||j.st==='spin'&&(seg(e.x,e.y,C.x,C.y,j.x,j.y)<22||tw&&seg(e.x,e.y,C.x,C.y,2*C.x-j.x,2*C.y-j.y)<22)))kill(e);else if(S.trail.some(t=>Math.hypot(t.x-e.x,t.y-e.y)<20))kill(e);else if(d<26)hurt(e)}
+ S.en=S.en.filter(e=>!e.dead);
+ for(const i of S.items){i.l-=dt;if(ab('magnet')){i.x+=(j.x-i.x)*dt*2.2;i.y+=(j.y-i.y)*dt*2.2}if(near(i)<z+14&&(live||ab('magnet'))){i.l=0;S.j.hits++;S.score+=30;pop(i.x,i.y-12,'+30','#ffe066');burst(i.x,i.y,'#ffe066',6);snd(900,.12,'sine',1300)}}S.items=S.items.filter(i=>i.l>0);
+ if(S.boss?.lit!=null&&S.boss.wait<=0&&live&&near(node(S.boss.lit))<z+16)bossHit();
+ if(done)landed();
+ if(S.over);else if(S.mode==='tut')tutStep(dt);else if(S.boss)bossStep(dt);else{const need=WORLDS[S.world%3].need;
+  S.spawn-=dt;if(S.spawn<=0&&(S.mode==='lab'?S.en.length<5:S.kills+S.en.length<need+2)){spawn();S.spawn=Math.max(.6,rnd(1.3,2)-S.lvl*.15-S.kills*.03)}
+  S.item-=dt;if(S.item<=0){S.item=rnd(4,7);const q=rnd(0,TAU),d=R*rnd(.55,.9);S.items.push({x:cl(C.x+Math.cos(q)*d,20,W-20),y:C.y+Math.sin(q)*d,l:5})}
+  if(S.mode==='run'&&S.kills>=need)bossStart()}
+ S.fx=S.fx.filter(f=>(f.x+=f.vx*dt,f.y+=f.vy*dt,(f.l-=dt)>0));S.tx=S.tx.filter(t=>(t.y-=34*dt,(t.l-=dt*1.1)>0));S.bolts=S.bolts.filter(b=>(b.l-=dt)>0)}
+
+/* ---------- Kreslení: jen základní tvary ---------- */
+const circ=(c,x,y,r)=>{c.beginPath();c.arc(x,y,r,0,TAU)};
+// Každé jojo = jedna barva a jeden znak vyříznutý do tmava (K). Kreslí se v kruhu o poloměru 1.
+const K='#121317';
+const PAT={
+ drevo(c){c.lineWidth=.13;circ(c,0,0,.56);c.stroke()},
+ pruhy(c){c.fillRect(-1,-.42,2,.2);c.fillRect(-1,.22,2,.2)},
+ ocel(c){circ(c,0,0,.66);c.fill()},
+ motyl(c){c.fillRect(-.12,-1,.24,2)},
+ neon(c){c.lineWidth=.16;for(let i=0;i<3;i++){c.beginPath();c.arc(0,0,.6,i*TAU/3,i*TAU/3+1.35);c.stroke()}},
+ magnet(c){c.fillRect(-1,0,2,1)},
+ led(c){c.lineWidth=.14;for(let i=0;i<3;i++){c.rotate(TAU/6);c.beginPath();c.moveTo(-.66,0);c.lineTo(.66,0);c.stroke()}},
+ satelit(c){circ(c,.5,0,.24);c.fill()},
+ blesk(c){c.lineWidth=.17;c.lineJoin='miter';c.beginPath();c.moveTo(.2,-.66);c.lineTo(-.24,.08);c.lineTo(.24,-.08);c.lineTo(-.2,.66);c.stroke()},
+ dvojce(c){for(const s of[-1,1]){circ(c,s*.42,0,.23);c.fill()}},
+ kometa(c){circ(c,.34,0,.6);c.fill()},
+ chaos(c){c.fillRect(-1,-1,1,1);c.fillRect(0,0,1,1)}};
+const DOT={drevo:1,neon:1,ocel:1};
+// Profily z boku: [vzdálenost od středu, poloměr]. Jojo se z nich "vysoustruží", takže jde natočit.
+const PRO={kulate:[[.09,.93],[.2,1],[.42,1],[.56,.93],[.62,.84]],misa:[[.1,.3],[.2,.33],[.23,.6],[.36,.82],[.56,.95],[.74,1],[.8,.97]],vecko:[[.1,.28],[.2,.3],[.5,.66],[.86,1],[.92,.96]],schod:[[.1,.3],[.24,.32],[.26,.62],[.46,.64],[.52,.96],[.82,1],[.88,.94]],kridla:[[.1,.26],[.22,.28],[.5,.44],[.86,.74],[1.14,1],[1.2,.95]],puk:[[.1,.5],[.14,.86],[.24,.97],[.6,1],[.68,.92]]};
+const slices={};for(const k in PRO){const p=PRO[k],o=[];for(let i=1;i<p.length;i++){const n=Math.max(1,Math.round((p[i][0]-p[i-1][0])/.045));for(let j=0;j<n;j++){const u=j/n;o.push([p[i-1][0]+(p[i][0]-p[i-1][0])*u,p[i-1][1]+(p[i][1]-p[i-1][1])*u])}}o.push(p.at(-1));slices[k]=o}
+// th: 0 = zepředu, PI/2 = z boku. Z boku jsou to dvě plné půlky v jedné barvě.
+function drawYo(c,x,y,r,Y,rot,th=0){const s=Math.sin(th),k=Math.abs(Math.cos(th)),L=slices[Y.pr],m=L.at(-1);c.save();c.translate(x,y);c.fillStyle=Y.a;
+ if(s>.02){const half=d=>{for(const l of L){c.beginPath();c.ellipse(d*l[0]*s*r,0,Math.max(.4,l[1]*r*k),l[1]*r,0,0,TAU);c.fill()}c.beginPath();for(const l of L)c.lineTo(d*l[0]*s*r,-l[1]*r);for(const l of[...L].reverse())c.lineTo(d*l[0]*s*r,l[1]*r);c.fill()};half(-1);c.fillRect(-.12*r*s,-r*.05,.24*r*s,r*.1);half(1)}
+ if(k>.06){c.translate(m[0]*s*r,0);c.scale(k,1);const R=s>.02?m[1]*r:r;if(s>.02){c.fillStyle=K;circ(c,0,0,R);c.fill()}c.fillStyle=Y.a;circ(c,0,0,s>.02?R*.93:R);c.fill();c.clip();c.rotate(rot);c.scale(R,R);c.fillStyle=c.strokeStyle=K;PAT[Y.id](c);if(DOT[Y.id]){c.fillStyle=Y.id==='ocel'?Y.a:K;circ(c,0,0,.17);c.fill()}}c.restore()}
+function foe(e){const f=FOES[e.t],d=Math.hypot(e.x-C.x,e.y-C.y);g.save();g.translate(e.x,e.y);g.globalAlpha=d<range()+Y().size+8?1:.45;g.strokeStyle=g.fillStyle=S.slow>0?'#a5e4ff':f.c;g.lineWidth=3.5;g.lineCap=g.lineJoin='round';
+ if(e.t==='nuzky'){const w=.45+Math.sin(e.ph*8)*.2;g.rotate(Math.atan2(C.y-e.y,C.x-e.x));for(const s of[-1,1]){g.beginPath();g.moveTo(-13*Math.cos(w),-13*s*Math.sin(w));g.lineTo(14*Math.cos(w),14*s*Math.sin(w));g.stroke()}}
+ else if(e.t==='uzel'){circ(g,0,0,9);g.fill()}
+ else if(e.t==='mol'){g.beginPath();g.moveTo(-14,Math.sin(e.ph*9)*7);g.lineTo(0,-Math.sin(e.ph*9)*5);g.lineTo(14,Math.sin(e.ph*9)*7);g.stroke()}
+ else{circ(g,0,0,7);g.fill();if(e.hp>1){circ(g,0,0,15);g.stroke()}}g.restore()}
+function draw(){g.fillStyle=S?WORLDS[S.world%3].bg:WORLDS[0].bg;g.fillRect(0,0,W,H);if(!S)return demo();g.save();if(S.shake>0)g.translate(rnd(-5,5),rnd(-5,5));
+ const j=S.j,y=Y(),R=range(),z=y.size*(S.ab==='comet'?1.35:1),live=j.st!=='idle',tw=ab('twin');
+ g.strokeStyle='#ffffff1f';g.lineWidth=2;if(!S.boss){circ(g,C.x,C.y,R);g.stroke()}
+ if(S.boss){const b=S.boss,r=Math.hypot(node(0).x-C.x,node(0).y-C.y);circ(g,C.x,C.y,r);g.stroke();for(let i=0;i<b.n;i++){const q=node(i),on=i===b.lit&&b.wait<=0;g.fillStyle=on?'#ffe066':'#ffffff40';circ(g,q.x,q.y,on?14:7);g.fill();if(on){g.strokeStyle='#ffe066';g.lineWidth=3;g.beginPath();g.arc(q.x,q.y,21,-Math.PI/2,-Math.PI/2+TAU*b.t/b.tm);g.stroke()}}
+  g.fillStyle='#ffffff2b';const w=W*.5,yy=C.y+R+46;g.beginPath();g.roundRect(C.x-w/2,yy,w,8,4);g.fill();g.fillStyle='#ffe066';g.beginPath();g.roundRect(C.x-w/2,yy,w*b.hp/b.max,8,4);g.fill()}
+ for(const t of S.trail){g.globalAlpha=cl(t.l,0,1)*.7;g.fillStyle=y.a;circ(g,t.x,t.y,3+6*t.l);g.fill()}g.globalAlpha=1;
+ for(const i of S.items){g.fillStyle='#ffe066';circ(g,i.x,i.y,i.l<1.5?5+3*Math.abs(Math.sin(T*9)):8);g.fill()}
+ S.en.forEach(foe);
+ if(!(S.inv>0&&Math.sin(T*40)>0)){g.strokeStyle='#fff';g.lineWidth=3;if(live){circ(g,C.x,C.y,9);g.stroke()}
+  // Z boku, když jojo letí nahoru nebo dolů; ve Zkušebně jde pohled přepnout
+  const v=S.view||0,want=v===1?Math.PI/2:v===2?0:j.st==='out'?Math.abs(Math.sin(j.a))*Math.PI/2:0;j.th+=(want-j.th)*.3;
+  for(const m of tw?[-1,1]:[1]){const X=C.x+(j.x-C.x)*m,Q=C.y+(j.y-C.y)*m;if(m<0&&!live)continue;if(live&&!ab('orbit')){g.lineWidth=2.5;g.beginPath();g.moveTo(C.x,C.y);g.lineTo(X,Q);g.stroke()}drawYo(g,X,Q,live?z:z*1.1,y,j.rot*m,j.th)}}
+ for(const b of S.bolts){g.strokeStyle='#ffe94a';g.lineWidth=4;g.beginPath();for(let i=0;i<5;i++)g.lineTo(b.x+(b.X-b.x)*i/4+(i%4?rnd(-9,9):0),b.y+(b.Y-b.y)*i/4+(i%4?rnd(-9,9):0));g.stroke()}
+ for(const f of S.fx){g.fillStyle=f.c;circ(g,f.x,f.y,f.l*6);g.fill()}
+ g.textAlign='center';g.font="600 19px Outfit,Arial,sans-serif";for(const t of S.tx){g.globalAlpha=cl(t.l*2,0,1);g.fillStyle=t.c;g.fillText(t.t,t.x,t.y)}g.globalAlpha=1;g.restore()}
+// Nabídka: jojo je zepředu a občas se otočí na bok. Prstem jde natočit.
+let look=0,grabX=null,idle=0;
+function demo(){const c=cv.getBoundingClientRect(),q=$('#pv').getBoundingClientRect(),Y0=YO[yi];if(q.height<40||$('#menu').hidden)return;if(grabX===null&&(idle-=.016)<0){const want=T%6>3.6?Math.PI/2:0;look+=(want-look)*.12}
+ const r=Math.min(64,q.height*.34),x=q.left-c.left+q.width/2,y=q.top-c.top+q.height*.54,tw=Y0.ab==='twin';
+ for(const m of tw?[-1,1]:[0]){const X=x+m*r*1.2;if(Y0.ab!=='orbit'){g.strokeStyle='#ffffff80';g.lineWidth=2;g.beginPath();g.moveTo(X,q.top-c.top);g.lineTo(X,y);g.stroke()}drawYo(g,X,y,tw?r*.75:r,Y0,T*1.6,look)}}
+
+/* ---------- Ukazatele ---------- */
+function hud(){const w=WORLDS[S.world%3],k=[S.score,S.lives,S.combo,S.kills,S.world,!!S.boss,S.pip.toFixed(2),S.mode].join();if(k===hk)return;hk=k;$('#score').textContent=S.score.toLocaleString('cs');$('#lives').innerHTML=Array.from({length:S.max},(_,i)=>`<i class="${i<S.lives?'on':''}"></i>`).join('');
+ const m=1+Math.min(4,Math.floor(S.combo/5));$('#info').textContent=S.mode==='tut'?'Jak se hraje':S.mode==='lab'?'Zkušebna, nic tě nezraní':(S.boss?w.boss:w.n+', do bosse '+Math.max(0,w.need-S.kills))+(m>1?', body ×'+m:'');
+ const p=S.mode==='run'?S.pip:3;document.querySelectorAll('#pips i').forEach((e,i)=>e.style.setProperty('--w',cl(p-i,0,1)*100+'%'));$('#tip').textContent=p>=1?'Nakresli kruh a smeteš všechno okolo':'Trefami nabíjíš kruh'}
+
+/* ---------- Ovládání: švihnutí nebo klepnutí = hod, kruh = smetení ---------- */
+const pos=e=>{const r=cv.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
+cv.addEventListener('pointerdown',e=>{wake();if(!S||S.over||ptr)return;e.preventDefault();const p=pos(e);ptr={id:e.pointerId,s:p,l:p,a:null,turn:0,len:0,fired:false,done:false};try{cv.setPointerCapture(e.pointerId)}catch{}});
+cv.addEventListener('pointermove',e=>{if(!ptr||e.pointerId!==ptr.id||!S)return;const ev=e.getCoalescedEvents?.()||[];for(const q of ev.length?ev:[e]){const p=pos(q),dx=p.x-ptr.l.x,dy=p.y-ptr.l.y,d=Math.hypot(dx,dy);if(d<8)continue;const a=Math.atan2(dy,dx);if(ptr.a!==null){let z=a-ptr.a;while(z>Math.PI)z-=TAU;while(z<-Math.PI)z+=TAU;if(Math.abs(z)<2)ptr.turn+=z}ptr.a=a;ptr.l=p;ptr.len+=d;
+ if(!ptr.fired&&Math.hypot(p.x-ptr.s.x,p.y-ptr.s.y)>34){ptr.fired=true;throwTo(Math.atan2(p.y-ptr.s.y,p.x-ptr.s.x))}
+ if(!ptr.done&&Math.abs(ptr.turn)>4&&ptr.len>120){ptr.done=true;circle(Math.sign(ptr.turn))}}});
+function up(e){if(!ptr||e.pointerId!==ptr.id)return;const q=ptr;ptr=null;if(e.type==='pointercancel'||!S||q.fired)return;if(Math.hypot(q.s.x-C.x,q.s.y-C.y)>24)throwTo(Math.atan2(q.s.y-C.y,q.s.x-C.x))}
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);document.addEventListener('touchmove',e=>{if(e.target===cv)e.preventDefault()},{passive:false});
+addEventListener('keydown',e=>{if(!S||S.over||e.repeat||e.target.tagName==='BUTTON')return;const a={ArrowRight:0,ArrowDown:Math.PI/2,ArrowLeft:Math.PI,ArrowUp:-Math.PI/2}[e.key];if(a!=null){e.preventDefault();throwTo(a)}else if(e.key===' '){e.preventDefault();circle(1)}});
+
+/* ---------- Obrazovky ---------- */
+const VW=['Pohled: sám se mění','Pohled: z boku','Pohled: zepředu'];let view=0;
+function setView(v){view=v;if(S)S.view=S.mode==='lab'?v:0;$('#view').textContent=VW[v]}
+function start(mode){wake();fresh(mode);hk='';ptr=null;$('#menu').hidden=$('#over').hidden=true;$('#hud').hidden=false;$('#view').hidden=mode!=='lab';setView(view);document.activeElement?.blur();if(mode==='run')say('Švihni k nim prstem',1600);else if(mode==='lab')say('Hraj si, jak chceš',1500)}
+function menu(){S=null;ptr=null;$('#menu').hidden=false;$('#over').hidden=$('#hud').hidden=true;pick(yi)}
+function pick(i){yi=i;const y=YO[i],st=document.documentElement.style;store.set('yoid',y.id);document.querySelectorAll('#yos button').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));st.setProperty('--c',y.a);st.setProperty('--r',RAR[y.r][1]);$('#yn').textContent=y.n;$('#yr').textContent=RAR[y.r][0];$('#txt').textContent=y.d;$('#st').innerHTML=[['Dosah',y.rng/1.3],['Rychlost',y.spd/1.4],['Velikost',y.size/28]].map(([a,v])=>`<div>${a}<i style="--w:${Math.round((v-.5)*200)}%"></i></div>`).join('')}
+YO.forEach((y,i)=>{const b=document.createElement('button'),c=document.createElement('canvas');c.width=c.height=102;drawYo(c.getContext('2d'),51,51,49,y,0);b.append(c,y.n);b.onclick=()=>{wake();pick(i);snd(400+i*40,.1)};$('#yos').append(b)});
+$('#play').onclick=()=>start(store.get('tut5',0)?'run':'tut');$('#learn').onclick=()=>start('tut');$('#lab').onclick=()=>start('lab');$('#again').onclick=()=>start('run');$('#back').onclick=$('#quit').onclick=menu;$('#view').onclick=e=>{setView((view+1)%3);e.target.blur()};
+{const p=$('#pv');p.onpointerdown=e=>{grabX=e.clientX;p.setPointerCapture(e.pointerId)};p.onpointermove=e=>{if(grabX===null)return;look=cl(look+(e.clientX-grabX)*.014,0,Math.PI/2);grabX=e.clientX};p.onpointerup=p.onpointercancel=()=>{grabX=null;idle=2.5}}
+const sb=()=>{$('#snd').textContent=mute?'Ticho':'Zvuk';$('#snd').setAttribute('aria-pressed',!mute)};$('#snd').onclick=e=>{mute=!mute;store.set('mute',mute);sb();e.target.blur()};sb();
+const ro=new ResizeObserver(resize);ro.observe(cv);resize();menu();
+let lt=0;function loop(t){const dt=Math.min(.033,(t-lt)/1000||0);lt=t;if(W){if(S){step(dt);if(S)hud()}else T+=dt;draw()}requestAnimationFrame(loop)}requestAnimationFrame(loop);
+}
+</script></body></html>
