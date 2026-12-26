@@ -81,7 +81,9 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Původní levely jsou v záloze: přepínač v Nastavení, větev `zaloha-levely-toceni` a soubor `zaloha/levely-toceni.html`.
 - Dál: Svět 4 Strojovna (kola, pásy, magnety, trik Smyčka), Svět 5 Ohňostroj (řetězové výbuchy), Svět 6 Podmořský sál (bubliny, proudy, trik Kotva).
 
-## Arkády znovu (zadání 27. 12.)
+## Arkády znovu (hotovo 27. 12.)
 
-- 2 až 3 Arkády s volným točením, každá na jiném principu, se stejnými 3D věcmi jako nové levely.
-- Na čas (bonusy přidávají vteřiny), na životy (bomby se nesmíš dotknout), na komba (stejná barva za sebou).
+- Tři Arkády s volným točením, každá na jiném principu, se stejnými 3D věcmi jako levely.
+- Poslední světlo: 45 vteřin, lampy přidávají čas. Nekonečná síň: tři životy, bomby a uteklé střepy. Barevná revue: řady stejné barvy a potlesk.
+- Yoyo rozbíjí i cestou zpátky. Bonusy v kapslích, speciál yoya na tlačítko, návod před první hrou.
+- Dál: žebříček Arkády a zvuky.

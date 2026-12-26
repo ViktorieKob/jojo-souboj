@@ -80,4 +80,4 @@ Data jsou v `LVH`, novinky a jejich ukázky v `HNV`, triky v `HT`. Jeden krok le
 
 ## Arkáda
 
-Nekonečná hra, pravidla světů jsou v `ARK`, bonusy v `BON`. Stopy, světla a zrcadla do společného obchodu jsou v `KOS`, ceny podle rarity v `KCEN`; yoya za diamanty mají u sebe `ar`. Švihy, Záře, obří střep, můry a zrcadlový odraz jsou ve funkcích `arSvih`, `arZare`, `arObr`, `arMury` a `arOdraz`. Rekordy, diamanty a koupené věci leží v `sv.ar` a ukládají se do účtu s ostatním postupem.
+Tři hry jsou v bloku `ARKÁDY`: seznam `ARK`, bonusy `ABO`, krok `aStep`, kresba `aKresli`, zásah `aZas`, návod `aKarta`. Co v nich dělají speciály a stálé vlastnosti, je v `ABA` a `PASA`. Rekordy leží v `sv.ar.r` pod čísly 3 až 5. Stopy, světla a zrcadla do obchodu jsou v `KOS`, ceny podle rarity v `KCEN`.
