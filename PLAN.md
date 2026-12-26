@@ -24,3 +24,12 @@ Každý svět má vlastní styl čísla podle svého yoya: jiné písmo, tlouš�
 - Svět 2, Zrcadlovka: úzké vysoké číslo vybroušené do plošky
 - Svět 3, Vločka: číslo vyryté v ledu a zasypané sněhem
 - Další světy: styl se vymyslí spolu s yoyem světa
+
+## Každé yoyo je jiné
+
+- Hotovo: vlastní rychlost rozsvěcení lamp (podle materiálu, tvaru a rarity). Reflektor je na lampy silnější, než je u jeho rarity běžné.
+- Dál: schopnosti podle rarity (běžné 1 vlastnost, ultra 4 vlastnosti a 2 speciály).
+
+## Očko z provázku
+
+Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidět. Zavře se i prázdné očko, jen tiše. Když provázek dojde a kruh je skoro hotový, očko se dotáhne samo.
