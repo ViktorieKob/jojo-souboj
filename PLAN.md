@@ -10,7 +10,8 @@ Cíl: 100 světů po 10 levelech. Každý svět má vlastní yoyo (tvar z hotov�
 
 ## Pořadí
 1. Hotovo: **Svět 2, Zrcadlová síň** (levely 11 až 20): velký střep, dvojčata, trik Kolem světa, závěrečné Dvojité zrcadlo. Rozhoduje velikost yoya a délka provázku. Yoyo Zrcadlovka.
-2. **Arkáda** pro Světy 1 a 2: nekonečná hra s vlastním pravidlem světa, bonusy, vlastní měna, obchod se speciály, rekordy a žebříček. Nahradí Volné vystoupení.
+2. Hotovo: **Arkáda** pro Světy 1 a 2 (Poslední světlo, Nekonečná síň): vlastní pravidlo světa, bonusy, Záblesky, obchod se stopami, světly, pódii a dvěma yoyi, vlastní rekordy. Zbývá žebříček hráčů.
+   **Teď: samotné hraní.** Víc tempa a radosti z každého tahu: řetězové rozbíjení, sestavy střepů, roztočení na maximum.
 3. **Svět 3, Ledový sál** (levely 21 až 30): namrzlé střepy, pohyblivá světla, trik Střela. Rozhoduje rychlost a pružnost. Yoyo Vločka.
 4. **Zvuky**: každý materiál, provázek, střep, trik i balíček zní jinak.
 5. **Schopnosti yoyí podle rarity**: běžné 1 vlastnost a speciál, ultra 4 vlastnosti a 2 speciály.
