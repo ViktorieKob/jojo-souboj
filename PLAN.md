@@ -13,10 +13,10 @@ Cíl: 100 světů po 10 levelech. Každý svět má vlastní yoyo (tvar z hotov�
 2. Hotovo: **Arkáda** pro Světy 1 a 2 (Poslední světlo, Nekonečná síň): vlastní pravidlo světa, bonusy, diamanty, vlastní rekordy. Všechno létá obloukem a musí se trefit za letu, nic neleží a nečeká. Zbývá žebříček hráčů.
    Hotovo: **živější hraní**: řetězové rozbíjení, sestavy střepů (had, kruh, klín, řada, vír), Smršť za 10 střepů jedním tahem.
    Dál k hraní: překvapení uprostřed levelu (padající kulisa, zhasnutí, závod o coiny), zrcadla s vlastními útoky, dva speciály u vzácnějších yoyí. Časem víc nepřátel, triků a věcí na sbírání.
-3. **Svět 3, Ledový sál** (levely 21 až 30): namrzlé střepy, pohyblivá světla, trik Střela. Rozhoduje rychlost a pružnost. Yoyo Vločka.
+3. Hotovo: **Svět 3, Ledový sál** (levely 21 až 30): namrzlé střepy, rampouchy, klouzavá světla, vichřice, trik Střela, závěrečné Ledové srdce. Rozhoduje rychlost a pružnost. Yoyo Vločka.
 4. **Zvuky**: každý materiál, provázek, střep, trik i balíček zní jinak.
 5. **Schopnosti yoyí podle rarity**: běžné 1 vlastnost a speciál, ultra 4 vlastnosti a 2 speciály.
-6. **Další světy** po třech, každá trojice s novým nepřítelem, trikem a Arkádou.
+6. **Další světy** po třech, každá trojice s novým nepřítelem a trikem.
 
 ## Čísla levelů na yoyích světů
 
@@ -45,7 +45,8 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 
 ## Arkáda dál (domluveno 26. 12.)
 
-- Arkáda nebude ke každému světu. Bude jich pár a každá je opravdu jiná hra: jiné pravidlo, vzhled, nepřátelé i odměny.
+- Nejdřív předělat obě současné, aby byly zábavnější.
+- Arkáda nebude ke každému světu. Bude jich časem 2 až 6 a každá je opravdu jiná hra: jiné pravidlo, vzhled, nepřátelé i odměny.
 - Hotovo: výběr. Visící yoya na provázku, každá hra má svoje. Přejetím prstu se přejde na další a s ním se změní celá scéna. Po stranách jsou vidět sousedé.
 
 ## Velký editor (hotový 26. 12. pro yoya, provázky, stopy, světla i zrcadla, s kostkou na celou věc a cenou, která se počítá sama)
