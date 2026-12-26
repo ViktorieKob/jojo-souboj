@@ -13,8 +13,8 @@ Mobilní arkáda s jojem na pódiu pod reflektorem. Roztočené jojo držíš p�
 
 - **Svět 1, Zákulisí:** 10 levelů s hvězdami. Každý přidá nejvýš jednu novinku a před ním běží živá ukázka tahu.
 - **Triky:** Kolem světa, Střela, Spáč, Osmička, Cikcak a Spirála.
-- **12 joj** ve 3D s vlastními statistikami, speciálem, efektem a 3 stupni.
-- **10 provázků** s délkou, pevností, rychlostí návratu a přesahem smyčky, některé mají zvláštní vlastnost.
+- **82 joj** ve 3D s vlastními statistikami, speciálem, efektem a 3 stupni.
+- **40 provázků** s délkou, pevností, rychlostí návratu a přesahem smyčky, některé mají zvláštní vlastnost.
 - **Zkušebna:** kombinování joj s provázky a roztáčení.
 
 Postup se ukládá jen v daném prohlížeči.
@@ -30,3 +30,7 @@ Všechno je v `index.html`, v části „DATA": `Y` joja, `STR` provázky, `FOE`
 ## Zkoušky
 
 `zkousky/tri-hry.html` jsou tři starší zkušební verze hraní.
+
+## Joja, provázky a balíčky
+
+82 joj (z toho 3 tajná) a 40 provázků v šesti raritách. Hodnoty joja se počítají ze vzácnosti (`BASE`), materiálu (`MAT`) a tvaru (`SHP`). Balíčky a jejich skutečné šance jsou v `PACK`.
