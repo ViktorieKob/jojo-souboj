@@ -39,7 +39,7 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 ## Měny
 
 - Coiny: běžná měna, zlatý 3D kroužek.
-- **Dvě měny.** Coiny (kroužek) jen za levely. Diamanty jen z Arkády: letící diamant, každých 25 hvězd a každý třetí stupeň.
+- **Dvě měny.** Coiny (kroužek) jen za levely. Diamanty jen z Arkády: letící diamant, každých 60 hvězd a každý pátý stupeň.
 - **Jeden obchod** pro všechno: yoya, provázky, stopy, světla, zrcadla a balíčky, všude podle rarit. Do vzácných se platí coiny, od epických diamanty. Ultra kousky (duhová stuha, duhový reflektor, duhové zrcadlo) za velký obnos.
 - Koupené světlo a zrcadlo je vidět i ve hře. Ve Výstavce je všechno, co vlastním: yoya, provázky, stopy, světla i zrcadla.
 
