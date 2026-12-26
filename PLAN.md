@@ -39,13 +39,13 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 ## Měny
 
 - Coiny: běžná měna, zlatý 3D kroužek.
-- **Dvě měny.** Coiny (kroužek) jen za levely. Diamanty jen z Arkády: letící diamant, každých 60 hvězd a každý pátý stupeň.
+- **Dvě měny.** Coiny (kroužek) jen za levely. Diamanty jen z Arkády: letící diamant, nasbírané hvězdy (každý další stojí víc) a jednou za čas za stupeň.
 - **Jeden obchod** pro všechno: yoya, provázky, stopy, světla, zrcadla a balíčky, všude podle rarit. Do vzácných se platí coiny, od epických diamanty. Ultra kousky (duhová stuha, duhový reflektor, duhové zrcadlo) za velký obnos.
 - Koupené světlo a zrcadlo je vidět i ve hře. Ve Výstavce je všechno, co vlastním: yoya, provázky, stopy, světla i zrcadla.
 
 ## Arkáda dál (domluveno 26. 12.)
 
-- Nejdřív předělat obě současné, aby byly zábavnější.
+- Hotovo: obě současné předělané. Švihy, Záře, obří střep, v Posledním světle můry, v Nekonečné síni hraje celou dobu odraz a střepy letí ve dvojicích.
 - Arkáda nebude ke každému světu. Bude jich časem 2 až 6 a každá je opravdu jiná hra: jiné pravidlo, vzhled, nepřátelé i odměny.
 - Hotovo: výběr. Visící yoya na provázku, každá hra má svoje. Přejetím prstu se přejde na další a s ním se změní celá scéna. Po stranách jsou vidět sousedé.
 
@@ -60,3 +60,10 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Začínáme yoyi, pak provázky, stopy, světla a zrcadla.
 - Hotovo: obrázek z telefonu jako vzor (PNG i s průhledností) a 12 nových vzorů.
 - Přehledně, skoro bez posouvání.
+
+## Levely jinak (rozhodnutí 26. 12.)
+
+- Level se teď vyhraje skoro sám, stačí točit yoyem. To se musí změnit ve všech světech.
+- Každý level má mít úkol: něco sebrat, rozbít něco určitého, něco neporušit. Věci nemusí padat, můžou na scéně stát.
+- Hráč má přemýšlet a dávat pozor, level musí jít prohrát.
+- Nejdřív zkušební levely s různými principy zvlášť, vybere se z nich, pak se předělají všechny světy.

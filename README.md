@@ -76,4 +76,4 @@ Provázky se upravují stejně (`typ: 's'`, u původních `o` = jejich id), stop
 
 ## Arkáda
 
-Nekonečná hra, pravidla světů jsou v `ARK`, bonusy v `BON`. Stopy, světla a zrcadla do společného obchodu jsou v `KOS`, ceny podle rarity v `KCEN`; yoya za diamanty mají u sebe `ar`. Rekordy, diamanty a koupené věci leží v `sv.ar` a ukládají se do účtu s ostatním postupem.
+Nekonečná hra, pravidla světů jsou v `ARK`, bonusy v `BON`. Stopy, světla a zrcadla do společného obchodu jsou v `KOS`, ceny podle rarity v `KCEN`; yoya za diamanty mají u sebe `ar`. Švihy, Záře, obří střep, můry a zrcadlový odraz jsou ve funkcích `arSvih`, `arZare`, `arObr`, `arMury` a `arOdraz`. Rekordy, diamanty a koupené věci leží v `sv.ar` a ukládají se do účtu s ostatním postupem.
