@@ -13,7 +13,7 @@ Mobilní arkáda s jojem na pódiu pod reflektorem. Roztočené jojo držíš p�
 
 - **Svět 1, Zákulisí:** 10 levelů s hvězdami. Každý přidá nejvýš jednu novinku a před ním běží živá ukázka tahu.
 - **Triky:** Kolem světa, Střela, Spáč, Osmička, Cikcak a Spirála.
-- **82 joj** ve 3D s vlastními statistikami, speciálem, efektem a 3 stupni.
+- **140 yoyí** ve 3D s vlastními statistikami, speciálem, efektem a 3 stupni.
 - **40 provázků** s délkou, pevností, rychlostí návratu a přesahem smyčky, některé mají zvláštní vlastnost.
 - **Zkušebna:** kombinování joj s provázky a roztáčení.
 
@@ -33,8 +33,10 @@ Všechno je v `index.html`, v části „DATA": `Y` joja, `STR` provázky, `FOE`
 
 ## Joja, provázky a balíčky
 
-82 joj (23 za levely, 22 jen ze Secretu, ostatní ke koupi) a 40 provázků v šesti raritách. Hodnoty joja se počítají ze vzácnosti (`BASE`), materiálu (`MAT`) a tvaru (`SHP`). Balíčky a jejich skutečné šance jsou v `PACK`.
+140 yoyí (část za levely, část jen ze Secretu, ostatní ke koupi) a 40 provázků v šesti raritách. Hodnoty joja se počítají ze vzácnosti (`BASE`), materiálu (`MAT`) a tvaru (`SHP`). Balíčky a jejich skutečné šance jsou v `PACK`.
 
 Testovací režim s neomezenými coiny se odemyká tajným kódem v Nastavení, v kódu hry je jen jeho otisk. Po vypnutí se vrátí původní sbírka.
 
 Jazyk (čeština nebo angličtina) a zvuk se přepínají v Nastavení. Čeština je přímo v datech, anglické texty jsou v `EN` a `DI`.
+
+Při každé změně se zvedne `VER` v `index.html` a stejné číslo v `verze.txt`, podle toho hra na webu pozná novou verzi.
