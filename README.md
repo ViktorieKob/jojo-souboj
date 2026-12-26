@@ -34,3 +34,7 @@ Všechno je v `index.html`, v části „DATA":
 - Tvary joj jsou v `SH`, vzory ve funkci `tex`, efekty vzácnosti ve funkci `aura`.
 
 Obchod i hra čtou stejné hodnoty z funkce `stat`, takže čísla v obchodě vždy odpovídají hře.
+
+## Zkoušky
+
+`zkousky/tri-hry.html` jsou tři zkušební verze hraní, každá má 3 levely: Turnaj, Cesta nahoru a Zloději světla. Slouží k výběru, kterým směrem hra půjde.
