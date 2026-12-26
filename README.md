@@ -43,7 +43,7 @@ Při každé změně se zvedne `VER` v `index.html` a stejné číslo v `verze.t
 
 ## Účet a ukládání postupu
 
-Účet je společný s Mourkem a psí hrou (přezdívka a heslo, nebo Face ID). Postup YOYO má v databázi Supabase vlastní sloupec, viz `supabase/06_yoyo.sql`. Klíč ve hře je veřejný, k datům se dá dostat jen přes funkce databáze. Bez přihlášení se postup ukládá v zařízení.
+Účty YOYO jsou samostatné, s Mourkem ani psí hrou se nemíchají (přezdívka a heslo, nebo Face ID). V databázi mají vlastní tabulky `yoyo_hraci`, `yoyo_relace`, `yoyo_klice` a vlastní funkci pro Face ID, viz `supabase/09_yoyo_ucty.sql` a `supabase/functions/klic-yoyo`. Klíč ve hře je veřejný, k datům se dá dostat jen přes funkce databáze. Bez přihlášení se postup ukládá v zařízení.
 
 ## Mapa světů
 
@@ -57,4 +57,4 @@ Provázek: `cm` délka tahu, `pev` kolik naříznutí vydrží, `pru` pružnost 
 
 ## Editor yoyí
 
-Po zadání tajného kódu přibude jako dlaždice na hlavní stránce. Rozdělané yoyo se při odchodu samo uloží a návrat pokračuje na stejném místě (`edSchovej`, `edOpen`). Yoyo se skládá z tvaru, materiálu, podkladu, až tří vrstev vzoru a tahů prstem (`cistN`, `texV`). Návrhy jsou v zařízení a na webu v tabulce `yoyo_navrhy` (`supabase/07_yoyo_navrhy.sql`). Ukládat a pouštět je do hry smí jen účet s právem `tvurce` (nebo `zkouska`) v tabulce `hraci` (`supabase/08_yoyo_tvurce.sql`), číst vystavená yoya může každý.
+Po zadání tajného kódu přibude jako dlaždice na hlavní stránce. Rozdělané yoyo se při odchodu samo uloží a návrat pokračuje na stejném místě (`edSchovej`, `edOpen`). Yoyo se skládá z tvaru, materiálu, podkladu, až tří vrstev vzoru a tahů prstem (`cistN`, `texV`). Návrhy jsou v zařízení a na webu v tabulce `yoyo_navrhy` (`supabase/07_yoyo_navrhy.sql`). Ukládat a pouštět je do hry smí jen účet s právem `tvurce` v tabulce `yoyo_hraci`, číst vystavená yoya může každý.
