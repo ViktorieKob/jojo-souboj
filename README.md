@@ -47,7 +47,7 @@ Při každé změně se zvedne `VER` v `index.html` a stejné číslo v `verze.t
 
 ## Mapa světů
 
-Číslo levelu je vzor na povrchu yoya. Vzhled každého světa je v `WST`: vzor (vrstevnice, linky, vlny), tvar a barvy. Číslice se přepočítají na vzdálenost od obrysu a vzor z ní kreslí shader.
+Číslo levelu je vzor na povrchu yoya. Vzhled každého světa je v `WST`: vzor (vrstevnice, linky, vlny), tvar a barvy. Číslice se přepočítají na vzdálenost od obrysu a vzor z ní kreslí shader. Každý svět má vlastní písmo a způsob, jakým je číslo v yoyu udělané (`PIS`): vrstevnice, broušená rytina, sníh v ledu.
 
 ## Jak se hraje na body
 

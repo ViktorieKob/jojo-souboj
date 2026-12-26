@@ -15,3 +15,12 @@ Cíl: 100 světů po 10 levelech. Každý svět má vlastní yoyo (tvar z hotov�
 4. **Zvuky**: každý materiál, provázek, střep, trik i balíček zní jinak.
 5. **Schopnosti yoyí podle rarity**: běžné 1 vlastnost a speciál, ultra 4 vlastnosti a 2 speciály.
 6. **Další světy** po třech, každá trojice s novým nepřítelem, trikem a Arkádou.
+
+## Čísla levelů na yoyích světů
+
+Každý svět má vlastní styl čísla podle svého yoya: jiné písmo, tloušťku, délku i hloubku. Číslo je menší a decentní, sedí na tvaru a nikdy nemá rámeček.
+
+- Svět 1, Reflektor: velké tlusté číslo z vrstevnic (zůstává)
+- Svět 2, Zrcadlovka: úzké vysoké číslo vybroušené do plošky
+- Svět 3, Vločka: číslo vyryté v ledu a zasypané sněhem
+- Další světy: styl se vymyslí spolu s yoyem světa
