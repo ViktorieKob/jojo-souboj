@@ -35,4 +35,6 @@ Všechno je v `index.html`, v části „DATA": `Y` joja, `STR` provázky, `FOE`
 
 82 joj (z toho 3 tajná) a 40 provázků v šesti raritách. Hodnoty joja se počítají ze vzácnosti (`BASE`), materiálu (`MAT`) a tvaru (`SHP`). Balíčky a jejich skutečné šance jsou v `PACK`.
 
-Testovací režim s neomezenými coiny se zapíná klepnutím na počet coinů. Po vypnutí se vrátí původní sbírka.
+Testovací režim s neomezenými coiny se odemyká tajným kódem v Nastavení, v kódu hry je jen jeho otisk. Po vypnutí se vrátí původní sbírka.
+
+Jazyk (čeština nebo angličtina) a zvuk se přepínají v Nastavení. Čeština je přímo v datech, anglické texty jsou v `EN` a `DI`.
