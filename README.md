@@ -61,4 +61,4 @@ Po zadání tajného kódu přibude jako dlaždice na hlavní stránce. Rozděla
 
 ## Výstavka
 
-Vlastní sbírka na otočném pódiu (`vUI`, `drawVys`): jen to, co hráč má. Porovnává s tím, s čím hraje, a říká, k čemu se kousek hodí. `NA` a `MEZ` určují, co rozhoduje v kterém světě; pro Svět 1 je to síla a pevnost, změřeno hrou s robotem. Každý nový svět dostane svůj řádek.
+Vlastní sbírka na otočném pódiu (`vUI`, `drawVys`): jen to, co hráč opravdu vlastní (půjčené testovacími kódy ne). Porovnává s tím, s čím hraje, a říká, k čemu se kousek hodí. `NA` a `MEZ` určují, co rozhoduje v kterém světě; pro Svět 1 je to síla a pevnost, změřeno hrou s robotem. Každý nový svět dostane svůj řádek.
