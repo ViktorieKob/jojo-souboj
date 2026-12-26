@@ -34,3 +34,5 @@ Všechno je v `index.html`, v části „DATA": `Y` joja, `STR` provázky, `FOE`
 ## Joja, provázky a balíčky
 
 82 joj (z toho 3 tajná) a 40 provázků v šesti raritách. Hodnoty joja se počítají ze vzácnosti (`BASE`), materiálu (`MAT`) a tvaru (`SHP`). Balíčky a jejich skutečné šance jsou v `PACK`.
+
+Testovací režim s neomezenými coiny se zapíná klepnutím na počet coinů. Po vypnutí se vrátí původní sbírka.
