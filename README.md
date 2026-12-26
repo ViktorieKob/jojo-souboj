@@ -1,4 +1,4 @@
-# Jojo souboj
+# YOYO
 
 Mobilní arkáda s jojem na pódiu pod reflektorem. Roztočené jojo držíš přímo prstem a rozbíjíš s ním střepy. Provázek se táhne za ním: chytáš s ním do smyček, ale střepy ho umí přeříznout. **Jojo ničí, provázek je tvoje slabina.**
 
@@ -33,7 +33,7 @@ Všechno je v `index.html`, v části „DATA": `Y` joja, `STR` provázky, `FOE`
 
 ## Joja, provázky a balíčky
 
-82 joj (z toho 3 tajná) a 40 provázků v šesti raritách. Hodnoty joja se počítají ze vzácnosti (`BASE`), materiálu (`MAT`) a tvaru (`SHP`). Balíčky a jejich skutečné šance jsou v `PACK`.
+82 joj (23 za levely, 22 jen ze Secretu, ostatní ke koupi) a 40 provázků v šesti raritách. Hodnoty joja se počítají ze vzácnosti (`BASE`), materiálu (`MAT`) a tvaru (`SHP`). Balíčky a jejich skutečné šance jsou v `PACK`.
 
 Testovací režim s neomezenými coiny se odemyká tajným kódem v Nastavení, v kódu hry je jen jeho otisk. Po vypnutí se vrátí původní sbírka.
 
