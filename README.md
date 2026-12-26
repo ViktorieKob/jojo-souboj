@@ -6,7 +6,7 @@ Mobilní arkáda s yoyem na pódiu pod reflektorem. Roztočené yoyo držíš p�
 
 - **Táhni prstem:** yoyo jede přesně za prstem.
 - **Obkruž nepřátele:** provázek se stáhne a chytí je.
-- **Pusť prst:** yoyo se vrátí, znovu se roztočí a provázek je zase celý.
+- **Pusť prst:** yoyo se vrátí, znovu se roztočí a provázek je zase celý. Vrátí se i samo, když se provázek celý odvine.
 - **Tlačítko dole:** speciál yoya, nabíjí se jiskrami.
 
 ## Co ve hře je
@@ -48,3 +48,9 @@ Při každé změně se zvedne `VER` v `index.html` a stejné číslo v `verze.t
 ## Mapa světů
 
 Číslo levelu je vzor na povrchu yoya. Vzhled každého světa je v `WST`: vzor (vrstevnice, linky, vlny), tvar a barvy. Číslice se přepočítají na vzdálenost od obrysu a vzor z ní kreslí shader.
+
+## Jak se hraje na body
+
+Tah začíná přiložením prstu a končí návratem yoya. Každý další střep v jednom tahu se násobí (2×, 3×, nejvýš 10×), za každých 5 je coin navíc. Obtížnost levelů je v `LV`: `sp` rychlost střepů, `hs` jak rychle jdou po provázku, `hunt` kolik jich po něm jde, `tv` podíl tvrdých střepů, `dr` jak často ve tmě přilétají další.
+
+Provázek: `cm` délka tahu, `pev` kolik naříznutí vydrží, `pru` pružnost (natažení na konci a rychlost návratu). Yoyo: `dmg` síla, `fs` rychlost, `size` velikost, `dur` výdrž otáček.
