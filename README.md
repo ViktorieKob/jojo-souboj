@@ -72,6 +72,8 @@ Vlastní sbírka na otočném pódiu (`vUI`, `drawVys`): jen to, co hráč oprav
 Všechny světy visí na jedné dlouhé šňůře (`drawMap`, `mAt`). Tažení za yoyo otáčí levely, tažení za šňůru přejíždí mezi světy, sousedé mizí za horizontem. Každý svět vypadá přesně jako yoyo, které za něj hráč dostane (`WD[].y`, `wst`), proto každý nový svět potřebuje vlastní tvar, barvy a vzor.
 
 
+Provázky se upravují stejně (`typ: 's'`, u původních `o` = jejich id), stopy, světla a zrcadla mají `typ: 'k'` a `k` = `st`, `sv` nebo `po`. Kostka (`losuj`) vymyslí celou věc v dané raritě, `cenaSama` spočítá cenu z hodnot, materiálu a vlastnosti (`au` = cena se počítá sama).
+
 ## Arkáda
 
 Nekonečná hra, pravidla světů jsou v `ARK`, bonusy v `BON`. Stopy, světla a zrcadla do společného obchodu jsou v `KOS`, ceny podle rarity v `KCEN`; yoya za diamanty mají u sebe `ar`. Rekordy, diamanty a koupené věci leží v `sv.ar` a ukládají se do účtu s ostatním postupem.

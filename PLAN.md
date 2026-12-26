@@ -48,7 +48,7 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Arkáda nebude ke každému světu. Bude jich pár a každá je opravdu jiná hra: jiné pravidlo, vzhled, nepřátelé i odměny.
 - Hotovo: výběr. Visící yoya na provázku, každá hra má svoje. Přejetím prstu se přejde na další a s ním se změní celá scéna. Po stranách jsou vidět sousedé.
 
-## Velký editor (pro yoya hotový 26. 12.; zbývají provázky, stopy, světla, zrcadla)
+## Velký editor (hotový 26. 12. pro yoya, provázky, stopy, světla i zrcadla, s kostkou na celou věc a cenou, která se počítá sama)
 
 - Vidět všechna yoya ve hře, i ta původní. Dělená podle rarity a pak na původní a moje.
 - Každé jde upravit, uložit a smazat: vzhled, hodnoty, síla, speciál a co umí pořád.
