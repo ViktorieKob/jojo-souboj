@@ -1,30 +1,37 @@
 # Jojo souboj
 
-Jednoduchá arkáda na mobil. Jojo je uprostřed, ze všech stran se k němu blíží věci, které provázek nesnáší, a ty je sestřeluješ.
+Mobilní arkáda s jojem na pódiu pod reflektorem. Houpeš roztočeným jojem do nepřátel, děláš triky, sbíráš jiskry a odemykáš další joja.
 
 ## Ovládání
 
-- **Švihnutí nebo klepnutí:** jojo tím směrem vyletí a vrátí se.
-- **Nakreslený kruh:** smete všechno v dosahu. Nabíjí se trefami.
-- Na počítači fungují šipky (hod) a mezerník (kruh).
+- **Klepnutí:** roztočí jojo, nebo ho vrátí a roztočí znovu.
+- **Tažení prstem:** hýbe rukou, jojo se houpe pod ní.
+- **Kruh:** trik Kolem světa.
+- **Švihnutí a puštění:** trik Střela.
+- **Tlačítko dole:** speciál joja, nabíjí se jiskrami.
+- Na počítači: šipky, mezerník (roztočit), C (kruh), X (Střela), V (speciál).
 
 ## Co ve hře je
 
-- 12 joj, liší se dosahem, rychlostí, velikostí a většinou i schopností
-- 4 druhy nepřátel: nůžky, uzel, mol, klubko
-- 3 světy, každý s bossem
-- Zkušebna, kde se nedá prohrát, s přepínáním pohledu z boku a zepředu
+- 12 joj ve 3D, každé má vlastní statistiky, povahu, speciál a 3 stupně
+- 6 vzácností, každá má jiný efekt
+- 6 nepřátel: Střep, Lucerna, Ozubec, Klec, Čepel, Magnet
+- Levely, každý pátý má bosse
+- Obchod a Zkušebna, kde jde jojo otáčet
+
+Na začátku má hráč jen jojo První. Ostatní se odemykají levelem a kupují za coiny. Postup se ukládá jen v daném prohlížeči.
 
 ## Spuštění
 
-Stačí otevřít `index.html` v prohlížeči. Nic se neinstaluje. Písmo Outfit se načítá z Google Fonts, bez internetu se použije Arial.
+Stačí otevřít `index.html`. Nic se neinstaluje. Písmo Outfit se načítá z Google Fonts, bez internetu se použije Arial.
 
 ## Kde se co mění
 
-Všechno je v `index.html`, v části „Data hry":
+Všechno je v `index.html`, v části „DATA":
 
-- `YO`: joja (barva, dosah, rychlost, velikost, schopnost)
-- `FOES`: nepřátelé (rychlost, počet zásahů, od kterého světa chodí)
-- `WORLDS`: světy (barva pozadí, počet zásahů do bosse, jméno bosse)
+- `Y`: joja (síla, výdrž, provázek, velikost, Střela, jiskry, level, cena)
+- `AB`, `PAS`: popisy speciálů a povah. Co dělají, je ve funkcích `cast`, `hit` a `step`.
+- `FOE`: nepřátelé, `TIP`: nápověda k levelům, `BOSS`: jména bossů
+- Tvary joj jsou v `SH`, vzory ve funkci `tex`, efekty vzácnosti ve funkci `aura`.
 
-Znaky na jojech jsou v `PAT`, tvary z boku v `PRO`.
+Obchod i hra čtou stejné hodnoty z funkce `stat`, takže čísla v obchodě vždy odpovídají hře.
