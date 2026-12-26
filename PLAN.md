@@ -75,5 +75,13 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Provázek určuje dolet, yoyo sílu, záběr, ztrátu při odrazu, počet klepnutí a speciál. Pružný provázek vrací hody.
 - Úkoly: všechny střepy, zlaté střepy, lampy, klíč a zámek, boss. Hvězdy: dokončit, ušetřit hod, sebrat hvězdu.
 - Triky na klepnutí: Zatáčka (Svět 1), Dvojník (Svět 2), Mráz (Svět 3).
+- Ovládání: dole yoyo posouvám, nad čárou mířím, návrat dolů hod zruší. Čím dál zatáhnu, tím víc se yoyo roztočí. Pomalé je jemné na křehké věci, rychlé doletí dál a prorazí tvrdé.
+- Všechno na scéně jsou 3D tělesa a každý svět má vlastní: střepy, překážky (mosazné zrcadlo, křišťálový hranol, ledový trám), křehké věci (váza, flakon, sněžítko), klíče a poklady (hvězda, koruna, vločka).
+- Návod před každou novinkou: prst, celý tah a proč. Znovu tlačítkem ?.
 - Původní levely jsou v záloze: přepínač v Nastavení, větev `zaloha-levely-toceni` a soubor `zaloha/levely-toceni.html`.
 - Dál: Svět 4 Strojovna (kola, pásy, magnety, trik Smyčka), Svět 5 Ohňostroj (řetězové výbuchy), Svět 6 Podmořský sál (bubliny, proudy, trik Kotva).
+
+## Arkády znovu (zadání 27. 12.)
+
+- 2 až 3 Arkády s volným točením, každá na jiném principu, se stejnými 3D věcmi jako nové levely.
+- Na čas (bonusy přidávají vteřiny), na životy (bomby se nesmíš dotknout), na komba (stejná barva za sebou).

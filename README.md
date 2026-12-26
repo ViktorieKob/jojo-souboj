@@ -76,7 +76,7 @@ Provázky se upravují stejně (`typ: 's'`, u původních `o` = jejich id), stop
 
 ## Levely na hody
 
-Data jsou v `LVH`, novinky a jejich ukázky v `HNV`, triky v `HT`. Jeden krok letu počítá `hKr` a nic nekreslí, takže se dá level ověřit i bez obrazovky. Co dělají vlastnosti yoya, je v `hSt`, speciály v `ABH` a `hSpec`, stálé vlastnosti v `PASH`. Hvězdy se ukládají do `sv.sh`. Původní levely na volné točení jsou v `LVT` a zapnou se v Nastavení (`sv.sl`).
+Data jsou v `LVH`, novinky a jejich ukázky v `HNV`, triky v `HT`. Jeden krok letu počítá `hKr` a nic nekreslí, takže se dá level ověřit i bez obrazovky. Co dělají vlastnosti yoya, je v `hSt`, speciály v `ABH` a `hSpec`, stálé vlastnosti v `PASH`. 3D tělesa jsou v `TELA` (díly: kov, sklo, smalt, světlo), kreslí je `zScena` jedním průchodem do vlastního WebGL plátna a bez WebGL se použije plochá kresba `hKus`. Roztočení počítá `hToc`. Hvězdy se ukládají do `sv.sh`. Původní levely na volné točení jsou v `LVT` a zapnou se v Nastavení (`sv.sl`).
 
 ## Arkáda
 
