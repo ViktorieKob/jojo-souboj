@@ -49,6 +49,8 @@ Při každé změně se zvedne `VER` v `index.html` a stejné číslo v `verze.t
 
 Číslo levelu je vzor na povrchu yoya. Vzhled každého světa je v `WST`: vzor (vrstevnice, linky, vlny), tvar a barvy. Číslice se přepočítají na vzdálenost od obrysu a vzor z ní kreslí shader. Každý svět má vlastní písmo a způsob, jakým je číslo v yoyu udělané (`PIS`): vrstevnice, broušená rytina, sníh v ledu.
 
+Podlaha na hlavní stránce je zrcadlo (`odraz`): odráží točící se yoyo i světla, každý svět jinak silně (`ZRC`).
+
 ## Jak se hraje na body
 
 Tah začíná přiložením prstu a končí návratem yoya. Každý další střep v jednom tahu se násobí (2×, 3×, nejvýš 10×), za každých 5 je coin navíc. Obtížnost levelů je v `LV`: `sp` rychlost střepů, `hs` jak rychle jdou po provázku, `hunt` kolik jich po něm jde, `tv` podíl tvrdých střepů, `dr` jak často ve tmě přilétají další.
