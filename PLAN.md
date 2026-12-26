@@ -59,6 +59,7 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Změny si nejdřív vyzkouším jen já, pak je pustím všem. Smazané zmizí z obchodu a balíčků, kdo ho má, tomu zůstane. Moc silné yoyo editor jen ohlásí.
 - Začínáme yoyi, pak provázky, stopy, světla a zrcadla.
 - Hotovo: obrázek z telefonu jako vzor (PNG i s průhledností) a 12 nových vzorů.
+- Hotovo: pohled Vše, moje i původní věci dohromady, u každého druhu.
 - Přehledně, skoro bez posouvání.
 
 ## Levely jinak (rozhodnutí 26. 12.)
@@ -66,4 +67,4 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Level se teď vyhraje skoro sám, stačí točit yoyem. To se musí změnit ve všech světech.
 - Každý level má mít úkol: něco sebrat, rozbít něco určitého, něco neporušit. Věci nemusí padat, můžou na scéně stát.
 - Hráč má přemýšlet a dávat pozor, level musí jít prohrát.
-- Nejdřív zkušební levely s různými principy zvlášť, vybere se z nich, pak se předělají všechny světy.
+- Hotovo: pět zkušebních typů mimo hru (Loupež, Jedním tahem, Tři hody, Klíč, Vitríny), každý lehčí a těžší. Teď se vybírá, pak se předělají všechny světy.
