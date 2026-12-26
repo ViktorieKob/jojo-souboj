@@ -57,4 +57,4 @@ Provázek: `cm` délka tahu, `pev` kolik naříznutí vydrží, `pru` pružnost 
 
 ## Editor yoyí
 
-Otevírá se tajným kódem. Yoyo se skládá z tvaru, materiálu, podkladu, až tří vrstev vzoru a tahů prstem (`cistN`, `texV`). Návrhy jsou v zařízení a na webu v tabulce `yoyo_navrhy` (`supabase/07_yoyo_navrhy.sql`). Ukládat a pouštět je do hry smí jen účet se `zkouska = true`, číst vystavená yoya může každý.
+Po zadání tajného kódu přibude jako dlaždice na hlavní stránce. Rozdělané yoyo se při odchodu samo uloží a návrat pokračuje na stejném místě (`edSchovej`, `edOpen`). Yoyo se skládá z tvaru, materiálu, podkladu, až tří vrstev vzoru a tahů prstem (`cistN`, `texV`). Návrhy jsou v zařízení a na webu v tabulce `yoyo_navrhy` (`supabase/07_yoyo_navrhy.sql`). Ukládat a pouštět je do hry smí jen účet s právem `tvurce` (nebo `zkouska`) v tabulce `hraci` (`supabase/08_yoyo_tvurce.sql`), číst vystavená yoya může každý.
