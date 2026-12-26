@@ -10,7 +10,7 @@ Cíl: 100 světů po 10 levelech. Každý svět má vlastní yoyo (tvar z hotov�
 
 ## Pořadí
 1. Hotovo: **Svět 2, Zrcadlová síň** (levely 11 až 20): velký střep, dvojčata, trik Kolem světa, závěrečné Dvojité zrcadlo. Rozhoduje velikost yoya a délka provázku. Yoyo Zrcadlovka.
-2. Hotovo: **Arkáda** pro Světy 1 a 2 (Poslední světlo, Nekonečná síň): vlastní pravidlo světa, bonusy, diamanty, obchod se stopami, světly, pódii a dvěma yoyi, vlastní rekordy. Zbývá žebříček hráčů.
+2. Hotovo: **Arkáda** pro Světy 1 a 2 (Poslední světlo, Nekonečná síň): vlastní pravidlo světa, bonusy, diamanty, vlastní rekordy. Všechno létá obloukem a musí se trefit za letu, nic neleží a nečeká. Zbývá žebříček hráčů.
    Hotovo: **živější hraní**: řetězové rozbíjení, sestavy střepů (had, kruh, klín, řada, vír), Smršť za 10 střepů jedním tahem.
    Dál k hraní: překvapení uprostřed levelu (padající kulisa, zhasnutí, závod o diamant), zrcadla s vlastními útoky, dva speciály u vzácnějších yoyí. Časem víc nepřátel, triků a věcí na sbírání.
 3. **Svět 3, Ledový sál** (levely 21 až 30): namrzlé střepy, pohyblivá světla, trik Střela. Rozhoduje rychlost a pružnost. Yoyo Vločka.
@@ -39,4 +39,6 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 ## Měny
 
 - Coiny: běžná měna, zlatý 3D kroužek.
-- Diamanty: vzácné. Za level poprvé na tři hvězdy a občas proletí Arkádou. Kupují se za ně věci, které jinde nejsou.
+- **Dvě měny.** Coiny (kroužek) jen za levely. Diamanty jen z Arkády: letící diamant, každých 25 hvězd a každý třetí stupeň.
+- **Jeden obchod** pro všechno: yoya, provázky, stopy, světla, zrcadla a balíčky, všude podle rarit. Do vzácných se platí coiny, od epických diamanty. Ultra kousky (duhová stuha, duhový reflektor, duhové zrcadlo) za velký obnos.
+- Koupené světlo a zrcadlo je vidět i ve hře.

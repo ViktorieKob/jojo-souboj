@@ -72,4 +72,4 @@ Všechny světy visí na jedné dlouhé šňůře (`drawMap`, `mAt`). Tažení z
 
 ## Arkáda
 
-Nekonečná hra, pravidla světů jsou v `ARK`, bonusy v `BON`, obchod v `ARO`. Rekordy, diamanty a koupené věci leží v `sv.ar` a ukládají se do účtu s ostatním postupem.
+Nekonečná hra, pravidla světů jsou v `ARK`, bonusy v `BON`. Stopy, světla a zrcadla do společného obchodu jsou v `KOS`, ceny podle rarity v `KCEN`; yoya za diamanty mají u sebe `ar`. Rekordy, diamanty a koupené věci leží v `sv.ar` a ukládají se do účtu s ostatním postupem.
