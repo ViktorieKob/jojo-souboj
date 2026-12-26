@@ -53,4 +53,8 @@ Při každé změně se zvedne `VER` v `index.html` a stejné číslo v `verze.t
 
 Tah začíná přiložením prstu a končí návratem yoya. Každý další střep v jednom tahu se násobí (2×, 3×, nejvýš 10×), za každých 5 je coin navíc. Obtížnost levelů je v `LV`: `sp` rychlost střepů, `hs` jak rychle jdou po provázku, `hunt` kolik jich po něm jde, `tv` podíl tvrdých střepů, `dr` jak často ve tmě přilétají další.
 
-Provázek: `cm` délka tahu, `pev` kolik naříznutí vydrží, `pru` pružnost (natažení na konci a rychlost návratu). Yoyo: `dmg` síla, `fs` rychlost, `size` velikost, `dur` výdrž otáček.
+Provázek: `cm` délka tahu, `pev` kolik naříznutí vydrží, `pru` pružnost (natažení na konci a rychlost návratu). Yoyo: `dmg` síla, `fs` rychlost, `size` velikost, `dur` za kolik sekund tahu dojdou otáčky (unavené yoyo zasahuje slaběji, návratem se roztočí).
+
+## Editor yoyí
+
+Otevírá se tajným kódem. Yoyo se skládá z tvaru, materiálu, podkladu, až tří vrstev vzoru a tahů prstem (`cistN`, `texV`). Návrhy jsou v zařízení a na webu v tabulce `yoyo_navrhy` (`supabase/07_yoyo_navrhy.sql`). Ukládat a pouštět je do hry smí jen účet se `zkouska = true`, číst vystavená yoya může každý.
