@@ -42,3 +42,16 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - **Dvě měny.** Coiny (kroužek) jen za levely. Diamanty jen z Arkády: letící diamant, každých 25 hvězd a každý třetí stupeň.
 - **Jeden obchod** pro všechno: yoya, provázky, stopy, světla, zrcadla a balíčky, všude podle rarit. Do vzácných se platí coiny, od epických diamanty. Ultra kousky (duhová stuha, duhový reflektor, duhové zrcadlo) za velký obnos.
 - Koupené světlo a zrcadlo je vidět i ve hře. Ve Výstavce je všechno, co vlastním: yoya, provázky, stopy, světla i zrcadla.
+
+## Arkáda dál (domluveno 26. 12.)
+
+- Arkáda nebude ke každému světu. Bude jich pár a každá je opravdu jiná hra: jiné pravidlo, vzhled, nepřátelé i odměny.
+- Výběr: visící yoya na provázku, každá hra má svoje. Přejetím prstu se přejde na další a s ním se změní celá scéna. Po stranách jsou vidět sousedé.
+
+## Velký editor (26. 12., čeká na upřesnění)
+
+- Vidět všechna yoya ve hře, i ta původní. Dělená podle rarity a pak na původní a moje.
+- Každé jde upravit, uložit a smazat: vzhled, hodnoty, síla, speciál a co umí pořád.
+- Kde se získá: obchod za coiny nebo za diamanty, odměna za level nebo svět, vybraný balíček, nebo nikde.
+- Jméno vlastní, nebo náhodné kostkou.
+- Přehledně, skoro bez posouvání.
