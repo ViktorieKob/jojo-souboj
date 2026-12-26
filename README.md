@@ -20,7 +20,7 @@ Kolem světa, Střela, Spáč, Osmička, Cikcak a Spirála. Jsou to tvary, kter�
 - 6 vzácností, každá má jiný efekt
 - 5 nepřátel: Střep, Lucerna, Klec, Ozubec a Čepel. Co je červené, toho se nedotýkej.
 - Stále těžší kola na jedné ploše, na začátku krátký úvod
-- Obchod a Zkušebna. Ve Zkušebně jde jojo roztočit rychlým tahem shora dolů a podržením prstu zastavit. Čím rychleji se točí, tím víc se vzorek slévá.
+- Obchod a Zkušebna. Ve Zkušebně jde jojo roztočit rychlým tahem shora dolů , ťukáním přibrzdit a podržením prstu zastavit. Čím rychleji se točí, tím víc se vzorek slévá.
 
 Joja se odemykají dosaženým kolem a kupují za coiny. Postup se ukládá jen v daném prohlížeči.
 

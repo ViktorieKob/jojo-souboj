@@ -175,7 +175,7 @@ function icon(c,t){const x=c.getContext('2d');c.width=c.height=172;x.scale(2,2);
 /* ================= HRA =================
    Prst drží přímo jojo. Provázek (G.path) se táhne za ním. Když se jojo vrátí ke svému provázku, vznikne smyčka a chytí vše uvnitř.
    Stavy: rest = čeká u poutka, out = drží ho prst, ret = vrací se po provázku, fly = Střela, bounce = speciál Odraz */
-let W=0,H=0,FL=0,T=0,scr='menu',G=null,sel=sv.eq,ptr=null,yaw=.55,pit=.15,vyaw=0,lw=3,lr=0,labHold=false,slide=0,labView=true,labFoe='strep';
+let W=0,H=0,FL=0,T=0,scr='menu',G=null,sel=sv.eq,ptr=null,yaw=.55,pit=.15,vyaw=0,lw=3,lr=0,labHold=false,labTap=-9,slide=0,labView=true,labFoe='strep';
 const cur=()=>BY[scr==='shop'||scr==='lab'?sel:sv.eq],TOP=()=>H*.13;
 function newG(mode,y,w){const s=stat(y,sv.own[y.id]||1),q={x:W/2,y:H*.5};G={mode,y,s,lvl:w,ps:y.pas,lives:y.pas==='life'?4:3,score:0,coins:0,bonus:0,all:0,combo:0,comboT:0,sparks:0,spin:1,st:'rest',q:{...q},pv:{...q},h:{...q},path:[{...q}],tq:[],rot:0,ang:0,en:[],it:[],fx:[],tx:[],pr:[],bl:[],fire:[],bolt:[],ring:[],loops:[],spawnT:.5,blade:5,inv:0,shake:0,slow:0,eff:{},shield:false,hits:0,over:false,mv:0,chg:0,rets:0,gi:-1,gw:.4,lx:W/2,ly:H*.5};hk='';wave(w)}
 function wave(w){G.lvl=w;G.kills=0;G.quota=Math.min(26,5+w*2)}
@@ -338,8 +338,10 @@ cv.addEventListener('pointermove',e=>{if(!ptr||e.pointerId!==ptr.id)return;const
  if(G.over||G.lock||G.st==='fly'||G.st==='bounce')return;const n=performance.now();if(G.st!=='out'){if(ptr.far<5)return;G.st='out'}
  for(const o of(e.getCoalescedEvents?.().length?e.getCoalescedEvents():[e])){const c=pos(o);G.tq.push({x:c.x,y:c.y-52})}ptr.tr.push([n,p.x,p.y]);while(ptr.tr.length>2&&n-ptr.tr[0][0]>90)ptr.tr.shift();
  const gx=p.x-ptr.g.x,gy=p.y-ptr.g.y;if(Math.hypot(gx,gy)>11){ptr.mv=n;const a=Math.atan2(gy,gx);if(ptr.a!==null){let z=Math.abs(a-ptr.a);if(z>Math.PI)z=TAU-z;if(z>2.2){ptr.zz=(ptr.zz||[]).filter(t=>n-t<1000);ptr.zz.push(n);if(ptr.zz.length>=4){ptr.zz=[];zigzag()}}}ptr.a=a;ptr.g=p}});
+const onYo=p=>Math.hypot(p.x-W/2,p.y-H*.33)<W*.36;
 function up(e){if(!ptr||e.pointerId!==ptr.id)return;const q=ptr;ptr=null;if(G)G.lock=0;if(e.type==='pointercancel'){if(G)back();return}const n=performance.now();
  if(scr==='shop'){const i=Y.findIndex(y=>y.id===sel);let k=i;if(q.sw&&Math.abs(q.sw)>28)k=i-Math.sign(q.sw);else if(q.far<10&&Math.abs(q.s.x-W/2)>W*.15)k=i+Math.round((q.s.x-W/2)/(W*.29));k=cl(k,0,Y.length-1);if(k!==i){sel=Y[k].id;yaw=.55;pit=.15;snd(400+k*30,.08);theme();panel();$('#pan').scrollTop=0}return}
+ if(scr==='lab'&&!G){if(q.far<12&&n-q.t<=170&&onYo(q.l)&&lw>0){lw=Math.max(0,lw*.8-3);labTap=T;snd(150+lw,.07,'triangle',90,.06)}return}
  if(!G||G.over)return;if(G.st!=='out')return;const a=q.tr[0],b=q.tr.at(-1);if(a&&b!==a){const dt=(b[0]-a[0])/1000,vx=(b[1]-a[1])/dt,vy=(b[2]-a[2])/dt;if(dt>.012&&n-b[0]<60&&Math.hypot(vx,vy)>700)return shoot(Math.atan2(vy,vx))}back()}
 cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);document.addEventListener('touchmove',e=>{if(e.target===cv)e.preventDefault()},{passive:false});
 addEventListener('keydown',e=>{if(!G||G.over||e.target.tagName==='BUTTON')return;const k={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(k&&['rest','ret','out'].includes(G.st)){G.st='out';G.q.x+=k[0]*22;G.q.y+=k[1]*22;clampQ();G.mv+=22;e.preventDefault()}else if(e.key===' '){back();e.preventDefault()}else if(e.key==='v')special()});
@@ -348,7 +350,7 @@ function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio
 const ro=new ResizeObserver(size);ro.observe(cv);size();go('menu');
 let lt=0;function loop(t){const dt=Math.min(.03,(t-lt)/1000||0);lt=t;T+=dt;if(W){g.fillStyle='#0a0709';g.fillRect(0,0,W,H);if(!ptr&&!G){yaw+=vyaw;vyaw*=.94;if(Math.abs(vyaw)<.002)yaw+=scr==='menu'?.004:.0025}
  if(G){if(dt&&$('#card').hidden){step(dt/2);if(G)step(dt/2)}if(G){g.save();if(G.shake>0)g.translate(rnd(-5,5),rnd(-5,5));drawGame();g.restore();hud()}}
- else if(scr==='tri'){cone(W/2,cur().c,H*.96,W*.5,.7)}else if(scr==='menu'){cone(W/2,cur().c,H*.53,W*.4);drawBig(cur(),H*.29,Math.min(84,W*.21),true)}else if(scr==='shop')drawShop();else if(scr==='lab'){lr+=lw*dt;{const hold=ptr&&performance.now()-ptr.mv>220&&Math.hypot(ptr.l.x-W/2,ptr.l.y-H*.33)<W*.36;if(hold)lw=Math.max(0,lw-(lw*.75+9)*dt);else if(lw>3)lw=Math.max(3,lw-(lw-3)*dt*.11-dt*.5);labHold=hold}$('#lo').textContent=kc(lw*9.55)+' otáček za minutu';$('#lb').style.width=lw/125*100+'%';$('#lh').textContent=labHold?(lw>0?'Brzdíš…':'Stojí'):lw<12?'Rychle táhni prstem shora dolů. Podržením ho zastavíš.':lw<45?'Ještě! Vzorek se začíná slévat':lw<95?'Rychleji, rychleji!':'Plné otáčky!';cone(W/2,cur().c,H*.7,W*.42);drawBig(cur(),H*.33,Math.min(104,W*.26,H*.15))}}
+ else if(scr==='tri'){cone(W/2,cur().c,H*.96,W*.5,.7)}else if(scr==='menu'){cone(W/2,cur().c,H*.53,W*.4);drawBig(cur(),H*.29,Math.min(84,W*.21),true)}else if(scr==='shop')drawShop();else if(scr==='lab'){lr+=lw*dt;{const hold=ptr&&performance.now()-ptr.mv>170&&onYo(ptr.l);if(hold)lw=Math.max(0,lw-(lw*5+30)*dt);else if(lw>3)lw=Math.max(3,lw-(lw-3)*dt*.11-dt*.5);labHold=hold}$('#lo').textContent=kc(lw*9.55)+' otáček za minutu';$('#lb').style.width=lw/125*100+'%';$('#lh').textContent=labHold?(lw>0?'Zastavuješ…':'Stojí'):T-labTap<.7&&lw>0?'Přibrzďuješ':lw<12?'Rychle táhni prstem shora dolů. Ťukáním brzdíš, podržením zastavíš.':lw<45?'Ještě! Vzorek se začíná slévat':lw<95?'Rychleji, rychleji!':'Plné otáčky!';cone(W/2,cur().c,H*.7,W*.42);drawBig(cur(),H*.33,Math.min(104,W*.26,H*.15))}}
  requestAnimationFrame(loop)}requestAnimationFrame(loop);
 }
 </script></body></html>
