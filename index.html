@@ -120,19 +120,20 @@ function tex(y){const c=document.createElement('canvas');c.width=c.height=512;co
  if(id==='rudy'){F('#2a0a12');x.fillStyle='#ff5a68';for(let i=0;i<12;i++){x.beginPath();x.moveTo(i*42.67+14,0);x.lineTo(i*42.67+34,256);x.lineTo(i*42.67+6,256);x.fill();x.fillRect(i*42.67+6,256,28,256)}F('#ffb3ba',10,236)}
  return c}
 const rnd2=(R,a,b)=>a+R()*(b-a);
-function build(y){const N=y.id==='krystal'?10:44,B=SH[y.s],m=B.at(-1),w=m[0],cup=[[w,m[1]],[w-.03,.84*m[1]],[w-.2,.66],[w-.3,.42],[w-.27,.3],[w-.2,.24],[w-.19,0]],v=[];
+const smooth=P=>{const o=[P[0]];for(let i=1;i<P.length;i++){const a=P[Math.max(0,i-2)],b=P[i-1],c=P[i],d=P[Math.min(P.length-1,i+1)];for(let k=1;k<=6;k++){const u=k/6,u2=u*u,u3=u2*u;o.push([0,1].map(j=>.5*(2*b[j]+(c[j]-a[j])*u+(2*a[j]-5*b[j]+4*c[j]-d[j])*u2+(3*b[j]-a[j]-3*c[j]+d[j])*u3)))}}return o};
+function build(y){const N=y.id==='krystal'?10:72,B=['misa','vecko','kridla'].includes(y.s)?smooth(SH[y.s]):SH[y.s],m=B.at(-1),w=m[0],cup=[[w,m[1]],[w-.03,.84*m[1]],[w-.2,.66],[w-.3,.42],[w-.27,.3],[w-.2,.24],[w-.19,0]],v=[];
  const part=(P,v0,v1)=>{const n=[];let T=0;const len=[0];for(let i=1;i<P.length;i++){const dx=P[i][0]-P[i-1][0],dr=P[i][1]-P[i-1][1],l=Math.hypot(dx,dr);n.push([-dr/l,dx/l]);len.push(T+=l)}const mix=(a,b)=>{if(!b||a[0]*b[0]+a[1]*b[1]<.72||N<20)return a;const q=[a[0]+b[0],a[1]+b[1]],l=Math.hypot(...q);return[q[0]/l,q[1]/l]};
   for(const s of[-1,1])for(let i=1;i<P.length;i++){const a=P[i-1],b=P[i],na=mix(n[i-1],n[i-2]),nb=mix(n[i-1],n[i]);for(let k=0;k<N;k++){const Q=(p,nn,l,k,K)=>{const A=k/N*TAU,A2=N<20?K/N*TAU:A;v.push(s*(p[0]+.07),p[1]*Math.cos(A),p[1]*Math.sin(A),s*nn[0],nn[1]*Math.cos(A2),nn[1]*Math.sin(A2),k/N,v0+(v1-v0)*l/T)};const u=k+.5;Q(a,na,len[i-1],k,u);Q(b,nb,len[i],k,u);Q(b,nb,len[i],k+1,u);Q(a,na,len[i-1],k,u);Q(b,nb,len[i],k+1,u);Q(a,na,len[i-1],k+1,u)}}};
  part(B,0,.5);part(cup,.5,1);
  for(let k=0;k<12;k++){const q=(x,k)=>{const A=k/12*TAU;v.push(x,.09*Math.cos(A),.09*Math.sin(A),0,Math.cos(A),Math.sin(A),0,-1)};q(-.2,k);q(.2,k);q(.2,k+1);q(-.2,k);q(.2,k+1);q(-.2,k+1)}
  const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(v),gl.STATIC_DRAW);const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,tex(y));gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);return{b,t,n:v.length/8}}
-// Provázek: závity kolem osičky (coil) a zkroucené prameny se smyčkou (line). Netočí se s jojem.
+// Provázek: závity kolem osičky (coil) a rovný provázek nahoru (line). Netočí se s jojem.
 let coil,line;
 function buf(v){const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(v),gl.STATIC_DRAW);return{b,n:v.length/8}}
 function strMesh(){let v=[];const quad=f=>(i,k)=>[[0,0],[1,0],[1,1],[0,0],[1,1],[0,1]].forEach(([a,b])=>v.push(...f(i+a,k+b),0,-2));
- const N=96,S=8,A=quad((i,k)=>{const q=i/N,a=q*TAU*4,b=k/S*TAU,R=.185+.045*Math.cos(b),x=-.1+q*.2+.036*Math.sin(b);return[x,R*Math.cos(a),R*Math.sin(a),Math.sin(b),Math.cos(b)*Math.cos(a),Math.cos(b)*Math.sin(a)]});for(let i=0;i<N;i++)for(let k=0;k<S;k++)A(i,k);coil=buf(v);
- // Dva prameny: dole se rozevřou do smyčky kolem osičky, výš jsou zkroucené do sebe
- v=[];const M=130;for(const s of[0,Math.PI]){const B=quad((i,k)=>{const y=i/M,b=k/6*TAU,o=Math.max(0,1-y/.15),q=.55+o*o*2.3,a=s+Math.max(0,y-.1)*34,c=Math.cos(b),z=Math.sin(b);return[Math.cos(a)*q+c*.68,y,Math.sin(a)*q+z*.68,c,0,z]});for(let i=0;i<M;i++)for(let k=0;k<6;k++)B(i,k)}line=buf(v)}
+ const N=96,S=8,A=quad((i,k)=>{const q=i/N,a=q*TAU*4,b=k/S*TAU,R=.185-.09*Math.pow(Math.abs(q*2-1),14)+.045*Math.cos(b),x=-.1+q*.2+.036*Math.sin(b);return[x,R*Math.cos(a),R*Math.sin(a),Math.sin(b),Math.cos(b)*Math.cos(a),Math.cos(b)*Math.sin(a)]});for(let i=0;i<N;i++)for(let k=0;k<S;k++)A(i,k);coil=buf(v);
+ // Jeden hladký provázek, který vychází z navinutí
+ v=[];const B=quad((i,k)=>{const b=k/12*TAU;return[Math.cos(b),i/4,Math.sin(b),Math.cos(b),0,Math.sin(b)]});for(let i=0;i<4;i++)for(let k=0;k<12;k++)B(i,k);line=buf(v)}
 const bind=b=>{gl.bindBuffer(gl.ARRAY_BUFFER,b);[[0,3,0],[1,3,12],[2,2,24]].forEach(([i,n,o])=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,gl.FLOAT,false,32,o)})};
 function initGL(){mesh={};strMesh();const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS)&&!gl.isContextLost())throw Error(gl.getShaderInfoLog(o));return o};prog=gl.createProgram();
  gl.attachShader(prog,sh(gl.VERTEX_SHADER,`attribute vec3 p,n;attribute vec2 u;uniform mat3 m;uniform vec3 o;varying vec3 N;varying vec2 t;void main(){vec3 q=m*p+o;N=m*n;t=u;float w=1.-q.z*.13;gl_Position=vec4(q.xy*.6,-q.z*.3*w,w);}`));
@@ -270,7 +271,7 @@ function cone(x,c,fl,w,a=1){g.fillStyle=c;const X=W/2;g.globalAlpha=.07*a;g.begi
 const str=(a,b,c='#f4f5f7',w=1.6)=>{g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()};
 const sLen=(a,q,R)=>Math.min(1.5,Math.hypot(a.x-q.x,a.y-q.y)/R);
 function strTo(a,q,R,c='#f3eadb'){const d=Math.hypot(a.x-q.x,a.y-q.y),k=1.46*R;if(d<=k)return;const ux=(a.x-q.x)/d,uy=(a.y-q.y)/d;if(R<34)return str(a,{x:q.x+ux*k,y:q.y+uy*k},c,1.9);
- for(const s of[0,Math.PI]){g.strokeStyle=s?'#d8cdb9':c;g.lineWidth=R*.036;g.lineCap='round';g.beginPath();for(let l=k-2;l<=d;l+=2.5){const o=Math.sin(l/R*26+s)*R*.017;g.lineTo(q.x+ux*l-uy*o,q.y+uy*l+ux*o)}g.stroke()}}
+ g.lineCap='butt';for(const[w,q2]of[[.054,'#cbbfaa'],[.036,'#ece3d3'],[.016,'#fffaf0']])str(a,{x:q.x+ux*k,y:q.y+uy*k},q2,R*w)}
 function drawGame(){const y=G.y,q=G.q,R=G.s.size;G.lx+=(q.x-G.lx)*.16;G.ly+=(q.y-G.ly)*.16;cone(G.lx,y.c,G.ly+R*1.5,W*.27);
  for(const z of G.bl)if(z.w>0){g.strokeStyle='#ff4458';g.globalAlpha=.35+.5*Math.abs(Math.sin(T*12));g.lineWidth=2;g.setLineDash([10,8]);g.beginPath();if(z.vx){g.moveTo(0,z.y);g.lineTo(W,z.y)}else{g.moveTo(z.x,0);g.lineTo(z.x,FL)}g.stroke();g.setLineDash([]);g.globalAlpha=1}
  for(const l of G.loops){const p=l.l/.38;g.beginPath();l.P.forEach(o=>g.lineTo(l.c.x+(o.x-l.c.x)*(l.ok?p:1),l.c.y+(o.y-l.c.y)*(l.ok?p:1)));g.closePath();g.fillStyle=y.c;g.globalAlpha=(l.ok?.3:.1)*p;g.fill();g.globalAlpha=l.ok?1:p*.4;g.strokeStyle=l.ok?'#fff':'#f3eadb';g.lineWidth=l.ok?3.5:2;g.stroke();g.globalAlpha=1}
