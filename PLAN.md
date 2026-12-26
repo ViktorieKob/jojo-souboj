@@ -57,4 +57,5 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Období: od kdy do kdy se dá získat (třeba vánoční od 12. 12. do 6. 1.), i každý rok. Kdo ho má, tomu zůstane.
 - Změny si nejdřív vyzkouším jen já, pak je pustím všem. Smazané zmizí z obchodu a balíčků, kdo ho má, tomu zůstane. Moc silné yoyo editor jen ohlásí.
 - Začínáme yoyi, pak provázky, stopy, světla a zrcadla.
+- Hotovo: obrázek z telefonu jako vzor (PNG i s průhledností) a 12 nových vzorů.
 - Přehledně, skoro bez posouvání.
