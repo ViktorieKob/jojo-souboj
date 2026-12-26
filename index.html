@@ -112,10 +112,11 @@ const RAR=[['Běžné','#b4bac8','Čisté světlo, bez efektu.'],['Neobvyklé','
 const BASE={dmg:[1,1.2,1.55,1.85,2.25,2.7],dur:[14,16,18,20,22,25],fs:[1,1.05,1.1,1.15,1.2,1.3],need:[12,12,12,12,12,11]};
 // Vzhled materiálu: sp = velikost odlesku, ss = síla odlesku, mt = kov, gs = sklo, gt = třpytky
 const MAT={
+ titan:{n:'Titan',d:'Nejlepší materiál. Drží otáčky nejdéle a zasahuje silně.',dur:1.6,dmg:1.12,sp:60,ss:0,ti:1},
  plast:{n:'Plast',d:'Vyvážený. Nic nepřidá, nic neubere.',sp:18,ss:.6},
  guma:{n:'Guma',d:'Střela letí rychleji, ale otáčky dojdou dřív.',fs:1.2,dur:.85,sp:6,ss:.16},
  drevo:{n:'Dřevo',d:'Točí se o něco déle, Střela je pomalejší.',dur:1.2,fs:.9,sp:12,ss:.22},
- kov:{n:'Kov',d:'Točí se nejdéle, speciál se ale nabíjí pomaleji.',dur:1.5,need:2,sp:46,ss:.6,mt:.75},
+ kov:{n:'Kov',d:'Točí se hodně dlouho, speciál se ale nabíjí pomaleji.',dur:1.5,need:2,sp:46,ss:.6,mt:.75},
  sklo:{n:'Sklo',d:'Silnější zásah, ale otáčky dojdou dřív.',dmg:1.12,dur:.85,sp:70,ss:.9,gs:.8},
  kamen:{n:'Kámen',d:'Nejsilnější zásah, Střela je pomalá.',dmg:1.22,fs:.8,sp:14,ss:.28},
  uhlik:{n:'Karbon',d:'Nejrychlejší Střela, zásah je o něco slabší.',fs:1.3,dmg:.93,sp:40,ss:.55},
@@ -226,13 +227,13 @@ J('fenix','Fénix',4,'kridla','svit','plamen','#ff9a3d',['#5a0d12','#ff5a1f','#f
 J('samuraj','Samuraj',4,'ozub','kov','seigaiha','#ff7d72',['#8f1420','#f0c25a','#2a0a0f'],'laso','fl2','line','Rudý lak, zlaté vlny a přesná rána.');
 J('orloj','Orloj',4,'skelet','kov','orloj','#f5cf7a',['#c08a2e','#ffe9a8','#1f3a78'],'stopky','dbl','cog','Zlatý ciferník vyřezaný tak, že je vidět skrz.');
 J('kraken','Kraken',4,'kvet','guma','kraken','#8fa8ff',['#1b1450','#5a49c8','#ffb7d9'],'magnet','orbx','drop','Osm chapadel, která nic nepustí.');
-/* ---- Ultra: povrch se hýbe a mění barvu ---- */
-J('opal','Opál',5,'kridla','perlet','','#e2b8ff',null,'promena','dbl','star','Pokaždé jinak barevný. Nikdy nevíš, co udělá.',{lvl:13,p:5000,ir:1});
-J('galaxie','Galaxie',5,'zvon','trpyt','galaxie','#b8a0ff',['#070414','#7a3df0','#ff5ab8','#3fc4ff'],'meteory','dbl','star','Uvnitř se pomalu otáčí celá spirála hvězd.',{fw:1});
-J('oko','Dračí oko',5,'vecko','sklo','oko','#ffc23d',['#120404','#ff5a1f','#ffd23f','#fff2b0'],'ohen','crit','fire','Dívá se na tebe. A občas mrkne světlem.',{g:1,fw:.5});
-J('diamant','Diamant',5,'krystal','sklo','drahokam','#eaf6ff',['#dcefff','#ffffff','#b8d8f5','#f4fbff','#93bfe6'],'odraz','fl2','tri','Láme světlo do všech barev duhy.',{ir:.55});
-J('zare','Polární záře',5,'kvet','svit','zare','#7dffc4',['#04121c','#3dffa8','#3fb8ff','#b85aff'],'zkrat','dbl','star','Zelené a fialové pásy, které se přelévají.',{fw:1,g:1});
-J('dira','Černá díra',5,'disk','sklo','dira','#ffb27a',['#020103','#ff8a3d','#ffe2b0','#7a2be0'],'magnet','orb2','fire','Tma uprostřed, kolem žhavý prstenec. Vtáhne všechno.',{fw:2.2,g:1});
+/* ---- Legendární, jejichž povrch se hýbe a mění barvu ---- */
+J('opal','Opál',4,'kridla','perlet','','#e2b8ff',null,'promena','dbl','star','Pokaždé jinak barevný. Nikdy nevíš, co udělá.',{lvl:13,p:5000,ir:1});
+J('galaxie','Galaxie',4,'zvon','trpyt','galaxie','#b8a0ff',['#070414','#7a3df0','#ff5ab8','#3fc4ff'],'meteory','dbl','star','Uvnitř se pomalu otáčí celá spirála hvězd.',{fw:1});
+J('oko','Dračí oko',4,'vecko','sklo','oko','#ffc23d',['#120404','#ff5a1f','#ffd23f','#fff2b0'],'ohen','crit','fire','Dívá se na tebe. A občas mrkne světlem.',{g:1,fw:.5});
+J('diamant','Diamant',4,'krystal','sklo','drahokam','#eaf6ff',['#dcefff','#ffffff','#b8d8f5','#f4fbff','#93bfe6'],'odraz','fl2','tri','Láme světlo do všech barev duhy.',{ir:.55});
+J('zare','Polární záře',4,'kvet','svit','zare','#7dffc4',['#04121c','#3dffa8','#3fb8ff','#b85aff'],'zkrat','dbl','star','Zelené a fialové pásy, které se přelévají.',{fw:1,g:1});
+J('dira','Černá díra',4,'disk','sklo','dira','#ffb27a',['#020103','#ff8a3d','#ffe2b0','#7a2be0'],'magnet','orb2','fire','Tma uprostřed, kolem žhavý prstenec. Vtáhne všechno.',{fw:2.2,g:1});
 /* ---- Obyčejná jednobarevná ---- */
 J('snih','Sníh',0,'misa','plast','basic','#f2f4f7',['#f0f2f5'],'vlna','hold','dot','Úplně bílé yoyo.');
 J('uhel','Uhel',0,'schod','plast','basic','#a7abb5',['#23252b'],'vybuch','pick','dot','Úplně černé yoyo.');
@@ -301,19 +302,32 @@ J('paprsek','Katedrála',4,'zvon','sklo','ruzice','#c9a8ff',['#120a24','#8f5cf0'
 J('zlatodej','Alchymista',4,'schod','kov','rosta','#ffe08a',['#2a1a08','#f0b83a','#fff3c8'],'lekarna','dbl','star','Hvězda nakreslená jedním tahem.',{q:9});
 J('hadistin','Medúza',4,'kvet','sklenka','chapadla','#a8d0ff',['#0a1440','#5fa0ff','#ffb0e8'],'magnet','finis','drop','Průsvitná chapadla se při točení vlní ke středu.',{q:10});
 J('trun','Trůn',4,'dvoj','kov','mriz','#ffca6a',['#4a0f1c','#e0a035','#ffeec0'],'meteory','crit','hex','Zlatá mříž na sametově rudé.',{q:12});
-J('tunel','Tunel',5,'cocka','svit','tunel','#9fd0ff',['#05060f','#58a6ff','#d86bff'],'odraz','life','star','Čtverec ve čtverci. Při točení do něj padáš.',{q:4,g:1,fw:.6});
-J('cervi','Červí díra',5,'zvon','svit','tunel','#c4a0ff',['#07030f','#9a5cff','#3fe0ff'],'ohen','kombo','star','Šestiúhelníky se zužují, až zmizí.',{q:6,g:1,fw:.6});
-J('nebula','Mlhovina',5,'motylek','trpyt','dym','#ff9fd8',['#0a0518','#e0449c','#4a6cff','#ffd9a0'],'ozvena','fl2','star','Barevný prach mezi hvězdami se pomalu převaluje.',{q:3,fw:.6});
-J('srdcovka','Srdce hvězdy',5,'hvezda','svit','jehly','#ffb42e',['#8a1a00','#ffb42e','#fff6cc'],'promena','free','fire','Tisíc paprsků, které se sbíhají do jednoho bodu.',{q:1,g:1});
-J('prizma','Prizma',5,'krystal','sklo','kaleido','#d8f0ff',['#eaf6ff','#a8d8ff','#ffd0f0','#fff3c0','#c8ffe0'],'roj','orb2','tri','Rozloží světlo na barvy a při točení je zase složí.',{q:10,ir:.4});
-J('casovir','Časovír',5,'disk','kov','spir2','#ffd9a0',['#0a0a14','#c99a4a','#6fd8ff'],'stit','orbx','cog','Jedna spirála běží dopředu, druhá zpátky.',{q:8,fw:.6});
-J('fatamorgana','Fata morgána',5,'kridla','perlet','moare','#ffc8a0',['#2a0f3a','#ff9a6a','#7fe0ff'],'stopky','pevne','star','Vidíš něco, co tam vůbec není.',{q:1,ir:.4});
-J('kvetvesmiru','Hvězdný lotos',5,'kvet','svit','mandala','#ffb8f0',['#0c0420','#ff8fe0','#8fd8ff'],'strepy','navrat','star','Květ ze světla, který se při točení otevírá.',{q:16,g:1});
+J('tunel','Tunel',4,'cocka','svit','tunel','#9fd0ff',['#05060f','#58a6ff','#d86bff'],'odraz','life','star','Čtverec ve čtverci. Při točení do něj padáš.',{q:4,g:1,fw:.6});
+J('cervi','Červí díra',4,'zvon','svit','tunel','#c4a0ff',['#07030f','#9a5cff','#3fe0ff'],'ohen','kombo','star','Šestiúhelníky se zužují, až zmizí.',{q:6,g:1,fw:.6});
+J('nebula','Mlhovina',4,'motylek','trpyt','dym','#ff9fd8',['#0a0518','#e0449c','#4a6cff','#ffd9a0'],'ozvena','fl2','star','Barevný prach mezi hvězdami se pomalu převaluje.',{q:3,fw:.6});
+J('srdcovka','Srdce hvězdy',4,'hvezda','svit','jehly','#ffb42e',['#8a1a00','#ffb42e','#fff6cc'],'promena','free','fire','Tisíc paprsků, které se sbíhají do jednoho bodu.',{q:1,g:1});
+J('prizma','Prizma',4,'krystal','sklo','kaleido','#d8f0ff',['#eaf6ff','#a8d8ff','#ffd0f0','#fff3c0','#c8ffe0'],'roj','orb2','tri','Rozloží světlo na barvy a při točení je zase složí.',{q:10,ir:.4});
+J('casovir','Časovír',4,'disk','kov','spir2','#ffd9a0',['#0a0a14','#c99a4a','#6fd8ff'],'stit','orbx','cog','Jedna spirála běží dopředu, druhá zpátky.',{q:8,fw:.6});
+J('fatamorgana','Fata morgána',4,'kridla','perlet','moare','#ffc8a0',['#2a0f3a','#ff9a6a','#7fe0ff'],'stopky','pevne','star','Vidíš něco, co tam vůbec není.',{q:1,ir:.4});
+J('kvetvesmiru','Hvězdný lotos',4,'kvet','svit','mandala','#ffb8f0',['#0c0420','#ff8fe0','#8fd8ff'],'strepy','navrat','star','Květ ze světla, který se při točení otevírá.',{q:16,g:1});
 J('reflektor','Reflektor',2,'sud','elox','vrstev','#9fc0ff',['#0a1024','#dce8ff','#5f86ea'],'ozvena','life','star','Yoyo Zákulisí. Světlo se z něj rozbíhá v tenkých linkách.',{q:3,wd:1});
+/* ---- Ultra: titan. Leštěný stříbrný kov, ve kterém se zrcadlí barevné reflektory (tl). ---- */
+J('titan','Titan',5,'sud','titan','hladky','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'promena','dbl','star','Čistý leštěný titan. Zrcadlí se v něm všechny reflektory.',{tl:['#4f8bff', '#ff4fb0', '#ffc24a']});
+J('rtut','Rtuť',5,'kridla','titan','hladky','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'magnet','orb2','drop','Tak hladký, že vypadá tekutý.',{tl:['#3fe0ff', '#8a5bff', '#ff6fa8']});
+J('kyrys','Kyrys',5,'duplak','titan','mriz','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'stit','pevne','hex','Vyfrézovaný jako rytířské brnění.',{q:9,tl:['#ff8a3d', '#ff3f6a', '#ffd76a']});
+J('turbina','Turbína',5,'disk','titan','klin','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'vlna','fl2','cog','Šestnáct lopatek, ve kterých se láme modré světlo.',{q:16,tl:['#4fd8ff', '#4f6bff', '#b7f0ff']});
+J('chronograf','Chronograf',5,'schod','titan','orloj','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'stopky','orbx','cog','Vyrytý jako strojek drahých hodinek.',{tl:['#ffc24a', '#ff7a3d', '#5fd0ff']});
+J('meteorit','Meteorit',5,'zvon','titan','bludiste','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'meteory','crit','star','Rýhy jako v kovu, který spadl z vesmíru.',{tl:['#7dffb0', '#3fb8ff', '#c08aff']});
+J('ozvucnice','Ozvěna',5,'sudek','titan','vrstev','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'ozvena','kombo','line','Rytina se rozbíhá v kruzích jako zvuk.',{q:3,tl:['#ff4fd0', '#6f7bff', '#4fffe0']});
+J('vir_t','Vír',5,'motylek','titan','spir2','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'uskok','navrat','star','Dvě vyryté spirály, které se při točení protínají.',{q:8,tl:['#4f7bff', '#b04fff', '#ff8ad0']});
+J('katana','Katana',5,'vecko','titan','moare','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'strepy','finis','tri','Vrstvený jako čepel japonského meče.',{q:1,tl:['#ff3f4f', '#ffe0c0', '#5f8bff']});
+J('koruna','Koruna',5,'hvezda','titan','mandala','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'roj','coin','star','Rytý květ a zlaté odlesky po celém obvodu.',{q:12,tl:['#ffcf4a', '#ff9a3d', '#ff5fb0']});
+J('orbita','Orbita',5,'dvoj','titan','kruhy','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'zkrat','life','star','Soustředné dráhy, po kterých běhá barevné světlo.',{tl:['#5fffd0', '#4fa0ff', '#ff7ae0']});
+J('absolut','Absolut',5,'krystal','titan','hladky','#dfe6f2',['#c9ced6', '#7d8592', '#f4f7fb', '#a5adb9'],'vybuch','orb2','tri','Broušený titan. Každá ploška odráží jinou barvu.',{tl:['#ff4f7a', '#4fffa0', '#5f7bff']});
 /* ---- Tajná: jen ze Secretu ---- */
 J('prizrak','Přízrak',3,'skelet','svit','pavucina','#9dffd0',['#08251c','#7dffc0','#1f7a58'],'uskok','dbl','star','Chvíli tu je a chvíli ne.',{lvl:99,p:3000,g:1});
 J('zatmeni','Zatmění',4,'disk','kov','paprsky','#ffc27a',['#0a0709','#ff9a3d','#fff0c8'],'zkrat','finis','fire','Černý střed a hořící okraj.',{lvl:99,p:5000,g:1});
-J('nekonecno','Nekonečno',5,'dvoj','kov','damask','#c9d6ff',['#8c96b8','#ffffff','#3a4060'],'promena','orb2','star','Tekutý kov, který nemá začátek ani konec.',{lvl:99,p:9000,ir:.7,fw:1})}
+J('nekonecno','Nekonečno',4,'dvoj','kov','damask','#c9d6ff',['#8c96b8','#ffffff','#3a4060'],'promena','orb2','star','Tekutý kov, který nemá začátek ani konec.',{lvl:99,p:9000,ir:.7,fw:1})}
 /* Provázky. cm = délka, pev = kolik doteků střepů vydrží, pru = jak rychle vrátí yoyo, m = kolik px kolem smyčky ještě chytí
    k = vzhled, c c2 c3 = barvy, fx = zvláštní vlastnost */
 const STR=[];
@@ -390,7 +404,7 @@ S('pulduha','Půlnoční duha',4,'splet','#e8323f',265,5,1.5,18,'Barvy duhy vyku
 S('pastelka','Pastelová duha',5,'splet','#ffb3c7',290,5,1.7,24,'Sedm jemných barev stočených do jedné nitky.',{cs:['#ffb3c7', '#ffd9b0', '#fff3b0', '#c4f2c8', '#b3e3ff', '#c9c2ff', '#f3c0ff'],c2:'#ffd9b0',fx:'sbirka',ji:1});
 S('neonduha','Neonová duha',5,'splet','#ff2f6d',300,6,1.8,24,'Sedm svítících pramenů, které se točí dokola.',{cs:['#ff2f6d', '#ff8a00', '#ffee00', '#2dff7a', '#00d9ff', '#7a5bff', '#ff45e0'],c2:'#ff8a00',fx:'treti',mv:1,sv:1,ji:1});
 S('prach','Hvězdný prach',5,'prach','#ffd6f5',280,6,1.9,26,'Nit utkaná z hvězd. Cokoliv smyčka zničí, promění v jiskry.',{c2:'#9fd8ff',fx:'jiskra'})}
-const LVL={myska:3,hrasek:7,bezova:10,olivka:14,losos:33,reflektor:11,limetka:2,vlna:4,ruzenka:6,krida:8,trava:11,kastan:13,grafit:15,meloun:16,orech:17,cokolada:19,kopretina:21,petrolej:23,mesic:24,pisek:25,tygr:27,rajce:29,mozaika:32,stroj:35,pila:38,kapradi:41,karbon:45,kobra:50,pav:58,ctvrtky:5,laguna:9,sodovka:12,tercik:14,vetrnik:18,vlnobiti:20,bonbon:22,inkoustka:26,smaragd:28,kaktus:31,vir:34,labut:37,tygrik:40,kremka:9,cihlicka:14,popel:21,melounek:6,liska:10,limetkac:16,kakao:20,vlajka:15,pavi:24,klenotnik:30,mata:3,len:7,merunka:12,inkoust:18,trikolora:22,zatoka:28,zapad:13,skokan:26,medenka:19,rosa:11,neonka:36},SECR=new Set(['polarka','lava','strojek','modrotisk','clonka','moare','sopka','bludiste','duhovka','mandala','protispirala','sokol','zlatodej','hadistin','trun','cervi','nebula','srdcovka','casovir','fatamorgana','kvetvesmiru','boure','neon','medak','runa','ledovec','pulnoc','pavucina','ametyst','prizrak','fenix','orloj','kraken','samuraj','drak','zatmeni','galaxie','dira','zare','oko','opal','nekonecno','jinovatka','pulsar','nocni','hrom','svatozar','polarni','prach','dyne','morskyhad','jednorozec','lavovy','mlhovina','rytir','plamenec','pulduha','pastelka','neonduha','perlicka','zkrat','dzungle','pena','dech']);
+const LVL={myska:3,hrasek:7,bezova:10,olivka:14,losos:33,reflektor:11,limetka:2,vlna:4,ruzenka:6,krida:8,trava:11,kastan:13,grafit:15,meloun:16,orech:17,cokolada:19,kopretina:21,petrolej:23,mesic:24,pisek:25,tygr:27,rajce:29,mozaika:32,stroj:35,pila:38,kapradi:41,karbon:45,kobra:50,pav:58,ctvrtky:5,laguna:9,sodovka:12,tercik:14,vetrnik:18,vlnobiti:20,bonbon:22,inkoustka:26,smaragd:28,kaktus:31,vir:34,labut:37,tygrik:40,kremka:9,cihlicka:14,popel:21,melounek:6,liska:10,limetkac:16,kakao:20,vlajka:15,pavi:24,klenotnik:30,mata:3,len:7,merunka:12,inkoust:18,trikolora:22,zatoka:28,zapad:13,skokan:26,medenka:19,rosa:11,neonka:36},SECR=new Set(['rtut','chronograf','meteorit','vir_t','katana','orbita','absolut','polarka','lava','strojek','modrotisk','clonka','moare','sopka','bludiste','duhovka','mandala','protispirala','sokol','zlatodej','hadistin','trun','cervi','nebula','srdcovka','casovir','fatamorgana','kvetvesmiru','boure','neon','medak','runa','ledovec','pulnoc','pavucina','ametyst','prizrak','fenix','orloj','kraken','samuraj','drak','zatmeni','galaxie','dira','zare','oko','opal','nekonecno','jinovatka','pulsar','nocni','hrom','svatozar','polarni','prach','dyne','morskyhad','jednorozec','lavovy','mlhovina','rytir','plamenec','pulduha','pastelka','neonduha','perlicka','zkrat','dzungle','pena','dech']);
 for(const A of[Y,STR])for(const y of A){y.src=SECR.has(y.id)?'s':LVL[y.id]?'l':'k';if(y.src!=='k'){y.lvl=LVL[y.id]||999;y.p??=0}}
 // Levely odemčení a ceny doplní podle pořadí v raritě
 {const LR=[[1,80],[8,200],[25,380],[60,560],[120,780],[250,1000]],CY=[[200,650],[800,2000],[2400,5000],[6000,12000],[15000,26000],[35000,60000]],CS=[[80,250],[350,900],[1200,2400],[3000,6000],[8000,14000],[18000,30000]];
@@ -684,6 +698,18 @@ kraken|Kraken|Eight arms that never let go.
 opal|Opal|A different colour every time. You never know what it will do.
 galaxie|Galaxy|A whole spiral of stars slowly turns inside.
 oko|Dragon Eye|It is watching you. Sometimes it winks with light.
+titan|Titanium|Pure polished titanium. Every spotlight mirrors in it.
+rtut|Quicksilver|So smooth it looks liquid.
+kyrys|Cuirass|Milled like a knight's armour.
+turbina|Turbine|Sixteen blades that break blue light.
+chronograf|Chronograph|Engraved like the movement of a fine watch.
+meteorit|Meteorite|Grooves like metal that fell from space.
+ozvucnice|Reverb|The engraving spreads in rings like sound.
+vir_t|Vortex|Two engraved spirals that cross as it spins.
+katana|Katana|Layered like the blade of a Japanese sword.
+koruna|Crown|An engraved bloom with golden glints all around.
+orbita|Orbit|Concentric tracks with coloured light running along them.
+absolut|Absolute|Faceted titanium. Every face reflects a different colour.
 diamant|Diamond|Splits light into every colour of the rainbow.
 zare|Aurora|Green and purple ribbons flowing into each other.
 dira|Black Hole|Darkness in the middle, a blazing ring around it. It swallows everything.
@@ -840,10 +866,11 @@ prach|Stardust|A thread woven from stars. Whatever the loop destroys turns into 
 WD:`0|Backstage|A broken mirror scattered its shards and put out the lamps.
 1|Hall of Mirrors|There are far more shards here and some of them are huge.
 2|Ice Hall|The shards froze over and the lights will not stand still.`,
-MAT:`plast|Plastic|Balanced. Adds nothing, takes nothing.
+MAT:`titan|Titanium|The best material. Holds its spin the longest and hits hard.
+plast|Plastic|Balanced. Adds nothing, takes nothing.
 guma|Rubber|The Shot flies faster, but the spin runs out sooner.
 drevo|Wood|Spins a bit longer, the Shot is slower.
-kov|Metal|Spins the longest, but the special charges more slowly.
+kov|Metal|Spins very long, but the special charges more slowly.
 sklo|Glass|A stronger hit, but the spin runs out sooner.
 kamen|Stone|The strongest hit, the Shot is slow.
 uhlik|Carbon|The fastest Shot, the hit is a bit weaker.
@@ -961,7 +988,7 @@ const miss=(a,b)=>en?`You need ${kc(b-a)} more coins`:`Chybí ti ${kc(b-a)} z ${
 const KEYS={"7d955c19240ca780b44164fe0042fea2c78303654db4e11a9aeaeb4974497c3b":"c","ea863c76f2a18f7e4a6d2ceb014a7f31c261dd1e71ef479f97f246d5999a339f":"y","505399140fb65ad14837b43a2cdb0fee3e808ab70602cdf34a3b9d9e6cf5e349":"s","90059d015891f462a58ed20726dcc024e40fcbd409ae9081ac0b3c5be5cb92c8":"p","d9b28435fcea134aca6ffe52c4f0b2ba132245ec9409cdd92b602e03111d36c7":"w","d4011e56defb0d7dcffbae2a50f7149c6cd551552bb9bbcfb4853baaf2d9f095":"l","075b69fe1fee567e18aab10704c5deaa87386ca7abfdaa1e496f9302a9b17fb9":"t","d5f1f92d86bf4247276575c09dab574c7308097569097d9a404c70e72dba842b":"v","a92f0d171e992b61180b2fc6f7c9322a40344fbe374a67d3f3552f47d76f4a57":"n","07c73fed38282424cc16f7ca711f236420d0c8641f0d1ffb8ab52e43ce7c4c16":"*"};
 async function unlock(v){v=v.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');let ok='';try{const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(v||'-'),'PBKDF2',false,['deriveBits']),b=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode('jojo-souboj'),iterations:300000},k,256);ok=KEYS[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')]}catch{}if(ok){if(ok==='*')TS.forEach(q=>sv.tu[q[0]]=1);else{sv.tu[ok]=1;if(!sv.t[ok])prep(ok)}save();snd(600,.3,'triangle',1200);testCard()}else{const e=$('#cm');if(e){e.textContent=tt('Tenhle kód neplatí');$('#code').value=''}}}
 // Aktualizace na webu: verze.txt se porovná s VER, stará kopie v mezipaměti se obejde adresou s ?v=
-const VER='2026.12.26.4',WEB=/github\.io$/.test(location.hostname);let newVer='';
+const VER='2026.12.26.5',WEB=/github\.io$/.test(location.hostname);let newVer='';
 async function checkVer(){if(!WEB)return;try{const r=await fetch('verze.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(/^[0-9.]+$/.test(v)&&v!==VER){newVer=v;$('#upd').hidden=scr!=='menu'}}catch{}}
 async function update(){const b=$('#ub');if(b)b.textContent=tt('Stahuji…');save();try{await fetch(location.pathname,{cache:'reload'})}catch{}location.replace(location.pathname+'?v='+Date.now())}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkVer()});
@@ -1155,18 +1182,21 @@ function strMesh(){let v=[];const quad=f=>(i,k)=>[[0,0],[1,0],[1,1],[0,0],[1,1],
  v=[];const B=quad((i,k)=>{const b=k/12*TAU;return[Math.cos(b),i/4,Math.sin(b),Math.cos(b),0,Math.sin(b),i/4]});for(let i=0;i<4;i++)for(let k=0;k<12;k++)B(i,k);line=buf(v)}
 const bind=b=>{gl.bindBuffer(gl.ARRAY_BUFFER,b);[[0,3,0],[1,3,12],[2,2,24]].forEach(([i,n,o])=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,gl.FLOAT,false,32,o)})};
 const VSRC=`attribute vec3 p,n;attribute vec2 u;uniform mat3 m;uniform vec3 o;varying vec3 N;varying vec2 t;void main(){vec3 q=m*p+o;N=m*n;t=u;float w=1.-q.z*.13;gl_Position=vec4(q.xy*.6,-q.z*.3*w,w);}`,
-FSRC=`precision highp float;varying vec3 N;varying vec2 t;uniform sampler2D s;uniform vec3 c;uniform float gr,gw,ir,sp,bl,sg,sr,ss,mt,gs,gt,fw,im,fo,fz,fb;uniform vec3 s1,s2;float hs(vec2 q){return fract(sin(dot(q,vec2(12.98,78.23)))*4375.85);}void main(){vec3 n=normalize(N);if(n.z<0.)n=-n;vec2 v=t;if(t.y>-.5){v.x+=fw*(.6+t.y);if(bl<.05&&texture2D(s,t).a<.5)discard;}vec3 k=t.y<-1.5?(sr>0.?.62+.38*cos(6.283*(vec3(t.x*1.3-sr)+vec3(0.,.33,.67))):mix(s1,s2,step(.5,fract(t.x*6.5)))*1.15):t.y<-.5?vec3(.62,.65,.7):texture2D(s,v).rgb;if(bl>.012&&t.y>-.5){vec3 z=vec3(0.);for(int i=0;i<20;i++)z+=texture2D(s,vec2(v.x+(float(i)/19.-.5)*bl,t.y)).rgb;k=mix(k,z/20.,smoothstep(.012,.09,bl)*.93);}if(ir>0.&&t.y>-.5){float h=n.x*2.2+n.y*1.7+t.x*3.+ir;k=mix(k,.62+.38*cos(6.283*(vec3(h)+vec3(0.,.33,.67))),im);}
- float d=max(dot(n,normalize(vec3(-.25,.85,.6))),0.),f=max(dot(n,normalize(vec3(.8,-.1,.45))),0.),e=1.-smoothstep(.1,.34,distance(k,c));vec3 o=k*(.2+d*.95+f*.2);o+=pow(max(dot(n,normalize(vec3(-.13,.5,.85))),0.),sp)*ss;if(fb>0.){float ph=t.y*4.+t.x*150.,a=hs(vec2(floor(ph*2.),floor(t.x*60.))),l=.5+.5*sin(ph*6.283);vec3 m=k*(.34+.62*smoothstep(-.35,1.,dot(n,normalize(vec3(-.25,.85,.6))))+.22*f);m*=mix(1.,.74+.3*l+.22*a,fb);m+=k*pow(1.-n.z,1.6)*.28;o=mix(o,m,min(1.,fb*1.6));}if(mt>0.){float q=.5+.5*sin(n.y*5.2+n.x*2.6+.7);o=mix(o,k*(.22+q*1.25)+pow(q,7.)*.32*(k+.35),mt);}if(gs>0.){float q=1.-n.z;o=mix(o,k*(.42+d*.55+f*.35)+c*pow(q,1.6)*.55+pow(max(dot(n,normalize(vec3(.5,-.62,.6))),0.),22.)*.55,gs);}if(gt>0.&&t.y>-.5){vec2 q=floor(vec2(v.x*110.,t.y*130.));float h=hs(q);o+=step(.86,h)*pow(.5+.5*sin(h*60.+n.x*16.+n.y*13.),6.)*vec3(1.,.95,.85)*.9*(1.-smoothstep(.03,.12,bl));}o+=c*pow(1.-n.z,2.6)*.42;if(fo>0.){float q=.5+.5*sin(n.x*10.+n.y*6.+t.x*3.6+t.y*2.2-fz);o+=(k*.6+.4)*pow(q,16.)*.55;o+=(k+.15)*pow(.5+.5*sin(n.x*17.-n.y*11.+t.y*5.),5.)*.22;}o=mix(o,k*1.25,e*gw);if(t.y<-1.5)o=mix(o,k,sg);if(gr>0.)o=mix(o,vec3(dot(o,vec3(.3,.59,.11)))*.42+.02,gr);gl_FragColor=vec4(o,1.);}`;
+FSRC=`precision highp float;varying vec3 N;varying vec2 t;uniform sampler2D s;uniform vec3 c;uniform float gr,gw,ir,sp,bl,sg,sr,ss,mt,gs,gt,fw,im,fo,fz,fb;uniform vec3 s1,s2,lA,lB,lC;uniform float ti;float hs(vec2 q){return fract(sin(dot(q,vec2(12.98,78.23)))*4375.85);}void main(){vec3 n=normalize(N);if(n.z<0.)n=-n;vec2 v=t;if(t.y>-.5){v.x+=fw*(.6+t.y);if(bl<.05&&texture2D(s,t).a<.5)discard;}vec3 k=t.y<-1.5?(sr>0.?.62+.38*cos(6.283*(vec3(t.x*1.3-sr)+vec3(0.,.33,.67))):mix(s1,s2,step(.5,fract(t.x*6.5)))*1.15):t.y<-.5?vec3(.62,.65,.7):texture2D(s,v).rgb;if(bl>.012&&t.y>-.5){vec3 z=vec3(0.);for(int i=0;i<20;i++)z+=texture2D(s,vec2(v.x+(float(i)/19.-.5)*bl,t.y)).rgb;k=mix(k,z/20.,smoothstep(.012,.09,bl)*.93);}if(ir>0.&&t.y>-.5){float h=n.x*2.2+n.y*1.7+t.x*3.+ir;k=mix(k,.62+.38*cos(6.283*(vec3(h)+vec3(0.,.33,.67))),im);}
+ float d=max(dot(n,normalize(vec3(-.25,.85,.6))),0.),f=max(dot(n,normalize(vec3(.8,-.1,.45))),0.),e=1.-smoothstep(.1,.34,distance(k,c));vec3 o=k*(.2+d*.95+f*.2);o+=pow(max(dot(n,normalize(vec3(-.13,.5,.85))),0.),sp)*ss;if(fb>0.){float ph=t.y*4.+t.x*150.,a=hs(vec2(floor(ph*2.),floor(t.x*60.))),l=.5+.5*sin(ph*6.283);vec3 m=k*(.34+.62*smoothstep(-.35,1.,dot(n,normalize(vec3(-.25,.85,.6))))+.22*f);m*=mix(1.,.74+.3*l+.22*a,fb);m+=k*pow(1.-n.z,1.6)*.28;o=mix(o,m,min(1.,fb*1.6));}if(mt>0.){float q=.5+.5*sin(n.y*5.2+n.x*2.6+.7);o=mix(o,k*(.22+q*1.25)+pow(q,7.)*.32*(k+.35),mt);}if(gs>0.){float q=1.-n.z;o=mix(o,k*(.42+d*.55+f*.35)+c*pow(q,1.6)*.55+pow(max(dot(n,normalize(vec3(.5,-.62,.6))),0.),22.)*.55,gs);}if(gt>0.&&t.y>-.5){vec2 q=floor(vec2(v.x*110.,t.y*130.));float h=hs(q);o+=step(.86,h)*pow(.5+.5*sin(h*60.+n.x*16.+n.y*13.),6.)*vec3(1.,.95,.85)*.9*(1.-smoothstep(.03,.12,bl));}o+=c*pow(1.-n.z,2.6)*.42;if(fo>0.){float q=.5+.5*sin(n.x*10.+n.y*6.+t.x*3.6+t.y*2.2-fz);o+=(k*.6+.4)*pow(q,16.)*.55;o+=(k+.15)*pow(.5+.5*sin(n.x*17.-n.y*11.+t.y*5.),5.)*.22;}o=mix(o,k*1.25,e*gw);if(t.y<-1.5)o=mix(o,k,sg);if(ti>0.&&t.y>-.5){vec3 r=vec3(2.*n.z*n.xy,2.*n.z*n.z-1.);float bh=hs(vec2(floor(t.y*300.),3.))-.5,q=r.y+bh*.045,g=.24+.46*smoothstep(-.35,.7,q)+.5*smoothstep(.5,.62,q)*(1.-smoothstep(.82,.97,q))+.3*smoothstep(-.42,-.62,q)*(1.-smoothstep(-.7,-.92,q));vec3 w=vec3(r.x+bh*.05,q,r.z);
+vec3 a=normalize(vec3(sin(fz)*1.1,.25,.55)),b=normalize(vec3(cos(fz*.8+1.)*1.2,-.5,.4)),e2=normalize(vec3(sin(fz*.6+2.6)*1.3,.75,.15));float p=pow(max(dot(w,a),0.),5.),h=pow(max(dot(w,b),0.),5.),z=pow(max(dot(w,e2),0.),6.);
+o=k*g*vec3(.95,.98,1.04)*1.15+(k*.8+.2)*(lA*p+lB*h+lC*z)*.72+vec3(1.)*(pow(max(dot(w,a),0.),90.)+.6*pow(max(dot(w,e2),0.),120.))*.8;o+=mix(lB,lA,.5+.5*r.x)*pow(1.-n.z,2.2)*.5;}
+if(gr>0.)o=mix(o,vec3(dot(o,vec3(.3,.59,.11)))*.42+.02,gr);gl_FragColor=vec4(o,1.);}`;
 const mkProg=(v,f)=>{const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS)&&!gl.isContextLost())throw Error(gl.getShaderInfoLog(o));return o},p=gl.createProgram();gl.attachShader(p,sh(gl.VERTEX_SHADER,v));gl.attachShader(p,sh(gl.FRAGMENT_SHADER,f));['p','n','u'].forEach((k,i)=>gl.bindAttribLocation(p,i,k));gl.linkProgram(p);return p};
 function initGL(){mesh={};for(const k in PM)delete PM[k];spM=null;for(const k in spN)delete spN[k];mdM.length=0;spT.clear();strMesh();M2=null;prog=mkProg(VSRC,FSRC);
- gl.useProgram(prog);U={};for(const k of['m','o','c','gw','ir','sp','bl','sg','sr','s1','s2','ss','mt','gs','gt','fw','im','fo','fz','fb','gr'])U[k]=gl.getUniformLocation(prog,k);gl.enable(gl.DEPTH_TEST)}
+ gl.useProgram(prog);U={};for(const k of['m','o','c','gw','ir','sp','bl','sg','sr','s1','s2','ss','mt','gs','gt','fw','im','fo','fz','fb','gr','ti','lA','lB','lC'])U[k]=gl.getUniformLocation(prog,k);gl.enable(gl.DEPTH_TEST)}
 if(gl){initGL();gc.addEventListener('webglcontextlost',e=>e.preventDefault());gc.addEventListener('webglcontextrestored',initGL)}
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
 // yaw = otočení do stran, pit = naklonění, roll = sklon provázku, rot = roztočení
 function yo3(c,y,x,Yy,r,{yaw=.45,pit=.12,roll=0,rot=0,t=0,sl=1.5,w=0,mx=640}={}){const S=Math.min(mx,Math.ceil(r*3.4*Math.min(2,devicePixelRatio||1)/16)*16);if(!gl||gl.isContextLost()){c.save();c.translate(x,Yy);c.rotate(roll);c.fillStyle=y.c;for(const s of[-1,1]){c.beginPath();const P=SH[y.s];P.forEach(p=>c.lineTo(s*p[0]*r,-p[1]*r));[...P].reverse().forEach(p=>c.lineTo(s*p[0]*r,p[1]*r));c.fill()}c.restore();return}
  if(gc.width!==S){gc.width=gc.height=S}gl.viewport(0,0,S,S);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);const m=mesh[y.id]??=build(y);bind(m.b);gl.bindTexture(gl.TEXTURE_2D,m.t);
  const cr=Math.cos(rot),sr=Math.sin(rot),cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pit),sp=Math.sin(pit),cz=Math.cos(-roll),sz=Math.sin(-roll);const mul=(A,B)=>A.map(a=>[0,1,2].map(j=>a[0]*B[0][j]+a[1]*B[1][j]+a[2]*B[2][j]));const V=mul([[cz,-sz,0],[sz,cz,0],[0,0,1]],mul([[1,0,0],[0,cp,-sp],[0,sp,cp]],[[cy,0,sy],[0,1,0],[-sy,0,cy]])),M=mul(V,[[1,0,0],[0,cr,-sr],[0,sr,cr]]),um=Q=>gl.uniformMatrix3fv(U.m,false,[0,1,2].flatMap(j=>Q.map(q=>q[j])));
- um(M);gl.uniform1f(U.bl,Math.min(1,w/150));gl.uniform3f(U.o,0,0,0);gl.uniform3fv(U.c,hex(y.c));const M0=MAT[y.m];m.u=++mu;gl.uniform1f(U.gw,y.g||0);gl.uniform1f(U.ir,y.ir?y.ir+t*.12:0);gl.uniform1f(U.sp,M0.sp);gl.uniform1f(U.ss,M0.ss);gl.uniform1f(U.mt,M0.mt||0);gl.uniform1f(U.gs,M0.gs||0);gl.uniform1f(U.gt,M0.gt||0);gl.uniform1f(U.fw,(y.fw||0)*(t*.045%1));gl.uniform1f(U.fo,0);gl.uniform1f(U.fb,0);gl.uniform1f(U.im,.62);gl.drawArrays(gl.TRIANGLES,0,m.n);
+ um(M);gl.uniform1f(U.bl,Math.min(1,w/150));gl.uniform3f(U.o,0,0,0);gl.uniform3fv(U.c,hex(y.c));const M0=MAT[y.m];m.u=++mu;gl.uniform1f(U.gw,y.g||0);gl.uniform1f(U.ir,y.ir?y.ir+t*.12:0);gl.uniform1f(U.sp,M0.sp);gl.uniform1f(U.ss,M0.ss);gl.uniform1f(U.mt,M0.mt||0);gl.uniform1f(U.gs,M0.gs||0);gl.uniform1f(U.gt,M0.gt||0);gl.uniform1f(U.ti,M0.ti||0);if(M0.ti){const q=y.tl||['#4f8bff','#ff4fb0','#ffc24a'];gl.uniform3fv(U.lA,hex(q[0]));gl.uniform3fv(U.lB,hex(q[1]));gl.uniform3fv(U.lC,hex(q[2]))}gl.uniform1f(U.fw,(y.fw||0)*(t*.045%1));gl.uniform1f(U.fo,0);gl.uniform1f(U.fb,0);gl.uniform1f(U.im,.62);if(M0.ti)gl.uniform1f(U.fz,t*.8);gl.drawArrays(gl.TRIANGLES,0,m.n);gl.uniform1f(U.ti,0);
  gl.uniform1f(U.gw,0);gl.uniform1f(U.ir,0);gl.uniform1f(U.mt,0);gl.uniform1f(U.gs,0);gl.uniform1f(U.gt,0);gl.uniform1f(U.fw,0);gl.uniform1f(U.ss,.35);gl.uniform1f(U.bl,0);gl.uniform1f(U.sp,8);gl.uniform3f(U.c,.25,.24,.22);{const S=curS();gl.uniform3fv(U.s1,hex(S.c));gl.uniform3fv(U.s2,hex(['splet','ocel','trpyt','zar'].includes(S.k)?S.c2:S.c));gl.uniform1f(U.sg,GLOW.has(S.k)?.75:.12);gl.uniform1f(U.sr,S.id==='duha'?1+T*.25%1:0)}bind(coil.b);um(V);gl.drawArrays(gl.TRIANGLES,0,coil.n);
  if(sl>.3){const a=V.map(q=>q[1]*.17),b=[-sz*sl,cz*sl,0],w=Math.max(.0165,.62/r);um([[cz*w,b[0]-a[0],0],[sz*w,b[1]-a[1],0],[0,b[2]-a[2],w]]);gl.uniform3f(U.o,...a);bind(line.b);gl.drawArrays(gl.TRIANGLES,0,line.n)}
  const k=r/(.3*S);c.drawImage(gc,x-S*k/2,Yy-S*k/2,S*k,S*k)}

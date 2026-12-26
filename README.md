@@ -13,7 +13,7 @@ Mobilní arkáda s yoyem na pódiu pod reflektorem. Roztočené yoyo držíš p�
 
 - **Svět 1, Zákulisí:** 10 levelů s hvězdami. Každý přidá nejvýš jednu novinku a před ním běží živá ukázka tahu.
 - **Triky:** Kolem světa, Střela, Spáč, Osmička, Cikcak a Spirála.
-- **157 yoyí** ve 3D s vlastními statistikami, speciálem, efektem a 3 stupni.
+- **169 yoyí** ve 3D s vlastními statistikami, speciálem, efektem a 3 stupni.
 - **72 provázků** s délkou, pevností, rychlostí návratu a přesahem smyčky, některé mají zvláštní vlastnost.
 - **Zkušebna:** kombinování yoyí s provázky a roztáčení.
 
@@ -33,7 +33,7 @@ Všechno je v `index.html`, v části „DATA": `Y` yoya, `STR` provázky, `FOE`
 
 ## Yoya, provázky a balíčky
 
-157 yoyí (odemykají se do obchodu postupně podle levelu, část jen ze Secretu, yoyo světa za celý svět) a 72 provázků v šesti raritách. Hodnoty yoya se počítají ze vzácnosti (`BASE`), materiálu (`MAT`) a tvaru (`SHP`). Balíčky a jejich skutečné šance jsou v `PACK`.
+169 yoyí (odemykají se do obchodu postupně podle levelu, část jen ze Secretu, yoyo světa za celý svět) a 72 provázků v šesti raritách. Ultra jsou jen titanová, odrážejí barevné reflektory (`tl`). Hodnoty yoya se počítají ze vzácnosti (`BASE`), materiálu (`MAT`) a tvaru (`SHP`). Balíčky a jejich skutečné šance jsou v `PACK`.
 
 Testování (coiny, yoya, provázky, balíčky, světy, levely, triky, výhra jedním klepnutím, nový hráč) se odemyká tajnými kódy v Nastavení. V kódu hry jsou jen jejich otisky (`KEYS`). Skutečný postup leží stranou a testování ho nemění.
 
