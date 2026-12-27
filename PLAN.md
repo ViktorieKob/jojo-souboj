@@ -26,8 +26,8 @@ Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
 - ✓ Poslední level světa je boss a je to yoyo toho světa. Je větší, létá, útočí a výhrou ho získám.
 
 **Světy**
-- ◐ 100 světů, hotové 3. Každý přinese něco nového vzhledem, mechanikou, nepřítelem nebo předměty.
-- ✓ Svět má význam: jeden příběh a jedno pravidlo pro všech deset levelů i bosse. Svět 1 tma a světlo, Svět 2 odraz, Svět 3 mráz.
+- ◐ 100 světů, hotových 6 (levely 1 až 60). Každý přinese něco nového vzhledem, mechanikou, nepřítelem nebo předměty.
+- ✓ Svět má význam: jeden příběh a jedno pravidlo pro všech deset levelů i bosse. Svět 1 tma a světlo, Svět 2 odraz, Svět 3 mráz, Svět 4 běžící pásy, Svět 5 řetězové výbuchy, Svět 6 proud.
 - ✓ Inspirace jinými hrami je popsaná v `SVETY.md`.
 
 ## Pravidla pro všechny levely
@@ -63,13 +63,27 @@ Každá mechanika platí stejně na všechno a před levelem, kde se učí, ned�
 | Kolečko na světlo | 19 | plní se 6 vteřin třikrát rychleji, dosvítit se musí |
 | Mráz | 21 (Svět 3) | kdo stojí, namrzá; pohyb a oheň pomáhají |
 | Střela | 29 | puštění za jízdy; zásahy v letu jsou zdarma, zrychlí i světlo |
-| Tvrdé střepy | Svět 4 | do té doby v levelech nejsou |
+| Pásy | 31 (Svět 4) | unášejí střepy i provázek; po směru stojí cesta méně otáček, proti směru víc |
+| Tvrdé střepy | 32 | na dva nárazy, počítají se za jeden; lis je rozbije na dva úlomky |
+| Zlaté šrouby | 33 | jen se sbírají; co odjede, vrátí se až za chvíli |
+| Lis, páka, pára | 34, 35, 36 | lis předem červeně bliká a pod ním přijdu o život; páka otočí pásy; pára syčí předem a bere otáčky |
+| Ozubená kola, magnet | 37, 38 | kolo se roztočí jen kolečkem a otevře svou klec; magnet nahrne střepy na jedno místo a brzdí yoyo |
+| Výbuchy | 41 (Svět 5) | rozbitý střep zapálí sousedy; platí pro všechny střepy |
+| Zápalná šňůra | 42 | řetěz aspoň 4 střepů přidá vteřiny (1 až 4) |
+| Rakety, prskavky, pumy | 43, 44, 45 | raketa letí směrem nárazu; prskavka nechává jiskry; ocelovou klec otevře jen výbuch pumy, od které se musí utéct i s provázkem |
+| Barvy, pořadí, déšť jisker | 46, 47, 48 | řetěz jde jen stejnou barvou a dá střepy navíc; světla se svítí podle čísel; déšť hlásí červený pruh |
+| Proud | 51 (Svět 6) | nese střepy i yoyo kousek vedle prstu a po chvíli se otočí |
+| Bubliny | 52 | vrátí 30 % otáček |
+| Mušle, medúza, ryba | 53, 54, 55 | perla jen z otevřené mušle; medúza jen shora nebo kolečkem; perly jsou vidět jen ve světle ryby, kterou jde postrčit |
+| Korály, ježek, vír | 56, 57, 58 | korál bere čtvrtinu otáček; ježek jen kolečkem; vír nahrne střepy doprostřed a táhne i yoyo |
+
+Na pásech a v proudu stačí kolečko dojet o něco volněji, protože se provázek mezitím posune. Levely 39, 49 a 59 nic nového nepřinášejí, jen spojí, co už znám. Bossové: Soukolí dupe jako lis, Rachejtle odpaluje výbuchy, Perla vtahuje; zlatí jsou vždycky chvíli po útoku.
 
 ## Co dál, v tomhle pořadí
 
-1. Doladit obtížnost Světů 1 až 3 podle toho, jak se hrají prstem.
-2. Svět 4 Strojovna: pásy unášejí yoyo i provázek, nepřítel lis, vlastní boss.
-3. Svět 5 Ohňostroj a Svět 6 Podmořský sál, pak další po třech podle `SVETY.md`.
+1. Odehrát prstem všech 60 levelů za sebou a doladit obtížnost Světů 1 až 6.
+2. Světy 7 až 9 a pak další po třech podle `SVETY.md`.
+3. Hlídat nahoře místo: nápis, tlačítka a proužek se nesmí překrývat ani na malém telefonu.
 4. Zvuky: každý materiál, provázek, střep a trik zní jinak.
 5. Schopnosti podle rarity: běžné 1 vlastnost a speciál, ultra 4 vlastnosti a 2 speciály.
 6. Žebříček Arkády, případně čtvrtá až šestá Arkáda, každá úplně jiná hra.
@@ -108,6 +122,7 @@ Každý svět má vlastní styl čísla podle svého yoya: jiné písmo, tlouš�
 - Svět 1, Reflektor: velké tlusté číslo z vrstevnic (zůstává)
 - Svět 2, Zrcadlovka: úzké vysoké číslo vybroušené do plošky
 - Svět 3, Vločka: číslo vyryté v ledu a zasypané sněhem
+- Svět 4, Soukolí; Svět 5, Rachejtle; Svět 6, Perla: číslo sedí na tvaru jejich yoya
 - Další světy: styl se vymyslí spolu s yoyem světa
 
 ## Zálohy

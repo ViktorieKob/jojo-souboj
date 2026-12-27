@@ -33,9 +33,9 @@ Zkouška, jestli svět drží pohromadě: když z levelu zákon vyndám, musí p
 | 1 | Zákulisí (hotovo) | opona, reflektory | tma, ve světle je provázek v bezpečí | nůžky | hvězda |
 | 2 | Zrcadlová síň (hotovo) | fialové sklo | hraje s tebou tvůj odraz | strážce se štítem | koruna |
 | 3 | Ledový sál (hotovo) | led a sníh | kdo zpomalí, namrzá | mrazík | vločka |
-| 4 | Strojovna | mosaz, ozubená kola, pára | pásy unášejí yoyo i provázek | lis, který dupe | zlatý šroub |
-| 5 | Ohňostroj | noční nebe, rachejtle | zapálená šňůra: rozbij všechno dřív, než dohoří | prskavka | jiskřivá raketa |
-| 6 | Podmořský sál | modrá hloubka, bubliny | proudy táhnou yoyo do strany | medúza | perla |
+| 4 | Strojovna (hotovo) | mosaz, ozubená kola, pára | pásy unášejí yoyo i provázek | lis, který dupe | zlatý šroub |
+| 5 | Ohňostroj (hotovo) | noční nebe, rachejtle | střepy vybuchují a zapalují sousedy, řetězy přidávají čas na zápalné šňůře | prskavka | kometa |
+| 6 | Podmořský sál (hotovo) | modrá hloubka, bubliny | proudy táhnou yoyo do strany | medúza | perla |
 | 7 | Cukrárna | růžová poleva, lízátka | sirup zpomaluje provázek | želé, které se dělí | makronka |
 | 8 | Papírové město | skládaný papír | papír se dá proříznout a otevřít cestu | papírový drak | origami jeřáb |
 | 9 | Hodinová věž | ciferníky, kyvadla | čas běží pozpátku po každém návratu | kyvadlo | kapesní hodinky |

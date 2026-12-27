@@ -11,7 +11,7 @@ Mobilní arkáda s yoyem na pódiu pod reflektorem. Roztočené yoyo držíš p�
 
 ## Co ve hře je
 
-- **Tři světy po 10 levelech:** rozbité střepy musíš donést zpátky, než dojdou otáčky. Desátý level je souboj s yoyem světa.
+- **Šest světů po 10 levelech:** rozbité střepy musíš donést zpátky, než dojdou otáčky. Desátý level je souboj s yoyem světa.
 - **Triky:** Kolem světa, Střela, Spáč, Osmička, Cikcak a Spirála.
 - **169 yoyí** ve 3D s vlastními statistikami, speciálem, efektem a 3 stupni.
 - **72 provázků** s délkou, pevností, rychlostí návratu a přesahem smyčky, některé mají zvláštní vlastnost.
