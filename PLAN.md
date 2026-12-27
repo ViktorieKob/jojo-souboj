@@ -8,11 +8,11 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
 
 Přání autorky: „prostě prstem jezdíš s yoyem po mapě, provázek je útok, yoyo má taky útok a podle yoya různé typy a síla“. Ze hry se šipkou se bere **jen ovládání, ne vzhled**. Vzhled je náš: jeviště shora, parkety, mosaz, opona, reflektory, skleněné 3D věci.
 
-- **Ovládání:** táhneš prstem, yoyo jede za ním. Rychlý švih = průraz.
-- **Provázek útočí sám:** dosah = délka, síla = pevnost, rychlost = pružnost. Druh podle nejsilnější vlastnosti: Bodnutí (běžné), Harpuna (pevné, projede řadu), Bič (dlouhé, oblouk), Přeskok (pružné, skáče na další), Smyčka (ostatní, zadrží).
-- **Yoyo:** průraz má sílu podle síly yoya, počet podle výdrže, záběr podle velikosti, rychlost podle švihu. Rozbíjí vázy a štíty, na které provázek nestačí.
-- **Speciál** podle schopnosti yoya (18 druhů), nabíjí se krystaly, vzácnost ho zesiluje.
-- **Nepřátelé:** raketa, nůžky, bomba, ozubené kolo se štítem, ježek, boss Velké nůžky.
+- **Ovládání:** yoyo se hýbe přesně tahem prstu, ať je prst kdekoli. Zastavíš, stojí. Žádné švihání.
+- **Provázek = útok smyčkou:** skutečný provázek se za yoyem pořád táhne. Objedeš nepřítele dokola, smyčka se zatáhne a zasáhne všechno uvnitř, přitáhne i korálky a coiny. Víc chycených najednou = víc bodů. Délka = velikost smyčky, pevnost = síla, pružnost = jak rychle se zatáhne. Druhy: Smyčka (běžné), Škrtič (pevné, udrží i kov), Obří smyčka (dlouhé), Prak (pružné, chycené vystřelí), Past (ostatní, sváže přeživší).
+- **Yoyo = útok nárazem:** točí se jen pohybem, v klidu se zastaví. Plný věnec = roztočené a rozbíjí sklenice, kov i nepřátele. Neroztočenému náraz bere život. Síla = o kolik náraz zpomalí a jak silný je, výdrž = jak dlouho se točí po zastavení, švih = jak rychle se roztočí.
+- **Speciál** podle schopnosti yoya (18 druhů): korálky se navlékají na provázek, plný provázek = klepnout na jeviště nebo tlačítko.
+- **Svět 1 je kostymérna:** prošívaný satén, krejčovský metr, opona. Nepřátelé: uzel, jehla (prošívá podlahu), klubko (nechává nit, která zpomaluje), náprstek (kov, jen yoyem), jehelníček (střílí špendlíky), boss Velký uzel. Rozplétají se na nit. Sbírají se skleněné korálky, coiny a srdce.
 - **Levely:** úkoly za sebou, u každého jedna novinka. Hotových 5. Hvězdy: hotovo, bez zásahu, kombo. Před levelem karta výbavy s doporučením.
 - **Další (až autorka řekne, že ji to baví):** víc levelů a světů, každý svět vlastní mapa, nepřátelé a boss, zvuky.
 - Dřívější hry (Postava, Dřívější levely) se zapínají v Nastavení. Nápad Houpání je odložený.
