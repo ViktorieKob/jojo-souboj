@@ -32,7 +32,9 @@ Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
 
 ## Pravidla pro všechny levely
 
-- Návod jen před něčím novým, jinak se jde rovnou hrát. Má ukázat prst, celý tah a proč to tak dělat.
+- Level s novinkou má živou ukázku (`DN`, `NOV` v index.html): prst, celý tah po krocích, proč, co pomáhá a co ničí. Ukáže se pokaždé, když se level pustí, i při opakování. Zkusit znovu jde rovnou hrát.
+- Level bez novinky jde rovnou hrát. Otazník během hry ukáže všechno, co v levelu je.
+- Novinka se vysvětluje v levelu, kde se poprvé objeví a opravdu se počítá. Na mapě je napsaná u levelu.
 - Každý level je o kus těžší a musí jít prohrát.
 - Za levely coiny a hvězdy, za svět jeho yoyo.
 - Všechno 3D a ve stylu Reflektor: tma, světlo, broušené plošky, tenké linky.
@@ -43,12 +45,11 @@ Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
 ## Co dál, v tomhle pořadí
 
 1. Doladit obtížnost Světů 1 až 3 podle toho, jak se hrají prstem.
-2. Živé ukázky v návodech: dnes jsou u nových levelů jen obrázek a text, má tam být vidět tah.
-3. Svět 4 Strojovna: pásy unášejí yoyo i provázek, nepřítel lis, vlastní boss.
-4. Svět 5 Ohňostroj a Svět 6 Podmořský sál, pak další po třech podle `SVETY.md`.
-5. Zvuky: každý materiál, provázek, střep a trik zní jinak.
-6. Schopnosti podle rarity: běžné 1 vlastnost a speciál, ultra 4 vlastnosti a 2 speciály.
-7. Žebříček Arkády, případně čtvrtá až šestá Arkáda, každá úplně jiná hra.
+2. Svět 4 Strojovna: pásy unášejí yoyo i provázek, nepřítel lis, vlastní boss.
+3. Svět 5 Ohňostroj a Svět 6 Podmořský sál, pak další po třech podle `SVETY.md`.
+4. Zvuky: každý materiál, provázek, střep a trik zní jinak.
+5. Schopnosti podle rarity: běžné 1 vlastnost a speciál, ultra 4 vlastnosti a 2 speciály.
+6. Žebříček Arkády, případně čtvrtá až šestá Arkáda, každá úplně jiná hra.
 
 ## Arkády (hotové tři)
 
