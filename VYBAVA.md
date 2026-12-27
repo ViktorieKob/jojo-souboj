@@ -19,7 +19,7 @@ Sloupec **Oblíbený trik** je zatím plán, všechno ostatní ve hře platí a 
 - **Svítí:** Oslní nepřátele u provázku, jsou pomalejší
 - **Kovový:** Smyčka udrží i tvrdé nepřátele (náprstek, jehelníček)
 - **Zlatý třpyt:** Z chycených padají coiny navíc
-- **Korálkový:** Smyčka přitáhne korálky i z okolí
+- **Korálky:** Smyčka přitáhne korálky i z okolí
 - **Pulzuje:** Smyčka udeří dvakrát
 - **Temný:** Přeživší oslepí, chvíli bloudí
 - **Pěnový:** Odhodí všechny okolo smyčky
@@ -312,8 +312,8 @@ Sloupec **Oblíbený trik** je zatím plán, všechno ostatní ve hře platí a 
 | Neonka | Vzácné | Prak | 225 cm | 1,9 | ×1,4 | Svítí | Roztáčí |
 | Papouščí | Vzácné | Prak | 225 cm | 1,9 | ×1,4 | bez efektu | Sběrač |
 | Paví | Vzácné | Škrtič | 245 cm | 4,4 | ×1,1 | bez efektu | Zaceluje se |
-| Perlička | Vzácné | Škrtič | 215 cm | 4,4 | ×1,1 | Korálkový | Jiskrný |
-| Rosa | Vzácné | Obří smyčka | 255 cm | 1,9 | ×1,1 | Korálkový | Zaceluje se |
+| Perlička | Vzácné | Škrtič | 215 cm | 4,4 | ×1,1 | Korálky | Jiskrný |
+| Rosa | Vzácné | Obří smyčka | 255 cm | 1,9 | ×1,1 | Korálky | Zaceluje se |
 | Světluška | Vzácné | Past | 210 cm | 1,9 | ×1,2 | Svítí | Sběrač |
 | Vlasec | Vzácné | Obří smyčka | 285 cm | 1,5 | ×1,3 | Hladký |  |
 | Zkrat | Vzácné | Prak | 210 cm | 1,9 | ×1,5 | Jiskří bleskem | Výboj |

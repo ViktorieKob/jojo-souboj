@@ -1,7 +1,7 @@
 # Sedí nápověda s hrou? Pro každého nepřítele a každý provázek/yoyo: kolik smyček a nárazů slibuje text a kolik jich opravdu potřebuje. A co ničí ukázka.
 from playwright.sync_api import sync_playwright
 D='/home/claude/jt/'
-t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("requestAnimationFrame(loop);const dt","if(window.ST)return;requestAnimationFrame(loop);const dt").replace("let lt=0;","window.J={azStart,azKrok,azZatah,azCesty,azNep,azVl,BY,SBY,AZE,T(v){T+=v},get AZ(){return AZ},PAS,SFX,AZP9,AZF9,AZA,AZG,AZC,AZD,azMat,AZF,get E(){return[azY9,azS9]},set(y,s){azY9=y;azS9=s;scr='are'},get sv(){return sv}};let lt=0;",1)
+t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("requestAnimationFrame(loop);const dt","if(window.ST)return;requestAnimationFrame(loop);const dt").replace("let lt=0;","window.J={azStart,azKrok,azZatah,azCesty,azNep,azVl,BY,SBY,AZE,T(v){T+=v},get AZ(){return AZ},PAS,SFX,AZP9,AZF9,GEM,AZA,AZG,AZC,AZD,azMat,AZF,get E(){return[azY9,azS9]},set(y,s){azY9=y;azS9=s;scr='are'},get sv(){return sv}};let lt=0;",1)
 open(D+'an.html','w',encoding='utf8').write(t)
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);pg=b.new_page(viewport={'width':393,'height':760});er=[];pg.on('pageerror',lambda e:er.append(str(e)[:300]));pg.route('**fonts.g*/**',lambda r:r.abort());pg.goto(f'file://{D}an.html');pg.wait_for_timeout(400);pg.evaluate("window.ST=1;J.sv.t.l=1")
@@ -13,7 +13,7 @@ with sync_playwright() as p:
      return[n+' kontrol',zle.length+' neshod',zle.slice(0,12)]}"""))
     print('objetí (poloměr: chytí po kolika stupních)',pg.evaluate("()=>{J.sv.es='bavlna';J.sv.eq='start';return[35,50,65,80,95].map(R=>R+': '+KR('uz',R,7)+' / mimo střed '+KR('uz',R,7,R*.5))}"))
     print('ukázky',pg.evaluate("""()=>{J.sv.eq='start';J.sv.es='bavlna';return[0,1,2,3,5,6,8,9].map(i=>{J.azStart(i,2);const A=J.AZ,o=[];let t=0,b=0;while(t<60&&o.length<5){J.T(.016);const w=A.jen;J.azKrok(.016);t+=.016;if(A.dk>0&&!b){o.push((w||'-')+' '+t.toFixed(1));b=1}if(!(A.dk>0))b=0}return A.demo+': '+o.join(' | ')})}"""))
-    print('schopnosti',pg.evaluate('''()=>{const z=[];for(const k in J.PAS)if(!J.AZP9[k])z.push('chybí pas '+k);for(const k in J.SFX)if(!J.AZF9[k])z.push('chybí fx '+k);for(const k in J.AZA)if(!J.AZG[k]||!J.AZC[k]||!J.AZD[k])z.push('chybí speciál '+k);
+    print('schopnosti',pg.evaluate('''()=>{const z=[];for(const[a,b]of[['p',J.AZP9],['f',J.AZF9],['m',J.AZF]])for(const k in b)if(!J.GEM[a][k])z.push('chybí kámen '+k);for(const k in J.PAS)if(!J.AZP9[k])z.push('chybí pas '+k);for(const k in J.SFX)if(!J.AZF9[k])z.push('chybí fx '+k);for(const k in J.AZA)if(!J.AZG[k]||!J.AZC[k]||!J.AZD[k])z.push('chybí speciál '+k);
      const Y=J.BY.start,S=J.SBY.bavlna,nov=(pas,fx)=>{J.azStart(6,1);J.set({...Y,pas},{...S,fx});const A=J.AZ;A.V=J.azVl({...Y,pas},{...S,fx});A.E=[];A.K=[];A.P=[];A.S=[];A.sn=1e9;A.x=360;A.y=500;A.H=[[360,500],[360,501]];A.im=9;return A},
      nep=(A,t,x,y)=>{J.azNep(t,x,y);const e=A.E[A.E.length-1];e.z=0;e.pod=0;e.w=9;return e},smy=(A,cx=360,cy=300)=>{const Q=Array.from({length:24},(_,i)=>[cx+Math.cos(i/24*6.283)*40,cy+Math.sin(i/24*6.283)*40]);A.H=Q.concat([[360,500]]);J.azZatah(Q,23)},kr=(A,n=1)=>{for(let i=0;i<n;i++)J.azKrok(.016)},ok=(k,f)=>{const a=f(k),b=f('');if(JSON.stringify(a)===JSON.stringify(b))z.push(k+' nic nedělá '+JSON.stringify(a))};
      const nar=(A,t='na',dal)=>{A.e=1;nep(A,t,A.x,A.y-9);if(dal)nep(A,'uz',A.x+45,A.y-9);kr(A);return A};

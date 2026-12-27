@@ -85,6 +85,16 @@ Dole není obdélník, ale **broušený kotouč v barvě yoya**. Korálky se do 
 | vlasec | zatáhne se dřív, stačí skoro uzavřený kruh |
 | bavlna, spletené, přechod | bez efektu, zato jsou levné a mají své délky a síly |
 
+### Mapa světů (hotovo v .31)
+
+- Světy arény jsou na mapě s yoyi: číslo levelu je na yoyu světa, svislým tahem se otáčí na další, po šňůře se jede mezi světy. Po výhře vede Další level přes mapu, po desátém levelu přijde oslava a yoyo světa je moje.
+- Mapa ukazuje úkol, novinku a hvězdy. Světy, které se teprve staví, mají jméno a větu o tom, co se tam bude dít (`AZW`).
+- Výhry v aréně odemykají totéž co dřív: yoya a provázky podle levelu, balíčky, arkády. Postup (`az2`) se ukládá i do účtu.
+
+### Kameny vlastností (hotovo v .31)
+
+Každá schopnost a hodnota má **svůj znak a svou barvu** (`GEM`), všude stejnou: výstavka, obchod, editor, nápověda, spouštěč speciálu. Panel se vejde na obrazovku bez posouvání: nahoře broušené kameny schopností, pod nimi jedna věta k tomu, na co klepnu, dole barevné hodnoty s rozdílem proti nasazenému. Nová vlastnost musí dostat znak, barvu a větu, hlídá `testy/arena_napoveda.py`.
+
 ### Propojení (hotovo v .29: výstavka, obchod, editor, nápověda i hra berou totéž)
 
 - **Výstavka a obchod:** u každé věci živá ukázka smyčky, nárazu a speciálu, stejná čísla jako ve hře.
