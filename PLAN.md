@@ -3,6 +3,16 @@
 Jeden společný plán. Hlavní levely jsou **Dones domů** (volné točení). Návrh všech 100 světů je v `SVETY.md`.
 Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém hotovém a vyzkoušeném kroku se nahrávají obě místa.
 
+
+## Zkouška: Triky s postavou (od 27. 12., verze .22)
+
+Nápad autorky: postava s yoyem se učí **opravdové triky** tahy prstem a cestou sbírá krystaly. Zkouška je teď hlavní hra, dosavadní levely zůstaly celé a zapínají se v Nastavení (Hra: Triky / Levely). Rozhodnutí, co zůstane, je na autorce.
+
+- Krystaly leží přesně na dráze yoya. Tah správným směrem yoyo popohání, špatný směr trik rozbije. Yoyo má váhu, setrvačnost a otáčky.
+- Každý trik: ukázka s prstem, učení, pak naostro. Hvězdy podle chyb a zbylých otáček.
+- Hotové: Spáč, Daleký hod, Venčení psa, Cesta kolem světa, Kolébka, Vystoupení (5 triků v náhodném pořadí bez nápovědy).
+- Zatím bez coinů a diamantů. Kdyby triky zůstaly: další triky a kombinace, vlastní světy, vliv yoya a provázku na trik, výběr postavy a oblečení, hudba.
+
 ## Zadání levelů (27. 12.)
 
 Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
