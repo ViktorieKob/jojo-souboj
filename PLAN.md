@@ -80,9 +80,13 @@ Na pásech a v proudu stačí kolečko dojet o něco volněji. Bossové: Soukol�
 
 ## Ukazatel je skutečný provázek
 
-Pod nápisem je vidět můj opravdový stočený provázek: jak je dlouhý, u prstu je rozpletený na tolik nitek, kolik říznutí vydrží, a na konci visí moje yoyo podle toho, kolik zbývá otáček. Při říznutí jedna nitka praskne a provázek se v tom místě roztřepí.
+Pod nápisem je vidět můj opravdový stočený provázek: jak je dlouhý, na začátku má očko na prst a za ním omotávky z niti, kolik jich je celých, tolik říznutí vydrží, a na konci visí moje yoyo podle toho, kolik zbývá otáček. Při říznutí jedna omotávka praskne a nit se odvine; poslední celá je červená.
 
 **Jeden provázek, jedna páska** (`paska` v index.html): stejný obrázek používá provázek nad yoyem, kus mezi půlkami, navinutí na ose i ukazatel. Nikde nesmí být vidět spoj ani jiná barva. Kontroluje `testy/spoj.py`. Kontroluje se přes `testy/provazek.py`.
+
+## Strojovna je stroj
+
+Pásy mají desky, válečky a na konci drtič, do kterého střepy padají, proto je musím stihnout. Žádný pás nejede přes domovské místo yoya a jsou jen v levelech, kde po nich něco jezdí. Ozubené kolo stojí hned vedle své klece a vede k ní řetěz. Stejně promyšlené mají být i další světy: každý kus prostředí něco dělá.
 
 ## Výbava před levelem
 
