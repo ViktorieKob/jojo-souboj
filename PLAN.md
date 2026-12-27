@@ -4,7 +4,20 @@ Jeden společný plán. Hlavní levely jsou **Dones domů** (volné točení). N
 Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém hotovém a vyzkoušeném kroku se nahrávají obě místa.
 
 
-## Hlavní hra: levely s postavou (od 27. 12., verze .23)
+## HLAVNÍ HRA: ARÉNA (od 27. 12. večer, verze .26)
+
+Přání autorky: „prostě prstem jezdíš s yoyem po mapě, provázek je útok, yoyo má taky útok a podle yoya různé typy a síla“. Ze hry se šipkou se bere **jen ovládání, ne vzhled**. Vzhled je náš: jeviště shora, parkety, mosaz, opona, reflektory, skleněné 3D věci.
+
+- **Ovládání:** táhneš prstem, yoyo jede za ním. Rychlý švih = průraz.
+- **Provázek útočí sám:** dosah = délka, síla = pevnost, rychlost = pružnost. Druh podle nejsilnější vlastnosti: Bodnutí (běžné), Harpuna (pevné, projede řadu), Bič (dlouhé, oblouk), Přeskok (pružné, skáče na další), Smyčka (ostatní, zadrží).
+- **Yoyo:** průraz má sílu podle síly yoya, počet podle výdrže, záběr podle velikosti, rychlost podle švihu. Rozbíjí vázy a štíty, na které provázek nestačí.
+- **Speciál** podle schopnosti yoya (18 druhů), nabíjí se krystaly, vzácnost ho zesiluje.
+- **Nepřátelé:** raketa, nůžky, bomba, ozubené kolo se štítem, ježek, boss Velké nůžky.
+- **Levely:** úkoly za sebou, u každého jedna novinka. Hotových 5. Hvězdy: hotovo, bez zásahu, kombo. Před levelem karta výbavy s doporučením.
+- **Další (až autorka řekne, že ji to baví):** víc levelů a světů, každý svět vlastní mapa, nepřátelé a boss, zvuky.
+- Dřívější hry (Postava, Dřívější levely) se zapínají v Nastavení. Nápad Houpání je odložený.
+
+## Odložená hra: levely s postavou (od 27. 12., verze .23)
 
 Nápad autorky. Postava stojí **z boku**, chodí po jevišti od světla ke světlu a skutečnými triky sbírá krystaly. Dřívější levely zůstaly celé, zapínají se v Nastavení (Hra). Rozhodnutí, co zůstane, je na autorce.
 
