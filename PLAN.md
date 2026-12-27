@@ -88,6 +88,8 @@ Pod nápisem je vidět můj opravdový stočený provázek: jak je dlouhý, na z
 
 Pásy mají desky, válečky a na konci drtič, do kterého střepy padají, proto je musím stihnout. Žádný pás nejede přes domovské místo yoya a jsou jen v levelech, kde po nich něco jezdí. Ozubené kolo stojí hned vedle své klece a vede k ní řetěz. Stejně promyšlené mají být i další světy: každý kus prostředí něco dělá.
 
+**Ohňostroj:** střepy, které od sebe chytnou, spojuje doutnák; zlatý znamená, že je jich dost na řetěz. Za splněný řetěz a za rozsvícené světlo vyletí skutečný ohňostroj. Hlídka je rotující kolo z raket. **Podmořský sál:** šmouhy a řasy ukazují, kam a jak silně nese proud, a před otočením zeslábnou. Mušle sedí na kamenech, rozsvícené světlo je maják, hlídka je mina.
+
 ## Výbava před levelem
 
 - Před každým levelem se ukáže karta s doporučením: velké jméno nahoře je yoyo nebo provázek, který hra doporučuje, a rovnou je vybraný. Yoya visí vedle sebe jako v obchodě, vlevo to, co mám teď, vpravo další nejvhodnější, a posouvají se prstem.
