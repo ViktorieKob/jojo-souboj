@@ -4,14 +4,22 @@ Jeden společný plán. Hlavní levely jsou **Dones domů** (volné točení). N
 Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém hotovém a vyzkoušeném kroku se nahrávají obě místa.
 
 
-## Zkouška: Triky s postavou (od 27. 12., verze .22)
+## Hlavní hra: levely s postavou (od 27. 12., verze .23)
 
-Nápad autorky: postava s yoyem se učí **opravdové triky** tahy prstem a cestou sbírá krystaly. Zkouška je teď hlavní hra, dosavadní levely zůstaly celé a zapínají se v Nastavení (Hra: Triky / Levely). Rozhodnutí, co zůstane, je na autorce.
+Nápad autorky. Postava stojí **z boku**, chodí po jevišti od světla ke světlu a skutečnými triky sbírá krystaly. Dřívější levely zůstaly celé, zapínají se v Nastavení (Hra). Rozhodnutí, co zůstane, je na autorce.
 
-- Krystaly leží přesně na dráze yoya. Tah správným směrem yoyo popohání, špatný směr trik rozbije. Yoyo má váhu, setrvačnost a otáčky.
-- Každý trik: ukázka s prstem, učení, pak naostro. Hvězdy podle chyb a zbylých otáček.
-- Hotové: Spáč, Daleký hod, Venčení psa, Cesta kolem světa, Kolébka, Vystoupení (5 triků v náhodném pořadí bez nápovědy).
-- Zatím bez coinů a diamantů. Kdyby triky zůstaly: další triky a kombinace, vlastní světy, vliv yoya a provázku na trik, výběr postavy a oblečení, hudba.
+- **Nejdřív roztočit:** rychlé švihy dolů, kolem yoya se plní věnec a běží otáčky. **Otáčky jsou čas:** triky jdou dělat jen, dokud se yoyo točí. Na level je daný počet roztočení. Rotace je vidět přímo na yoyu, při docházení zčervená a kymácí se.
+- **Triky tahem:** spáč (nechat točit), venčení psa (po podlaze), houpačka (oblouk dopředu), cesta kolem světa (celé kolo). Jdou spojovat za sebou.
+- **Zamotání:** kolo bez síly nebo trhnutí proti směru omotá provázek kolem yoya, rozmotá se mácháním do stran.
+- **Nůžky** stříhají provázek, je potřeba počkat na chvíli.
+- **Vlastnosti:** yoyo má výdrž, velikost, švih a sílu; provázek délku (zlaté krystaly navíc), pevnost (počet říznutí), pružnost (švih a rychlost rozmotání). Před levelem doporučení výbavy.
+- **Lepší yoyo = lepší trik** podle vzácnosti, kreslený světlem: Výtah, Dvojité kolo, Osmička, Hvězda, Květ.
+- Postava je vymodelovaná ze vzdálenostních polí (obličej, vlasy, prsty, záhyby látky), doplňky má v barvě yoya.
+- Svět 1 Zákulisí: 10 levelů, 5 novinek (roztočení, pes, houpačka, kolo, nůžky). Odměny: hvězdy a coiny.
+
+**Hned další (domluveno):** svět 2 s **vodorovnými triky**: yoyo na provázku nataženém mezi rukama (trapéza), výskok z provázku, yoyo točící se na prstu. Postava se u nich otočí čelem. Pak další světy, každý s vlastní překážkou.
+
+**Editor:** kostka na novém návrhu losuje i vzácnost (běžné je podle pravidel jednobarevné), pod ní je vypsáno, co padlo. Yoyo v editoru stojí a otáčí se jen prstem.
 
 ## Zadání levelů (27. 12.)
 

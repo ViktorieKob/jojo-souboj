@@ -1,32 +1,46 @@
-# Triky: SIZE obrázky | hra botem jako prst (chvění, pomalejší i rychlejší). python3 triky.py 0 [en]
-import sys,json
+# Levely s postavou: python3 triky.py SIZE [en]  obrázky + hra botem jako člověk + náhodné mávání
+import sys
 from playwright.sync_api import sync_playwright
 from PIL import Image
 D='/home/claude/jt/';sz=int(sys.argv[1]);en=len(sys.argv)>2;vw,vh=[(393,760),(320,568)][sz]
-t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("requestAnimationFrame(loop);const dt","if(window.ST)return;requestAnimationFrame(loop);const dt").replace("let lt=0;","window.J={go,trStart,trTah,trKresli,trCas,trU,settings,T(v){T+=v},cls(){g.fillStyle='#0a0709';g.fillRect(0,0,W,H)},ptr(v){ptr=v},get TR(){return TR},get sv(){return sv},get TRY(){return TRY}};let lt=0;",1).replace('<style>',"<style>@font-face{font-family:Outfit;src:url(outfit.ttf);font-weight:100 900;size-adjust:90%}",1)
+t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("requestAnimationFrame(loop);const dt","if(window.ST)return;requestAnimationFrame(loop);const dt").replace("let lt=0;","window.J={go,trStart,trTah,trKresli,trCas,trU,trSpec,trZam,trHodu,setLang,settings,ddVyber,BY,T(v){T+=v},cls(){g.fillStyle='#0a0709';g.fillRect(0,0,W,H)},ptr(v){ptr=v},vyb(dt){drawVyb(dt)},get TR(){return TR},get sv(){return sv},TLV,SBY};let lt=0;",1).replace('<style>',"<style>@font-face{font-family:Outfit;src:url(outfit.ttf);font-weight:100 900;size-adjust:90%}",1)
 open(D+f'tk{sz}.html','w',encoding='utf8').write(t);I=[]
-BOT="""([i,rych,chv,max,mode])=>{J.trStart(i,1);let t=0,cek=0,kk=-1;while(t<max&&J.TR&&!J.TR.kon){const R=J.TR,K=R.K;J.T(.016);t+=.016;
- if(mode==='nah'){const a=window.na=(window.na||0)+(Math.random()-.5)*1.6;J.ptr({});J.trTah(Math.cos(a)*rych*.016*J.trU().u/1.35,Math.sin(a)*rych*.016*J.trU().u/1.35)}
- else{if(kk!==R.t0){kk=R.t0;cek=.25+Math.random()*.4}cek-=.016;if(cek<0&&!K.drz&&!(R.pau>0)){const s=Math.min(.98,R.s),a=K.p(s),b=K.p(s+.02),m=Math.hypot(b[0]-a[0],b[1]-a[1])||1,an=Math.atan2(-(b[1]-a[1]),b[0]-a[0])+(Math.random()-.5)*chv,v=rych*.016*J.trU().u/1.35;J.ptr({});J.trTah(Math.cos(an)*v,Math.sin(an)*v)}else J.ptr(null)}
- J.trCas(.016)}J.ptr(null);const R=J.TR;return[J.TRY[i].id,!!R.kon,R.chyb,+t.toFixed(1),+R.sp.toFixed(2),R.kolo,R.hot]}"""
+# člověk: roztáčí švihy, pak podle zbylých krystalů volí trik; táhne nepřesně a se zpožděním, nůžky hlídá podle šikovnosti (sik)
+BOT="""([i,rych,chv,sik,max])=>{J.trStart(i,1);let t=0,cek=.4,min='',plan=1;while(t<max&&J.TR&&!J.TR.kon){const R=J.TR,S=R.S[R.si],E=R.E,u=J.trU().u;J.T(.016);t+=.016;cek-=.016;
+ const Z=S.G.filter(e=>!e.d&&!e.z&&!e.sp).map(e=>[e.x-S.x,e.y]),sp=S.G.some(e=>!e.d&&e.sp),K=Z.some(z=>z[1]>110||z[0]<12),V=Z.some(z=>z[1]>15&&z[0]>40),P=Z.some(z=>z[1]<10),go=(x,y,k=1)=>{const a=Math.atan2(y,x)+(Math.random()-.5)*chv,v=rych*k*.016*u/1.3;J.ptr({});J.trTah(Math.cos(a)*v,Math.sin(a)*v,.016)};
+ const st=R.uz+(E?E.t:'')+R.si+(R.zam>0?'z':'');if(st!==min){min=st;cek=R.uz==='N'||E?0:.1+Math.random()*.25;plan=Math.random()<sik}
+ if(R.uz==='W'||cek>0||R.tr9){J.ptr(null);J.trCas(.016);continue}
+ if(R.uz==='R'||R.uz==='N'||E&&E.hod){const f=t%.42;if(f<.24)go(0,1,1.25);else J.ptr(null)}
+ else if(R.zam>0)go(Math.floor(t/.18)%2?1:-1,0)
+ else if(E){if(E.nav||!K&&R.s>.24)J.ptr(null);else{const s=Math.min(.97,R.s),a=E.p(s),b=E.p(s+.02);go(b[0]-a[0],-(b[1]-a[1]))}}
+ else{const N=S.N[0];let ok=1;if(N&&plan){ok=N.a?1:N.b===40?N.y>70||P&&V===false&&N.y>70:N.b===22?N.y>146&&N.vy>0||N.y>150:N.y>114&&N.vy>0||N.y>124;if(N.b===22&&!K)ok=1}
+  if(sp&&!Z.length)J.ptr(null);else if(ok&&P)go(1,0);else if(ok&&(V||K))go(1,-1);else J.ptr(null)}
+ J.trCas(.016)}J.ptr(null);const R=J.TR;return[!!R.kon&&R.S.every(s=>s.G.every(e=>e.d||e.z)),R.hod,R.rez,R.zmo,+t.toFixed(0)]}"""
+NAH="""([i,max])=>{J.trStart(i,1);let t=0,a=0;while(t<max&&!J.TR.kon){J.T(.016);t+=.016;a+=(Math.random()-.5)*1.4;J.ptr({});const v=250*.016*J.trU().u/1.3;J.trTah(Math.cos(a)*v,Math.sin(a)*v);J.trCas(.016)}return J.TR.S.every(s=>s.G.every(e=>e.d||e.z))}"""
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);pg=b.new_page(viewport={'width':vw,'height':vh},device_scale_factor=2);er=[];pg.on('pageerror',lambda e:er.append(str(e)[:300]));pg.route('**fonts.g*/**',lambda r:r.abort());pg.goto(f'file://{D}tk{sz}.html');pg.wait_for_timeout(400)
+    if en:pg.evaluate("J.setLang('en');J.go('menu')");pg.wait_for_timeout(200)
     print(er)
-    if en:pg.evaluate("J.sv.lang='en'")
     def sn():
         x=D+'tk_.png';pg.screenshot(path=x);I.append(Image.open(x).convert('RGB'))
-    sn();pg.evaluate("window.ST=1");pg.wait_for_timeout(80)
+    sn();pg.evaluate("J.go('tri')");pg.wait_for_timeout(100);sn();pg.evaluate("window.ST=1;J.sv.t.l=1");pg.wait_for_timeout(80)
     kr="n=>{for(let i=0;i<n;i++){J.T(.016);if(i>n-3)J.cls();J.trKresli(.016)}}"
-    for i,cs in((0,(40,90)),(1,(60,95)),(2,(110,190)),(3,(90,130,165)),(4,(140,200,250))):
-        pg.evaluate("i=>J.trStart(i)",i);z=0
-        for n in cs:pg.evaluate(kr,n-z);z=n;sn()
-    pg.evaluate("J.trStart(3,1)");pg.evaluate(kr,110);sn()
-    pg.evaluate("J.go('tri')");pg.wait_for_timeout(100);sn()
-    for i in range(6):
-        for r,c in((170,.5),(300,1.1)):print(pg.evaluate(BOT,[i,r,c,90,'']))
-        print('  NAHODA',[(lambda q:(q[1],q[2]))(pg.evaluate(BOT,[i,250,0,60,'nah'])) for _ in range(4)])
-    # člověk, který kreslí kolo svojí velikostí a tempem
-    for R,tm in((45,.9),(80,1.1),(120,1.5)):print('kolo prstem',R,tm,pg.evaluate('''([R,tm])=>{J.trStart(3,1);let t=0,u=0;while(t<60&&!J.TR.kon){const Q=J.TR,K=Q.K;J.T(.016);t+=.016;let x=0,y=0;if(!(Q.pau>0)&&Q.t0){if(K.kruh){const a=.9-u;x=Math.cos(a-1.57+1.0)*R*6.283/tm*.016;y=-Math.sin(-a+1.57-1.0)*0+Math.sin(a-1.57+1.0)*R*6.283/tm*.016;const h=1.07+u;x=Math.cos(h)*R*6.283/tm*.016;y=-Math.sin(h)*R*6.283/tm*.016;u+=6.283/tm*.016}else{u=0;const s=Math.min(.98,Q.s),a=K.p(s),b=K.p(s+.02),m=Math.hypot(b[0]-a[0],b[1]-a[1]);x=(b[0]-a[0])/m*7;y=-(b[1]-a[1])/m*7}J.ptr({});J.trTah(x,y)}J.trCas(.016)}J.ptr(null);return[J.TR.kon,J.TR.chyb,t]}''',[R,tm]))
-    pg.wait_for_timeout(100);sn();pg.evaluate("J.go('menu');J.settings()");pg.wait_for_timeout(100);sn();print('chyby',er);w,h=I[0].size;n=8;R=-(-len(I)//n);o=Image.new('RGB',(w*n,h*R))
+    for i,cs in((0,(60,150)),(1,(150,)),(3,(150,)),(5,(140,165)),(7,(100,)),(9,(0,))):
+        pg.evaluate("i=>J.trStart(i,2)",i);z=0
+        for n in cs:pg.evaluate(kr,n-z+3);z=n;sn()
+    # zamotání a trik yoya (světelná kresba)
+    pg.evaluate("J.trStart(5,1);J.TR.uz='D';J.TR.sp=6;J.TR.hod=1;J.trZam()");pg.evaluate(kr,12);sn()
+    for r in range(5):
+        pg.evaluate("r=>{const y=Object.values(J.BY).find(q=>q.r===r&&q.ab!=='promena');J.sv.eq=y.id;J.trStart(8,1);const R=J.TR;R.uz='D';R.sp=R.sp1;R.hod=1;R.nab=99;R.S[0].N=[];J.trCas(.001);J.trSpec()}",r);pg.evaluate(kr,[50,66,78,95,118][r]);sn()
+    pg.evaluate("J.sv.eq='start'")
+    # chůze mezi světly
+    pg.evaluate("J.trStart(8,1);J.TR.S[0].G.forEach(e=>e.d=1);J.TR.uz='W';J.TR.si=1;J.TR.x0=0;J.TR.W=0;J.TR.toc=1;J.TR.sp=5");pg.evaluate(kr,45);sn()
+    pg.evaluate("for(const k of Object.keys(J.BY).slice(3,40))J.sv.own[k]=1;for(const k of Object.keys(J.SBY).slice(0,20))J.sv.str[k]=1;J.trStart(8);J.cls();J.vyb(.016)");pg.wait_for_timeout(80);sn()
+    pg.evaluate("J.sv.eq='start'")
+    for i in(0,1,3,5,7):print('ukázka',i+1,pg.evaluate("i=>{J.trStart(i,2);let t=0,m=0;while(J.TR.demo&&t<25){J.T(.016);t+=.016;J.trCas(.016);if(J.TR.demo)m=J.TR.mam}return[+t.toFixed(1),m]}",i))
+    for i in range(10):
+        f=lambda q:(lambda A:f"{sum(a[0] for a in A)}/6 roz {sum(a[1] for a in A)/6:.1f} říz {sum(a[2] for a in A)/6:.1f} zam {sum(a[3] for a in A)/6:.1f} {sum(a[4] for a in A)/6:.0f}s")([pg.evaluate(BOT,[i,*q,150]) for _ in range(6)])
+        print(i+1,'novacek',f((170,1.2,.75)),'| bezny',f((280,.7,.97)),'| NAHODA',sum(pg.evaluate(NAH,[i,90]) for _ in range(6)),'/6')
+    pg.wait_for_timeout(1500);pg.evaluate(BOT,[2,280,.5,1,90]);pg.wait_for_timeout(1500);sn();print('chyby',er);w,h=I[0].size;n=7;R=-(-len(I)//n);o=Image.new('RGB',(w*n,h*R))
     for i,m in enumerate(I):o.paste(m,(i%n*w,i//n*h))
-    o.resize((o.width*2//7,o.height*2//7)).save(D+f'tk{sz}.png');I[7].save(D+'big.png');b.close()
+    o.resize((o.width*2//6,o.height*2//6)).save(D+f'tk{sz}.png');b.close()
