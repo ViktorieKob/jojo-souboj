@@ -16,7 +16,7 @@ with sync_playwright() as p:
         pg.mouse.move(160+math.sin(i/7)*85,250+math.sin(i/14)*40);pg.wait_for_timeout(16);m=max(m,pg.evaluate("J.AZ.P=[],J.AZ.e"));
     print('rozjezd do plna',round(m,2),'vteřin',round(110*.03,1));pg.evaluate('J.AZ.sn=1')
     pg.wait_for_timeout(2500);print('po klidu',pg.evaluate(SC))
-    pg.mouse.move(312,250,steps=10);pg.evaluate("window.c1=J.AZ.x");pg.wait_for_timeout(900);print('u kraje mapa jede',pg.evaluate("J.AZ.x-window.c1|0"));pg.mouse.move(160,280,steps=10);pg.wait_for_timeout(1300)
+    pg.mouse.move(312,250,steps=10);pg.evaluate("window.c1=J.AZ.x");pg.wait_for_timeout(900);print('u kraje mapa jede',pg.evaluate("[J.AZ.x-window.c1|0,J.AZ.x|0]"));pg.mouse.move(160,280,steps=10);pg.wait_for_timeout(1300)
     pg.wait_for_timeout(1500);pg.evaluate("J.AZ.P=[];J.AZ.K=[];J.AZ.E=[];J.AZ.sn=9;J.AZ.H=[[J.AZ.x,J.AZ.y]];window.c0=J.AZ.ch;J.AZ.E.push({t:'uz',x:J.AZ.x,y:J.AZ.y-46,vx:0,vy:0,hp:1,hm:1,r:14,z:0,a:0,c:9,w:9,f:0,h:0,s:0})")
     q=pg.evaluate(SC);x,y=160,280
     for i in range(60):

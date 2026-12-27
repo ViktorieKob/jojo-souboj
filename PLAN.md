@@ -23,11 +23,14 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
 
 - **Pohyb:** yoyo je přesně u prstu. Zvednu prst, stojí. Mapa se posouvá, až když jsem blízko kraje.
 - **Smyčka:** objedu nepřítele, provázek se zatáhne. Délka = velikost smyčky, pevnost = síla, pružnost = rychlost. Pět druhů podle nejsilnější vlastnosti.
-- **Co čím (od .29, na přání autorky: sklenice se nesmí rozbíjet stejně jako uzel):**
-  - *Niťové věci jen provázkem:* uzel, jehla, klubko. Náraz je s plným věncem jen odrazí, bez něj bere život.
-  - *Tvrdé věci jen nárazem:* sklenice, náprstek, jehelníček. Smyčka po nich sklouzne, udrží je jen Škrtič nebo kovový provázek.
-  - *Velký uzel* oběma způsoby.
-- **Náraz:** věnec se plní až pořádným rozjezdem (asi vteřina a půl jízdy), každý náraz ho vyprázdní, silné yoyo ztratí míň.
+- **Pevná pravidla (od .30, podle nahrávky autorky: stejný pohyb musí mít vždy stejný výsledek a musí být vidět na nepříteli):**
+  - *Smyčka:* chytí vždy, když nepřítele objedu zhruba ze 4/5, ať je kruh malý, velký nebo křivý. Tyrkysový oblouk kolem něj ukazuje, kolik zbývá. Prázdná smyčka se nezatahuje.
+  - *Klidný nepřítel:* dotyk ho jen odrazí, nic nestojí a nezničí ho.
+  - *Svítí a má ostny:* dotyk bere život, vždycky, bez ohledu na věnec. Předem se to ohlásí rozsvěcením. Uzel a náprstek chvílemi, jehla při letu, klubko při kutálení, jehelníček kolem výstřelu, Velký uzel při výpadu.
+  - *Niťové věci jen provázkem* (uzel, jehla, klubko), *tvrdé jen nárazem s plným věncem* (sklenice, náprstek, jehelníček; Škrtič a kovový provázek udrží i nepřátele z nich), Velký uzel oběma způsoby. S plným věncem mají tvrdé věci zlatý terč.
+  - Každý nový nepřítel se řídí stejným jazykem: ostny a záře = nesahat, oblouk = objíždím, terč = narazit.
+- **Náraz:** věnec se plní až pořádným rozjezdem (asi vteřina a půl jízdy), náraz ho vyprázdní, silné yoyo ztratí míň.
+- **Ukázka předvede každý řádek nápovědy** jeden po druhém a rozsvítí ho. Jde pustit i pod „?“ tlačítkem Ukázat a vrátit se do rozehrané hry. Obrázky všech kroků: `testy/arena_kroky.py`.
 - **Nápověda se počítá z pravidel hry** (`azCesty`), i s mojí výbavou: kolikrát objet, kolikrát narazit. Ukázka předvádí přesně to, co je napsané. `testy/arena_napoveda.py` porovná všechny nepřátele se všemi yoyi a provázky (1506 kontrol) a všech 26 schopností.
 - **Speciál:** 18 druhů podle yoya, spouští se klepnutím.
 - **Kombo:** zásahy a korálky rychle po sobě násobí body.
