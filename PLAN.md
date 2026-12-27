@@ -69,17 +69,16 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Hráč má přemýšlet a dávat pozor, level musí jít prohrát.
 - Hotovo: pět zkušebních typů mimo hru (Loupež, Jedním tahem, Tři hody, Klíč, Vitríny), každý lehčí a těžší. Teď se vybírá, pak se předělají všechny světy.
 
-## Levely na hody (hotovo 27. 12., 30 levelů ve třech světech)
+## Levely na tahy (hotovo 27. 12., 30 levelů ve třech světech)
 
-- Prst položím kamkoli dolů, zatáhnu směrem, kam má yoyo letět, a pustím. Vrátí se tam, odkud letělo.
-- Provázek určuje dolet, yoyo sílu, záběr, ztrátu při odrazu, počet klepnutí a speciál. Pružný provázek vrací hody.
-- Úkoly: všechny střepy, zlaté střepy, lampy, klíč a zámek, boss. Hvězdy: dokončit, ušetřit hod, sebrat hvězdu.
-- Triky na klepnutí: Zatáčka (Svět 1), Dvojník (Svět 2), Mráz (Svět 3).
-- Ovládání: dole yoyo posouvám, nad čárou mířím, návrat dolů hod zruší. Čím dál zatáhnu, tím víc se yoyo roztočí. Pomalé je jemné na křehké věci, rychlé doletí dál a prorazí tvrdé.
-- Všechno na scéně jsou 3D tělesa a každý svět má vlastní: střepy, překážky (mosazné zrcadlo, křišťálový hranol, ledový trám), křehké věci (váza, flakon, sněžítko), klíče a poklady (hvězda, koruna, vločka).
-- Návod před každou novinkou: prst, celý tah a proč. Znovu tlačítkem ?.
-- Původní levely jsou v záloze: přepínač v Nastavení, větev `zaloha-levely-toceni` a soubor `zaloha/levely-toceni.html`.
-- Dál: Svět 4 Strojovna (kola, pásy, magnety, trik Smyčka), Svět 5 Ohňostroj (řetězové výbuchy), Svět 6 Podmořský sál (bubliny, proudy, trik Kotva).
+- Nakreslím čáru, zvednu prst a yoyo po ní vyletí. Čára je dlouhá jako provázek, přes překážky nevede. Návrat dolů ji zruší.
+- Tvary jsou triky: Kolečko (puls), Raketa (rovná čára), Cikcak (blesky), Osmička (druhé yoyo), Vír (dvě kolečka stejným směrem), Trojúhelník (mráz).
+- Kolečko navíc spouští speciál yoya, provázek přidává svůj efekt.
+- Všechno na scéně je 3D a každý svět má vlastní střepy, překážky, křehké věci, klíče a poklady.
+- Návod před každou novinkou, znovu tlačítkem ?.
+- Zkoušeli jsme míření natažením, bylo moc logické. Zůstalo jen v historii.
+- Původní levely (volné točení) jsou v Nastavení, ve větvi `zaloha-levely-toceni` a v souboru `zaloha/levely-toceni.html`.
+- Dál: Svět 4 Strojovna, Svět 5 Ohňostroj, Svět 6 Podmořský sál, každý s vlastním trikem a kusy.
 
 ## Arkády znovu (hotovo 27. 12.)
 

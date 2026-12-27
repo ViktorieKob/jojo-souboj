@@ -74,9 +74,9 @@ Všechny světy visí na jedné dlouhé šňůře (`drawMap`, `mAt`). Tažení z
 
 Provázky se upravují stejně (`typ: 's'`, u původních `o` = jejich id), stopy, světla a zrcadla mají `typ: 'k'` a `k` = `st`, `sv` nebo `po`. Kostka (`losuj`) vymyslí celou věc v dané raritě, `cenaSama` spočítá cenu z hodnot, materiálu a vlastnosti (`au` = cena se počítá sama).
 
-## Levely na hody
+## Levely na tahy
 
-Data jsou v `LVH`, novinky a jejich ukázky v `HNV`, triky v `HT`. Jeden krok letu počítá `hKr` a nic nekreslí, takže se dá level ověřit i bez obrazovky. Co dělají vlastnosti yoya, je v `hSt`, speciály v `ABH` a `hSpec`, stálé vlastnosti v `PASH`. 3D tělesa jsou v `TELA` (díly: kov, sklo, smalt, světlo), kreslí je `zScena` jedním průchodem do vlastního WebGL plátna a bez WebGL se použije plochá kresba `hKus`. Roztočení počítá `hToc`. Hvězdy se ukládají do `sv.sh`. Původní levely na volné točení jsou v `LVT` a zapnou se v Nastavení (`sv.sl`).
+Data jsou v `LVH`, novinky s ukázkami v `HNV`, triky v `HT`. Kreslení čáry je v `hKresb`, tvary v ní pozná `hTvary`. Jeden krok letu počítá `hKr` a nic nekreslí, takže se dá level ověřit i bez obrazovky. Co dělají vlastnosti yoya, je v `hSt`, speciály v `ABH` a `hSpec`, stálé vlastnosti v `PASH`, efekty provázků v `SFH`. 3D tělesa jsou v `TELA` (díly: kov, sklo, smalt, světlo), kreslí je `zScena` jedním průchodem do vlastního WebGL plátna a bez WebGL se použije plochá kresba `hKus`. Hvězdy se ukládají do `sv.sh`. Původní levely na volné točení jsou v `LVT` a zapnou se v Nastavení (`sv.sl`).
 
 ## Arkáda
 
