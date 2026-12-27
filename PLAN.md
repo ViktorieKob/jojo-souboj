@@ -80,11 +80,14 @@ Na pásech a v proudu stačí kolečko dojet o něco volněji. Bossové: Soukol�
 
 ## Ukazatel je skutečný provázek
 
-Pod nápisem je vidět můj opravdový provázek: jak je dlouhý, kolik má pramenů (tolik říznutí vydrží) a na konci visí moje yoyo podle toho, kolik zbývá otáček. Při říznutí jeden pramen praskne a konce se zkroutí. Kontroluje se přes `testy/provazek.py`.
+Pod nápisem je vidět můj opravdový stočený provázek: jak je dlouhý, u prstu je rozpletený na tolik nitek, kolik říznutí vydrží, a na konci visí moje yoyo podle toho, kolik zbývá otáček. Při říznutí jedna nitka praskne a provázek se v tom místě roztřepí.
+
+**Jeden provázek, jedna páska** (`paska` v index.html): stejný obrázek používá provázek nad yoyem, kus mezi půlkami, navinutí na ose i ukazatel. Nikde nesmí být vidět spoj ani jiná barva. Kontroluje `testy/spoj.py`. Kontroluje se přes `testy/provazek.py`.
 
 ## Výbava před levelem
 
-- Před každým levelem se ukáže karta Vyber výbavu: co v levelu rozhoduje a proč, moje yoya a provázky seřazené podle toho, jak se hodí, a o kolik jsou lepší než to, co mám teď. Jedním klepnutím vezmu nejlepší, nebo si vyberu sama. Když je v obchodě něco ještě vhodnějšího, na co mám, napíše to.
+- Před každým levelem se ukáže karta s doporučením: velké jméno nahoře je yoyo nebo provázek, který hra doporučuje, a rovnou je vybraný. Yoya visí vedle sebe jako v obchodě, vlevo to, co mám teď, vpravo další nejvhodnější, a posouvají se prstem.
+- Statistiky srovnávají výběr s tím, co mám teď: dutý bod = mám, plný = vybírám, zelená = lepší, červená = horší, k tomu procenta. Nahoře a bíle je to, co v levelu rozhoduje. Když je v obchodě něco ještě vhodnějšího, na co mám, napíše to.
 - Dokud mám jen jedno yoyo a jeden provázek, karta se neukazuje. Zkusit znovu jde rovnou hrát, po prohře je tam tlačítko Výbava. Každý level jde kdykoliv zopakovat s jiným yoyem.
 - Čísla se počítají ze stejných vzorců jako hra. Váhy jsou podle zkušebního hráče: `testy/clovek.py 27 27 20 novacek start,reflektor`. Kartu hlídá `testy/vybava.py`.
 - Každý svět má zákon pro materiál: na ledu dřevo a guma namrzají pomaleji, na pásech guma neklouže, v Ohňostroji silnější yoyo dělá větší výbuchy, v proudu kov, kámen a titan drží směr. V Zákulisí rozhoduje svícení, v Zrcadlové síni velikost. Další světy dostanou svůj.

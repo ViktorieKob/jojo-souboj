@@ -14,7 +14,7 @@ with sync_playwright() as p:
     for n in(4,12,23,32,42,57,60):
         E("n=>{J.sv.eq='start';J.sv.es='bavlna';J.intro(n)}",n);pg.wait_for_timeout(500)
         def s():x=f'/home/claude/jt/vb.png{si}.png';pg.screenshot(path=x);I.append(Image.open(x).convert('RGB'))
-        s();pg.click('[data-vb=d]');pg.wait_for_timeout(700);s()
+        s();pg.click('[data-vb=t1]');pg.wait_for_timeout(600);s();pg.click('[data-vb=t0]');pg.mouse.move(w*.5,h*.25);pg.mouse.down();pg.mouse.move(w*.2,h*.25,steps=6);pg.mouse.up();pg.wait_for_timeout(300);pg.wait_for_timeout(300);s();print('  posun na',E("()=>J.V.i"));pg.click('[data-vb=d]');pg.wait_for_timeout(200)
         print(n,'pretece',E("()=>[...document.querySelectorAll('#card *')].filter(e=>e.scrollWidth>e.clientWidth+1&&e.clientWidth>0&&getComputedStyle(e).display!=='inline').map(e=>e.className||e.tagName).slice(0,4)"),'scena',round(E("()=>J.V.t")))
         pg.click('[data-vb=h]');pg.wait_for_timeout(300);print('   hraje',E("()=>[J.sv.eq,J.sv.es,!!J.G?.dd]"))
         for _ in range(3):
@@ -22,6 +22,6 @@ with sync_playwright() as p:
             pg.locator('#card .go').first.click();pg.wait_for_timeout(300)
         print('   v levelu',E("()=>[J.G.lvl,J.G.y.id,!document.querySelector('#hud').hidden]"))
     E("()=>J.finish(false)");pg.wait_for_timeout(1500);s();pg.click('[data-a=vyb]');pg.wait_for_timeout(400);s();pg.click('[data-vb=h]');pg.wait_for_timeout(300);print('po prohře rovnou hraje',E("()=>[J.G.lvl,!J.G.dm,document.querySelector('#card').hidden]"))
-    print('chyby',er[:4]);o=Image.new('RGB',(w*8,h*2))
-    for i,m in enumerate(I[:16]):o.paste(m,(i%8*w,i//8*h))
+    print('chyby',er[:4]);o=Image.new('RGB',(w*8,h*3))
+    for i,m in enumerate(I[:24]):o.paste(m,(i%8*w,i//8*h))
     o.resize((o.width*3//5,o.height*3//5)).save(f'/home/claude/jt/vb{si}.png');b.close()
