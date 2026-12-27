@@ -78,6 +78,8 @@ Provázky se upravují stejně (`typ: 's'`, u původních `o` = jejich id), stop
 
 Data jsou v `LVD`, ceny v otáčkách v `DC`, novinky před levelem v `DNV`. Běží to na motoru volného točení, příznak je `G.dd`. Tah začíná tam, kde hráč položí prst, a tam se yoyo vrací. Rozbité střepy se navléknou na provázek (`ddSeber`) a počítají se po návratu (`ddDomu`), při ztrátě se vrátí na scénu (`ddZtrata`). Otáčky během tahu nic nedoplní, nové dá jen další roztočení (`G.lives`). Hvězdy jsou v `sv.sd`, režim levelů v `sv.mo`: 0 Dones domů, 1 volné točení, 2 kreslené tahy.
 
+Cíle levelu jsou v `LVD`: `cil` střepy, `sv` světla (`zh` zhasínají), `pk` poklady, `ne` nepřátelé, `kl` uvězněné poklady (`zam` chce klíč, `ryc` praská jen od rychlého yoya). Kombinovat jdou libovolně, stav počítá `ddCile`. Světla řeší `ddSvetla`: při svícení útočí střepy (`e.ut`), rozbité před dosvícením dávají bonus, smyčka kolem světla ho rozsvítí hned. Poklady a klece jsou v `ddVeci`, nepřátelé světů v `ddNepr`. Plán všech světů je v `SVETY.md`.
+
 Každý desátý level je souboj s yoyem světa (`ddBoss`). Útoky světů jsou v `BUT`: Reflektor výpad a paprsky, Zrcadlovka výpad s odrazem a velký kruh, Vločka rampouchy, mrazivá vlna a výpad. Zasáhnout jde jen po útoku, když zezlátne. Nový svět dostane svůj řádek v `BUT`.
 
 ## Levely na tahy

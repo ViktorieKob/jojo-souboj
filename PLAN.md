@@ -94,3 +94,10 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Otáčky nic nedoplní, zásahy je stojí. Na level je pár roztočení, hvězdy jsou za ušetřená.
 - Poslední level světa je vždycky boss: yoyo toho světa. Je větší, létá, útočí a za výhru ho dostanu. Každý další svět potřebuje vlastní útoky.
 - Kreslené tahy a volné točení zůstaly v Nastavení. Stav před změnou je ve větvi `zaloha-levely-kreslene`.
+
+## Různé cíle levelů (hotovo 27. 12.)
+
+- Levely střídají cíle: donést střepy, rozsvítit světla, posbírat poklady, zničit nepřátele, osvobodit uvězněné poklady, dva cíle najednou, souboj.
+- Při rozsvěcení střepy opravdu útočí na provázek. Kdo je cestou rozbije a pak dosvítí, dostane záblesk a coiny, za tři i roztočení navíc. Obkroužením světlo naskočí hned, ale bez bonusu.
+- Nepřátelé: Svět 1 nůžky, Svět 2 strážce se štítem, Svět 3 mrazík.
+- Každý ze 100 světů má mít vlastní vzhled, mechaniku, nepřítele, poklad a bosse. Návrh je v `SVETY.md`, další na řadě je Svět 4 Strojovna.
