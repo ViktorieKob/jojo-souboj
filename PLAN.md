@@ -33,6 +33,7 @@ Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
 ## Pravidla pro všechny levely
 
 - Level s novinkou má živou ukázku (`DN`, `NOV` v index.html): prst, celý tah po krocích, proč, co pomáhá a co ničí. Ukáže se pokaždé, když se level pustí, i při opakování. Zkusit znovu jde rovnou hrát.
+- Karta novinky vypadá jako zbytek aplikace: nahoře tenký nadpis jako logo, uprostřed scéna s ukázkou, pod ní vždycky jen jeden krok s ukazatelem a dvě malé scény s 3D předmětem (zelené světlo pomáhá, červené ničí, předměty v `DI9`).
 - Level bez novinky jde rovnou hrát. Otazník během hry ukáže všechno, co v levelu je.
 - **Co je v levelu, má důvod.** Střepy jsou jen tam, kde se počítají, jinde přilétají jen útočníci a lovci a po návratu zmizí. Světlo je tam, kde se rozsvěcuje jako úkol nebo něco ukrývá (level 5: hvězdy). Ve Světě 3 hoří ohně od začátku, protože hřejí. Hlídka vždycky něco hlídá. Hlídá to `testy/pravidla.js`.
 - **V jednom levelu nejvýš jedna nová věc a nic, co ještě nebylo vysvětlené.** Platí pro všechny světy i pro texty návodů. Hlídá to `testy/pravidla.js` (pouští ho `testy/navody.py`). Na mapě je novinka napsaná u levelu.
