@@ -9,15 +9,16 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
 Nápad autorky. Postava stojí **z boku**, chodí po jevišti od světla ke světlu a skutečnými triky sbírá krystaly. Dřívější levely zůstaly celé, zapínají se v Nastavení (Hra). Rozhodnutí, co zůstane, je na autorce.
 
 - **Nejdřív roztočit:** rychlé švihy dolů, kolem yoya se plní věnec a běží otáčky. **Otáčky jsou čas:** triky jdou dělat jen, dokud se yoyo točí. Na level je daný počet roztočení. Rotace je vidět přímo na yoyu, při docházení zčervená a kymácí se.
-- **Triky tahem:** spáč (nechat točit), venčení psa (po podlaze), houpačka (oblouk dopředu), cesta kolem světa (celé kolo). Jdou spojovat za sebou.
+- **Yoyo jde přímo za prstem** (od .25, na přání autorky: dřív se po tahu trik přehrál sám a hráč neměl pocit, že hraje). Provázek je napnutý, prst určuje směr, u podlahy yoyo běží a postava jde za ním, bez prstu se houpe samo. Trik se pojmenuje podle toho, co yoyo opravdu udělalo: venčení psa, houpačka, cesta kolem světa. Jdou spojovat za sebou.
+- **Rada:** když hráč neví, prst ukáže další pohyb a text řekne co. V levelech s novinkou hned a první světlo nebere otáčky. Ukázka se sama nespouští, je pod „?“. Level nesmí jít vyhrát jen roztočením.
 - **Zamotání:** kolo bez síly nebo trhnutí proti směru omotá provázek kolem yoya, rozmotá se mácháním do stran.
 - **Nůžky** stříhají provázek, je potřeba počkat na chvíli.
 - **Vlastnosti:** yoyo má výdrž, velikost, švih a sílu; provázek délku (zlaté krystaly navíc), pevnost (počet říznutí), pružnost (švih a rychlost rozmotání). Před levelem doporučení výbavy.
 - **Lepší yoyo = lepší trik** podle vzácnosti, kreslený světlem: Výtah, Dvojité kolo, Osmička, Hvězda, Květ.
 - Postava je vymodelovaná ze vzdálenostních polí (obličej, vlasy, prsty, záhyby látky), doplňky má v barvě yoya.
-- Svět 1 Zákulisí: 10 levelů, 5 novinek (roztočení, pes, houpačka, kolo, nůžky). Odměny: hvězdy a coiny.
+- Svět 1 Zákulisí: 10 levelů, 4 novinky (roztočení s venčením psa, houpačka, kolo, nůžky). Odměny: hvězdy a coiny.
 
-- Svět 2 Zrcadlový sál (verze .24): 10 levelů, 3 novinky. **Vodorovné triky**, postava se u nich otočí čelem: **trapéza** (tah doleva, yoyo skočí na provázek mezi rukama a klouže po něm), **výskok** (švih nahoru), **yoyo na prstu** (druhý švih ve vzduchu, pak vyrovnávat do stran). Švih dolů vrací yoyo do spáče.
+- Svět 2 Zrcadlový sál (verze .24): 10 levelů, 3 novinky. **Vodorovné triky**, postava se u nich otočí čelem: **trapéza** (yoyo přivedené mezi ruce skočí na provázek a klouže za prstem), **výskok** (trhnout prstem nahoru), **yoyo na prstu** (při výskoku držet prst nahoře, pak vyrovnávat do stran). Prst dolů vrací yoyo dolů.
 
 **Hned další:** svět 3, vlastní novinka a překážka prostředí, další triky na provázku. Zvážit výběr postavy a oblečení.
 
