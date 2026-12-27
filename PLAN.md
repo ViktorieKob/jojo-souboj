@@ -101,3 +101,9 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Při rozsvěcení střepy opravdu útočí na provázek. Kdo je cestou rozbije a pak dosvítí, dostane záblesk a coiny, za tři i roztočení navíc. Obkroužením světlo naskočí hned, ale bez bonusu.
 - Nepřátelé: Svět 1 nůžky, Svět 2 strážce se štítem, Svět 3 mrazík.
 - Každý ze 100 světů má mít vlastní vzhled, mechaniku, nepřítele, poklad a bosse. Návrh je v `SVETY.md`, další na řadě je Svět 4 Strojovna.
+
+## Každý svět má význam (hotovo 27. 12.)
+
+- Svět je jeden nápad s příběhem a zákonem, který platí ve všech deseti levelech i u bosse. Svět 1 tma a světlo, Svět 2 odraz, Svět 3 mráz.
+- Levely nejsou na tahy: střepy a hejna pořád létají, roztočit se můžu kolikrát chci, je tu čas a tři životy.
+- Světlo se vždycky musí dosvítit. Trik ho jen zrychlí.
