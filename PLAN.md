@@ -36,7 +36,9 @@ Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
 - Karta novinky vypadá jako zbytek aplikace: nahoře tenký nadpis jako logo, uprostřed scéna s ukázkou, pod ní vždycky jen jeden krok s ukazatelem a dvě malé scény s 3D předmětem (zelené světlo pomáhá, červené ničí, předměty v `DI9`).
 - Level bez novinky jde rovnou hrát. Otazník během hry ukáže všechno, co v levelu je.
 - **Co je v levelu, má důvod.** Střepy jsou jen tam, kde se počítají, jinde přilétají jen útočníci a lovci a po návratu zmizí. Světlo je tam, kde se rozsvěcuje jako úkol nebo něco ukrývá (level 5: hvězdy). Ve Světě 3 hoří ohně od začátku, protože hřejí. Hlídka vždycky něco hlídá. Hlídá to `testy/pravidla.js`.
-- **V jednom levelu nejvýš jedna nová věc a nic, co ještě nebylo vysvětlené.** Platí pro všechny světy i pro texty návodů. Hlídá to `testy/pravidla.js` (pouští ho `testy/navody.py`). Na mapě je novinka napsaná u levelu.
+- **Novinky patří světu, ne každému levelu.** Svět má nejvýš čtyři nové věci a bosse, první svět šest, protože učí základy. V jednom levelu nejvýš jedna a nic, co ještě nebylo vysvětlené. Hlídá to `testy/pravidla.js`.
+- **Každý level má úkol, jen sbírat střepy nestačí.** Druhy úkolů: svítit, dostat zlato od hlídky, plná cesta (aspoň tolik najednou), kolečko kolem skupiny, chytit hlídky do kolečka, trefit víc jednou střelou, řetěz výbuchů, porazit nepřátele, osvobodit poklad, vzít perly z otevřených mušlí. A vždycky je se čemu vyhnout nebo co ubránit.
+- **Náhodné máchání nesmí vyhrávat.** `testy/nahoda.py OD DO POČET bezny` hraje naslepo, `testy/clovek.py` míří. Rozdíl musí být vidět.
 - Každý level je o kus těžší a musí jít prohrát.
 - Za levely coiny a hvězdy, za svět jeho yoyo.
 - Všechno 3D a ve stylu Reflektor: tma, světlo, broušené plošky, tenké linky.
@@ -56,28 +58,29 @@ Každá mechanika platí stejně na všechno a před levelem, kde se učí, ned�
 | Otáčky | 2 | ubývají časem, cestou i zásahy, plné jsou až po návratu |
 | Svícení | 3 | podržení plní kruh, rozdělaný kruh skoro neubývá |
 | Útoky při svícení | 4 | střepy ohlášené šipkou letí na provázek; v rozsvíceném kruhu ho nikdo nepřeřízne |
-| Lovci | 6 | přibývají podle toho, kolik neseš; návrat je odvolá |
-| Speciál a jiskry | 9 | do té doby tlačítko ani jiskry nejsou vidět |
+| Lovci | 17 | přibývají podle toho, kolik neseš; návrat je odvolá |
+| Speciál a jiskry | 37 | do té doby tlačítko ani jiskry nejsou vidět |
 | Odraz | 11 (Svět 2) | rozbíjí, sbírá i svítí; hlídka mu neublíží, zásahy stojí otáčky |
-| Kolečko | 12 | stačí dojet zpátky k provázku; rozbije vše uvnitř včetně hlídek, klecí a nepřátel, poklady sebere; zamčená klec chce klíč |
-| Kolečko na světlo | 19 | plní se 6 vteřin třikrát rychleji, dosvítit se musí |
+| Kolečko | 13 | stačí dojet zpátky k provázku; rozbije vše uvnitř včetně hlídek, klecí a nepřátel, poklady sebere; zamčená klec chce klíč |
+| Kolečko na světlo | 13 | plní se 6 vteřin třikrát rychleji, dosvítit se musí |
 | Mráz | 21 (Svět 3) | kdo stojí, namrzá; pohyb a oheň pomáhají |
-| Střela | 29 | puštění za jízdy; zásahy v letu jsou zdarma, zrychlí i světlo |
+| Zamrzlý poklad | 25 | led kolem něj rozbije jen rychlý švih |
+| Střela | 27 | puštění za jízdy; zásahy v letu jsou zdarma, zrychlí i světlo |
 | Pásy | 31 (Svět 4) | unášejí střepy i provázek; po směru stojí cesta méně otáček, proti směru víc |
-| Tvrdé střepy | 32 | na dva nárazy, počítají se za jeden; lis je rozbije na dva úlomky |
-| Zlaté šrouby | 33 | jen se sbírají; co odjede, vrátí se až za chvíli |
-| Lis, páka, pára | 34, 35, 36 | lis předem červeně bliká a pod ním přijdu o život; páka otočí pásy; pára syčí předem a bere otáčky |
-| Ozubená kola, magnet | 37, 38 | kolo se roztočí jen kolečkem a otevře svou klec; magnet nahrne střepy na jedno místo a brzdí yoyo |
-| Výbuchy | 41 (Svět 5) | rozbitý střep zapálí sousedy; platí pro všechny střepy |
-| Zápalná šňůra | 42 | řetěz aspoň 4 střepů přidá vteřiny (1 až 4) |
-| Rakety, prskavky, pumy | 43, 44, 45 | raketa letí směrem nárazu; prskavka nechává jiskry; ocelovou klec otevře jen výbuch pumy, od které se musí utéct i s provázkem |
-| Barvy, pořadí, déšť jisker | 46, 47, 48 | řetěz jde jen stejnou barvou a dá střepy navíc; světla se svítí podle čísel; déšť hlásí červený pruh |
+| Lis a tvrdé střepy | 33 | lis předem bliká a pod ním přijdu o život; tvrdý střep rozbije na dva úlomky |
+| Ozubená kola | 35 | kolo se roztočí jen kolečkem a otevře svou klec |
+| Výbuchy | 41 (Svět 5) | rozbitý střep zapálí sousedy |
+| Puma, prskavka | 43, 45 | ocelovou klec otevře jen výbuch, od kterého se musí utéct i s provázkem; prskavka nechává jiskry |
 | Proud | 51 (Svět 6) | nese střepy i yoyo kousek vedle prstu a po chvíli se otočí |
-| Bubliny | 52 | vrátí 30 % otáček |
-| Mušle, medúza, ryba | 53, 54, 55 | perla jen z otevřené mušle; medúza jen shora nebo kolečkem; perly jsou vidět jen ve světle ryby, kterou jde postrčit |
-| Korály, ježek, vír | 56, 57, 58 | korál bere čtvrtinu otáček; ježek jen kolečkem; vír nahrne střepy doprostřed a táhne i yoyo |
+| Mušle, ježek | 53, 55 | perla jen z otevřené mušle; ježek jen kolečkem |
 
-Na pásech a v proudu stačí kolečko dojet o něco volněji, protože se provázek mezitím posune. Levely 39, 49 a 59 nic nového nepřinášejí, jen spojí, co už znám. Bossové: Soukolí dupe jako lis, Rachejtle odpaluje výbuchy, Perla vtahuje; zlatí jsou vždycky chvíli po útoku.
+**V zásobě pro další světy** (hotové, vyzkoušené, teď v žádném levelu): dvojčata, velké a namrzlé střepy, rampouchy, vichřice, zhasínající ohně, zámek a klíč, hvězdy ukryté u lamp, šrouby na pásu, páka, pára, magnet, zápalná šňůra, rakety, stejná barva, světla popořadě, déšť jisker, bubliny, medúza, rybí lucerna, korály, vír.
+
+Na pásech a v proudu stačí kolečko dojet o něco volněji. Bossové: Soukolí dupe jako lis, Rachejtle odpaluje výbuchy, Perla vtahuje; zlatí jsou vždycky chvíli po útoku.
+
+## Ukazatel je skutečný provázek
+
+Pod nápisem je vidět můj opravdový provázek: jak je dlouhý, kolik má pramenů (tolik říznutí vydrží) a na konci visí moje yoyo podle toho, kolik zbývá otáček. Při říznutí jeden pramen praskne a konce se zkroutí. Kontroluje se přes `testy/provazek.py`.
 
 ## Výbava před levelem
 
