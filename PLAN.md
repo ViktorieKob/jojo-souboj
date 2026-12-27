@@ -1,21 +1,126 @@
 # YOYO: plán
 
-Jeden společný plán. Hlavní levely jsou **Dones domů** (volné točení). Návrh všech 100 světů je v `SVETY.md`.
+Jeden společný plán. Hlavní hra je **Aréna**. Nápady na všech 100 světů jsou v `SVETY.md`, seznam všech yoyí a provázků ve `VYBAVA.md`.
 Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém hotovém a vyzkoušeném kroku se nahrávají obě místa.
 
 
-## HLAVNÍ HRA: ARÉNA (od 27. 12. večer, verze .26)
+## HLAVNÍ HRA: ARÉNA (směr schválený autorkou 27. 12. večer)
 
-Přání autorky: „prostě prstem jezdíš s yoyem po mapě, provázek je útok, yoyo má taky útok a podle yoya různé typy a síla“. Ze hry se šipkou se bere **jen ovládání, ne vzhled**. Vzhled je náš: jeviště shora, parkety, mosaz, opona, reflektory, skleněné 3D věci.
+„Tohle je nejlepší směr zatím, směr je super.“ Prstem jezdíš s yoyem po mapě, provázek je útok smyčkou, yoyo útočí nárazem, korálky nabíjejí speciál. Ze hry se šipkou se bere jen ovládání, vzhled je náš.
 
-- **Ovládání:** yoyo se hýbe přesně tahem prstu, ať je prst kdekoli. Zastavíš, stojí. Žádné švihání.
-- **Provázek = útok smyčkou:** skutečný provázek se za yoyem pořád táhne. Objedeš nepřítele dokola, smyčka se zatáhne a zasáhne všechno uvnitř, přitáhne i korálky a coiny. Víc chycených najednou = víc bodů. Délka = velikost smyčky, pevnost = síla, pružnost = jak rychle se zatáhne. Druhy: Smyčka (běžné), Škrtič (pevné, udrží i kov), Obří smyčka (dlouhé), Prak (pružné, chycené vystřelí), Past (ostatní, sváže přeživší).
-- **Yoyo = útok nárazem:** točí se jen pohybem, v klidu se zastaví. Plný věnec = roztočené a rozbíjí sklenice, kov i nepřátele. Neroztočenému náraz bere život. Síla = o kolik náraz zpomalí a jak silný je, výdrž = jak dlouho se točí po zastavení, švih = jak rychle se roztočí.
-- **Speciál** podle schopnosti yoya (18 druhů): korálky se navlékají na provázek, plný provázek = klepnout na jeviště nebo tlačítko.
-- **Svět 1 je kostymérna:** prošívaný satén, krejčovský metr, opona. Nepřátelé: uzel, jehla (prošívá podlahu), klubko (nechává nit, která zpomaluje), náprstek (kov, jen yoyem), jehelníček (střílí špendlíky), boss Velký uzel. Rozplétají se na nit. Sbírají se skleněné korálky, coiny a srdce.
-- **Levely:** úkoly za sebou, u každého jedna novinka. Hotových 5. Hvězdy: hotovo, bez zásahu, kombo. Před levelem karta výbavy s doporučením.
-- **Další (až autorka řekne, že ji to baví):** víc levelů a světů, každý svět vlastní mapa, nepřátelé a boss, zvuky.
-- Dřívější hry (Postava, Dřívější levely) se zapínají v Nastavení. Nápad Houpání je odložený.
+### Pravidla, která platí pořád
+
+1. **Všechno je propojené.** Jeden zdroj vlastností pro hru, výstavku, obchod, kartu výbavy i editor. Co je napsané, to ve hře opravdu dělá, a co je vidět na provázku (svítí, hoří, mrzne), to i umí.
+2. **Každá novinka se ukáže živě**, než ji poprvé potřebuju: co dělá a jak na ni. Ukazuje se při každém spuštění levelu s novinkou, „Znovu“ jde rovnou do hry. Vše je i pod „?“.
+3. **Nejvýš jedna nová věc na level** a novinky patří hlavně světům.
+4. **Každý level je o trochu těžší** než předchozí a má jasný úkol. Náhodné ježdění nesmí stačit.
+5. **Každý svět má něco svého:** vlastní mapu, hlavní úkol, překážku, nepřátele a bosse.
+6. **Triky se učím postupně** a naučený trik mi zůstane navždy, ve všech dalších světech i při návratu do starých.
+7. Každé yoyo a každý provázek přinášejí něco znatelného. Před levelem hra doporučí výbavu a řekne proč.
+8. Testuje se jako člověk, na dvou velikostech telefonu.
+
+### Základ (hotovo)
+
+- **Pohyb:** yoyo je přesně u prstu. Zvednu prst, stojí. Mapa se posouvá, až když jsem blízko kraje.
+- **Smyčka:** objedu nepřítele, provázek se zatáhne. Délka = velikost smyčky, pevnost = síla, pružnost = rychlost. Pět druhů podle nejsilnější vlastnosti.
+- **Náraz:** jízdou se yoyo roztáčí, s plným věncem rozbíjí. Síla, výdrž otáček, velikost, švih.
+- **Speciál:** 18 druhů podle yoya, spouští se klepnutím.
+- **Kombo:** zásahy a korálky rychle po sobě násobí body.
+
+### Triky: 20 triků na 100 světů
+
+Trik se dělá tahem. Nový přijde jednou za tři až osm světů. **Všechny naučené triky se dají používat dál a zesilují:** každým použitím sbírají zkušenost a mají stupeň I, II a III (větší dosah, víc síly, nakonec zlatá podoba). Každé yoyo má **oblíbený trik**, který dělá o polovinu silnější (seznam ve `VYBAVA.md`).
+
+| Trik | Svět | Tah | Co udělá |
+|---|---|---|---|
+| Smyčka (hotovo) | 1 | objet dokola | zatáhne se kolem všeho uvnitř |
+| Cesta kolem světa | 3 | dvě kolečka hned za sebou | yoyo obletí na celé délce provázku a smete všechno okolo |
+| Houpačka | 6 | rychle vlevo, vpravo, vlevo | vlna na obě strany, odhodí nepřátele |
+| Venčení psa | 10 | dlouhý rovný tah | yoyo uhání dál samo a sráží, co potká |
+| Osmička | 14 | nakreslit 8 | dvě smyčky najednou |
+| Spáč | 18 | roztočit naplno a držet prst v klidu | přitahuje nepřátele a mele je |
+| Výtah | 22 | nahoru a stejnou cestou dolů | yoyo vyskočí, nic ho netrefí, dopad otřese okolím |
+| Kolébka | 26 | trojúhelník | klec z provázku, nepřátelé uvnitř nemůžou ven |
+| Hvězda | 30 | pěticípá hvězda | paprsky do pěti stran |
+| Prak | 35 | dozadu a prudce vpřed | vystřelí yoyo přes celou mapu |
+| Spirála | 40 | kolečka zevnitř ven | vír, který vtahuje |
+| Pavučina | 45 | třikrát překřížit provázek | síť, ve které se zpomaluje |
+| Eiffelovka | 50 | úzké obrácené V | shora dopadne kužel světla |
+| Dvojité kolo | 56 | dvě kolečka opačným směrem | druhé yoyo tě chvíli doprovází |
+| Blesk | 62 | tři ostré cikcaky | přeskočí na řadu nepřátel |
+| Květ | 68 | kvítek o třech lístcích | okvětí tě chrání a řeže |
+| Zrcadlo | 74 | tah a hned stejný zpátky | dvojník zopakuje poslední trik |
+| Kometa | 80 | velký oblouk přes půl mapy | hořící stopa |
+| Nekonečno | 88 | ležatá osmička dvakrát | chvíli se točíš naplno bez zpomalení |
+| Velké finále | 96 | tři naučené triky za sebou | všechny se spojí v jeden |
+
+**Řetězy triků:** trik do tří vteřin po jiném triku násobí kombo víc než stejný dokola. Opakování jednoho triku násobí míň, ať se vyplatí je střídat.
+
+### Speciály: spouštěč, na který se chce klepnout (další krok)
+
+Dole není obdélník, ale **broušený kotouč v barvě yoya**. Korálky se do něj skládají jako drahokamy do prstenu, uprostřed je znak speciálu. Plný kotouč se rozsvítí a roztočí. Klepnutím se rozletí do vlastní animace: každý speciál má jinou barvu, znak, pohyb a zvuk a jeho jméno se na okamžik napíše přes jeviště.
+
+### Materiál provázku: jak vypadá, to umí (další krok)
+
+| Vzhled | Co smyčka udělá navíc |
+|---|---|
+| hoří, žhne (oheň, žár) | chycené zapálí, hoří ještě chvíli |
+| led, polární záře | přeživší zmrazí |
+| blesk | přeskočí na dalšího nepřítele mimo smyčku |
+| svítí (světluška, neon, svatozář) | svítí ve tmě, osvětlí jeviště okolo celé dráhy |
+| ocel, měď | nikdo ho nepřestřihne, udrží kov |
+| zlato, třpyt | z chycených padají coiny navíc |
+| perly, rosa | přitáhne korálky z většího okolí |
+| puls | smyčka udeří dvakrát |
+| noc, hvězdný prach, stín | chycené oslepí, chvíli bloudí |
+| pěna | odhodí všechny okolo smyčky |
+| vlasec | zatáhne se dřív, stačí skoro uzavřený kruh |
+| bavlna, spletené, přechod | bez efektu, zato jsou levné a mají své délky a síly |
+
+### Propojení (další krok)
+
+- **Výstavka a obchod:** u každé věci živá ukázka smyčky, nárazu a speciálu, stejná čísla jako ve hře.
+- **Editor:** záložka Vlastnosti ukazuje rovnou, co z toho ve hře bude: druh smyčky, efekt materiálu, sílu, výdrž, speciál. Tlačítko **Vyzkoušet v aréně** s nepřáteli.
+- **Kostka v editoru** losuje i tyhle vlastnosti.
+
+### Prvních 20 světů
+
+Každý svět má jiný hlavní úkol. Levely 1 až 3 ho naučí, 4 až 7 rozvinou, 8 a 9 spojí se vším předchozím, 10 je boss.
+
+| # | Svět | Hlavní úkol | Překážka | Nepřátelé a jak na ně | Boss | Trik |
+|---|---|---|---|---|---|---|
+| 1 | Zákulisí, kostymérna (hotovo) | rozplétat uzly a navlékat korálky | nit po klubkách zpomaluje | uzel: smyčka. Jehla: smyčka, když míří. Klubko: dvě smyčky nebo náraz. Náprstek: náraz. Jehelníček: mezi špendlíky a hned smyčka | Velký uzel | Smyčka |
+| 2 | Zrcadlová síň | **rozsvítit sál:** lampa se zapálí, když ji objedu | tma, vidím jen kolem sebe a kolem rozsvícených lamp | Odraz: dělá všechno zrcadlově po mně, navedu ho do světla. Dvojčata: oba do jedné smyčky | Zrcadlo, které se dělí | |
+| 3 | Ledový sál | **vyprostit věci z ledu:** kostka praskne až na druhý náraz | podlaha klouže | Mrazík: zmrazí mi provázek, trefit nárazem. Rampouch: spadne, kde stojím | Ledové srdce | Cesta kolem světa |
+| 4 | Strojovna | **najít ztracená kolečka** a dotáhnout je provázkem do stroje | pásy unášejí yoyo i provázek | Kleště: přestřihnou provázek, náraz zezadu. Šroubek: zavrtá se do země | Lis | |
+| 5 | Ohňostroj | **zapálit rachejtle** plamenem, který nesu na provázku | plamen dohořívá | Prskavka: chytím ji a vybuchne ostatním. Bouchač: nechat v klidu a objet zdálky | Kometa | |
+| 6 | Podmořský sál | **vybrat perly z mušlí**, které se zavírají | proudy | Medúza: pálí, jen když svítí. Krab: krunýř zepředu, náraz zezadu | Chobotnice, každé rameno zvlášť | Houpačka |
+| 7 | Cukrárna | **splnit objednávku:** barvy v daném pořadí | sirup lepí | Želé: dělí se na menší. Lízátko: točí se a odráží | Dort o třech patrech | |
+| 8 | Papírové město | **vystřihnout cestu** provázkem po čárkách | zdi z papíru | Vlaštovka: létá nad mapou, chytit při přistání. Skládačka: mění tvar i slabinu | Papírový drak | |
+| 9 | Hodinová věž | **doběhnout čas:** dotekem ručiček ho přidávám | ručičky smetou, co jim stojí v cestě | Kyvadlo: počkat na krajní polohu. Budík: zazvoní a přivolá další | Hodiny | |
+| 10 | Džungle | **najít ztracená vejce** podle stop | liány drží provázek | Chameleon: vidět je jen ve smyčce. Opice: krade korálky, dohnat ji | Had, který sám dělá smyčky kolem mě | Venčení psa |
+| 11 | Vesmírná stanice | **spojit obvody** provázkem mezi dvěma body | bez tíže, všechno dojíždí | Dron: střílí na čáru. Magnetka: přitahuje yoyo | Satelit | |
+| 12 | Karneval | **odhalit, kdo má masku** | konfety zakrývají | Harlekýn: vymění si místo. Zloděj coinů | Král masek | |
+| 13 | Knihovna | **poskládat slovo** z písmen ve správném pořadí | svíčky dohořívají | Mol: žere písmena. Kniha: zaklapne | Zakletá kniha | |
+| 14 | Sopka | **utéct lávě:** mapa pod nohama mizí | láva stoupá | Bublina: praskne a stříká. Kamenáč: jen náraz | Lávový obr | Osmička |
+| 15 | Bambusový háj | **ochránit lucernu** | bambus se ohne a vystřelí | Panda s bubnem: vlny. Můry: letí na světlo | Tygří stín | |
+| 16 | Neonová ulice | **trefit jen svou barvu**, mění se průjezdem | déšť zhasíná | Dron: má barvu. Kaluž: přebarví mě | Neonový vývěsák | |
+| 17 | Pyramida | **vyhrabat poklad:** jízdou odhrnuju písek | písek se vrací | Skarab: kutálí kouli. Mumie: rozmotat smyčkou opačným směrem | Faraon | |
+| 18 | Skleník | **vypěstovat květ:** přivézt vodu a držet škůdce dál | trny | Masožravka: chňape, když jsem blízko. Mšice: po desítkách, velká smyčka | Královna trnů | Spáč |
+| 19 | Bouřkový mrak | **nabít hromosvody** a vést blesk provázkem | vítr | Kulový blesk: jde po provázku. Mráček: rozdělit nárazem | Bouře | |
+| 20 | Loutkové divadlo | **osvobodit loutky:** přetrhnout jejich nitky | opona se zavírá | Loutka: ovládaná shora. Loutkářova ruka | Loutkář | |
+
+Světy 21 až 100 mají nápad, překážku, nepřítele a poklad v `SVETY.md` a do stejné podrobnosti se rozepíšou vždycky, než se začnou stavět. Všech 179 yoyí a 72 provázků je v `VYBAVA.md`.
+
+### Pořadí práce
+
+1. **Hotovo (.28):** ovládání přesně s prstem, svět 1 s 10 levely, živé ukázky, nápověda, opravdový provázek.
+2. Spouštěč speciálů, efekty materiálů provázku, propojení s výstavkou, obchodem a editorem.
+3. Svět 2: rozsvěcení ve tmě.
+4. Svět 3: led a druhý trik Cesta kolem světa, stupně triků.
+5. Světy 4 až 6, zvuky a hudba. Pak po třech světech.
+
+Dřívější hry (Postava, Dřívější levely) se zapínají v Nastavení. Nápad Houpání je odložený.
 
 ## Odložená hra: levely s postavou (od 27. 12., verze .23)
 
