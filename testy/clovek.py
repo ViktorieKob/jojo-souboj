@@ -3,6 +3,7 @@
 import sys,json
 from playwright.sync_api import sync_playwright
 a,b0,N=int(sys.argv[1]),int(sys.argv[2]),int(sys.argv[3]);PR=sys.argv[4].split(',') if len(sys.argv)>4 else ['slaby','bezny']
+YS=sys.argv[5].split(',') if len(sys.argv)>5 else [None]
 t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("gc.getContext('webgl',","((a,b)=>null)('webgl',").replace("zc.getContext('webgl',","((a,b)=>null)('webgl',")
 i=t.rindex("requestAnimationFrame(loop)");t=t[:i]+"0"+t[i+len("requestAnimationFrame(loop)"):]
 t=t.replace("let lt=0;","""window.J={get G(){return G},get sv(){return sv},LVD,go,newG,BY,step,back,TOP,W:()=>W,FL:()=>FL,ddCile,ddHot,NEP,ddSvit,ddMus,ddVid,
@@ -40,8 +41,8 @@ for(let k=0;k<N;k++){J.sv.lv=60;J.sv.own={start:1,[YO||'start']:1};J.sv.eq=YO||'
     let sv9=0;if(L.ryc&&cil.k==='v'&&cil.r.z>0){if(!f.sw||T>f.sw.t){const u=Math.atan2(cil.r.y-f.y,cil.r.x-f.x)+nor()*.25;f.sw={t:T+.55,x:cil.r.x+Math.cos(u)*110,y:cil.r.y+Math.sin(u)*110}}x=f.sw.x;y=f.sw.y;sv9=1}const d=D(x,y,f.x,f.y)||1,v=sv9?Math.min(P.v*2,d*12):Math.min(P.v,d*7),u=Math.min(1,dt*11);f.vx+=((x-f.x)/d*v-f.vx)*u;f.vy+=((y-f.y)/d*v-f.vy)*u;f.x=Math.max(12,Math.min(W-12,f.x+f.vx*dt));f.y=Math.max(J.TOP()-10,Math.min(J.FL(),f.y+f.vy*dt));J.hyb(f.x,f.y)}}
   {const h=!!G.hold;if(h&&!G._h)o.pok++;G._h=h;if(G.hold)o.dr=(o.dr||0)+dt}J.step(dt/2);if(!G.over)J.step(dt/2);{const n=G.en.find(e=>!(e.x===e.x&&e.y===e.y))||G.dd.vec.find(e=>!(e.x===e.x));if(n&&!o.nan)o.nan=JSON.stringify([T,n.t,n.x,n.y,n.kx,n.ky,n.vx,n.hx,n.hy,n.pas]);if(!(G.q.x===G.q.x)&&!o.nan)o.nan='yoyo '+T}if(G.lives<lz){lz=G.lives;const w=document.querySelector('#msg,#say')?.textContent?.split(',')[0]||'?';o.ztr[w]=(o.ztr[w]||0)+1}}
  o.roz+=G.lm.filter(l=>l.on).length;const v=G.over&&J.ddHot();if(v){o.w++;o.zb.push(Math.round(G.dd.cas));if(G.lost===0)o.hv++}o.z.push(G.lost);o.TT=(o.TT||0)+T/N;o.sv.push(J.ddCile().map(c=>Math.min(1,c[1]/c[2])).reduce((a,b)=>a+b,0)/Math.max(1,J.ddCile().length))}
-const pr=A=>A.length?(A.reduce((a,b)=>a+b,0)/A.length):0;return `${pf} ${Math.round(o.w/N*100)}% vyher, ztraceno ${pr(o.z).toFixed(1)}, zbylo ${pr(o.zb).toFixed(0)} s, trvalo ${o.TT.toFixed(0)} s, svetel ${(o.roz/N).toFixed(1)} na ${(o.pok/N).toFixed(1)} pokusu, splneno ${Math.round(pr(o.sv)*100)}%, ${JSON.stringify(o.ztr)} ${o.nan?'NAN '+o.nan:''}`}"""
+const pr=A=>A.length?(A.reduce((a,b)=>a+b,0)/A.length):0;return `${YO||''} ${pf} ${Math.round(o.w/N*100)}% vyher, ztraceno ${pr(o.z).toFixed(1)}, zbylo ${pr(o.zb).toFixed(0)} s, trvalo ${o.TT.toFixed(0)} s, svetel ${(o.roz/N).toFixed(1)} na ${(o.pok/N).toFixed(1)} pokusu, splneno ${Math.round(pr(o.sv)*100)}%, ${JSON.stringify(o.ztr)} ${o.nan?'NAN '+o.nan:''}`}"""
 with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page(viewport={'width':393,'height':760});er=[];pg.on('pageerror',lambda e:er.append(str(e)[:300]));pg.route('**fonts.g*/**',lambda r:r.abort());pg.goto('file://'+f);pg.wait_for_timeout(400);print(er)
-    for n in range(a,b0+1):print(n,pg.evaluate("n=>J.LVD[n-1].cs",n),' | '.join(pg.evaluate(JS,[n,N,q,None]) for q in PR),flush=True)
+    for n in range(a,b0+1):print(n,pg.evaluate("n=>J.LVD[n-1].cs",n),' | '.join(pg.evaluate(JS,[n,N,q,YO]) for YO in YS for q in PR),flush=True)
     b.close()

@@ -79,6 +79,13 @@ Každá mechanika platí stejně na všechno a před levelem, kde se učí, ned�
 
 Na pásech a v proudu stačí kolečko dojet o něco volněji, protože se provázek mezitím posune. Levely 39, 49 a 59 nic nového nepřinášejí, jen spojí, co už znám. Bossové: Soukolí dupe jako lis, Rachejtle odpaluje výbuchy, Perla vtahuje; zlatí jsou vždycky chvíli po útoku.
 
+## Výbava před levelem
+
+- Před každým levelem se ukáže karta Vyber výbavu: co v levelu rozhoduje a proč, moje yoya a provázky seřazené podle toho, jak se hodí, a o kolik jsou lepší než to, co mám teď. Jedním klepnutím vezmu nejlepší, nebo si vyberu sama. Když je v obchodě něco ještě vhodnějšího, na co mám, napíše to.
+- Dokud mám jen jedno yoyo a jeden provázek, karta se neukazuje. Zkusit znovu jde rovnou hrát, po prohře je tam tlačítko Výbava. Každý level jde kdykoliv zopakovat s jiným yoyem.
+- Čísla se počítají ze stejných vzorců jako hra. Váhy jsou podle zkušebního hráče: `testy/clovek.py 27 27 20 novacek start,reflektor`. Kartu hlídá `testy/vybava.py`.
+- Každý svět má zákon pro materiál: na ledu dřevo a guma namrzají pomaleji, na pásech guma neklouže, v Ohňostroji silnější yoyo dělá větší výbuchy, v proudu kov, kámen a titan drží směr. V Zákulisí rozhoduje svícení, v Zrcadlové síni velikost. Další světy dostanou svůj.
+
 ## Co dál, v tomhle pořadí
 
 1. Odehrát prstem všech 60 levelů za sebou a doladit obtížnost Světů 1 až 6.
