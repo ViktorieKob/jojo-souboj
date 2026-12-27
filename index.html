@@ -1243,7 +1243,7 @@ const miss=(a,b)=>en?`You need ${kc(b-a)} more coins`:`Chybí ti ${kc(b-a)} z ${
 const KEYS={"3da3705eaa0bf4baef01e5d75c326b029e260cc17eb91d5d563ec0fe62938be0":"q","9823097804df19e00b4cca0b901cf5045b9a6c7f2acec687e04ca86c14e0ec63":"h","de454a11f51785bee657d1c579d60e403811e327d559b78568cdf8443c3baa48":"z","46dd814434c54c8a46732d061f59d310c2381871246e615abc96781b883ac849":"d","5df6c13a261f2ce13bca7658ff9298586a34a92a7ec6aed5dd75c3bcc7120757":"k","aeb52bfa24d89d1b12b818d3f3393180c8b6da97d1d28f8e3d4627acfaa2af96":"e","7d955c19240ca780b44164fe0042fea2c78303654db4e11a9aeaeb4974497c3b":"c","ea863c76f2a18f7e4a6d2ceb014a7f31c261dd1e71ef479f97f246d5999a339f":"y","505399140fb65ad14837b43a2cdb0fee3e808ab70602cdf34a3b9d9e6cf5e349":"s","90059d015891f462a58ed20726dcc024e40fcbd409ae9081ac0b3c5be5cb92c8":"p","d9b28435fcea134aca6ffe52c4f0b2ba132245ec9409cdd92b602e03111d36c7":"w","d4011e56defb0d7dcffbae2a50f7149c6cd551552bb9bbcfb4853baaf2d9f095":"l","075b69fe1fee567e18aab10704c5deaa87386ca7abfdaa1e496f9302a9b17fb9":"t","d5f1f92d86bf4247276575c09dab574c7308097569097d9a404c70e72dba842b":"v","a92f0d171e992b61180b2fc6f7c9322a40344fbe374a67d3f3552f47d76f4a57":"n","07c73fed38282424cc16f7ca711f236420d0c8641f0d1ffb8ab52e43ce7c4c16":"*"};
 async function unlock(v){v=v.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');let ok='';try{const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(v||'-'),'PBKDF2',false,['deriveBits']),b=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode('jojo-souboj'),iterations:300000},k,256);ok=KEYS[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')]}catch{}if(ok){if(ok==='*'){TS.forEach(q=>sv.tu[q[0]]=1);sv.tu.e=1}else if(ok==='e'){sv.tu.e=1;save();snd(600,.3,'triangle',1200);edNew=true;return go('menu')}else{sv.tu[ok]=1;if(!sv.t[ok])prep(ok)}save();snd(600,.3,'triangle',1200);testCard()}else{const e=$('#cm');if(e){e.textContent=tt('Tenhle kód neplatí');$('#code').value=''}}}
 // Aktualizace na webu: verze.txt se porovná s VER, stará kopie v mezipaměti se obejde adresou s ?v=
-const VER='2026.12.27.10',WEB=/github\.io$/.test(location.hostname);let newVer='';
+const VER='2026.12.27.11',WEB=/github\.io$/.test(location.hostname);let newVer='';
 async function checkVer(){if(!WEB)return;try{const r=await fetch('verze.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(/^[0-9.]+$/.test(v)&&v!==VER){newVer=v;$('#upd').hidden=scr!=='menu'}}catch{}}
 async function update(){const b=$('#ub');if(b)b.textContent=tt('Stahuji…');save();try{await fetch(location.pathname,{cache:'reload'})}catch{}location.replace(location.pathname+'?v='+Date.now())}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkVer()});
@@ -1539,7 +1539,7 @@ const pop=(x,y,t,c='#fff')=>G.tx.push({x:cl(x,70,W-70),y:Math.max(TOP()+12,y),t,
 const burst=(x,y,c,n=9,v=190)=>{for(let i=0;i<n;i++){const a=rnd(0,TAU),k=rnd(.3,1)*v;G.fx.push({x,y,vx:Math.cos(a)*k,vy:Math.sin(a)*k,l:rnd(.3,.6),c,z:rnd(2,5)})}};
 const need=()=>G.s.need,fxc=f=>f.c?f.c[Math.random()*f.c.length|0]:`hsl(${T*140%360|0} 95% 78%)`;
 const sparks=(x,y,n,v)=>{const f=FXY[G.y.id];for(let i=0;i<n;i++){const a=rnd(0,TAU),k=rnd(.25,1)*v;G.fx.push({x,y,vx:Math.cos(a)*k,vy:Math.sin(a)*k,l:rnd(.35,.75),c:fxc(f),z:rnd(5,9),sh:f.sh,g:f.g,a})}};
-const has=k=>G.dd&&k==='kruh'&&G.lvl>2?true:G.mode==='demo'?(DEMO[dkey].al||[]).includes(k):sv.t.t||TRICK[k].lvl<=Math.min(NL,Math.max(G.lvl,sv.lv)),named=k=>{pop(G.q.x,G.q.y-46,TRICK[k].n,G.y.c);G.used=k};
+const has=k=>G.dd?G.lvl>=({kruh:DOD.kruh,svih:DOD.svih}[k]||999):G.mode==='demo'?(DEMO[dkey].al||[]).includes(k):sv.t.t||TRICK[k].lvl<=Math.min(NL,Math.max(G.lvl,sv.lv)),named=k=>{pop(G.q.x,G.q.y-46,TRICK[k].n,G.y.c);G.used=k};
 const live=()=>G.en.filter(e=>!e.dead);
 
 /* ---------- Světla a svět ---------- */
@@ -2866,37 +2866,38 @@ kc:w=>w===2?[{v:kvadr(1,1,.8,.2),k:1,c:'#c8f6ff',d:'#2a88b4',a:.3}]:[{v:spoj3(..
  /* cíle: cil = donést střepy, sv = rozsvítit světla (zh = po kolika vteřinách zase zhasnou), pk = posbírat poklady, ne = [druh, počet] nepřátel, kl = uvězněné poklady (zam = chce klíč, ryc = praská jen od rychlého yoya) */
  /* ZÁKON SVĚTA platí ve všech jeho levelech a zná ho i boss. Deset levelů jde vždycky stejným obloukem: 1 ukázat, 2 až 4 rozvinout, 5 až 7 otočit (nepřítel, poklad), 8 až 9 spojit dohromady, 10 boss.
     cas = kolik vteřin na level (boss čas nemá), životy jsou tři. m = kolik malých střepů má létat naráz, další přilétají pořád. tma = jak moc je tma (Svět 1: v rozsvíceném kruhu se provázku nic nestane), zr = odraz hraje s tebou (Svět 2), mr = kdo stojí, mrzne (Svět 3), nx = nepřátelé navíc, kteří nejsou cíl */
+ /* PRAVIDLO: každý level přidá nejvýš jednu novou věc (NOV) a použije jen to, co už bylo dřív vysvětlené (DOD). Hlídá to testy/navody.py. lov: 99 = lovci ještě nejsou, um: -1 = při svícení nikdo neútočí. */
  // Svět 1: TMA A SVĚTLO
- L('Zkouška','Rehearsal',20,4,{m:16,lov:6,hs:34,sp:8,tma:0});
- L('Zhaslo','Lights out',30,4,{m:16,t:2,h:1,lov:4,hs:42,tma:.72});
- L('Rozsviť pódium','Light the stage',0,3,{sv:4,m:8,hs:42,um:3,ui:1.2,tma:.78});
- L('Hvězdy ve tmě','Stars in the dark',0,3,{pk:9,h:1,m:10,t:2,lov:2,hs:44,tma:.84});
- L('Krejčovna','The tailor shop',0,4,{ne:['nuzky',3],h:1,m:9,hs:46,tma:.74});
- L('Zavřené rekvizity','Locked props',0,3,{kl:5,h:1,m:9,t:3,lov:2,hs:48,tma:.8});
- L('Zlato v šatně','Gold in the wardrobe',38,5,{m:14,t:3,z:4,o:1,h:1,hs:48,hv:.9,tma:.8});
- L('Výpadek proudu','Power cut',0,4,{sv:4,zh:28,m:8,nx:['nuzky',1],hs:50,um:3,ui:1,tma:.84});
- L('Generálka','Dress rehearsal',0,3,{sv:3,pk:6,m:9,t:2,nx:['nuzky',1],lov:2,hs:52,um:3,ui:.95,tma:.86});
+ L('První tah','First run',18,4,{cas:60,m:15,lov:99,hs:34,sp:8,tma:0});
+ L('Zkouška','Rehearsal',28,4,{cas:45,m:17,lov:99,hs:34,sp:10,tma:0});
+ L('Zhaslo','Lights out',0,3,{sv:3,m:6,lov:99,um:-1,tma:.66});
+ L('Rozsviť pódium','Light the stage',0,3,{sv:4,m:7,lov:99,hs:40,um:3,ui:1.25,tma:.76});
+ L('Hvězdy ve tmě','Stars in the dark',0,3,{pk:9,h:1,m:8,lov:99,um:2,tma:.84});
+ L('Lovci v šatně','Hunters in the wardrobe',32,4,{m:15,h:1,lov:3,hs:44,um:2,tma:.76});
+ L('Zavřené rekvizity','Locked props',0,3,{kl:5,h:1,m:9,lov:2,hs:48,tma:.8});
+ L('Krejčovna','The tailor shop',0,4,{ne:['nuzky',4],h:1,m:9,lov:3,hs:48,tma:.76});
+ L('Generálka','Dress rehearsal',36,4,{m:14,t:5,h:1,nx:['nuzky',1],lov:3,hs:50,tma:.8});
  L('Premiéra: Reflektor','Premiere: Reflektor',14,5,{m:7,h:2,lov:3,hs:52,boss:0,tma:.6});
  // Svět 2: ODRAZ
- L('Druhé yoyo','The other yoyo',45,4,{m:24,t:2,hs:56,zr:1});
- L('Obě strany naráz','Both sides at once',0,3,{pk:16,m:9,t:2,lov:2,hs:58,zr:1});
- L('Dvojčata','The twins',55,4,{m:12,t:2,d:4,hs:60,zr:1});
- L('Za hlídkou','Behind the guard',36,5,{m:16,t:2,z:6,o:2,hs:54,hv:.8,zr:1});
+ L('Druhé yoyo','The other yoyo',45,4,{m:24,hs:52,zr:1});
+ L('Obě strany naráz','Both sides at once',42,4,{m:26,t:2,hs:56,zr:1});
+ L('Dvojčata','The twins',52,4,{m:12,t:2,d:4,hs:58,zr:1});
+ L('Za hlídkou','Behind the guard',38,5,{m:16,t:2,z:6,o:2,hs:54,hv:.8,zr:1});
  L('Strážci','Sentinels',0,3,{ne:['strazce',6],m:10,hs:58,zr:1});
  L('Klíč na druhé straně','The key on the other side',0,3,{kl:6,zam:1,m:9,o:1,lov:2,hs:58,zr:1});
- L('Světla ve dvou','Lights for two',0,3,{sv:4,zh:18,m:8,hs:62,um:4,ui:.8,zr:1});
+ L('Světla ve dvou','Lights for two',0,3,{sv:6,m:8,hs:62,um:4,ui:.8,zr:1});
  L('Prasklá síň','The cracked hall',48,5,{m:12,t:2,v:5,d:1,z:4,o:1,lov:3,hs:64,zr:1});
  L('Velké zrcadlení','The great mirroring',0,4,{sv:4,um:4,ui:.8,ne:['strazce',2],pk:6,m:8,o:1,lov:2,hs:62,hv:1.4,zr:1});
  L('Souboj: Zrcadlovka','Duel: Zrcadlovka',17,5,{m:7,lov:3,hs:60,boss:1,zr:1});
  // Svět 3: MRÁZ
- L('Zůstaň v pohybu','Keep moving',40,4,{m:18,t:3,l:4,hs:56,mr:1});
- L('Zamrzlé vločky','Frozen flakes',0,4,{kl:6,ryc:1,m:9,l:3,lov:2,hs:58,mr:1});
+ L('Zůstaň v pohybu','Keep moving',40,4,{m:20,t:2,hs:54,mr:1});
+ L('První led','First ice',42,4,{m:16,t:2,l:5,hs:56,mr:1});
  L('Ohně','Fires',0,4,{sv:4,m:8,l:3,hs:54,um:4,ui:1,mr:1});
  L('Rampouchy','Icicles',0,4,{pk:11,m:9,l:3,h:1,r:3.2,lov:2,hs:60,mr:1});
  L('Mrazíci','Frostlings',0,4,{ne:['mrazik',5],h:1,m:9,l:2,hs:60,mr:1});
- L('Vichřice','The gale',50,4,{m:16,t:4,l:4,z:4,o:2,h:1,vi:34,lov:3,hs:62,mr:1});
+ L('Vichřice','The gale',38,5,{m:18,t:2,l:4,z:4,o:1,hv:.8,h:1,vi:34,lov:3,hs:60,mr:1});
  L('Ohně zhasínají','Dying fires',0,5,{sv:3,zh:28,m:8,l:3,nx:['mrazik',1],hs:52,um:3,ui:1.1,mr:1.1});
- L('Bílá tma','Whiteout',44,5,{m:14,t:3,l:6,z:5,o:2,hv:1,h:1,r:4,vi:34,lov:3,hs:64,mr:1.2});
+ L('Zamrzlé vločky','Frozen flakes',0,5,{kl:6,ryc:1,m:9,l:3,h:1,r:4.5,vi:24,lov:2,hs:58,mr:1.1});
  L('Polární noc','Polar night',0,6,{sv:2,ne:['mrazik',2],pk:5,m:8,l:2,o:1,lov:3,hs:54,hv:1.1,um:2,ui:1.4,mr:1.1});
  L('Souboj: Vločka','Duel: Vločka',18,5,{m:7,h:1,lov:3,hs:60,boss:2,mr:.8});}
 /* co dělá v těchhle levelech jinak vlastnost, kterou ukazuje obchod */
@@ -3065,19 +3066,19 @@ tvrdy:{t:['Tvrdý střep','Hard shard'],k:[['Naraž do něj','Hit it'],['Odskoč
  p:['Vydrží víc, ale počítá se jen za jeden.','It lasts longer but counts as just one.'],h:['Silné yoyo ho rozbije napoprvé.','A strong yoyo breaks it in one hit.'],z:['Každý náraz bere hodně otáček.','Every hit costs a lot of spin.'],
  s:()=>uS(.6,.35,{tv:1,hp:1.4}),a:[{d:[.22,.75],s:1},{h:.4,s:1},{r:()=>G.en.find(e=>e.tv&&!e.dead),v:380,s:1,s2:2},{h:.3,s:3},{p:1,s:3},{w:1.5}]},
 svetlo:{t:['Rozsviť tmu','Light the dark'],k:[['Najdi ve tmě světlo','Find a lamp in the dark'],['Drž na něm yoyo','Hold the yoyo on it'],['Pusť, až je kruh plný','Let go once the ring is full']],
- p:['Ve tmě vidíš jen kousek kolem yoya.','In the dark you only see near your yoyo.'],h:['Rozdělaný kruh skoro neubývá, můžeš se vrátit.','A half full ring barely fades, you can come back.'],z:['Jakmile svítíš, letí ti střepy po provázku.','While you light it, shards go for your string.'],
+ p:['Ve tmě vidíš jen kousek kolem yoya.','In the dark you only see near your yoyo.'],h:['Rozdělaný kruh skoro neubývá, můžeš se vrátit.','A half full ring barely fades, you can come back.'],z:['Stání stojí otáčky. Hlídej si kroužek.','Holding still costs spin. Watch your ring.'],
  L:{tma:.6,um:-1},s:()=>{uL(.66,.36);uS(.3,.25);uS(.85,.75)},a:[{d:[.18,.8],s:1},{h:.4,s:1},{m:[[.4,.62],uLa(0)],v:230,s:1},{till:uSv(0),max:4,s:2},{h:.5,s:3},{p:1,s:3},{w:1.6}]},
 bezpeci:{t:['Ve světle je bezpečno','Light is safe'],k:[['Začni tah v rozsvíceném kruhu','Start your run in a lit circle'],['Sbírej kolem něj','Collect around it'],['Vrať se do světla','Return to the light']],
  p:['Ve světle ti nikdo nepřeřízne provázek.','Nothing can cut your string in the light.'],h:['Střepy se od světla odrazí.','Shards bounce off the light.'],z:['Venku ve tmě provázek chráněný není.','Out in the dark your string is not safe.'],
  L:{tma:.6},s:()=>{uL(.5,.5,{p:1,on:1,dd:1,t:1});uS(.75,.25);uS(.82,.5);uS(.72,.78);const p=U9([.02,.4]);add('strep',{x:p.x,y:p.y,hunt:1,ut:1})},a:[{d:[.42,.55],s:1},{h:.5,s:1},{m:[[.6,.5],[.75,.25],[.82,.5],[.72,.78]],v:200,s:2},{h:.8,s:2},{p:1,s:3},{w:1.5}]},
 utok:{t:['Střepy útočí','Shards attack'],k:[['Drž yoyo na světle','Hold the yoyo on the lamp'],['Šipka na kraji? Naraž do střepu','Arrow at the edge? Hit that shard'],['Vrať se a dosviť','Go back and finish the light']],
- p:['Letí ti přeříznout provázek, dokud svítíš.','They fly in to cut your string while you light.'],h:['Za každý rozbitý máš po dosvícení 3 vteřiny.','Each one broken gives 3 seconds when lit.'],z:['Když provázek praskne, přijdeš o život.','If your string snaps, you lose a life.'],
+ p:['Dokud svítíš, letí ti přeříznout provázek.','While you light, they fly in to cut your string.'],h:['Za každý rozbitý máš po dosvícení 3 vteřiny.','Each one broken gives 3 seconds when lit.'],z:['Když provázek praskne, přijdeš o život.','If your string snaps, you lose a life.'],
  L:{tma:.5,um:1,ui:9},s:()=>{uL(.6,.45);G.dd.ut=.5},a:[{d:[.25,.8],s:1},{m:[uLa(0)],v:300,s:1},{till:()=>G.en.some(e=>e.ut&&Math.hypot(e.x-G.q.x,e.y-G.q.y)<W*.42),max:3,s:1},{r:()=>G.en.find(e=>e.ut&&!e.dead),v:420,s:2},{m:[uLa(0)],v:380,s:3},{till:uSv(0),max:3,s:3},{h:.6,s:3},{p:1,s:3},{w:1.5}]},
 svetrik:{t:['Trik: Rychlé světlo','Trick: Fast light'],k:[['Obkruž světlo','Circle the lamp'],['Překřiž provázek','Cross your string'],['Drž, plní se třikrát rychleji','Hold, it fills three times faster']],
  p:['Kratší svícení znamená méně útoků.','Less time lighting means fewer attacks.'],h:['Zrychlení trvá 6 vteřin.','The boost lasts 6 seconds.'],z:['Kolečko stojí trochu otáček.','The loop costs a little spin.'],
- L:{tma:.5,um:-1},s:()=>uL(.5,.45),a:[{d:[.3,.95],s:1},{m:[[.3,.6],[.32,.25],[.5,.08],[.7,.25],[.7,.6],[.52,.82],[.34,.72]],v:360,s:1},{m:[[.22,.62]],v:260,s:2},{h:.3,s:2},{m:[uLa(0)],v:320,s:3},{till:uSv(0),max:3,s:3},{h:.5,s:3},{p:1,s:3},{w:1.4}]},
+ L:{tma:.5,um:-1},s:()=>uL(.73,.42),a:[{d:[.55,.98],s:1},{m:[[.54,.6],[.56,.2],[.73,.02],[.92,.2],[.92,.62],[.74,.84],[.58,.74]],v:360,s:1},{m:[[.46,.64]],v:260,s:2},{h:.3,s:2},{m:[uLa(0)],v:320,s:3},{till:uSv(0),max:3,s:3},{h:.5,s:3},{p:1,s:3},{w:1.4}]},
 poklad:{t:['Posbírej poklady','Collect treasures'],k:[['Přejeď přes poklad','Run over a treasure'],['Vezmi i další po cestě','Take more on the way'],['Pusť prst a dones je','Let go and bring them home']],
- p:['Sbírání nestojí žádné otáčky.','Collecting costs no spin.'],h:['Vracej se radši s několika než se všemi.','Come back with a few rather than all.'],z:['Každý další na provázku láká lovce.','Each one on your string attracts hunters.'],
+ p:['Sbírání nestojí žádné otáčky.','Collecting costs no spin.'],h:['Vracej se radši s několika než se všemi.','Come back with a few rather than all.'],z:['Když přijdeš o život, poklady se rozletí zpátky.','Lose a life and the treasures fly back out.'],
  s:()=>{uV('H','pk',.35,.35);uV('H','pk',.62,.25);uV('H','pk',.78,.6)},a:[{d:[.18,.85],s:1},{h:.4,s:1},{m:[uVe(0)],v:300,s:1},{m:[uVe(0)],v:300,s:2},{m:[uVe(0)],v:300,s:2},{h:.4,s:3},{p:1,s:3},{w:1.6}]},
 lovec:{t:['Lovec','Hunter'],k:[['Růžový kruh značí lovce','A pink ring marks a hunter'],['Naraž do něj dřív, než dojede','Hit it before it arrives'],['Dones, co neseš','Bring home what you carry']],
  p:['Jde ti přeříznout provázek.','It comes to cut your string.'],h:['Když doneseš náklad, lovci toho nechají.','Hunters give up once you bring your load home.'],z:['Čím víc neseš, tím víc lovců přijde.','The more you carry, the more hunters come.'],
@@ -3092,11 +3093,11 @@ zlato:{t:['Zlato a červená hlídka','Gold and the red guard'],k:[['Počkej, a�
  p:['Zlatý střep se počítá za tři.','A golden shard counts as three.'],h:['Provázku hlídka nic neudělá, jen yoyu.','The guard only hurts the yoyo, not your string.'],z:['Dotyk hlídky ti vezme život i náklad.','Touching the guard takes a life and your load.'],
  s:()=>{const p=U9([.6,.45]),e=uS(.6,.45,{},'ozubec');G.dd.hl.push({e,cx:p.x,cy:p.y,ro:Math.min(58,H*.095),a:2.6,v:1.5});uS(.6,.45,{g:1})},a:[{d:[.18,.8],s:1},{m:[[.3,.7]],v:200,s:1},{till:()=>Math.cos(G.dd.hl[0].a-2.5)<-.9,max:5,s:1},{m:[[.6,.45]],v:430,s:2},{m:[[.24,.72]],v:430,s:3},{h:.3,s:3},{p:1,s:3},{w:1.5}]},
 kruh:{t:['Trik: Kolem světa','Trick: Around the world'],k:[['Objeď skupinu střepů','Go around a group of shards'],['Překřiž provázek','Cross your string'],['Všechny uvnitř prasknou','All inside will break']],
- p:['Chytíš jich víc najednou, i ty tvrdé.','You catch many at once, even hard ones.'],h:['Stojí to méně otáček než rozbíjet po jednom.','Costs less spin than breaking them one by one.'],z:['Cestou nesmíš zavadit o hlídku.','Do not run into a guard on the way.'],
- s:()=>{uS(.45,.4);uS(.55,.4);uS(.5,.52);uS(.5,.28)},a:[{d:[.24,.98],s:1},{m:[[.22,.6],[.24,.2],[.5,-.08],[.78,.2],[.78,.6],[.52,.92],[.3,.78]],v:380,s:1},{m:[[.14,.66]],v:280,s:2},{h:.7,s:3},{p:1,s:3},{w:1.5,s:3}]},
-zhasina:{t:['Světla zhasínají','Lights go out'],k:[['Rozsviť první světlo','Light the first lamp'],['Kruh kolem něj ubývá, pospěš si','Its ring shrinks, so hurry'],['Rozsviť další, než zhasne','Light the next before it goes out']],
- p:['Všechna světla musí svítit najednou.','All lamps must be lit at the same time.'],h:['Obkruž světlo provázkem, naskočí rychleji.','Circle a lamp with your string to speed it up.'],z:['Zhasne ti jedno? Musíš ho rozsvítit znovu.','If one goes out, you must light it again.'],
- L:{tma:.5,um:-1,zh:9,ht:1.3},s:()=>{uL(.28,.35);uL(.74,.5)},a:[{d:[.15,.85],s:1},{m:[uLa(0)],v:300,s:1},{till:uSv(0),max:3,s:1},{h:.5,s:2},{m:[uLa(1)],v:300,s:3},{till:uSv(1),max:3,s:3},{h:.6,s:3},{p:1,s:3},{w:1.4}]},
+ p:['Chytíš jich víc najednou, i ty tvrdé.','You catch many at once, even hard ones.'],h:['Stojí to méně otáček než rozbíjet po jednom.','Costs less spin than breaking them one by one.'],z:['Bez překřížení se nic nestane.','Nothing happens unless the string crosses.'],
+ s:()=>{uS(.73,.3);uS(.73,.42);uS(.73,.54)},a:[{d:[.54,1],s:1},{m:[[.52,.6],[.54,.18],[.73,-.08],[.93,.18],[.93,.64],[.74,.94],[.57,.8]],v:380,s:1},{m:[[.44,.7]],v:280,s:2},{h:.7,s:3},{p:1,s:3},{w:1.5,s:3}]},
+zhasina:{t:['Ohně zhasínají','Fires die out'],k:[['Zapal první oheň','Light the first fire'],['Kruh kolem něj ubývá, pospěš si','Its ring shrinks, so hurry'],['Zapal další, než zhasne','Light the next before it goes out']],
+ p:['Všechny ohně musí hořet najednou.','All fires must burn at the same time.'],h:['Obkruž oheň provázkem, chytne rychleji.','Circle a fire with your string to speed it up.'],z:['Zhasne ti některý? Musíš ho zapálit znovu.','If one dies, you must light it again.'],
+ L:{um:-1,zh:9,ht:1.3},s:()=>{uL(.28,.35);uL(.74,.5)},a:[{d:[.15,.85],s:1},{m:[uLa(0)],v:300,s:1},{till:uSv(0),max:3,s:1},{h:.5,s:2},{m:[uLa(1)],v:300,s:3},{till:uSv(1),max:3,s:3},{h:.6,s:3},{p:1,s:3},{w:1.4}]},
 boss1:{t:['Souboj o yoyo Reflektor','Battle for the Reflektor yoyo'],k:[['Čára ukáže, kam vyrazí','A line shows where it will dash'],['Uhni z ní','Get off the line'],['Teď je zlatý, můžeš na něj','Now it is gold, go for it']],
  p:['Drží si všechno světlo pro sebe. Poraz ho a je tvoje.','It keeps all the light. Beat it and it is yours.'],h:['U rozsvícené lampy ti provázek nepřetne.','Near a lit lamp it cannot cut your string.'],z:['Výpad a paprsky ti vezmou život i náklad.','Its dash and beams take a life and your load.'],
  L:{tma:.3},s:uBo(0),a:[{d:[.3,.95],s:1},{m:[[.36,.95]],v:50,s:1},{till:()=>G.dd.B.st==='mir',max:3,s:1},{h:.35,s:1},{m:[[.86,.75]],v:430,s:2},{till:()=>G.dd.B.st==='odkryt',max:4,s:2},{r:uB,v:420,s:3,max:1.6},{h:.2,s:3},{p:1,s:3},{w:1.2}]},
@@ -3122,8 +3123,8 @@ velky:{t:['Velký střep','Big shard'],k:[['Narážej, dokud nepraskne','Hit it 
  p:['Počítá se velký i každý úlomek z něj.','The big one counts, and so does each chip.'],h:['Silné yoyo potřebuje méně nárazů.','A strong yoyo needs fewer hits.'],z:['Na velký padne hodně otáček.','It takes a lot of spin.'],
  s:()=>uS(.74,.42,{},'velky'),a:[{d:[.6,.9],s:1},{r:uE('velky'),v:400,s:1},{m:[uE('strip')],v:380,s:2,max:1.2},{m:[uE('strip')],v:380,s:2,max:1.2},{m:[uE('strip')],v:380,s:2,max:1.2},{h:.3,s:3},{p:1,s:3},{w:1.5}]},
 dvesvetla:{t:['Dvě světla naráz','Two lights at once'],k:[['Najeď na jedno světlo','Move onto one lamp'],['Odraz stojí na druhém','Your reflection is on the other'],['Drž, naskočí obě','Hold, both will light up']],
- p:['Světla za chvíli zhasnou a musí svítit všechna.','They fade, and all must be lit at once.'],h:['Lampy stojí v párech, vždy naproti sobě.','Lamps stand in pairs, facing each other.'],z:['Při svícení útočí střepy na tvůj provázek.','Shards attack your string while you light.'],
- L:{um:-1,zh:9,ht:1.6},s:()=>{uL(.26,.45);uL(.74,.45)},a:[{d:[.62,.92],s:1},{h:.4,s:1},{m:[uLa(1)],v:240,s:1},{h:.6,s:2},{till:()=>G.lm.every(l=>l.on),max:4,s:3},{h:.6,s:3},{p:1,s:3},{w:1.4}]},
+ p:['Jedním podržením rozsvítíš dvě světla.','One hold lights two lamps.'],h:['Lampy stojí v párech, vždy naproti sobě.','Lamps stand in pairs, facing each other.'],z:['Při svícení útočí střepy na tvůj provázek.','Shards attack your string while you light.'],
+ L:{um:-1,ht:1.6},s:()=>{uL(.26,.45);uL(.74,.45)},a:[{d:[.62,.92],s:1},{h:.4,s:1},{m:[uLa(1)],v:240,s:1},{h:.6,s:2},{till:()=>G.lm.every(l=>l.on),max:4,s:3},{h:.6,s:3},{p:1,s:3},{w:1.4}]},
 boss2:{t:['Souboj o yoyo Zrcadlovka','Battle for the Zrcadlovka yoyo'],k:[['Útočí ve dvou, čáry jsou dvě','It attacks as two, with two lines'],['Uhni z obou','Get off both'],['Zlatou trefíš ty i odraz','When gold, you and your reflection can hit']],
  p:['Schovává poklady za zrcadlo. Poraz ji a je tvoje.','It hides treasures behind the mirror. Beat it.'],h:['Objíždí-li scénu, zůstaň uprostřed.','When it circles the stage, stay in the middle.'],z:['Její výpad ti vezme život i náklad.','Its dash takes a life and your load.'],
  s:uBo(0),a:[{d:[.3,.95],s:1},{m:[[.34,.95]],v:40,s:1},{till:()=>G.dd.B.st==='mir',max:3,s:1},{h:.35,s:1},{m:[[.06,.5]],v:430,s:2},{till:()=>G.dd.B.st==='odkryt',max:4,s:2},{r:uB,v:420,s:3,max:1.6},{h:.2,s:3},{p:1,s:3},{w:1.2}]},
@@ -3155,10 +3156,12 @@ boss3:{t:['Souboj o yoyo Vločka','Battle for the Vločka yoyo'],k:[['Vyšle mra
  p:['Zmrazila celý sál. Poraz ji a je tvoje.','It froze the whole hall. Beat it and it is yours.'],h:['Mezi útoky se nezastavuj.','Never stop between attacks.'],z:['Pomalu ve vlně ztratíš otáčky. Pozor na rampouchy.','A slow yoyo loses spin in it. Mind the icicles.'],
  L:{mr:.5},s:uBo(1),a:[{d:[.16,.98],s:1},{m:[[.22,.98]],v:50,s:1},{till:()=>G.dd.B.vl.some(v=>v.r>50),max:4,s:1},{m:[[.86,.6]],v:900,s:2},{till:()=>G.dd.B.st==='odkryt',max:4,s:2},{r:uB,v:420,s:3,max:1.6},{h:.2,s:3},{p:1,s:3},{w:1.2}]}};
 /* novinky jednotlivých levelů, zbytek novinku nemá a jde se rovnou hrát */
-const NOV={1:['tah','otac'],2:['svetlo','bezpeci','tvrdy'],3:['utok','svetrik'],4:['poklad','lovec'],5:['nuzky'],6:['klec'],7:['zlato','kruh'],8:['zhasina'],10:['boss1','odkryt'],11:['odraz'],13:['dvojce'],14:['odrazh'],15:['strazce'],16:['zamek'],17:['dvesvetla'],18:['velky'],20:['boss2','odkryt'],21:['svet3','led'],22:['vledu','svih'],23:['ohne'],24:['rampouch'],25:['mrazik'],26:['vitr'],30:['boss3','odkryt']};
+const NOV={1:['tah'],2:['otac'],3:['svetlo'],4:['utok'],5:['poklad'],6:['lovec'],7:['klec'],8:['nuzky'],9:['tvrdy'],10:['boss1'],11:['odraz'],12:['kruh'],13:['dvojce'],14:['odrazh'],15:['strazce'],16:['zamek'],17:['dvesvetla'],18:['velky'],19:['svetrik'],20:['boss2'],21:['svet3'],22:['led'],23:['ohne'],24:['rampouch'],25:['mrazik'],26:['vitr'],27:['zhasina'],28:['vledu'],29:['svih'],30:['boss3']};
+/* od kterého levelu věc hráč zná; co nemá vlastní level, je vysvětlené u té, se kterou souvisí */
+const DOD=Object.fromEntries(Object.entries(NOV).flatMap(([n,A])=>A.map(k=>[k,+n])));Object.assign(DOD,{bezpeci:4,zlato:14,odkryt:10});
 const ntx=q=>q[en?1:0],novL=n=>MO()===0&&NOV[n]||[];
 /* všechno, co v levelu potkám, pro otazník během hry */
-function ddZnam(n){const L=LVD[n-1],w=WI(n),A=[...novL(n)],p=(c,...k)=>c&&A.push(...k);p(w===1,'odraz');p(w===2,'svet3');p(L.cil&&L.boss===undefined,'tah');p(L.sv,...(w===0?['utok','svetrik']:w===1?['dvesvetla']:['ohne']));p(L.zh,'zhasina');p(L.h&&w===0,'svetlo','bezpeci');p(L.h&&w===2,'ohne');p(L.pk,'poklad');p(L.kl,L.ryc?'vledu':L.zam?'zamek':'klec');for(const q of[L.ne,L.nx])p(q,q?.[0]);p(L.o,w===1?'odrazh':'zlato');p(L.v,'velky');p(L.d,'dvojce');p(L.l,'led');p(L.r,'rampouch');p(L.vi,'vitr');p(L.t,'tvrdy');p(n>3,'lovec');p(n>6&&L.cil,'kruh');A.push('otac');return[...new Set(A)].filter(k=>DN[k])}
+function ddZnam(n){const L=LVD[n-1],w=WI(n),A=[...novL(n)],p=(c,...k)=>c&&A.push(...k);p(w===1,'odraz');p(w===2,'svet3');p(L.cil&&L.boss===undefined,'tah');p(L.boss!==undefined,'odkryt');p(L.sv,w===0?'svetlo':w===1?'dvesvetla':'ohne');p(L.sv&&L.um!==-1,'utok');p(L.sv,'svetrik');p(L.zh,'zhasina');p(L.h&&w===0,'svetlo','bezpeci');p(L.h&&w===2,'ohne');p(L.pk,'poklad');p(L.kl,L.ryc?'vledu':L.zam?'zamek':'klec');for(const q of[L.ne,L.nx])p(q,q?.[0]);p(L.o||L.z,w===1?'odrazh':'zlato');p(L.v,'velky');p(L.d,'dvojce');p(L.l,'led');p(L.r,'rampouch');p(L.vi,'vitr');p(L.t,'tvrdy');p(L.lov<99,'lovec');p(L.cil,'kruh');p(n>1,'otac');return[...new Set(A)].filter(k=>DN[k]&&DOD[k]<=n)}
 /* ---------- ukázka: skutečná hra, jen prst vede připravený tah ---------- */
 function ddUk(k){const q=DN[k],t9=$('#card .dkh').getBoundingClientRect().top-cv.getBoundingClientRect().top;u9H=cl(t9-TOP()-78,110,H*.36);$('#card').style.setProperty('--dt',t9+'px');newG('run',BY[sv.eq],ddKn);const D=G.dd,L=G.L;G.s=stat(BY.start,1);G.P=new Set();G.S={...G.S,fx:null,cm:180,pev:2,pru:1};G.lives=G.mxL=3;G.dur=G.mxD=2;G.L={...L,m:0,v:0,l:0,d:0,z:0,r:0,vi:0,mr:0,zh:0,ryc:0,lov:99,lv0:0,...(L.tma!==undefined?{tma:.3}:{}),...q.L};G.en=[];G.fos=[];G.lm=[];D.vec=[];D.hl=[];D.cas=D.cas0=0;D.dT=1e9;G.dm={k,A:q.a,i:0,at:0,q:0,s:0,ub:0,f:null};G.D=null;q.s();for(const e of G.en)e.b0=-9;ddKrokS(1)}
 function ddKrokS(s){const M=G.dm;if(!s||M.s===s)return;M.s=s;document.querySelectorAll('.dks li').forEach((l,i)=>l.classList.toggle('on',i===s-1))}

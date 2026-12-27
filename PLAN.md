@@ -34,7 +34,7 @@ Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
 
 - Level s novinkou má živou ukázku (`DN`, `NOV` v index.html): prst, celý tah po krocích, proč, co pomáhá a co ničí. Ukáže se pokaždé, když se level pustí, i při opakování. Zkusit znovu jde rovnou hrát.
 - Level bez novinky jde rovnou hrát. Otazník během hry ukáže všechno, co v levelu je.
-- Novinka se vysvětluje v levelu, kde se poprvé objeví a opravdu se počítá. Na mapě je napsaná u levelu.
+- **V jednom levelu nejvýš jedna nová věc a nic, co ještě nebylo vysvětlené.** Platí pro všechny světy i pro texty návodů. Hlídá to `testy/pravidla.js` (pouští ho `testy/navody.py`). Na mapě je novinka napsaná u levelu.
 - Každý level je o kus těžší a musí jít prohrát.
 - Za levely coiny a hvězdy, za svět jeho yoyo.
 - Všechno 3D a ve stylu Reflektor: tma, světlo, broušené plošky, tenké linky.

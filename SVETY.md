@@ -6,7 +6,9 @@
 
 Inspirace: Nintendo staví levely na čtyřech krocích (ukaž, rozviň, otoč, uzavři) a v Celeste má každá kapitola vlastní mechaniku spojenou s tématem.
 
-1. Level 1 zákon bezpečně ukáže.
+Každý z deseti levelů přidá nejvýš jednu novou věc a zbytek je z toho, co hráč už zná.
+
+1. Level 1 zákon bezpečně ukáže (jen Svět 1 má před tím dva levely na základy: tah a otáčky).
 2. Levely 2 až 4 ho rozvinou: jiný úkol, víc tlaku.
 3. Levely 5 až 7 ho otočí: nepřítel nebo poklad, kvůli kterému musím zákon použít jinak.
 4. Levely 8 a 9 všechno spojí.
