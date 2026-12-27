@@ -46,7 +46,7 @@ Sloupec **Oblíbený trik** je zatím plán, všechno ostatní ve hře platí a 
 
 ## Vlastnosti provázků
 
-- **Sběrač:** Korálky a coiny, kterých se provázek dotkne, posbírá sám
+- **Sběrač:** Posbírá korálky a coiny kolem celého provázku
 - **Štědrý:** Každý nepřítel zničený smyčkou dá coin navíc
 - **Odráží:** Špendlíky, které se provázku dotknou, odletí pryč
 - **Pálí:** Špendlíky, které se provázku dotknou, shoří

@@ -30,7 +30,10 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
   - *Niťové věci jen provázkem* (uzel, jehla, klubko), *tvrdé jen nárazem s plným věncem* (sklenice, náprstek, jehelníček; Škrtič a kovový provázek udrží i nepřátele z nich), Velký uzel oběma způsoby. S plným věncem mají tvrdé věci zlatý terč.
   - Každý nový nepřítel se řídí stejným jazykem: ostny a záře = nesahat, oblouk = objíždím, terč = narazit.
 - **Náraz:** věnec se plní až pořádným rozjezdem (asi vteřina a půl jízdy), náraz ho vyprázdní, silné yoyo ztratí míň.
-- **Ukázka předvede každý řádek nápovědy** jeden po druhém a rozsvítí ho. Jde pustit i pod „?“ tlačítkem Ukázat a vrátit se do rozehrané hry. Obrázky všech kroků: `testy/arena_kroky.py`.
+- **Návod je po krocích (od .32, na přání autorky: smysluplná čeština, hezky na pohled, pomalu):** každá novinka má 2 až 3 kroky, každý krok jednu větu *co udělat* a jednu *co se stane* (`azKroky`). Mátová = tohle dělej, šedá = tohle nefunguje, oranžová = pozor. Ukázka běží polovičním časem, čárkovaná cesta ukazuje kudy jet, výsledek se napíše na jeviště. Na znak kroku jde klepnout a krok se opakuje. Věty se píšou pro každého nepřítele zvlášť, žádné šablony typu „objeď ho“.
+- **Editor předvádí schopnosti opravdovou arénou** (`azEdNova`): 18 speciálů, 16 stálých schopností a 10 vlastností provázku mají vlastní scénku. Hlídá `testy/editor_ukazky.py`.
+- **Stopy, světla a zrcadla jsou jen na krásu,** v aréně jsou vidět a hodnoty nemění (`testy/arena_ozdoby.py`). Stopa letí za yoyem, světlo barví jeviště, zrcadlo je broušený kruh uprostřed.
+- **Panel ve výstavce se vždycky vejde a neposouvá se** (`testy/vystavka_vejde.py`, šest telefonů i s výřezem).
 - **Nápověda se počítá z pravidel hry** (`azCesty`), i s mojí výbavou: kolikrát objet, kolikrát narazit. Ukázka předvádí přesně to, co je napsané. `testy/arena_napoveda.py` porovná všechny nepřátele se všemi yoyi a provázky (1506 kontrol) a všech 26 schopností.
 - **Speciál:** 18 druhů podle yoya, spouští se klepnutím.
 - **Kombo:** zásahy a korálky rychle po sobě násobí body.
