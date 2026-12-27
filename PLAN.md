@@ -17,7 +17,9 @@ Nápad autorky. Postava stojí **z boku**, chodí po jevišti od světla ke svě
 - Postava je vymodelovaná ze vzdálenostních polí (obličej, vlasy, prsty, záhyby látky), doplňky má v barvě yoya.
 - Svět 1 Zákulisí: 10 levelů, 5 novinek (roztočení, pes, houpačka, kolo, nůžky). Odměny: hvězdy a coiny.
 
-**Hned další (domluveno):** svět 2 s **vodorovnými triky**: yoyo na provázku nataženém mezi rukama (trapéza), výskok z provázku, yoyo točící se na prstu. Postava se u nich otočí čelem. Pak další světy, každý s vlastní překážkou.
+- Svět 2 Zrcadlový sál (verze .24): 10 levelů, 3 novinky. **Vodorovné triky**, postava se u nich otočí čelem: **trapéza** (tah doleva, yoyo skočí na provázek mezi rukama a klouže po něm), **výskok** (švih nahoru), **yoyo na prstu** (druhý švih ve vzduchu, pak vyrovnávat do stran). Švih dolů vrací yoyo do spáče.
+
+**Hned další:** svět 3, vlastní novinka a překážka prostředí, další triky na provázku. Zvážit výběr postavy a oblečení.
 
 **Editor:** kostka na novém návrhu losuje i vzácnost (běžné je podle pravidel jednobarevné), pod ní je vypsáno, co padlo. Yoyo v editoru stojí a otáčí se jen prstem.
 
