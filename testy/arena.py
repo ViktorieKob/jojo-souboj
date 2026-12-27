@@ -10,12 +10,13 @@ BOT="""([i,rk,um,max])=>{J.azStart(i,1);const A=J.AZ;let t=0,c=0,cil=null,cp=nul
   const ob=z.filter(e=>!e.st&&e.t!=='boss').map(e=>[Math.hypot(e.x-A.x,e.y-A.y),e]).sort((a,b)=>a[0]-b[0])[0],T=u==='v'?A.P:z.filter(e=>e.st||e.t==='boss'),r=T.map(e=>[Math.hypot(e.x-A.x,e.y-A.y),e]).sort((a,b)=>a[0]-b[0])[0];
   if(A.nab>=V.nb&&z.length>1)J.azSpec();cp=null;
   if((u==='v'||u==='b'||!ob)&&r&&A.e>=.94&&(u==='v'||J.azVar(r[1])<.3)){fx+=(r[1].x-A.x)/r[0]*1.5;fy+=(r[1].y-A.y)/r[0]*1.5}
-  else if(ob&&(u!=='k'||ob[0]<120)&&ob[0]<260){cp=ob[1]}
+  else if(ob&&(u!=='k'||ob[0]<120)&&ob[0]<260){if(cp!==ob[1]&&Math.abs(A.tw||0)>2)sm=A.tw>0?-1:1;cp=ob[1]}
   else{const k=A.K.map(e=>[Math.hypot(e.x-A.x,e.y-A.y),e]).sort((a,b)=>a[0]-b[0])[0];if(k){fx+=(k[1].x-A.x)/(k[0]||1);fy+=(k[1].y-A.y)/(k[0]||1)}}
   fx+=(360-A.x)/900;fy+=(500-A.y)/1200;const l=Math.hypot(fx,fy)||1;cil=[fx/l,fy/l]}
  let dx,dy;if(cp&&cp.hp>0){const R=cp.r+V.R*.8+16,a=Math.atan2(A.y-cp.y,A.x-cp.x),d=Math.hypot(A.x-cp.x,A.y-cp.y),b=a+.55*sm+(Math.random()-.5)*(1-um)*.8;const tx=cp.x+cp.vx*.15+Math.cos(b)*R,ty=cp.y+cp.vy*.15+Math.sin(b)*R;const l=Math.hypot(tx-A.x,ty-A.y)||1;dx=(tx-A.x)/l;dy=(ty-A.y)/l;if(d<R*.8){dx+=Math.cos(a);dy+=Math.sin(a)}}else if(cil){dx=cil[0];dy=cil[1]}
  if(dx!==undefined)A.cil=[A.x+dx*ry/30,A.y+dy*ry/30];J.azKrok(.016)}return[A.kw?1:0,A.hit,A.km,t|0,A.ch]}"""
 SPL="""([i,max])=>{J.azStart(i,1);const A=J.AZ;let t=0,c=0,ci=[0,0];while(t<max&&!A.k){J.T(.016);t+=.016;c-=.016;if(c<=0){c=.25+Math.random()*.35;const Z=[...A.E.filter(e=>!(e.z>0)),...A.K,...A.P].map(e=>[Math.hypot(e.x-A.x,e.y-A.y),e]).sort((a,b)=>a[0]-b[0]).slice(0,5),e=Z[Math.random()*Z.length|0];if(e){const a=Math.atan2(e[1].y-A.y,e[1].x-A.x)+(Math.random()-.5);ci=[Math.cos(a),Math.sin(a)]}}const b=c*2.5;A.cil=[A.x+(ci[0]*Math.cos(b)-ci[1]*Math.sin(b))*15,A.y+(ci[0]*Math.sin(b)+ci[1]*Math.cos(b))*15];J.azKrok(.016)}return A.kw?1:0}"""
+KRO="""([i,max])=>{J.azStart(i,1);const A=J.AZ;let t=0,a=0,cx=A.x,cy=A.y;while(t<max&&!A.k){J.T(.016);t+=.016;a+=.016*5.5;const Z=[...A.E.filter(e=>!(e.z>0)),...(A.L.uk[A.uk]?.[0]==='v'?A.P:[]),...(A.L.uk[A.uk]?.[0]==='k'?A.K:[])].map(e=>[Math.hypot(e.x-cx,e.y-cy),e]).sort((p,q)=>p[0]-q[0])[0];if(Z&&Z[0]>4){cx+=(Z[1].x-cx)/Z[0]*1.3;cy+=(Z[1].y-cy)/Z[0]*1.3}A.cil=[cx+Math.cos(a)*52,cy+Math.sin(a)*52];if(A.nab>=A.V.nb)J.azSpec();J.azKrok(.016)}return A.kw?1:0}"""
 NAH="""([i,max])=>{J.azStart(i,1);const A=J.AZ;let t=0,a=0;while(t<max&&!A.k){J.T(.016);t+=.016;a+=(Math.random()-.5)*.6;A.cil=[A.x+Math.cos(a)*20,A.y+Math.sin(a)*20];J.azKrok(.016)}return A.kw?1:0}"""
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);pg=b.new_page(viewport={'width':vw,'height':vh},device_scale_factor=2);er=[];pg.on('pageerror',lambda e:er.append(str(e)[:300]));pg.route('**fonts.g*/**',lambda r:r.abort());pg.goto(f'file://{D}ar{sz}.html');pg.wait_for_timeout(400)
@@ -37,10 +38,10 @@ with sync_playwright() as p:
         pg.evaluate("J.azStart(9,1);J.cls();J.azKresli(.016);J.azNapo()");pg.wait_for_timeout(100);sn()
         pg.evaluate("for(const k of Object.keys(J.BY).slice(3,60))J.sv.own[k]=1;for(const k of Object.keys(J.SBY).slice(0,30))J.sv.str[k]=1;J.sv.eq='start';J.sv.es='bavlna';J.azStart(6);J.cls();J.vyb(.016)");pg.wait_for_timeout(80);sn()
     pg.evaluate("J.sv.eq='start';J.sv.es='bavlna'")
-    print('ukázky',pg.evaluate("[0,1,2,3,5,6,8,9].map(i=>{J.azStart(i,2);const A=J.AZ;let t=0,s0=A.dt9,ok=0;while(t<30&&!ok){J.T(.016);J.azKrok(.016);t+=.016;if(A.dk>0)ok=1}return A.demo+' '+t.toFixed(1)}).join(', ')"))
+    print('ukázky',pg.evaluate("[0,1,2,3,4,5,6,8,9].map(i=>{J.azStart(i,2);const A=J.AZ;let t=0,s0=A.dt9,ok=0;while(t<40&&!ok){J.T(.016);J.azKrok(.016);t+=.016;if(A.dk>0)ok=1}return A.demo+' '+t.toFixed(1)}).join(', ')"))
     for i in range(*a[:2]):
         f=lambda q:(lambda A:f"{sum(x[0] for x in A)}/10 zásahů {sum(x[1] for x in A)/10:.1f} kombo {sum(x[2] for x in A)/10:.0f} {sum(x[3] for x in A)/10:.0f}s")([pg.evaluate(BOT,[i,*q,150]) for _ in range(10)])
-        print(i+1,'novacek',f((.42,.55)),'| bezny',f((.2,.9)),'| zbrkly',sum(pg.evaluate(SPL,[i,120]) for _ in range(10)),'/10 | NAHODA',sum(pg.evaluate(NAH,[i,120]) for _ in range(10)),'/10')
+        print(i+1,'novacek',f((.42,.55)),'| bezny',f((.2,.9)),'| zbrkly',sum(pg.evaluate(SPL,[i,120]) for _ in range(10)),'/10 | JEN KROUŽÍ',sum(pg.evaluate(KRO,[i,120]) for _ in range(10)),'/10 | NAHODA',sum(pg.evaluate(NAH,[i,120]) for _ in range(10)),'/10')
     if not jen:pg.evaluate(BOT,[0,.2,.9,90]);pg.wait_for_timeout(1500);sn()
     print('chyby',er)
     if I:
