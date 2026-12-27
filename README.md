@@ -11,7 +11,7 @@ Mobilní arkáda s yoyem na pódiu pod reflektorem. Roztočené yoyo držíš p�
 
 ## Co ve hře je
 
-- **Svět 1, Zákulisí:** 10 levelů s hvězdami. Každý přidá nejvýš jednu novinku a před ním běží živá ukázka tahu.
+- **Tři světy po 10 levelech:** rozbité střepy musíš donést zpátky, než dojdou otáčky. Desátý level je souboj s yoyem světa.
 - **Triky:** Kolem světa, Střela, Spáč, Osmička, Cikcak a Spirála.
 - **169 yoyí** ve 3D s vlastními statistikami, speciálem, efektem a 3 stupni.
 - **72 provázků** s délkou, pevností, rychlostí návratu a přesahem smyčky, některé mají zvláštní vlastnost.
@@ -74,9 +74,15 @@ Všechny světy visí na jedné dlouhé šňůře (`drawMap`, `mAt`). Tažení z
 
 Provázky se upravují stejně (`typ: 's'`, u původních `o` = jejich id), stopy, světla a zrcadla mají `typ: 'k'` a `k` = `st`, `sv` nebo `po`. Kostka (`losuj`) vymyslí celou věc v dané raritě, `cenaSama` spočítá cenu z hodnot, materiálu a vlastnosti (`au` = cena se počítá sama).
 
+## Dones domů (hlavní levely)
+
+Data jsou v `LVD`, ceny v otáčkách v `DC`, novinky před levelem v `DNV`. Běží to na motoru volného točení, příznak je `G.dd`. Tah začíná tam, kde hráč položí prst, a tam se yoyo vrací. Rozbité střepy se navléknou na provázek (`ddSeber`) a počítají se po návratu (`ddDomu`), při ztrátě se vrátí na scénu (`ddZtrata`). Otáčky během tahu nic nedoplní, nové dá jen další roztočení (`G.lives`). Hvězdy jsou v `sv.sd`, režim levelů v `sv.mo`: 0 Dones domů, 1 volné točení, 2 kreslené tahy.
+
+Každý desátý level je souboj s yoyem světa (`ddBoss`). Útoky světů jsou v `BUT`: Reflektor výpad a paprsky, Zrcadlovka výpad s odrazem a velký kruh, Vločka rampouchy, mrazivá vlna a výpad. Zasáhnout jde jen po útoku, když zezlátne. Nový svět dostane svůj řádek v `BUT`.
+
 ## Levely na tahy
 
-Data jsou v `LVH`, novinky s ukázkami v `HNV`, triky v `HT`. Kreslení čáry je v `hKresb`, tvary v ní pozná `hTvary`. Jeden krok letu počítá `hKr` a nic nekreslí, takže se dá level ověřit i bez obrazovky. Co dělají vlastnosti yoya, je v `hSt`, speciály v `ABH` a `hSpec`, stálé vlastnosti v `PASH`, efekty provázků v `SFH`. 3D tělesa jsou v `TELA` (díly: kov, sklo, smalt, světlo), kreslí je `zScena` jedním průchodem do vlastního WebGL plátna a bez WebGL se použije plochá kresba `hKus`. Hvězdy se ukládají do `sv.sh`. Původní levely na volné točení jsou v `LVT` a zapnou se v Nastavení (`sv.sl`).
+Data jsou v `LVH`, novinky s ukázkami v `HNV`, triky v `HT`. Kreslení čáry je v `hKresb`, tvary v ní pozná `hTvary`. Jeden krok letu počítá `hKr` a nic nekreslí, takže se dá level ověřit i bez obrazovky. Co dělají vlastnosti yoya, je v `hSt`, speciály v `ABH` a `hSpec`, stálé vlastnosti v `PASH`, efekty provázků v `SFH`. 3D tělesa jsou v `TELA` (díly: kov, sklo, smalt, světlo), kreslí je `zScena` jedním průchodem do vlastního WebGL plátna a bez WebGL se použije plochá kresba `hKus`. Hvězdy se ukládají do `sv.sh`. Kreslené tahy i původní volné točení (`LVT`) se zapnou v Nastavení.
 
 ## Arkáda
 

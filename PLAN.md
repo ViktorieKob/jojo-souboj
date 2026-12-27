@@ -86,3 +86,11 @@ Trik Kolem světa se zavře tam, kde se překříží provázek, který je vidě
 - Poslední světlo: 45 vteřin, lampy přidávají čas. Nekonečná síň: tři životy, bomby a uteklé střepy. Barevná revue: řady stejné barvy a potlesk.
 - Yoyo rozbíjí i cestou zpátky. Bonusy v kapslích, speciál yoya na tlačítko, návod před první hrou.
 - Dál: žebříček Arkády a zvuky.
+
+## Dones domů (hotovo 27. 12., 30 levelů, místo kreslených tahů)
+
+- Kreslené tahy nebavily, volné točení bylo moc lehké. Nově se rozbité střepy počítají, až je yoyo donese zpátky.
+- Tah začíná tam, kde položím prst, a další tah může začít jinde.
+- Otáčky nic nedoplní, zásahy je stojí. Na level je pár roztočení, hvězdy jsou za ušetřená.
+- Poslední level světa je vždycky boss: yoyo toho světa. Je větší, létá, útočí a za výhru ho dostanu. Každý další svět potřebuje vlastní útoky.
+- Kreslené tahy a volné točení zůstaly v Nastavení. Stav před změnou je ve větvi `zaloha-levely-kreslene`.
