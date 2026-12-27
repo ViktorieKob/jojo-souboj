@@ -11,7 +11,7 @@ Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
 - ✓ Volné točení, ne kreslené tahy. Hraje se na čas a životy, ne na počet tahů.
 - ◐ Level se nesmí vyhrát sám. Obtížnost měří zkušební hráč s lidskými chybami, rozhoduje ale to, jak se hraje prstem.
 - ✓ Otáčky se rozbíjením nedoplňují.
-- ✓ Tah začíná tam, kde položím prst, a další může začít jinde.
+- ✓ Yoyo vylétá vždycky ze středu scény a prst jde položit kamkoliv (změna z 27. 12., dřív tah začínal pod prstem).
 - ✓ Střepy pořád létají.
 
 **Světla**
@@ -49,6 +49,7 @@ Každá mechanika platí stejně na všechno a před levelem, kde se učí, ned�
 
 | Mechanika | Od levelu | Co dělá |
 |---|---|---|
+| Start tahu | 1 | yoyo vylétá vždycky ze středu scény k prstu, ať ho položím kamkoliv; po návratu je zase uprostřed a blízko středu nic nestojí |
 | Náraz | 1 | rozbije střep, klec a nepřítele až na víc nárazů, poklad sebere; červené hlídky se dotknout nesmí |
 | Návrat | 1 | teprve teď se počítá, co yoyo nese; za 5 najednou 1 navíc |
 | Otáčky | 2 | ubývají časem, cestou i zásahy, plné jsou až po návratu |

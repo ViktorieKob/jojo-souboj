@@ -6,7 +6,7 @@ a,b0,N=int(sys.argv[1]),int(sys.argv[2]),int(sys.argv[3]);PR=sys.argv[4].split('
 t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("gc.getContext('webgl',","((a,b)=>null)('webgl',").replace("zc.getContext('webgl',","((a,b)=>null)('webgl',")
 i=t.rindex("requestAnimationFrame(loop)");t=t[:i]+"0"+t[i+len("requestAnimationFrame(loop)"):]
 t=t.replace("let lt=0;","""window.J={get G(){return G},get sv(){return sv},LVD,go,newG,BY,step,back,TOP,W:()=>W,FL:()=>FL,ddCile,ddHot,NEP,ddSvit,
- zac(x,y){G.q={x:cl(x,20,W-20),y:cl(y,TOP(),FL-14)};G.pv={...G.q};G.h={...G.q};G.path=[{...G.q}];G.tc=[];G.st='out'},hyb(x,y){G.tq.push({x,y})},pust(){G.lock=0;if(G.st==='out'){closeSoon();if(G.st==='out')back()}},T(v){T=v}};let lt=0;""",1)
+ zac(x,y){doStredu();G.tq=[{x,y}];G.st='out'},hyb(x,y){G.tq.push({x,y})},pust(){G.lock=0;if(G.st==='out'){closeSoon();if(G.st==='out')back()}},T(v){T=v}};let lt=0;""",1)
 f=f'/home/claude/jt/cl{a}.html';open(f,'w',encoding='utf8').write(t)
 JS=r"""([n,N,pf,YO])=>{const R=Math.random,nor=()=>(R()+R()+R()-1.5)*1.15,P={novacek:{lag:.55,sum:30,v:330,roz:.55,vsim:.12,klid:.8},slaby:{lag:.42,sum:21,v:430,roz:.42,vsim:.4,klid:.55},bezny:{lag:.3,sum:14,v:620,roz:.28,vsim:.7,klid:.35},dobry:{lag:.22,sum:9,v:850,roz:.2,vsim:.9,klid:.2}}[pf],D=(a,b,c,d)=>Math.hypot(a-c,b-d),W=J.W();const o={pok:0,roz:0,w:0,z:[],zb:[],ztr:{},hv:0,sv:[]};
 for(let k=0;k<N;k++){J.sv.lv=30;J.sv.own={start:1,[YO||'start']:1};J.sv.eq=YO||'start';J.go('game');J.newG('run',J.BY[J.sv.eq],n);const G=J.G,L=G.L,TT=G.dd;let T=0,cas=0,hist=[],f=null,cil=null,rozh=0,pauza=.6,lz=G.lives,poc=0;const dt=1/60;
