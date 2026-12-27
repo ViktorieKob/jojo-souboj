@@ -9,7 +9,7 @@ Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
 
 **Ovládání a hraní**
 - ✓ Volné točení, ne kreslené tahy. Hraje se na čas a životy, ne na počet tahů.
-- ◐ Level se nesmí vyhrát sám. Obtížnost zatím zkoušel jen počítač.
+- ◐ Level se nesmí vyhrát sám. Obtížnost měří zkušební hráč s lidskými chybami, rozhoduje ale to, jak se hraje prstem.
 - ✓ Otáčky se rozbíjením nedoplňují.
 - ✓ Tah začíná tam, kde položím prst, a další může začít jinde.
 - ✓ Střepy pořád létají.
@@ -37,6 +37,8 @@ Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
 - Za levely coiny a hvězdy, za svět jeho yoyo.
 - Všechno 3D a ve stylu Reflektor: tma, světlo, broušené plošky, tenké linky.
 - Vlastnosti yoya a provázku musí být při hraní znát.
+- Každý level před nahráním odehraje zkušební hráč (`testy/clovek.py`): reaguje pozdě, míří nepřesně a nestíhá všechno. Nováček má vyhrát aspoň polovinu pokusů, běžný hráč aspoň tři čtvrtiny a pořád přicházet o životy.
+- Útok na provázek je vždycky předem vidět (červená šipka na kraji) a sílí postupně.
 
 ## Co dál, v tomhle pořadí
 
