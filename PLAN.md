@@ -42,6 +42,26 @@ Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
 - Každý level před nahráním odehraje zkušební hráč (`testy/clovek.py`): reaguje pozdě, míří nepřesně a nestíhá všechno. Nováček má vyhrát aspoň polovinu pokusů, běžný hráč aspoň tři čtvrtiny a pořád přicházet o životy.
 - Útok na provázek je vždycky předem vidět (červená šipka na kraji) a sílí postupně.
 
+## Mechaniky: co na co působí a odkdy
+
+Každá mechanika platí stejně na všechno a před levelem, kde se učí, nedělá vůbec nic. Hlídá to `testy/mechaniky.py`: kolečko kreslí nepřesným prstem a zkouší ho na každé věci.
+
+| Mechanika | Od levelu | Co dělá |
+|---|---|---|
+| Náraz | 1 | rozbije střep, klec a nepřítele až na víc nárazů, poklad sebere; červené hlídky se dotknout nesmí |
+| Návrat | 1 | teprve teď se počítá, co yoyo nese; za 5 najednou 1 navíc |
+| Otáčky | 2 | ubývají časem, cestou i zásahy, plné jsou až po návratu |
+| Svícení | 3 | podržení plní kruh, rozdělaný kruh skoro neubývá |
+| Útoky při svícení | 4 | střepy ohlášené šipkou letí na provázek; v rozsvíceném kruhu ho nikdo nepřeřízne |
+| Lovci | 6 | přibývají podle toho, kolik neseš; návrat je odvolá |
+| Speciál a jiskry | 9 | do té doby tlačítko ani jiskry nejsou vidět |
+| Odraz | 11 (Svět 2) | rozbíjí, sbírá i svítí; hlídka mu neublíží, zásahy stojí otáčky |
+| Kolečko | 12 | stačí dojet zpátky k provázku; rozbije vše uvnitř včetně hlídek, klecí a nepřátel, poklady sebere; zamčená klec chce klíč |
+| Kolečko na světlo | 19 | plní se 6 vteřin třikrát rychleji, dosvítit se musí |
+| Mráz | 21 (Svět 3) | kdo stojí, namrzá; pohyb a oheň pomáhají |
+| Střela | 29 | puštění za jízdy; zásahy v letu jsou zdarma, zrychlí i světlo |
+| Tvrdé střepy | Svět 4 | do té doby v levelech nejsou |
+
 ## Co dál, v tomhle pořadí
 
 1. Doladit obtížnost Světů 1 až 3 podle toho, jak se hrají prstem.
