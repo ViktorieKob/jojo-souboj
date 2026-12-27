@@ -14,11 +14,11 @@ for(let k=0;k<N;k++){J.sv.lv=30;J.sv.own={start:1,[YO||'start']:1};J.sv.eq=YO||'
   hist.push({t:T,en:G.en.filter(e=>!e.dead&&!e.cap).map(e=>({x:e.x,y:e.y,t:e.t,ut:e.ut,hunt:e.hunt,g:e.g,tv:e.tv,r:e})),q:{...G.q}});while(hist.length>2&&hist[1].t<T-P.lag)hist.shift();const V=hist[0];
   const q=G.q,vid=e=>!L.tma||D(e.x,e.y,q.x,q.y)<150||e.g||J.ddSvit(e.x,e.y)||R()<.004;
   const cile=()=>{const A=[];if(L.cil||G.dd.B){for(const e of V.en)if(!J.NEP[e.t]&&e.t!=='ozubec'&&e.t!=='rampouch'&&vid(e)&&!e.r.dead)A.push({x:e.x,y:e.y,k:'e',r:e.r,c:e.tv?1.7:e.g?.7:1})}
-   if(L.sv)for(const l of G.lm)if(!l.on)A.push({x:l.x,y:l.y,k:'l',r:l,c:l.p>0?.3:.8});
+   if(L.sv||L.skr)for(const l of G.lm)if(!l.on)A.push({x:l.x,y:l.y,k:'l',r:l,c:l.p>0?.3:.8});
    if(L.ne)for(const e of V.en)if(e.t===L.ne[0]&&!e.r.dead)A.push({x:e.x,y:e.y,k:'n',r:e.r,c:.8});
-   for(const v of G.dd.vec)if(!v.dead&&(v.k==='k'||!(v.zam&&!G.dd.klic)))A.push({x:v.x,y:v.y,k:'v',r:v,c:v.k==='k'?.3:.8});if(!A.length&&!L.sv)for(const e of V.en)if(e.t==='strep')A.push({x:e.x,y:e.y,k:'e',r:e.r,c:1.5});return A};
+   for(const v of G.dd.vec)if(!v.dead&&(v.k==='k'||!(v.zam&&!G.dd.klic)))A.push({x:v.x,y:v.y,k:'v',r:v,c:v.k==='k'?.3:.8});if(!A.length&&!L.sv&&!L.skr)for(const e of V.en)if(e.t==='strep')A.push({x:e.x,y:e.y,k:'e',r:e.r,c:1.5});return A};
   const B=G.dd.B,nes=G.dd.nes.length;
-  if(!f){pauza-=dt;if(pauza<=0&&G.st==='rest'){let A=cile();if(B&&B.st!=='odkryt'&&R()<.5)A=A.filter(c=>D(c.x,c.y,B.x,B.yy)>B.r+50);if(A.length){const s=A.sort((x,y)=>D(x.x,x.y,q.x,q.y)*x.c-D(y.x,y.y,q.x,q.y)*y.c)[Math.min(A.length-1,R()*3|0)],u=R()*6.28,d=60+R()*90;const x=Math.max(24,Math.min(W-24,s.x+Math.cos(u)*d)),y=Math.max(J.TOP()+6,Math.min(J.FL()-20,s.y+Math.sin(u)*d));f={x,y,vx:0,vy:0};J.zac(x,y);cil=s;rozh=P.roz;f.od=T;f.nx=nor()*P.sum;f.ny=nor()*P.sum}else pauza=.2}}
+  if(!f){pauza-=dt;if(pauza<=0&&G.st==='rest'){let A=cile();if(B&&B.st!=='odkryt'&&R()<.5)A=A.filter(c=>D(c.x,c.y,B.x,B.yy)>B.r+50);if(B&&!A.length&&(B.st==='odkryt'||R()<.35))A=[{x:B.x,y:B.yy+(B.st==='odkryt'?0:B.r+90),k:'b0',r:{},c:1}];if(A.length){const s=A.sort((x,y)=>D(x.x,x.y,q.x,q.y)*x.c-D(y.x,y.y,q.x,q.y)*y.c)[Math.min(A.length-1,R()*3|0)],u=R()*6.28,d=60+R()*90;const x=Math.max(24,Math.min(W-24,s.x+Math.cos(u)*d)),y=Math.max(J.TOP()+6,Math.min(J.FL()-20,s.y+Math.sin(u)*d));f={x,y,vx:0,vy:0};J.zac(x,y);cil=s;rozh=P.roz;f.od=T;f.nx=nor()*P.sum;f.ny=nor()*P.sum}else pauza=.2}}
   else{if(G.st!=='out'){f=null;pauza=P.klid+R()*.35;continue}rozh-=dt;
    if(rozh<=0){rozh=P.roz*(.7+R()*.6);f.nx=nor()*P.sum;f.ny=nor()*P.sum;let A=cile();const ut=V.en.filter(e=>(e.ut||e.hunt||e.t==='nuzky'&&!L.ne)&&!e.r.dead&&G.path.some((p,i)=>i%4===0&&D(p.x,p.y,e.x,e.y)<80));
     // vrátit se? otáčky dochází, je co donést, nebo už je provázek naříznutý
