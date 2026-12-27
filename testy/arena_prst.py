@@ -11,12 +11,18 @@ with sync_playwright() as p:
     print('start',pg.evaluate(SC));pg.mouse.move(100,330);pg.mouse.down()
     for x,y in((160,330),(220,300),(220,240),(140,250)):
         pg.mouse.move(x,y,steps=12);pg.wait_for_timeout(260);q=pg.evaluate(SC);print('prst',(x,y),'yoyo od prstu',(q[0]-x,q[1]-y),'otáčky',q[2])
+    m=0;pg.evaluate("J.AZ.E=[];J.AZ.sn=99")
+    for i in range(110):
+        pg.mouse.move(160+math.sin(i/7)*85,250+math.sin(i/14)*40);pg.wait_for_timeout(16);m=max(m,pg.evaluate("J.AZ.P=[],J.AZ.e"));
+    print('rozjezd do plna',round(m,2),'vteřin',round(110*.03,1));pg.evaluate('J.AZ.sn=1')
     pg.wait_for_timeout(2500);print('po klidu',pg.evaluate(SC))
     pg.mouse.move(312,250,steps=10);pg.evaluate("window.c1=J.AZ.x");pg.wait_for_timeout(900);print('u kraje mapa jede',pg.evaluate("J.AZ.x-window.c1|0"));pg.mouse.move(160,280,steps=10);pg.wait_for_timeout(1300)
-    pg.evaluate("J.AZ.E=[];J.AZ.sn=9;J.AZ.H=[[J.AZ.x,J.AZ.y]];window.c0=J.AZ.ch;J.AZ.E.push({t:'uz',x:J.AZ.x,y:J.AZ.y-46,vx:0,vy:0,hp:1,hm:1,r:14,z:0,a:0,c:9,w:9,f:0,h:0,s:0})")
-    r=46*320/393
-    for i in range(46):
-        a=math.pi/2+i/42*2*math.pi;pg.mouse.move(160+math.cos(a)*r,280+(math.sin(a)-1)*r);pg.wait_for_timeout(16)
+    pg.wait_for_timeout(1500);pg.evaluate("J.AZ.P=[];J.AZ.K=[];J.AZ.E=[];J.AZ.sn=9;J.AZ.H=[[J.AZ.x,J.AZ.y]];window.c0=J.AZ.ch;J.AZ.E.push({t:'uz',x:J.AZ.x,y:J.AZ.y-46,vx:0,vy:0,hp:1,hm:1,r:14,z:0,a:0,c:9,w:9,f:0,h:0,s:0})")
+    q=pg.evaluate(SC);x,y=160,280
+    for i in range(60):
+        a=math.pi/2+i/50*2*math.pi;c=pg.evaluate("a=>{const A=J.AZ,e=A.E[0];return e?[(e.x+Math.cos(a)*46-A.x)*A.sc[0],(e.y+Math.sin(a)*46-A.y)*A.sc[0]]:null}",a)
+        if not c:break
+        x+=c[0];y+=c[1];pg.mouse.move(x,y);pg.wait_for_timeout(20)
     pg.wait_for_timeout(200);print('smyčka chytila',pg.evaluate("J.AZ.ch-window.c0"));pg.mouse.up()
     pg.evaluate("J.AZ.nab=J.AZ.V.nb;J.AZ.ko9=[0,1,2]");pg.wait_for_timeout(100);pg.mouse.click(160,300);pg.wait_for_timeout(150);print('speciál klepnutím',pg.evaluate("[J.AZ.nab,Object.keys(J.AZ.bf)]"))
     pg.click('[data-az="?"]');pg.wait_for_timeout(200);t0=pg.evaluate("J.AZ.t");pg.wait_for_timeout(500);print('nápověda stojí',pg.evaluate("J.AZ.t")==t0);pg.click('[data-az=p]');pg.wait_for_timeout(300);print('běží dál',pg.evaluate("J.AZ.t")>t0)

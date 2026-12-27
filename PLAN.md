@@ -23,7 +23,12 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
 
 - **Pohyb:** yoyo je přesně u prstu. Zvednu prst, stojí. Mapa se posouvá, až když jsem blízko kraje.
 - **Smyčka:** objedu nepřítele, provázek se zatáhne. Délka = velikost smyčky, pevnost = síla, pružnost = rychlost. Pět druhů podle nejsilnější vlastnosti.
-- **Náraz:** jízdou se yoyo roztáčí, s plným věncem rozbíjí. Síla, výdrž otáček, velikost, švih.
+- **Co čím (od .29, na přání autorky: sklenice se nesmí rozbíjet stejně jako uzel):**
+  - *Niťové věci jen provázkem:* uzel, jehla, klubko. Náraz je s plným věncem jen odrazí, bez něj bere život.
+  - *Tvrdé věci jen nárazem:* sklenice, náprstek, jehelníček. Smyčka po nich sklouzne, udrží je jen Škrtič nebo kovový provázek.
+  - *Velký uzel* oběma způsoby.
+- **Náraz:** věnec se plní až pořádným rozjezdem (asi vteřina a půl jízdy), každý náraz ho vyprázdní, silné yoyo ztratí míň.
+- **Nápověda se počítá z pravidel hry** (`azCesty`), i s mojí výbavou: kolikrát objet, kolikrát narazit. Ukázka předvádí přesně to, co je napsané. `testy/arena_napoveda.py` porovná všechny nepřátele se všemi yoyi a provázky (1506 kontrol) a všech 26 schopností.
 - **Speciál:** 18 druhů podle yoya, spouští se klepnutím.
 - **Kombo:** zásahy a korálky rychle po sobě násobí body.
 
@@ -56,11 +61,11 @@ Trik se dělá tahem. Nový přijde jednou za tři až osm světů. **Všechny n
 
 **Řetězy triků:** trik do tří vteřin po jiném triku násobí kombo víc než stejný dokola. Opakování jednoho triku násobí míň, ať se vyplatí je střídat.
 
-### Speciály: spouštěč, na který se chce klepnout (další krok)
+### Speciály: spouštěč, na který se chce klepnout (hotovo v .29)
 
 Dole není obdélník, ale **broušený kotouč v barvě yoya**. Korálky se do něj skládají jako drahokamy do prstenu, uprostřed je znak speciálu. Plný kotouč se rozsvítí a roztočí. Klepnutím se rozletí do vlastní animace: každý speciál má jinou barvu, znak, pohyb a zvuk a jeho jméno se na okamžik napíše přes jeviště.
 
-### Materiál provázku: jak vypadá, to umí (další krok)
+### Materiál provázku: jak vypadá, to umí (hotovo v .29, přesný seznam je ve VYBAVA.md)
 
 | Vzhled | Co smyčka udělá navíc |
 |---|---|
@@ -77,7 +82,7 @@ Dole není obdélník, ale **broušený kotouč v barvě yoya**. Korálky se do 
 | vlasec | zatáhne se dřív, stačí skoro uzavřený kruh |
 | bavlna, spletené, přechod | bez efektu, zato jsou levné a mají své délky a síly |
 
-### Propojení (další krok)
+### Propojení (hotovo v .29: výstavka, obchod, editor, nápověda i hra berou totéž)
 
 - **Výstavka a obchod:** u každé věci živá ukázka smyčky, nárazu a speciálu, stejná čísla jako ve hře.
 - **Editor:** záložka Vlastnosti ukazuje rovnou, co z toho ve hře bude: druh smyčky, efekt materiálu, sílu, výdrž, speciál. Tlačítko **Vyzkoušet v aréně** s nepřáteli.

@@ -6,10 +6,10 @@ D='/home/claude/jt/';sz=int(sys.argv[1]);en=sys.argv[2]=='en';jen='jen' in sys.a
 t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("requestAnimationFrame(loop);const dt","if(window.ST)return;requestAnimationFrame(loop);const dt").replace("let lt=0;","window.J={go,azStart,azKrok,azKresli,azSpec,azVl,azTyp,azNep,azKry,azNapo,azDemoSc,ddVyber,settings,setLang,BY,SBY,AZL,T(v){T+=v},cls(){g.fillStyle='#0a0709';g.fillRect(0,0,W,H)},vyb(d){drawVyb(d)},get AZ(){return AZ},get sv(){return sv}};let lt=0;",1).replace('<style>',"<style>@font-face{font-family:Outfit;src:url(outfit.ttf);font-weight:100 900;size-adjust:90%}",1)
 open(D+f'ar{sz}.html','w',encoding='utf8').write(t);I=[]
 BOT="""([i,rk,um,max])=>{J.azStart(i,1);const A=J.AZ;let t=0,c=0,cil=null,cp=null,ua=0,sm=1;const ry=260+um*130;while(t<max&&!A.k){J.T(.016);t+=.016;c-=.016;const V=A.V,z=A.E.filter(e=>!(e.z>0)&&!e.pod),u=A.L.uk[A.uk][0];
- if(c<=0){c=rk*(.6+Math.random()*.8);let fx=0,fy=0;for(const e of[...z,...A.S.map(s=>({x:s.x+s.vx*.25,y:s.y+s.vy*.25,r:5}))]){const dx=A.x-e.x,dy=A.y-e.y,l=Math.hypot(dx,dy)||1,d=l-(e.r||5)-V.R,m=A.e>.6&&(e.st||e.t==='boss'||V.yd>2.5)?0:1;if(d<26){fx+=dx/l*(26-d)/9*um*m;fy+=dy/l*(26-d)/9*um*m}}
+ if(c<=0){c=rk*(.6+Math.random()*.8);let fx=0,fy=0;for(const e of[...z,...A.S.map(s=>({x:s.x+s.vx*.25,y:s.y+s.vy*.25,r:5}))]){const dx=A.x-e.x,dy=A.y-e.y,l=Math.hypot(dx,dy)||1,d=l-(e.r||5)-V.R,m=A.e>=.92&&(e.st||e.t==='boss')?0:1;if(d<26){fx+=dx/l*(26-d)/9*um*m;fy+=dy/l*(26-d)/9*um*m}}
   const ob=z.filter(e=>!e.st&&e.t!=='boss').map(e=>[Math.hypot(e.x-A.x,e.y-A.y),e]).sort((a,b)=>a[0]-b[0])[0],T=u==='v'?A.P:z.filter(e=>e.st||e.t==='boss'),r=T.map(e=>[Math.hypot(e.x-A.x,e.y-A.y),e]).sort((a,b)=>a[0]-b[0])[0];
   if(A.nab>=V.nb&&z.length>1)J.azSpec();cp=null;
-  if((u==='v'||u==='b'||!ob)&&r&&A.e>.7){fx+=(r[1].x-A.x)/r[0]*1.5;fy+=(r[1].y-A.y)/r[0]*1.5}
+  if((u==='v'||u==='b'||!ob)&&r&&A.e>=.94){fx+=(r[1].x-A.x)/r[0]*1.5;fy+=(r[1].y-A.y)/r[0]*1.5}
   else if(ob&&(u!=='k'||ob[0]<120)&&ob[0]<260){cp=ob[1]}
   else{const k=A.K.map(e=>[Math.hypot(e.x-A.x,e.y-A.y),e]).sort((a,b)=>a[0]-b[0])[0];if(k){fx+=(k[1].x-A.x)/(k[0]||1);fy+=(k[1].y-A.y)/(k[0]||1)}}
   fx+=(360-A.x)/900;fy+=(500-A.y)/1200;const l=Math.hypot(fx,fy)||1;cil=[fx/l,fy/l]}
