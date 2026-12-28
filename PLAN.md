@@ -27,7 +27,7 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
   - *Smyčka:* chytí vždy, když nepřítele objedu zhruba ze 4/5, ať je kruh malý, velký nebo křivý. Tyrkysový oblouk kolem něj ukazuje, kolik zbývá. Prázdná smyčka se nezatahuje.
   - *Klidný nepřítel:* dotyk ho jen odrazí, nic nestojí a nezničí ho.
   - *Svítí a má ostny:* dotyk bere život, vždycky, bez ohledu na věnec. Předem se to ohlásí rozsvěcením. Uzel a náprstek chvílemi, jehla při letu, klubko při kutálení, jehelníček kolem výstřelu, Velký uzel při výpadu.
-  - *Niťové věci jen provázkem* (uzel, jehla, klubko), *tvrdé jen nárazem s plným věncem* (sklenice, náprstek, jehelníček; Škrtič a kovový provázek udrží i nepřátele z nich), Velký uzel oběma způsoby. S plným věncem mají tvrdé věci zlatý terč.
+  - *Každý nepřítel má svůj způsob (od 28.2, autorka: „každý nepřítel se zabíjí stejným způsobem“):* uzel objet, tuhý uzel objet víckrát, jehle přetrhnout nit za ní (vystřelí dopředu a srazí, co jí stojí v cestě), klubko chytit za volný konec a tahem rozmotat (koho s ním trefím, toho srazí), náprstek rozrazit s plným věncem (odletí a sráží), jehelníček rozrazit (jeho špendlíky srazí okolí), Velký uzel smyčkou i nárazem. Škrtič a kovový provázek chytí smyčkou úplně každého. Tyrkysová značka = tady to udělej.
   - Každý nový nepřítel se řídí stejným jazykem: ostny a záře = nesahat, oblouk = objíždím, terč = narazit.
 - **Jen kroužit nestačí (od .33, autorka: „když jedu pořád dokola, tak to vždy dám“):** provázek se kroutí jako u skutečného yoya. Po zhruba dvou kolech na jednu stranu se zkroutí a nechytá, srovná ho zatáčka na druhou stranu nebo rovná jízda. Šipka kolem yoya ukazuje kam. Učí se v levelu 2. V testech hraje i hráč, který jen krouží (`JEN KROUŽÍ` v `testy/arena.py`), a od levelu 2 nesmí vyhrávat.
 - **Obtížnost se ladí hráčem s lidskými chybami (od 28.1, autorka: „pátý level je skoro nereálný“):** `testy/arena_clovek.py`. Vidí jen obrazovku a se zpožděním, kruhy kreslí křivě, občas ostny přehlédne, hraje s běžným yoyem se 3 životy. Tři styly: poprvé, krouživý (podle nahrávek autorky), zkušený. Cíl pro hráče poprvé: levely 1 až 5 kolem 85 % a víc, 6 až 9 aspoň 50 %, boss kolem 50 %. Starý bot v `arena.py` je přesný jako stroj, slouží jen na chyby a na to, že kroužení a mávání nevyhrává.
@@ -39,9 +39,12 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
 - **Editor předvádí schopnosti opravdovou arénou** (`azEdNova`): 18 speciálů, 16 stálých schopností a 10 vlastností provázku mají vlastní scénku. Hlídá `testy/editor_ukazky.py`.
 - **Stopy, světla a zrcadla jsou jen na krásu,** v aréně jsou vidět a hodnoty nemění (`testy/arena_ozdoby.py`). Stopa letí za yoyem, světlo barví jeviště, zrcadlo je broušený kruh uprostřed.
 - **Panel ve výstavce se vždycky vejde a neposouvá se** (`testy/vystavka_vejde.py`, šest telefonů i s výřezem).
-- **Nápověda se počítá z pravidel hry** (`azCesty`), i s mojí výbavou: kolikrát objet, kolikrát narazit. Ukázka předvádí přesně to, co je napsané. `testy/arena_napoveda.py` porovná všechny nepřátele se všemi yoyi a provázky (1506 kontrol) a všech 26 schopností.
+- **Nápověda se počítá z pravidel hry** (`azCesty`), i s mojí výbavou: kolikrát objet, kolikrát narazit. Ukázka předvádí přesně to, co je napsané. `testy/arena_napoveda.py` porovná všechny nepřátele se všemi yoyi a provázky (1757 kontrol) a všech 26 schopností.
 - **Speciál:** 18 druhů podle yoya, spouští se klepnutím.
 - **Kombo:** zásahy a korálky rychle po sobě násobí body.
+- **Víc naráz (od 28.2):** kdo padne do 0,8 vteřiny po sobě, patří do jednoho řetězu, ať ho dostala smyčka, jehla, klubko, náprstek nebo speciál. Dva = coin navíc, tři = tlaková vlna, čtyři = nabitý speciál, pět = život. Velký nápis a na chvíli zpomalený čas. Velká smyčka vezme s sebou i ty, které mám objeté aspoň ze dvou pětin.
+- **Vlny místo náhody (od 28.2):** nepřátelé chodí ohlášeně ve tvarech (shluk, řada, had, kruh, kleště) a svítí všichni ze tvaru najednou, takže jde naplánovat, kde je chytit všechny. Mezi vlnami je oddech. Každý level má svoje vlny napsané v `AZL` (`vl`). Další světy dostanou vlastní tvary.
+- **Obtížnost 28.2** (hráč poprvé): levely 1 až 5 92 až 100 %, 6 až 8 78 až 100 %, 9 75 %, boss 78 %. Kroužení dokola, mávání a náhoda od levelu 2 nevyhrají nikdy.
 
 ### Triky: 20 triků na 100 světů
 
@@ -115,7 +118,7 @@ Každý svět má jiný hlavní úkol. Levely 1 až 3 ho naučí, 4 až 7 rozvin
 
 | # | Svět | Hlavní úkol | Překážka | Nepřátelé a jak na ně | Boss | Trik |
 |---|---|---|---|---|---|---|
-| 1 | Zákulisí, kostymérna (hotovo) | rozplétat uzly a navlékat korálky | nit po klubkách zpomaluje | uzel: smyčka. Jehla: smyčka, když míří. Klubko: dvě smyčky nebo náraz. Náprstek: náraz. Jehelníček: mezi špendlíky a hned smyčka | Velký uzel | Smyčka |
+| 1 | Zákulisí, kostymérna (hotovo) | rozplétat uzly a navlékat korálky | nit po klubkách zpomaluje | uzel: smyčka. Tuhý uzel: víc smyček. Jehla: přetrhnout nit. Klubko: chytit konec a táhnout. Náprstek a jehelníček: náraz | Velký uzel | Smyčka |
 | 2 | Zrcadlová síň | **rozsvítit sál:** lampa se zapálí, když ji objedu | tma, vidím jen kolem sebe a kolem rozsvícených lamp | Odraz: dělá všechno zrcadlově po mně, navedu ho do světla. Dvojčata: oba do jedné smyčky | Zrcadlo, které se dělí | |
 | 3 | Ledový sál | **vyprostit věci z ledu:** kostka praskne až na druhý náraz | podlaha klouže | Mrazík: zmrazí mi provázek, trefit nárazem. Rampouch: spadne, kde stojím | Ledové srdce | Cesta kolem světa |
 | 4 | Strojovna | **najít ztracená kolečka** a dotáhnout je provázkem do stroje | pásy unášejí yoyo i provázek | Kleště: přestřihnou provázek, náraz zezadu. Šroubek: zavrtá se do země | Lis | |

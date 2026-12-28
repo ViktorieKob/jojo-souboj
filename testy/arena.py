@@ -10,6 +10,7 @@ BOT="""([i,rk,um,max])=>{J.azStart(i,1);const A=J.AZ;let t=0,c=0,cil=null,cp=nul
   const ob=z.filter(e=>!e.st&&e.t!=='boss').map(e=>[Math.hypot(e.x-A.x,e.y-A.y),e]).sort((a,b)=>a[0]-b[0])[0],T=u==='v'?A.P:z.filter(e=>e.st||e.t==='boss'),r=T.map(e=>[Math.hypot(e.x-A.x,e.y-A.y),e]).sort((a,b)=>a[0]-b[0])[0];
   if(A.nab>=V.nb&&z.length>1)J.azSpec();cp=null;
   if((u==='v'||u==='b'||!ob)&&r&&A.e>=.94&&(u==='v'||J.azVar(r[1])<.3)){fx+=(r[1].x-A.x)/r[0]*1.5;fy+=(r[1].y-A.y)/r[0]*1.5}
+  else if(ob&&(ob[1].t==='jh'||ob[1].t==='kl')){const e=ob[1],k=e.t==='jh';if(e.tah){const a=t*2.2;fx+=Math.cos(a);fy+=Math.sin(a)}else if(e.sto){const x=k?e.x-Math.cos(e.a)*66:e.x+Math.cos(e.kn)*42,y=k?e.y-Math.sin(e.a)*66:e.y+Math.sin(e.kn)*42,l=Math.hypot(x-A.x,y-A.y)||1;if(k&&l<22){fx+=A.vx/200;fy+=A.vy/200}else{fx+=(x-A.x)/l*1.6;fy+=(y-A.y)/l*1.6}}}
   else if(ob&&(u!=='k'||ob[0]<120)&&ob[0]<260){if(cp!==ob[1]&&Math.abs(A.tw||0)>2)sm=A.tw>0?-1:1;cp=ob[1]}
   else{const k=A.K.map(e=>[Math.hypot(e.x-A.x,e.y-A.y),e]).sort((a,b)=>a[0]-b[0])[0];if(k){fx+=(k[1].x-A.x)/(k[0]||1);fy+=(k[1].y-A.y)/(k[0]||1)}}
   fx+=(360-A.x)/900;fy+=(500-A.y)/1200;const l=Math.hypot(fx,fy)||1;cil=[fx/l,fy/l]}
@@ -41,7 +42,7 @@ with sync_playwright() as p:
     print('ukázky',pg.evaluate("[0,1,2,3,4,5,6,8,9].map(i=>{J.azStart(i,2);const A=J.AZ;let t=0,s0=A.dt9,ok=0;while(t<40&&!ok){J.T(.016);J.azKrok(.016);t+=.016;if(A.dk>0)ok=1}return A.demo+' '+t.toFixed(1)}).join(', ')"))
     for i in range(*a[:2]):
         f=lambda q:(lambda A:f"{sum(x[0] for x in A)}/10 zásahů {sum(x[1] for x in A)/10:.1f} kombo {sum(x[2] for x in A)/10:.0f} {sum(x[3] for x in A)/10:.0f}s")([pg.evaluate(BOT,[i,*q,150]) for _ in range(10)])
-        print(i+1,'novacek',f((.42,.55)),'| bezny',f((.2,.9)),'| zbrkly',sum(pg.evaluate(SPL,[i,120]) for _ in range(10)),'/10 | JEN KROUŽÍ',sum(pg.evaluate(KRO,[i,120]) for _ in range(10)),'/10 | NAHODA',sum(pg.evaluate(NAH,[i,120]) for _ in range(10)),'/10')
+        print(i+1,*([] if 'slepe' in sys.argv else ['novacek',f((.42,.55)),'| bezny',f((.2,.9))]),'| zbrkly',sum(pg.evaluate(SPL,[i,120]) for _ in range(10)),'/10 | JEN KROUŽÍ',sum(pg.evaluate(KRO,[i,120]) for _ in range(10)),'/10 | NAHODA',sum(pg.evaluate(NAH,[i,120]) for _ in range(10)),'/10')
     if not jen:pg.evaluate(BOT,[0,.2,.9,90]);pg.wait_for_timeout(1500);sn()
     print('chyby',er)
     if I:

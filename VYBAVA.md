@@ -6,7 +6,7 @@ Sloupec **Oblíbený trik** je zatím plán, všechno ostatní ve hře platí a 
 ## Pět druhů smyčky
 
 - **Smyčka:** Zatáhne se kolem všeho, co objedeš
-- **Škrtič:** Dvojnásobná síla, udrží i tvrdé nepřátele
+- **Škrtič:** Dvojnásobná síla, chytí smyčkou úplně každého
 - **Obří smyčka:** Zasáhne i nepřátele těsně kolem smyčky
 - **Prak:** Chycené vystřelí do ostatních
 - **Past:** Kdo přežije, zůstane na chvíli svázaný
@@ -17,7 +17,7 @@ Sloupec **Oblíbený trik** je zatím plán, všechno ostatní ve hře platí a 
 - **Mrazí:** Kdo smyčku přežije, zamrzne
 - **Jiskří bleskem:** Výboj přeskočí i na dva nepřátele mimo smyčku
 - **Svítí:** Oslní nepřátele u provázku, jsou pomalejší
-- **Kovový:** Smyčka udrží i tvrdé nepřátele (náprstek, jehelníček)
+- **Kovový:** Smyčka chytí úplně každého, i jehlu a náprstek
 - **Zlatý třpyt:** Z chycených padají coiny navíc
 - **Korálky:** Smyčka přitáhne korálky i z okolí
 - **Pulzuje:** Smyčka udeří dvakrát
