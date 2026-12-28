@@ -41,7 +41,56 @@ Platí od 28. 12. 2026. Cíl je 100 světů, tady je prvních 30. Stavíme je po
 | Napětí | útěk, honička, plížení, světlo baterky, tma s lucernou, přežij minutu, křehký náklad |
 | Změna hry | na chvíli hraješ za nepřítele, dvě yoya naráz, obří a maličké yoyo, let, závod s duchem vlastní nejlepší jízdy |
 
-## Rarity a vlastnosti
+## Yoya: proč na nich záleží
+
+Každé yoyo je poskládané z pěti věcí. Všechny musí být v levelu cítit a všechny jsou napsané ve výstavce.
+
+| Co | Podle čeho | Co dělá |
+|---|---|---|
+| **Čísla** | rarita a materiál | skok, rychlost, vznášení, kolik nepřátel srazí jeden švih, srdíčka |
+| **Druhý skok** | materiál | osm druhů, viz níž |
+| **Speciál** | každé yoyo má svůj | 18 druhů, nabíjí se sbíráním |
+| **Stálá vlastnost** | každé yoyo má svou | 16 druhů, platí pořád |
+| **Domov** | svět, ze kterého je | dovednost svého světa umí líp než ostatní (Donut vyletí druhým skokem o 1 yo výš) |
+
+### Co dává rarita (skutečné průměry ve hře)
+
+| Rarita | Skok | Rychlost proti prvnímu yoyu | Vznášení | Nepřátel na švih |
+|---|---|---|---|---|
+| Běžné | 2,5 yo | stejná | 0,1 s | 1 |
+| Neobvyklé | 2,6 yo | o 4 % víc | 0,1 s | 1 |
+| Vzácné | 2,7 yo | o 9 % víc | 0,2 s | 2 |
+| Epické | 2,8 yo | o 12 % víc | 0,2 s | 2 |
+| Legendární | 2,8 yo | o 16 % víc | 0,3 s | 2 |
+| Ultra | 3,2 yo | o 20 % víc | 0,6 s | 3 |
+
+### Druhý skok podle materiálu
+
+| Materiál | Druh | Co udělá |
+|---|---|---|
+| plast, keramika | Odraz | odrazí se podruhé |
+| guma | Pružina | druhý skok je vyšší než první |
+| karbon, průhledný plast | Výpad | vystřelí dopředu a chvilku mu nic neublíží |
+| dřevo, perleť | Kluzák | dlouho se vznáší |
+| kámen, kov | Buchar | dopadem smete nepřátele do 3 yo |
+| sklo, pryskyřice | Střepy | vystřelí dolů pět střepů |
+| svítící plast, hliník | Záře | do dopadu mu nic neublíží |
+| titan (jen ultra) | Trojskok | ve vzduchu skočí ještě dvakrát |
+
+### Jak budou lepší yoya růst s pozdějšími světy
+
+1. **Zkratky pro silnější výbavu (od světa 2).** V každém levelu dvě: vysoká police (potřebuje skok 2,8 yo), silná zeď (3 nepřátelé na švih), daleký kruh (provázek 6,5 yo), úzká chodba pro rychlé. U každé je znak a číslo, které je potřeba. Základní cestou projde každé yoyo, zkratka dá čas a poklad.
+2. **Silnější speciál (svět 3).** Od epických trvá o polovinu déle, u legendárních má druhou fázi.
+3. **Dvě stálé vlastnosti (svět 5).** Legendární a ultra mají místo jedné dvě, které k sobě patří.
+4. **Domov (každý svět).** Yoyo světa je ve svém světě i ve všech dalších nejlepší v jedné dovednosti, takže má smysl i dlouho potom.
+5. **Mistrovství (svět 4).** Yoyo, se kterým hraješ, sbírá zkušenost. Pět stupňů, pátý odemkne vlastní stopu. Oblíbené běžné yoyo se tak vyrovná čerstvému vzácnému, ale nepřeroste ho.
+6. **Sady (svět 6).** Yoyo a provázek z jednoho světa spolu dostanou malý efekt navíc.
+
+### Provázky
+
+Délka (4,7 až 8 yo) platí pro kruhy i pro útok, pružnost vymrští, pevnost drží bránu a madla. Druh švihu: Rovný, Lovec, Bič, Kopí, Skokan, Kolotoč (od legendárních). Provázky jsou v sáčcích.
+
+### Yoya světů
 
 | Světy | Yoyo za svět | Yoyo v obchodě |
 |---|---|---|
@@ -51,7 +100,7 @@ Platí od 28. 12. 2026. Cíl je 100 světů, tady je prvních 30. Stavíme je po
 | 61 až 99 | legendární | epické, diamanty |
 | 100 | ultra | legendární, diamanty |
 
-Každý desátý svět dá yoyo o stupeň vzácnější. Vyšší rarita má lepší součet vlastností, ale vždycky s jednou slabinou, takže i starší yoyo má důvod vzít do ruky. Speciál yoya světa se hodí hned v dalším světě.
+Každý desátý svět dá yoyo o stupeň vzácnější. Speciál yoya světa se hodí hned v dalším světě.
 
 ## Hudba
 

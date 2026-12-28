@@ -17,9 +17,10 @@
 - **Před každým levelem (autorka, 28. 12. 22:56: požadavky z Arény platí i tady):** 1. živá ukázka novinky, 2 až 3 kroky, u každého *co udělat* a *co se stane* s čísly podle mojí výbavy, dole svítí tlačítko, které se právě mačká; 2. doporučené yoyo i provázek s důvodem, tlačítko Vzít, případně co koupit, a **koho potkám, jak ho porazit a co se na něj hodí** (`UK`, `SKNE`, `SKLV`, `skPUI`). „Znovu“ jde rovnou hrát. Totéž je v levelu pod „?“ pro všechny dosavadní novinky a rozehraný level počká. Nový nepřítel = řádek v `SKNE` a `SKPR`, nový level = `UK` a `SKLV`. Hlídá `testy/plosinovka_ukazky.py` (každá ukázka musí předvést, co je napsané).
 - **Srdíčka:** 3 a k tomu, co přidá yoyo (nejvýš 6). Náraz vezme jedno a jede se dál, pád nebo spálení vezme jedno a vrátí k vlajce. V každém levelu leží aspoň jedno na doplnění, u posledního hra varuje. Když dojdou, level končí a karta řekne, co mě dostalo a jak na to.
 - **Dovednosti (autorka, 28. 12. 23:09):** každý svět naučí jednu natrvalo, seznam a techniky jsou v `SVETY.md`. První je dvojitý skok po 5. levelu Cukrárny (`skUmi`, ukázka `UK[10]`), s ním jdou posbírat tajné recepty (`rec`).
-- **Ovládání (autorka, 28. 12. 23:06):** vlevo dráha se šipkami jako v káče, ovladač je moje yoyo z boku a točí se za prstem. **Barva jeviště = barvy nasazeného yoya, jak vypadá z boku** (dva nejsilnější odstíny z obrázku; světla, lízátka, linky, hrany plošin; `jevB`). Pohled je lehce shora, vodorovná plocha je zrcadlo a yoyo se odráží jen v ní, nikdy pod ní. Rekvizity světa si barvu nechávají.
+- **Ovládání (autorka, 28. 12. 23:06):** vlevo dráha se šipkami jako v káče, ovladač je moje yoyo z boku a točí se za prstem, nahoře je nízký oblouk na míření, který se při míření rozsvítí. **Barva jeviště = barvy nasazeného yoya, jak vypadá z boku** (dva nejsilnější odstíny z obrázku; světla, lízátka, linky, hrany plošin; `jevB`). Pohled je lehce shora, vodorovná plocha je zrcadlo a yoyo se odráží jen v ní, nikdy pod ní. Rekvizity světa si barvu nechávají.
 - **Míra yo (nápad autorky, 28. 12. 23:19):** 1 yo = šířka jednoho yoya v levelu (`YO1`, `yoM`). V yo se píše délka provázku, skok i sběr, nikdy v metrech. Provázek má jednu délku (4,7 až 8 yo) a platí pro kruhy i pro útok. V ukázkách a ve zkušebně ji ukazuje pravítko z obrysů yoya.
 - **Míření (autorka, 28. 12. 23:20):** švih letí tam, kam tlačím ovladač, a zabije jen to, čeho se opravdu dotkne. Běžný provázek jen rovně, ostatní umí něco navíc (`skTyp`, `SKT`): Lovec si nepřítele najde sám, Bič švihne obloukem nad hlavu, Kopí prorazí všechny, Skokan přeskočí na dalšího, Kolotoč (od legendárních) opíše kruh. Síla yoya = kolik nepřátel srazí jeden švih. Hlídá `testy/plosinovka_svih.py`.
+- **Yoya musí mít význam (autorka, 28. 12. 23:27):** rozdíly podle rarity a materiálu, osm druhů druhého skoku (`DSKM`, `DSK`), všech 16 stálých vlastností něco dělá (`SKPA`), yoyo světa má Domov (`DOMA`). Celý plán růstu je v `SVETY.md`, část Yoya. Hlídá `testy/plosinovka_yoya.py`.
 - **Zkušebna:** z výstavky, obchodu i editoru vede stejná (`zkUI`): ukázka, nebo „Zkusit sama“ s celým ovládáním.
 - Dál: Muzeum (svět 2) podle `SVETY.md`, k němu hudba od autorky.
 
@@ -367,3 +368,12 @@ Každý svět má vlastní styl čísla podle svého yoya: jiné písmo, tlouš�
 - Kreslené tahy: větev `zaloha-levely-kreslene`, ve hře Nastavení.
 - Původní volné točení: větev `zaloha-levely-toceni` a soubor `zaloha/levely-toceni.html`, ve hře Nastavení.
 - Míření natažením se nelíbilo, je jen v historii.
+
+## Konec levelu, balíčky a sbírka (28. 12.)
+
+- Výsledky jsou scéna, ne tabulka: vlevo jeviště světa, yoyo se spustí na podium a kolem padají věci ze světa, vpravo se rozsvěcují pralinky, bonbony, recept a srdíčka. Kroužek na podlaze = hotové levely světa. Vzhled každého světa určuje `kon` v `SKW` (co padá, do čeho se sbírá). Nový svět musí mít svoje.
+- Po prohře stojí na podiu ten, kdo hráče dostal, a vedle je rada.
+- Balíček jde otevřít rovnou z výsledků. Potom: nasadit, další level, vyzkoušet, hrát znovu, mapa.
+- Sbírka: prstem do stran se věc otáčí, klepnutím stojí nebo se točí. Neznámá postava je jen stín a píše, ve kterém levelu ji hráč potká.
+- Tajný recept: bez dvojitého skoku je zhasnutý a hra řekne, kdy ho hráč získá.
+- Test: `testy/plosinovka_konec.py`.
