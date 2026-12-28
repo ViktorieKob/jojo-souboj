@@ -377,3 +377,7 @@ Každý svět má vlastní styl čísla podle svého yoya: jiné písmo, tlouš�
 - Sbírka: prstem do stran se věc otáčí, klepnutím stojí nebo se točí. Neznámá postava je jen stín a píše, ve kterém levelu ji hráč potká.
 - Tajný recept: bez dvojitého skoku je zhasnutý a hra řekne, kdy ho hráč získá.
 - Test: `testy/plosinovka_konec.py`.
+
+## Viditelná plocha (28. 12.)
+
+Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto bere z `videt()`, které měří skutečně viditelnou část a hlídá změny. Test: `testy/viditelna_plocha.py`.
