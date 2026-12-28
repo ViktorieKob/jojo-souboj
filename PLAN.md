@@ -291,6 +291,8 @@ Pásy mají desky, válečky a na konci drtič, do kterého střepy padají, pro
 ## Měny
 
 - Coiny: běžná měna, zlatý 3D kroužek.
+- **Odměny za level (od 28.7, změřené hráčem s lidskými chybami, `azOdm`):** nasbírané coiny + první dohrání 30 (boss 90) + 10 za každou novou hvězdu, to celé o čtvrtinu víc za každý další svět. Karta výhry ukazuje, z čeho se to skládá. Svět 1 dá kolem 850 coinů, svět 6 kolem 1900. Opakování levelu dá jen nasbírané, 26 až 58.
+- **Hvězda za kombo:** počítá jen sražené věci, korálky kombo jen prodlouží. Cíl jsou tři čtvrtiny všeho, co se dá v levelu srazit (`azKc`). Dřív ji dostal každý.
 - **Dvě měny.** Coiny (kroužek) jen za levely. Diamanty jen z Arkády: letící diamant, nasbírané hvězdy (každý další stojí víc) a jednou za čas za stupeň.
 - **Jeden obchod** pro všechno: yoya, provázky, stopy, světla, zrcadla a balíčky, všude podle rarit. Do vzácných se platí coiny, od epických diamanty. Ultra kousky (duhová stuha, duhový reflektor, duhové zrcadlo) za velký obnos.
 - Koupené světlo a zrcadlo je vidět i ve hře. Ve Výstavce je všechno, co vlastním: yoya, provázky, stopy, světla i zrcadla.
