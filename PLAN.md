@@ -410,3 +410,11 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Zvuky jsou nahrané údery stejných nástrojů a materiálů. Hlasitost obojího je v Nastavení.
 - Hvězdy, laso, výbuch a ozvěna se bez cíle v levelu nespálí. Ve zkušebně se ukážou vždycky a nepřátelé se tam vracejí.
 - Testy: `testy/hudba_levely.py` (hlasitost každého levelu), `testy/hudba_zive.py` (co hraje kde), `testy/plosinovka_bezcile.py`.
+
+## Jednotný vzhled a editor na šířku (29. 12., verze .29.4)
+
+- **Celá šířka je jedno jeviště.** Vlevo scéna, vpravo skleněná deska na dvou provázcích (`--sklo`, `--hrana`), tlačítka z laku (`--kour`, `.go`). Pokračování jeviště kreslí `pozadi9()` na `#poz`. Platí pro menu, mapu, výstavku, obchod, sbírku, nastavení, ukázky, výsledky, Honičku i editor. Nová obrazovka má použít totéž.
+- **Honička:** na vstupu yoyo po diamantu vystřelí a on uhne, pravidla jsou tři živé obrázky (`hoObr`).
+- **Zkušebna:** každá vlastnost má svůj kámen, barvu a jméno. Písmo se zmenší samo, když je popis dlouhý (`zkFit`). Yoyo se podržením úplně zastaví a stojí.
+- **Vlastnosti provázků** platí v levelech (`SKFX`, `svihVl`), test `testy/plosinovka_vlastnosti.py`.
+- **Editor je na šířku** a jeho hodnoty i texty odpovídají dnešní hře (`EDH`). Stará ukázka z arény se nespouští.

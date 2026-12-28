@@ -12,5 +12,11 @@ for vw in[(395,859),(859,395),(320,568)]:
     o=[]
     a,c=st('#zkc');pg.mouse.move(a,c);pg.mouse.down()
     for i in range(1,4):pg.mouse.move(a-(i*34 if v else 0),c+(0 if v else i*34));pg.wait_for_timeout(12)
-    o.append(E("ZK.w.toFixed(1)+JSON.stringify(ZK.d)"));pg.mouse.up();o.append(E("ZK.w.toFixed(0)+(ZK.br||'')+JSON.stringify(ZK.d)"));pg.wait_for_timeout(200);pg.mouse.click(a,c);pg.wait_for_timeout(2600);o.append(E("ZK.w.toFixed(1)"));n=E("cur().n+'/'+curS().n");pg.locator('[data-zkk=y]').last.tap();pg.wait_for_timeout(300);o+=[n,E("cur().n+'/'+curS().n")];pg.locator('.zkd2 .go').tap();pg.wait_for_timeout(700);o+=[drz('#skj'),drz('#skp'),drz('#skk',40,0,600),E("skZ.f")]
+    o.append(E("ZK.w.toFixed(1)+JSON.stringify(ZK.d)"));pg.mouse.up();o.append(E("ZK.w.toFixed(0)+(ZK.br||'')+JSON.stringify(ZK.d)"));pg.wait_for_timeout(200)
+    # podržení s chvějícím se prstem: zastaví se, stojí i po puštění, a znovu se roztočí tahem
+    pg.mouse.move(a,c);pg.mouse.down()
+    for i in range(24):pg.mouse.move(a+(i%3)*2-2,c+(i%2)*3);pg.wait_for_timeout(50)
+    h=[E("ZK.w.toFixed(2)")];pg.mouse.up();pg.wait_for_timeout(500);r0=E("ZK.ro+'/'+ZK.tt");pg.wait_for_timeout(400);h+=[E("ZK.w.toFixed(2)"),E("ZK.ro+'/'+ZK.tt")==r0];pg.mouse.move(a,c);pg.mouse.down()
+    for i in range(1,4):pg.mouse.move(a-(i*34 if v else 0),c+(0 if v else i*34));pg.wait_for_timeout(12)
+    pg.mouse.up();h.append(E("ZK.w.toFixed(1)"));o.append(('podržení',h));pg.mouse.click(a,c);pg.wait_for_timeout(2600);o.append(E("ZK.w.toFixed(1)"));n=E("cur().n+'/'+curS().n");pg.locator('[data-zkk=y]').last.tap();pg.wait_for_timeout(300);o+=[n,E("cur().n+'/'+curS().n")];pg.locator('.zkd2 .go').tap();pg.wait_for_timeout(700);o+=[drz('#skj'),drz('#skp'),drz('#skk',40,0,600),E("skZ.f")]
     pg.locator('[data-zkh="0"]').tap();pg.wait_for_timeout(400);o.append(E("skZ.f"));pg.locator('.zkh [data-go]').tap();pg.wait_for_timeout(300);o.append(E("scr+' '+W"));print(vw,o,er);b.close()
