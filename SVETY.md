@@ -20,8 +20,26 @@ Platí od 28. 12. 2026. Cíl je 100 světů, tady je prvních 30. Stavíme je po
 | Pátý level světa | Základní sáček: jeden provázek |
 | Celý svět | trofej, yoyo světa a Základní sáček |
 | Všech 30 zlatých kousků | druhá trofej a Stříbrný sáček |
+| Všech 10 tajných kousků | třetí trofej a Stříbrný sáček |
 | Každý pátý svět | Zlatý sáček (doplní se se světem 5) |
 | Potkaná postava | objeví se ve sbírce hned, ostatní zůstanou neznámé |
+
+## Dovednosti a techniky
+
+- **V každém světě získáš jednu dovednost natrvalo,** většinou po pátém levelu. Nejdřív se živě předvede, pak ji hned potřebuješ. Dál platí ve všech dalších světech, takže s každým světem přibývá způsobů, jak level projít.
+- **Vracet se má smysl.** V každém levelu visí tajný kousek (v Cukrárně recept), na který dosáhneš, až dovednost máš. Všech deset je třetí trofej a Stříbrný sáček. Recept nejde vzít ani s nejlepším yoyem bez dovednosti (`testy/plosinovka_recepty.py`).
+- **Každý level má aspoň dvě cesty:** bezpečnou a rychlejší, na kterou je potřeba dovednost, speciál nebo lepší provázek.
+- Žádná technika se neopakuje jen v jiném převleku. Když se vrátí, musí se potkat s novou věcí a chovat se jinak.
+
+| Druh | Techniky, ze kterých se skládají levely |
+|---|---|
+| Pohyb | dvojitý skok, odraz od zdi, skluz, dupnutí, vznášení, jízda po stropě, smyčka, vystřelení z děla, jízda na nepříteli |
+| Provázek | houpání, švih, přitažení, lanovka mezi dvěma body, prak, lasování běžící věci, uvázání dvou věcí k sobě, tažení nákladu, přetahovaná |
+| Prostředí | pás, želé, poleva, led, voda, vítr, stoupající láva, mizející plošiny, otáčení celé scény |
+| Čas a rytmus | plošiny na dobu, zpomalení, přetočení zpátky, spolupráce s vlastní minulostí, jízdní řád |
+| Hlavolam přímo v levelu | váhy, zrcadla a paprsek, barvy, pořadí, kopie podle předlohy, elektrický obvod, skládání slov, bludiště se stínem |
+| Napětí | útěk, honička, plížení, světlo baterky, tma s lucernou, přežij minutu, křehký náklad |
+| Změna hry | na chvíli hraješ za nepřítele, dvě yoya naráz, obří a maličké yoyo, let, závod s duchem vlastní nejlepší jízdy |
 
 ## Rarity a vlastnosti
 
@@ -57,6 +75,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** noční cukrárna, lak, lízátka, dorty
 - **Zákon:** poleva chrání před tím, co má stejnou barvu
+- **Nová dovednost:** Dvojitý skok (hotovo, od levelu 6). Ve vzduchu klepni na Skok znovu.
 - **Nepřátelé:** Mravenec Kostka, Vosa Medula, Metla Šlehalka. **Boss:** Velká Metla
 - **Sběr:** bonbony, zlaté pralinky
 - **Yoya:** Donut za svět, Makronka v obchodě. **Provázek:** Cukrová vata, Lékořice
@@ -77,6 +96,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** noční muzeum, vitríny, sametové provazy, lasery
 - **Zákon:** kdo stojí na podstavci, toho kamera nevidí
+- **Nová dovednost:** Spáč. Drž Provázek na zemi, yoyo se točí na místě tak tiše, že ho nikdo nevidí.
 - **Nepřátelé:** Kustod s baterkou, Rytíř, Kamera Oko. **Boss:** Faraon Ticho
 - **Sběr:** zlaté mince, tři masky
 - **Yoya:** Skarab za svět, Amfora v obchodě. **Provázek:** Muzejní lano (rudý samet)
@@ -97,6 +117,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** koncertní sál, obří nástroje, noty ze světla
 - **Zákon:** plošiny existují jen na dobu
+- **Nová dovednost:** Ozvěna. Dupni v rytmu a na chvíli se objeví schované plošiny.
 - **Nepřátelé:** Metronom, Falešná nota, Paličky. **Boss:** Dirigent Forte
 - **Sběr:** noty, tři houslové klíče
 - **Yoya:** Gramodeska za svět, Tamburína v obchodě. **Provázek:** Struna (zlatá, zní při dotyku)
@@ -117,6 +138,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** bílé rámy, tekoucí barvy, obrazy s hloubkou
 - **Zákon:** do obrazu se dá vejít a vyjít jinde
+- **Nová dovednost:** Skok do obrazu. Švih proti ploché věci tě přenese na její druhou stranu.
 - **Nepřátelé:** Kaňka, Štětec, Zloděj v pruzích. **Boss:** Mistr Falzifikát
 - **Sběr:** tuby barev, tři podpisy
 - **Yoya:** Paleta za svět, Kubus v obchodě. **Provázek:** Plátno (barví se podle světa)
@@ -137,6 +159,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** skládaný papír, nůžky, stíny
 - **Zákon:** papír se dá švihem proříznout
+- **Nová dovednost:** Řez. Rychlý švih provázkem prořízne papír, látku i pavučinu.
 - **Nepřátelé:** Papírový drak, Nůžky. **Boss:** Skartovačka
 - **Sběr:** jeřábi z papíru
 - **Yoya:** Origami za svět, Krabice v obchodě. **Provázek:** Papírový řetěz
@@ -147,6 +170,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** mosaz, ciferníky, kyvadla
 - **Zákon:** páčka vrátí čas o pět vteřin
+- **Nová dovednost:** Návrat v čase. Podrž Skok po pádu a vrátíš se o tři vteřiny.
 - **Nepřátelé:** Kyvadlo, Kukačka. **Boss:** Pan Půlnoc
 - **Sběr:** kapesní hodinky
 - **Yoya:** Orloj za svět, Budík v obchodě. **Provázek:** Hodinový řetízek
@@ -157,6 +181,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** led, sníh, polární světlo
 - **Zákon:** na ledu neubrzdíš, u ohně roztaješ
+- **Nová dovednost:** Bruslení. Na hladkém povrchu nabereš rychlost a proneseš ji do skoku.
 - **Nepřátelé:** Mrazík, Sněžná sova. **Boss:** Rampouch Král
 - **Sběr:** vločky
 - **Yoya:** Vločka za svět, Lední kámen v obchodě. **Provázek:** Ledový vlasec
@@ -167,6 +192,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** déšť, neony, zadní uličky
 - **Zákon:** projdeš jen zdí své barvy
+- **Nová dovednost:** Barva. Švihem vezmeš barvu věci a projdeš jejími zdmi.
 - **Nepřátelé:** Dron, Reklama. **Boss:** Vypínač
 - **Sběr:** neonové trubice
 - **Yoya:** Laser za svět, Kazeta v obchodě. **Provázek:** Neonka
@@ -177,6 +203,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** liány, chrám, mlha
 - **Zákon:** liány drží provázek i na vrcholu houpnutí
+- **Nová dovednost:** Liána. Zachytíš se i stropu a rostlin, nejen kruhů.
 - **Nepřátelé:** Chameleon, Dravá kytka. **Boss:** Kamenný jaguár
 - **Sběr:** tygří oči
 - **Yoya:** Tygr za svět, Tukan v obchodě. **Provázek:** Liána
@@ -187,6 +214,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** fialové sklo, odrazy
 - **Zákon:** ovládáš sebe i svůj odraz naráz
+- **Nová dovednost:** Dvojník. Pustíš po provázku druhé yoyo, které zopakuje tvoje tahy.
 - **Nepřátelé:** Strážce, Rozbitá tvář. **Boss:** Dvojník
 - **Sběr:** střepy pravdy
 - **Yoya:** Zrcadlový tunel za svět, Hranol v obchodě. **Provázek:** Stříbrná nit
@@ -197,6 +225,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** mosaz, pára, písty
 - **Zákon:** pára tě nese, dokud tlačí
+- **Nová dovednost:** Pára. V rozběhu se odrazíš od horkého vzduchu a vystřelíš nahoru.
 - **Nepřátelé:** Lis, Šroubek. **Boss:** Kotel Barbar
 - **Sběr:** zlaté šrouby
 - **Yoya:** Ozubené za svět, Píst v obchodě. **Provázek:** Ocelové lanko
@@ -207,6 +236,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** modrá hloubka, bubliny
 - **Zákon:** ve vodě plaveš, bublina je vzduch
+- **Nová dovednost:** Bublina. Ve vzduchu se zavřeš do bubliny a pomalu pluješ.
 - **Nepřátelé:** Medúza, Ústřice, Úhoř. **Boss:** Oliheň Primadona
 - **Sběr:** perly
 - **Yoya:** Perla za svět, Ponorka v obchodě. **Provázek:** Mořská tráva
@@ -217,6 +247,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** rosa, květy, světlušky
 - **Zákon:** květ vyroste, když ho poliješ světlem
+- **Nová dovednost:** Kořen. Zapíchneš provázek do země a vyroste z něj schod.
 - **Nepřátelé:** Šnek, Pavouk. **Boss:** Krtek Barón
 - **Sběr:** světlušky
 - **Yoya:** Květ za svět, Beruška v obchodě. **Provázek:** Popínavá réva
@@ -227,6 +258,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** čedič, láva, jiskry
 - **Zákon:** láva stoupá, nezastavuj se
+- **Nová dovednost:** Žhavý kotouč. Po dlouhém roztočení propálíš led, dřevo i vosk.
 - **Nepřátelé:** Bublina, Lávový krab. **Boss:** Magma
 - **Sběr:** obsidián
 - **Yoya:** Láva za svět, Obsidián v obchodě. **Provázek:** Žhavý drát
@@ -237,6 +269,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** moduly, hvězdy, ticho
 - **Zákon:** gravitaci otočíš spínačem
+- **Nová dovednost:** Otočení gravitace. Dvakrát klepni na Skok a jezdíš po stropě.
 - **Nepřátelé:** Satelit, Zbloudilý robot. **Boss:** Jádro
 - **Sběr:** meteority
 - **Yoya:** Kometa za svět, Kosmonaut v obchodě. **Provázek:** Optické vlákno
@@ -247,6 +280,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** plátno, projektor, filmový pás
 - **Zákon:** film jde zastavit a přetočit
+- **Nová dovednost:** Střih. Na vteřinu zastavíš film a posuneš jednu věc.
 - **Nepřátelé:** Klapka, Kaskadér. **Boss:** Režisér Střih
 - **Sběr:** filmové pásy
 - **Yoya:** Projektor za svět, Popcorn v obchodě. **Provázek:** Filmový pás
@@ -257,6 +291,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** dřevo, nitky, malá okna
 - **Zákon:** tahem za nitku pohneš celou scénou
+- **Nová dovednost:** Loutkář. Provázkem převezmeš nepřítele a chvíli hraješ za něj.
 - **Nepřátelé:** Loutka, Nůžky. **Boss:** Loutkář
 - **Sběr:** dřevěná srdce
 - **Yoya:** Loutka za svět, Paňáca v obchodě. **Provázek:** Loutková nit
@@ -267,6 +302,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** černá a bílá, dlouhé stíny
 - **Zákon:** nepřátelé se hnou, jen když se hneš ty
+- **Nová dovednost:** Jezdec. Skok do L: nahoru a pak ostře do strany.
 - **Nepřátelé:** Pěšec, Jezdec, Věž. **Boss:** Dáma
 - **Sběr:** šachové koruny
 - **Yoya:** Šachy za svět, Věž v obchodě. **Provázek:** Dvojbarevný splet
@@ -277,6 +313,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** disko koule, světelná podlaha
 - **Zákon:** v rytmu jsi rychlejší
+- **Nová dovednost:** Beat. Trefíš úder hudby a další skok je dvojnásobný.
 - **Nepřátelé:** Diskokoule, Vyhazovač. **Boss:** DJ Nula
 - **Sběr:** desky
 - **Yoya:** Disko za svět, Roztleskávačka v obchodě. **Provázek:** Třpytka
@@ -287,6 +324,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** staré knihy, svíčky, žebříky
 - **Zákon:** písmena jsou plošiny a skládají slova
+- **Nová dovednost:** Slovo. Posbíraná písmena položíš jako plošinu.
 - **Nepřátelé:** Mol, Inkoust. **Boss:** Tichý knihovník
 - **Sběr:** zlaté záložky
 - **Yoya:** Kniha za svět, Kalamář v obchodě. **Provázek:** Záložka
@@ -297,6 +335,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** písek, hieroglyfy, pasti
 - **Zákon:** písek se sype a mění cestu
+- **Nová dovednost:** Zrcátko. Na provázku nastavíš zrcadlo a pošleš paprsek za roh.
 - **Nepřátelé:** Skarab, Šipkař. **Boss:** Sfinga
 - **Sběr:** zlatí skarabi
 - **Yoya:** Slunce za svět, Hieroglyf v obchodě. **Provázek:** Zlatý provaz
@@ -307,6 +346,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** šedé nebe, blesky
 - **Zákon:** blesk nabije provázek
+- **Nová dovednost:** Bleskový provázek. Nabitý provázek přeskočí mezi dvěma kruhy sám.
 - **Nepřátelé:** Blesková koule, Kroupa. **Boss:** Hromobití
 - **Sběr:** kapky deště
 - **Yoya:** Blesk za svět, Kapka v obchodě. **Provázek:** Drát hromosvodu
@@ -317,6 +357,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** žhavé železo, kovadliny
 - **Zákon:** rozžhavené yoyo taví, studené unese úder
+- **Nová dovednost:** Kladivo. Z výšky dupneš a prorazíš podlahu.
 - **Nepřátelé:** Kladivo, Uhlík. **Boss:** Kovář
 - **Sběr:** podkovy
 - **Yoya:** Kovadlina za svět, Podkova v obchodě. **Provázek:** Řetěz
@@ -327,6 +368,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** tunely, světla vlaků
 - **Zákon:** vlaky jezdí podle řádu, nauč se ho
+- **Nová dovednost:** Výhybka. Švihem přehodíš koleje i dveře na dálku.
 - **Nepřátelé:** Krtek, Revizor. **Boss:** Poslední vlak
 - **Sběr:** žetony
 - **Yoya:** Žeton za svět, Turniket v obchodě. **Provázek:** Kabel
@@ -337,6 +379,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** karty, klobouky, dým
 - **Zákon:** klobouk tě přenese do jiného
+- **Nová dovednost:** Klobouk. Necháš na místě značku a kdykoliv se k ní přeneseš.
 - **Nepřátelé:** Králík, Karta. **Boss:** Velký Iluze
 - **Sběr:** esa
 - **Yoya:** Klobouk za svět, Karta v obchodě. **Provázek:** Hedvábný šátek
@@ -347,6 +390,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** ocel, lasery, zlato
 - **Zákon:** ticho: rychlý pohyb spustí poplach
+- **Nová dovednost:** Tichý krok. Po zemi jedeš bez zvuku, senzory tě neslyší.
 - **Nepřátelé:** Kamera, Zámek. **Boss:** Ředitel
 - **Sběr:** cihličky zlata
 - **Yoya:** Trezor za svět, Ingot v obchodě. **Provázek:** Titanové lano
@@ -357,6 +401,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** koleje, žárovky, výšky
 - **Zákon:** rychlost si neseš z kopce dál
+- **Nová dovednost:** Smyčka. V plné rychlosti vyjedeš zeď i celý kruh.
 - **Nepřátelé:** Utržený vozík, Klaun. **Boss:** Smrtící smyčka
 - **Sběr:** zlaté jízdenky
 - **Yoya:** Vozík za svět, Balonek v obchodě. **Provázek:** Kolejnice
@@ -367,6 +412,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** drúzy, ozvěny
 - **Zákon:** tón rozezní krystaly na chvíli jako plošiny
+- **Nová dovednost:** Tón. Podržením Provázku zazpíváš a krystaly ztuhnou na most.
 - **Nepřátelé:** Krystalový krab, Netopýr. **Boss:** Královna drúza
 - **Sběr:** ametysty
 - **Yoya:** Ametyst za svět, Geoda v obchodě. **Provázek:** Křišťálová nit
@@ -377,6 +423,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** černé slunce, zlatý okraj
 - **Zákon:** světlo a stín se střídají a mění, co je pevné
+- **Nová dovednost:** Stín. Proměníš se ve stín a projdeš pod dveřmi.
 - **Nepřátelé:** Požírač světla, Stín. **Boss:** Černé slunce
 - **Sběr:** sluneční prstence
 - **Yoya:** Zatmění za svět, Měsíc v obchodě. **Provázek:** Sluneční vlákno
@@ -387,6 +434,7 @@ Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skla
 
 - **Vzhled:** zlato, samet, všechna světla
 - **Zákon:** všechno, co ses naučila ve světech 1 až 29
+- **Nová dovednost:** Cesta kolem světa. Provázek opíše celý kruh a spustí všechny naučené dovednosti naráz.
 - **Nepřátelé:** hosté ze všech světů. **Boss:** První yoyo
 - **Sběr:** zlaté masky
 - **Yoya:** Zlatá maska za svět, Reflektor v obchodě. **Provázek:** Zlatá nit
