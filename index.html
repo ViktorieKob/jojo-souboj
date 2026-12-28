@@ -2,6 +2,7 @@
 <html lang="cs"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <title>YOYO</title>
+<link rel="apple-touch-icon" sizes="180x180" href="ikona-180.png"><link rel="icon" type="image/png" sizes="192x192" href="ikona-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="YOYO"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0a0709">
 <meta name="claude:search" content="Mobilní arkáda s yoyem na tmavém pódiu pod reflektorem. Hráč táhne roztočené yoyo prstem, rozbíjí s ním střepy a provázkem obkružuje a chytá nepřátele do smyček. První svět s 10 levely a hvězdami, obchod se 3D yoyi a 40 provázky v šesti raritách, balíčky s rozbalováním, zkušebna na roztáčení a kombinování. Yo-yo string loop arcade game.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
 <style>
@@ -1356,7 +1357,7 @@ const miss=(a,b)=>en?`You need ${kc(b-a)} more coins`:`Chybí ti ${kc(b-a)} z ${
 const KEYS={"3da3705eaa0bf4baef01e5d75c326b029e260cc17eb91d5d563ec0fe62938be0":"q","9823097804df19e00b4cca0b901cf5045b9a6c7f2acec687e04ca86c14e0ec63":"h","de454a11f51785bee657d1c579d60e403811e327d559b78568cdf8443c3baa48":"z","46dd814434c54c8a46732d061f59d310c2381871246e615abc96781b883ac849":"d","5df6c13a261f2ce13bca7658ff9298586a34a92a7ec6aed5dd75c3bcc7120757":"k","aeb52bfa24d89d1b12b818d3f3393180c8b6da97d1d28f8e3d4627acfaa2af96":"e","7d955c19240ca780b44164fe0042fea2c78303654db4e11a9aeaeb4974497c3b":"c","ea863c76f2a18f7e4a6d2ceb014a7f31c261dd1e71ef479f97f246d5999a339f":"y","505399140fb65ad14837b43a2cdb0fee3e808ab70602cdf34a3b9d9e6cf5e349":"s","90059d015891f462a58ed20726dcc024e40fcbd409ae9081ac0b3c5be5cb92c8":"p","d9b28435fcea134aca6ffe52c4f0b2ba132245ec9409cdd92b602e03111d36c7":"w","d4011e56defb0d7dcffbae2a50f7149c6cd551552bb9bbcfb4853baaf2d9f095":"l","075b69fe1fee567e18aab10704c5deaa87386ca7abfdaa1e496f9302a9b17fb9":"t","d5f1f92d86bf4247276575c09dab574c7308097569097d9a404c70e72dba842b":"v","a92f0d171e992b61180b2fc6f7c9322a40344fbe374a67d3f3552f47d76f4a57":"n","07c73fed38282424cc16f7ca711f236420d0c8641f0d1ffb8ab52e43ce7c4c16":"*"};
 async function unlock(v){v=v.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');let ok='';try{const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(v||'-'),'PBKDF2',false,['deriveBits']),b=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode('jojo-souboj'),iterations:300000},k,256);ok=KEYS[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')]}catch{}if(ok){if(ok==='*'){TS.forEach(q=>sv.tu[q[0]]=1);sv.tu.e=1}else if(ok==='e'){sv.tu.e=1;save();snd(600,.3,'triangle',1200);edNew=true;return go('menu')}else{sv.tu[ok]=1;if(!sv.t[ok])prep(ok)}save();snd(600,.3,'triangle',1200);testCard()}else{const e=$('#cm');if(e){e.textContent=tt('Tenhle kód neplatí');$('#code').value=''}}}
 // Aktualizace na webu: verze.txt se porovná s VER, stará kopie v mezipaměti se obejde adresou s ?v=
-const VER='2026.12.28.31',WEB=/github\.io$/.test(location.hostname);let newVer='';
+const VER='2026.12.28.32',WEB=/github\.io$/.test(location.hostname);let newVer='';
 async function checkVer(){if(!WEB)return;try{const r=await fetch('verze.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(/^[0-9.]+$/.test(v)&&v!==VER){newVer=v;$('#upd').hidden=scr!=='menu'}}catch{}}
 async function update(){const b=$('#ub');if(b)b.textContent=tt('Stahuji…');save();try{await fetch(location.pathname,{cache:'reload'})}catch{}location.replace(location.pathname+'?v='+Date.now())}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkVer()});
@@ -5523,7 +5524,7 @@ function specKrok(dt,V){const S=Q.sp;for(const k in S)S[k]=Math.max(0,S[k]-dt);Q
 function skok(v=vyb().j){if(P.run)v=Math.min(v,13.9);P.vy=v;P.gr=0;P.co=0;P.bu=0;P.sq=-.25;P.sk=1;sum(260,1.2,.12,.16,760)}
 /* ===== krok ===== */
 function krok(dt){for(const p of FXp){p.t+=dt;p.vy-=16*dt;p.x+=p.vx*dt;p.y+=p.vy*dt}FXp=FXp.filter(p=>p.t<p.l);if(rT>0&&(rT-=dt)<=0)$('#skr').style.opacity=0;if(!P)return;
- if(ST==='konec'){P.vx*=1-dt*3;P.x+=P.vx*dt;P.rot-=(P.vx+3)*dt/RY;ocas(dt);return}if(ST!=='hra')return;Q.cas+=dt;
+ if(ST==='konec'){P.sq*=Math.exp(-dt*11);P.vx*=1-dt*3;P.x+=P.vx*dt;P.rot-=(P.vx+3)*dt/RY;ocas(dt);return}if(ST!=='hra')return;Q.cas+=dt;
  if(P.mr){if(DE===3){ocas(dt);return}P.mr-=dt;$('#skz').style.opacity=P.mr<.28?1:0;if(P.mr<=.02&&Q.zi<=0){ST='nic';$('#skz').style.opacity=0;skProhra({pr:Q.pr,pc:Math.round(cl(P.x/L.cil,0,.99)*100)});return}if(P.mr<=.02){const c=L.ck_.filter(c=>c.on).at(-1),x=Math.max(c?c.x:1,Q.zach??-99);na(x);{const s=L.so.find(s=>s.g&&s.x<x&&s.X>x);if(s)P.y=s.Y+RY}$('#skz').style.opacity=0;cam.x=P.x+2}return}
  const V=vyb(),c=P.la?null:cil_();P.cil=c;P.im=Math.max(0,P.im-dt);P.tl=Math.max(0,(P.tl||0)-dt);
  if(K.jt){P.bu=.13;K.jd=1}K.jt=0;P.bu-=dt;P.co-=dt;
@@ -5549,7 +5550,7 @@ function krok(dt){for(const p of FXp){p.t+=dt;p.vy-=16*dt;p.x+=p.vx*dt;p.y+=p.vy
  // pohyb a země
  const by=P.gr,vy0=P.vy;P.na=null;const r=pohyb(P,HX,RY,P.vx*dt,P.vy*dt,pevne(1),1);if(r&1){if(P.run&&!(P.tl>0)){pad(C.bi,'zed');return}if(!(P.tl>0))P.vx=0}if(r&4)P.vy=Math.min(0,P.vy);
  if(r&2){if(!by&&vy0<-6){P.sq=cl(-vy0/60,.1,.3);sum(170,1,.12,.08,90)}P.vy=0;P.gr=1;P.co=.1;if(P.bc){P.bc=0;Q.vl=.5;zvuk('vybuch',.5);jis(P.x,P.y-.4,26,C.lin,9);for(const o of cile(3.5))zab(o,C.lin)}}else{if(by&&P.vy<=0)P.co=.1;P.gr=0}
- P.sq*=Math.exp(-dt*11);P.rot-=(vis?P.vx*.6+9*P.dir:P.vx)*dt/RY;
+ if(cur().m!=='guma')P.sq=0;P.sq*=Math.exp(-dt*11);P.rot-=(vis?P.vx*.6+9*P.dir:P.vx)*dt/RY;
  // kostka cukru
  {const k=L.ko;if(!k.hot&&!k.no){k.vy-=GR*dt;if(P.la?.t!=='ko')k.vx*=Math.exp(-dt*9);const q=pohyb(k,.62,.62,k.vx*dt,k.vy*dt,pevne(0));if(q&2){if(k.vy<-9){sum(120,1,.3,.12,60);jis(k.x,k.y-.6,14,C.cu,4)}k.vy=0}if(q&1)k.vx=0;if(k.y<-.75){jis(k.x,0,20,C.cu,6);Object.assign(k,{x:k.x0,y:k.y0,vx:0,vy:0});P.la=null;rad(ntx(['Kostka se rozpustila. Nahoře je nová.','The cube melted. There is a new one up there.']),3)}if(Math.abs(k.x-L.de.x)<.42&&k.y<1){k.hot=1;k.x=L.de.x;P.la=null;Q.on[1]=1;cink(700,.08,.9);jis(k.x,.3,30,C.mat,6);rad(ntx(['Teče! Teď do máty.','It flows! Now for the mint.']),2.5)}}
   const s=k.hot||P.gr&&Math.abs(P.x-L.de.x)<.8;if(s&&!Q.de)sum(150,2,.2,.1,90);Q.de=s;if(!k.hot)Q.on[1]=0;const f=L.fo.find(f=>f.de);if(f)f.on=cl(f.on+(s?dt*2:-dt*1.6),0,1)}
