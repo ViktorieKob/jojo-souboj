@@ -1,6 +1,6 @@
 from playwright.sync_api import sync_playwright
 import sys,json
-BOT="""(o)=>{const kit_=o.kit,rk=o.rk;let sd=o.sd||1;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;kit=kit_;hraj();const log=[];let n=0,lx=0,lj=0,wait=0,ph=0,last=0;const D=[];
+BOT="""(o)=>{const kit_=o.kit,rk=o.rk;let sd=o.sd||1;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;sv.y=kit_?4:0;sv.p=kit_?3:0;hraj();const log=[];let n=0,lx=0,lj=0,wait=0,ph=0,last=0;const D=[];
 const press=k=>{if(!K[k]){K[k]=1;K[k+'t']=1}};let hold=0,re=[];
 for(;n<120*300&&ST==='hra';n++){
  if(P.mr){if(!last){D.push([+P.x.toFixed(1),+P.y.toFixed(1)]);last=1}krok(1/120);K.j=K.p=0;hold=0;continue}last=0;
@@ -37,6 +37,6 @@ for(;n<120*300&&ST==='hra';n++){
 return{konec:ST,cas:+Q.cas.toFixed(1),pady:D.slice(0,9),bon:Q.bo,zl:Q.zl.join(''),x:P.x|0,log:log.slice(-14)}}"""
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);pg=b.new_page(viewport={'width':859,'height':395});er=[];pg.on('pageerror',lambda e:er.append(str(e)[:500]));pg.route('**fonts.g*/**',lambda r:r.abort())
-    pg.goto('file:///home/claude/skok/index.html');pg.wait_for_timeout(500);pg.evaluate("window.ST_=1")
+    pg.goto('file:///home/claude/jojo-souboj/plosinovka/index.html');pg.wait_for_timeout(500);pg.evaluate("window.ST_=1")
     for o in json.loads(sys.argv[1]):print(o,pg.evaluate(BOT,o))
     print(er[:4]);b.close()

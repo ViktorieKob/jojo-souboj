@@ -4,10 +4,10 @@ function zvStart(){if(!ac){try{ac=new(window.AudioContext||webkitAudioContext)()
 function sum(f,q,v,l,f2=f){if(!ac)return;const t=ac.currentTime,s=ac.createBufferSource(),b=ac.createBiquadFilter(),g=ac.createGain();s.buffer=ac.sum;s.loop=true;b.type='bandpass';b.Q.value=q;b.frequency.setValueAtTime(f,t);b.frequency.exponentialRampToValueAtTime(f2,t+l);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+l);s.connect(b).connect(g).connect(ac.destination);s.start(t,Math.random()*.5);s.stop(t+l)}
 function cink(f,v=.05,l=.35){if(!ac)return;const t=ac.currentTime;for(const[m,a]of[[1,1],[2.76,.35],[5.4,.12]]){const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f*m;g.gain.setValueAtTime(v*a,t);g.gain.exponentialRampToValueAtTime(.0005,t+l/m**.5);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+l)}}
 /* ===== hráč ===== */
-const VYB=[{R:5.6,j:13.5,st:0},{R:8,j:14.8,st:1}],K={x:0,y:0,j:0,p:0,jt:0,pt:0},GR=34,RY=.55,HX=.42;
-let kit=0,ST='menu',T=0,P,Q,cam={x:1,y:3,z:0},FXp=[],rT=0;
+const K={x:0,y:0,j:0,p:0,jt:0,pt:0},GR=34,RY=.55,HX=.42;
+let ST='menu',T=0,P,Q,cam={x:1,y:3,z:0},FXp=[],rT=0;
 const novy=()=>{Q={bo:0,zl:[0,0,0],ck:0,cas:0,pad:0,on:[1,0],de:0,br:0,brT:0,jede:0};for(const o of[...L.bo,...L.zl,...L.mr,...L.vo])o.pr=0;for(const m of L.mr)m.X=m.x,m.s=1;for(const v of L.vo)v.X=v.x,v.Y=v.y;Object.assign(L.ko,{x:L.ko.x0,y:L.ko.y0,vx:0,vy:0,hot:0});for(const c of L.ck_)c.on=0;na(1)};
-const na=x=>{P={x,y:RY,vx:0,vy:0,gr:0,dir:1,rot:0,gl:0,la:null,sv:0,co:0,bu:0,sq:0,st:VYB[kit].st,run:0,mr:0,im:0,oc:Array.from({length:7},(_,i)=>[x-i*.1,RY,0,0])};if(L.ko.x!==L.ko.x0&&!L.ko.hot)Object.assign(L.ko,{x:L.ko.x0,y:L.ko.y0,vx:0,vy:0});Q.br=Q.brT=0};
+const na=x=>{P={x,y:RY,vx:0,vy:0,gr:0,dir:1,rot:0,gl:0,la:null,sv:0,co:0,bu:0,sq:0,st:vyb().st,run:0,mr:0,im:0,oc:Array.from({length:7},(_,i)=>[x-i*.1,RY,0,0])};if(L.ko.x!==L.ko.x0&&!L.ko.hot)Object.assign(L.ko,{x:L.ko.x0,y:L.ko.y0,vx:0,vy:0});Q.br=Q.brT=0};
 L.ck_=L.ck.map(x=>({x,on:0}));
 const jis=(x,y,n,c,v=5,r=.13)=>{for(let i=0;i<n;i++){const a=Math.random()*TAU,s=v*(.3+Math.random()*.7);FXp.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s+1.5,z:Math.random()*1.4-.4,c,l:.35+Math.random()*.4,t:0,r:r*(.6+Math.random())})}};
 const KB=[C.kre,C.kar,C.mat],BB=[C.mal,C.pis,C.kar,C.mod,C.fia];
@@ -20,14 +20,14 @@ function pohyb(e,hx_,hy,dx,dy,so,hr){let r=0;
    if(e.x<(s.x+s.X)/2)e.x=s.x-hx_-.0005;else e.x=s.X+hx_+.0005;r|=1}}
  const sp=e.y-hy;e.y+=dy;for(const s of so){if(e.x+hx_>s.x&&e.x-hx_<s.X&&e.y+hy>s.y&&e.y-hy<s.Y){if(dy<=0&&sp>=s.Y-.06){e.y=s.Y+hy;r|=2;e.na=s}else if(!s.je&&dy>0&&e.y<s.y){e.y=s.y-hy-.001;r|=4}}}return r}
 function posun(k,dx){const o=pevne(0);pohyb(k,.62,.62,dx,0,o)}
-function pad(d){if(P.mr||ST!=='hra')return;if(P.im>0&&!d)return;if(P.st&&!d){P.st=0;P.im=1.3;jis(P.x,P.y,26,C.bi,7);sum(900,2,.2,.2,300);return}P.mr=.62;P.la=null;Q.pad++;jis(P.x,P.y,34,d||C.zelS,8,.16);sum(500,1,.3,.35,90);try{navigator.vibrate?.(40)}catch(e){}}
-const cil_=()=>{const R=VYB[kit].R,m=L.ma,k=L.ko;if(P.run)return null;const d=(x,y)=>Math.hypot(x-P.x,y-P.y);if(Q.br<1&&!Q.brT&&d(m.x,m.y)<R&&P.x<m.x+.3)return{t:'ma'};if(!Q.on[1]&&!k.hot&&d(k.x,k.y)<R&&!(P.gr&&d(k.x,k.y)<1.5))return{t:'ko'};let b=null,bd=R;for(const h of L.hk){const v=d(h.x,h.y);if(v<R&&h.y>P.y+.4){const w=v-Math.sign(h.x-P.x)*P.dir*1.2;if(w<bd)bd=w,b=h}}return b&&{t:'hk',h:b}};
-function skok(v=VYB[kit].j){P.vy=v;P.gr=0;P.co=0;P.bu=0;P.sq=-.25;P.sk=1;sum(260,1.2,.12,.16,760)}
+function pad(d){if(P.mr||ST!=='hra')return;if(P.im>0&&!d)return;if(P.st>0&&!d){P.st--;P.im=1.3;jis(P.x,P.y,26,C.bi,7);sum(900,2,.2,.2,300);return}P.mr=.62;P.la=null;Q.pad++;jis(P.x,P.y,34,d||C.zelS,8,.16);sum(500,1,.3,.35,90);try{navigator.vibrate?.(40)}catch(e){}}
+const cil_=()=>{const R=vyb().R,m=L.ma,k=L.ko;if(P.run)return null;const d=(x,y)=>Math.hypot(x-P.x,y-P.y);if(Q.br<1&&!Q.brT&&d(m.x,m.y)<R&&P.x<m.x+.3)return{t:'ma'};if(!Q.on[1]&&!k.hot&&d(k.x,k.y)<R&&!(P.gr&&d(k.x,k.y)<1.5))return{t:'ko'};let b=null,bd=R;for(const h of L.hk){const v=d(h.x,h.y);if(v<R&&h.y>P.y+.4){const w=v-Math.sign(h.x-P.x)*P.dir*1.2;if(w<bd)bd=w,b=h}}return b&&{t:'hk',h:b}};
+function skok(v=vyb().j){P.vy=v;P.gr=0;P.co=0;P.bu=0;P.sq=-.25;P.sk=1;sum(260,1.2,.12,.16,760)}
 /* ===== krok ===== */
 function krok(dt){T+=dt;for(const p of FXp){p.t+=dt;p.vy-=16*dt;p.x+=p.vx*dt;p.y+=p.vy*dt}FXp=FXp.filter(p=>p.t<p.l);if(rT>0&&(rT-=dt)<=0)$('#rada').style.opacity=0;if(!P)return;
  if(ST==='konec'){P.vx*=1-dt*3;P.x+=P.vx*dt;P.rot-=(P.vx+3)*dt/RY;ocas(dt);return}if(ST!=='hra')return;Q.cas+=dt;
  if(P.mr){P.mr-=dt;$('#zt').style.opacity=P.mr<.28?1:0;if(P.mr<=.02){const c=L.ck_.filter(c=>c.on).at(-1);na(c?c.x:1);$('#zt').style.opacity=0;cam.x=P.x+2}return}
- const V=VYB[kit],c=P.la?null:cil_();P.cil=c;P.im=Math.max(0,P.im-dt);P.tl=Math.max(0,(P.tl||0)-dt);
+ const V=vyb(),c=P.la?null:cil_();P.cil=c;P.im=Math.max(0,P.im-dt);P.tl=Math.max(0,(P.tl||0)-dt);
  if(K.jt)P.bu=.13;K.jt=0;P.bu-=dt;P.co-=dt;
  // provázek
  if(K.pt&&!P.la&&!(P.sv>0)&&!P.run){if(c){P.la={...c,l:0};const h=bod(P.la);P.la.L=Math.hypot(h[0]-P.x,h[1]-P.y);if(c.t==='hk'&&!P.gr)P.la.L=Math.max(1.4,P.la.L*.94);cink(1500,.03,.2);sum(1800,3,.08,.12,700)}else{P.sv=.3;P.hit=0;sum(700,1.5,.14,.2,2400)}}K.pt=0;
@@ -60,10 +60,11 @@ function krok(dt){T+=dt;for(const p of FXp){p.t+=dt;p.vy-=16*dt;p.x+=p.vx*dt;p.y
  L.zl.forEach((z,i)=>{if(!z.pr&&Math.hypot(z.x-P.x,z.y-P.y)<1.1){z.pr=1;Q.zl[i]=1;jis(z.x,z.y,40,C.zl,8,.16);cink(780,.08,.8);cink(1170,.06,1);rad('Zlatá pralinka!',1.8);hu()}});
  for(const q of L.ck_)if(!q.on&&P.x>q.x-.3&&P.x<q.x+4&&P.gr){q.on=1;P.st=V.st;jis(q.x,2.4,22,C.zelS,5);cink(620,.05,.5)}
  // nepřátelé
- for(const m of L.mr){if(m.pr){m.pr+=dt;continue}m.X+=m.s*1.9*dt;if(m.X>m.b)m.s=-1;if(m.X<m.a)m.s=1;const dx=Math.abs(P.x-m.X),dy=P.y-RY;if(dx<.88&&dy<.95&&dy>-.3){if(P.vy<-.5&&dy>.12){m.pr=.01;P.vy=K.j?13:9.5;P.sk=0;P.gr=0;jis(m.X,.6,22,C.cu,6);sum(240,1.4,.3,.14,120)}else pad()}}
+ for(const m of L.mr){if(m.pr){m.pr+=dt;continue}m.X+=m.s*1.9*dt;if(m.X>m.b)m.s=-1;if(m.X<m.a)m.s=1;const dx=Math.abs(P.x-m.X),dy=P.y-RY;if(dx<.88&&dy<.95&&dy>-.3){if(P.vy<-.5&&dy>.12){m.pr=.01;poznam('mra',1);P.vy=K.j?13:9.5;P.sk=0;P.gr=0;jis(m.X,.6,22,C.cu,6);sum(240,1.4,.3,.14,120)}else pad()}}
  for(const v of L.vo){if(v.pr){v.pr+=dt;v.Y-=v.pr*14*dt;continue}v.X=v.x+Math.sin(T*1.3)*.9;v.Y=v.y+Math.sin(T*2.6)*.35;if(Math.hypot(v.X-P.x,v.Y-P.y)<.92)pad()}
- if(P.sv>0){P.sv-=dt;const d=Math.sin(cl(P.sv/.3,0,1)*Math.PI)*3.6;P.sd=d;for(const o of[...L.vo,...L.mr])if(!o.pr){const x=o.X,y=o.Y??.5;if((x-P.x)*P.dir>-.3&&(x-P.x)*P.dir<d+.6&&Math.abs(y-P.y)<1.3){o.pr=.01;jis(x,y,24,o.Y?C.kar:C.cu,7);sum(1100,2,.25,.14,300)}}}
+ if(P.sv>0){P.sv-=dt;const d=Math.sin(cl(P.sv/.3,0,1)*Math.PI)*3.6;P.sd=d;for(const o of[...L.vo,...L.mr])if(!o.pr){const x=o.X,y=o.Y??.5;if((x-P.x)*P.dir>-.3&&(x-P.x)*P.dir<d+.6&&Math.abs(y-P.y)<1.3){o.pr=.01;poznam(o.Y?'vos':'mra',1);jis(x,y,24,o.Y?C.kar:C.cu,7);sum(1100,2,.25,.14,300)}}}
  L.me.forEach((m,i)=>{const a=T*2.1,x=m.x+Math.cos(a)*m.r,y=m.y+Math.sin(a)*m.r*.95;m.X=x;m.Y=y;if(Math.hypot((x-P.x),(y-P.y)*.7)<.95)pad()});
+ for(const m of L.mr)if(!m.pr&&Math.abs(P.x-m.X)<6)poznam('mra');for(const v of L.vo)if(Math.abs(P.x-v.x)<6)poznam('vos');for(const m of L.me)if(Math.abs(P.x-m.x)<6)poznam('met');
  for(const s of L.st)if(Math.abs(P.x-s.x)<.62&&P.y-RY<.72&&P.y>0)pad();
  for(const z of L.ze)if(Math.abs(P.x-z.x)<1.1&&P.y-RY<.55&&P.vy<=0){P.vy=20;P.gr=0;P.co=0;P.sk=0;z.t=T;P.sq=-.35;jis(z.x,.6,18,C.malS,7);sum(200,2,.25,.25,900)}
  for(const q of RAD)if(!q.v&&P.x>q[0]){q.v=1;rad(q[1],q[0]>120&&q[0]<130?5.5:6.5)}
