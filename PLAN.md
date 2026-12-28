@@ -21,7 +21,7 @@
 - **Míra yo (nápad autorky, 28. 12. 23:19):** 1 yo = šířka jednoho yoya v levelu (`YO1`, `yoM`). V yo se píše délka provázku, skok i sběr, nikdy v metrech. Provázek má jednu délku (4,7 až 8 yo) a platí pro kruhy i pro útok. V ukázkách a ve zkušebně ji ukazuje pravítko z obrysů yoya.
 - **Míření (autorka, 28. 12. 23:20):** švih letí tam, kam tlačím ovladač, a zabije jen to, čeho se opravdu dotkne. Běžný provázek jen rovně, ostatní umí něco navíc (`skTyp`, `SKT`): Lovec si nepřítele najde sám, Bič švihne obloukem nad hlavu, Kopí prorazí všechny, Skokan přeskočí na dalšího, Kolotoč (od legendárních) opíše kruh. Síla yoya = kolik nepřátel srazí jeden švih. Hlídá `testy/plosinovka_svih.py`.
 - **Yoya musí mít význam (autorka, 28. 12. 23:27):** rozdíly podle rarity a materiálu, osm druhů druhého skoku (`DSKM`, `DSK`), všech 16 stálých vlastností něco dělá (`SKPA`), yoyo světa má Domov (`DOMA`). Celý plán růstu je v `SVETY.md`, část Yoya. Hlídá `testy/plosinovka_yoya.py`.
-- **Zkušebna:** z výstavky, obchodu i editoru vede stejná (`zkUI`): ukázka, nebo „Zkusit sama“ s celým ovládáním.
+- **Zkušebna:** z výstavky, obchodu i editoru vede stejná (`zkUI`).
 - Dál: Muzeum (svět 2) podle `SVETY.md`, k němu hudba od autorky.
 
 Jeden společný plán. Hlavní hra je **Aréna**. Nápady na všech 100 světů jsou v `SVETY.md`, seznam všech yoyí a provázků ve `VYBAVA.md`.
@@ -389,7 +389,7 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - **Míří se všemi směry**, i dolů. Test `testy/plosinovka_mireni.py`.
 - **Speciál:** tlačítko má jeho znak a jméno, před levelem i na začátku je napsané, co umí. Klepnutí na nenabitý ho jen vysvětlí.
 - **Ukázka** před levelem má stejné ovladače jako hra.
-- **Zkušebna:** vlevo yoyo visí na provázku a roztáčí se tahem dolů, klepnutím stojí. Vpravo se rovnou hraje. Nahoře se přepíná yoyo a provázek. Test `testy/plosinovka_zkusebna.py`.
+- **Zkušebna** má dvě obrazovky (`skZ.f`): 0 výběr (yoyo visí na provázku, vlevo co umí yoyo, vpravo co umí provázek, přepíná se dole pod palci), 1 zkoušení s celým ovládáním. Test `testy/plosinovka_zkusebna.py`.
 - **Hlasitost:** Nastavení má dva posuvníky, Hudba a Zvuky (`sv.vh`, `sv.vz`).
 - **Hra z plochy:** iPhone tam hlásí menší výšku, `STA()` v `videt()` to srovná.
 - Rozhodnutí o hudbě: v levelech bude skládaná hudba se skutečnými nástroji jako v Mourkovi, Suno zůstane jen v menu.
@@ -402,3 +402,11 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Trať se staví po úsecích, každý má jiné jeviště (`HKUL`).
 - Testy: `testy/honicka.py` (roboti), `testy/honicka_dotyk.py`.
 - Kód na všechno teď přepínače i zapne, kromě Nového hráče. Triky a Výhra z Testování pryč.
+
+## Hudba Cukrárny (29. 12., verze .29.3)
+
+- Levely, boss a Honička mají skládanou hudbu z opravdových nástrojů (`hudba/nastroje.json`, objekt `NAS9`). Každý level má svou tóninu, tempo a sólový nástroj, přidává se u nepřátel a k cíli, boss má vlastní skladbu ve třech stupních podle svého života. Honička zrychluje s časem.
+- Suno `menu.mp3` hraje v nabídce, v mapě, v obchodě a při výběru ve zkušebně. `hra.mp3` a `boss.mp3` slouží jen jako záloha, když se nástroje nestáhnou.
+- Zvuky jsou nahrané údery stejných nástrojů a materiálů. Hlasitost obojího je v Nastavení.
+- Hvězdy, laso, výbuch a ozvěna se bez cíle v levelu nespálí. Ve zkušebně se ukážou vždycky a nepřátelé se tam vracejí.
+- Testy: `testy/hudba_levely.py` (hlasitost každého levelu), `testy/hudba_zive.py` (co hraje kde), `testy/plosinovka_bezcile.py`.

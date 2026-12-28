@@ -9,7 +9,8 @@ for vw in[(395,859),(859,395),(320,568)]:
         q=pg.locator(s).bounding_box();return q['x']+q['width']/2,q['y']+q['height']/2
     def drz(s,dx=0,dy=0,ms=350):
         a,c=st(s);pg.mouse.move(a,c);pg.mouse.down();pg.mouse.move(a-(dy if v else -dx),c+(dx if v else dy)) if dx or dy else None;pg.wait_for_timeout(ms);r=E("SK_().t.P.x.toFixed(2)+' '+SK_().t.P.y.toFixed(2)+' '+SK_().t.K.p+' '+SK_().t.K.j");pg.mouse.up();return r
-    o=[drz('#skj'),drz('#skp'),drz('#skk',40,0,600)]
+    o=[]
     a,c=st('#zkc');pg.mouse.move(a,c);pg.mouse.down()
     for i in range(1,4):pg.mouse.move(a-(i*34 if v else 0),c+(0 if v else i*34));pg.wait_for_timeout(12)
-    o.append(E("ZK.w.toFixed(1)+JSON.stringify(ZK.d)"));pg.mouse.up();o.append(E("ZK.w.toFixed(0)+(ZK.br||'')+JSON.stringify(ZK.d)"));pg.wait_for_timeout(200);pg.mouse.click(a,c);pg.wait_for_timeout(2600);o.append(E("ZK.w.toFixed(1)"));n=E("cur().n+'/'+curS().n");pg.locator('[data-zkk=y]').last.tap();pg.wait_for_timeout(300);o+=[n,E("cur().n+'/'+curS().n")];pg.locator('.zkh [data-go]').tap();pg.wait_for_timeout(300);o.append(E("scr+' '+W"));print(vw,o,er);b.close()
+    o.append(E("ZK.w.toFixed(1)+JSON.stringify(ZK.d)"));pg.mouse.up();o.append(E("ZK.w.toFixed(0)+(ZK.br||'')+JSON.stringify(ZK.d)"));pg.wait_for_timeout(200);pg.mouse.click(a,c);pg.wait_for_timeout(2600);o.append(E("ZK.w.toFixed(1)"));n=E("cur().n+'/'+curS().n");pg.locator('[data-zkk=y]').last.tap();pg.wait_for_timeout(300);o+=[n,E("cur().n+'/'+curS().n")];pg.locator('.zkd2 .go').tap();pg.wait_for_timeout(700);o+=[drz('#skj'),drz('#skp'),drz('#skk',40,0,600),E("skZ.f")]
+    pg.locator('[data-zkh="0"]').tap();pg.wait_for_timeout(400);o.append(E("skZ.f"));pg.locator('.zkh [data-go]').tap();pg.wait_for_timeout(300);o.append(E("scr+' '+W"));print(vw,o,er);b.close()
