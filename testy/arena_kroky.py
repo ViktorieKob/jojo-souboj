@@ -12,10 +12,10 @@ with sync_playwright() as p:
         x=D+f'ak_{sz}.png';pg.screenshot(path=x);I.append(Image.open(x).convert('RGB'))
     pg.evaluate("window.ST=1;J.sv.t.l=1");pg.wait_for_timeout(80)
     KR="n=>{for(let i=0;i<n;i++){J.T(.016);if(i>n-3)J.cls();J.azKresli(.016)}}"
-    for i,ks in((0,'s v o c'),(1,'z r'),(2,'m y'),(3,'k x'),(4,'n c'),(5,'t c'),(6,'y c'),(7,'s c'),(8,'c'),(9,'c')):
+    for i,ks in((0,'s v o c'),(1,'z r'),(2,'m y'),(3,'k x'),(4,'n c'),(5,'t c'),(6,'y c'),(7,'s c'),(8,'c'),(9,'c'),(10,'l c'),(11,'s j c'),(13,'u c'),(15,'y i'),(19,'u y c')):
         for k in ks.split():
             pg.evaluate("""([i,k])=>{J.azStart(i,2);const A=J.AZ;if(k==='k'||k==='x')k==='x'?0:0;let n=0;while(A.jen&&A.jen!==k&&n++<9000){J.T(.016);J.azKrok(.016)}n=0;
-              while(n++<3000){J.T(.016);J.azKrok(.016);const e=A.E[0];if(k==='s'&&e&&Math.abs(e.ob)>3.4||k==='c'&&A.dz||k==='o'&&e&&e.vv||k==='m'&&A.P[0]&&A.P[0].mt||k==='v'&&A.mb&&A.mb.n>2&&A.mb.t>.3||k==='n'&&A.kp===1||k==='t'&&e&&e.td>90||k==='z'&&A.zkr||k==='r'&&A.kp>1.3||k==='k'&&A.nab>=A.V.nb-2||k==='x'&&A.kp>1.2||k==='y'&&A.e>.94&&A.rm)break}}""",[i,k]);pg.evaluate(KR,5);sn()
+              while(n++<3000){J.T(.016);J.azKrok(.016);const e=A.E[0];if(k==='s'&&e&&Math.abs(e.ob)>3.4||k==='c'&&A.dz||k==='o'&&e&&e.vv||k==='m'&&A.P[0]&&A.P[0].mt||k==='l'&&A.LM[0].on||k==='j'&&A.jm||k==='u'&&n>70||k==='i'&&A.LM[0].zz>1.5||k==='v'&&A.mb&&A.mb.n>2&&A.mb.t>.3||k==='n'&&A.kp===1||k==='t'&&e&&e.td>90||k==='z'&&A.zkr||k==='r'&&A.kp>1.3||k==='k'&&A.nab>=A.V.nb-2||k==='x'&&A.kp>1.2||k==='y'&&A.e>.94&&A.rm)break}}""",[i,k]);pg.evaluate(KR,5);sn()
     pg.evaluate("J.azStart(6,1);J.cls();J.azKresli(.016);J.azNapo()");pg.evaluate("document.querySelector('#card').scrollTop=520;[...document.querySelectorAll('.azuk')][0].scrollIntoView({block:'center'})");pg.wait_for_timeout(200);sn()
     pg.evaluate("window.ST=0");pg.click('.azuk >> nth=0');pg.wait_for_timeout(600);print('ukázka z nápovědy',pg.evaluate("[J.AZ.demo,!!J.AZ.zpH]"));pg.click('#azd [data-az=j]');pg.wait_for_timeout(300);print('zpět',pg.evaluate("[J.AZ.demo||'',J.AZ.i,J.AZ.pz]"));pg.click('[data-az=p]');pg.wait_for_timeout(200);print('hraje dál',pg.evaluate("J.AZ.pz"))
     print('chyby',er);w,h=I[0].size;n=6;R=-(-len(I)//n);o=Image.new('RGB',(w*n,h*R))

@@ -41,6 +41,7 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
 - **Panel ve výstavce se vždycky vejde a neposouvá se** (`testy/vystavka_vejde.py`, šest telefonů i s výřezem).
 - **Nápověda se počítá z pravidel hry** (`azCesty`), i s mojí výbavou: kolikrát objet, kolikrát narazit. Ukázka předvádí přesně to, co je napsané. `testy/arena_napoveda.py` porovná všechny nepřátele se všemi yoyi a provázky (1757 kontrol) a všech 26 schopností.
 - **Ukázky objíždějí přesně po vyznačeném kruhu (od 28.3, podle nahrávky autorky):** yoyo nesmí v ukázce jet přes nepřítele (`azKruz`). Hlídá `testy/arena_napoveda.py` na 768 ukázkách s různou výbavou.
+- **Svět 2, Zrcadlová síň (od 28.4):** levely 11 až 20 v `AZL`, `lm` = počet lamp, `lo` = kolik svítí od začátku, `ds` = kdo chodí mimo vlny. Novinky: 11 lampa, 12 dvojčata, 14 Odraz, 16 zhasínadlo, 20 Velké zrcadlo. Úkol „rozsviť lampy“ počítá ty, co právě svítí. Když svítí všechny, sál se rozjasní. Zrcadlová podlaha, fialová opona. Hráč poprvé: levely 11 až 18 nad 85 %, 19 a 20 nejtěžší. Kroužení, mávání ani náhoda nevyhrají.
 - **Speciál:** 18 druhů podle yoya, spouští se klepnutím.
 - **Kombo:** zásahy a korálky rychle po sobě násobí body.
 - **Víc naráz (od 28.2):** kdo padne do 0,8 vteřiny po sobě, patří do jednoho řetězu, ať ho dostala smyčka, jehla, klubko, náprstek nebo speciál. Dva = coin navíc, tři = tlaková vlna, čtyři = nabitý speciál, pět = život. Velký nápis a na chvíli zpomalený čas. Velká smyčka vezme s sebou i ty, které mám objeté aspoň ze dvou pětin.
@@ -120,7 +121,7 @@ Každý svět má jiný hlavní úkol. Levely 1 až 3 ho naučí, 4 až 7 rozvin
 | # | Svět | Hlavní úkol | Překážka | Nepřátelé a jak na ně | Boss | Trik |
 |---|---|---|---|---|---|---|
 | 1 | Zákulisí, kostymérna (hotovo) | rozplétat uzly a navlékat korálky | nit po klubkách zpomaluje | uzel: smyčka. Tuhý uzel: víc smyček. Jehla: přetrhnout nit. Klubko: chytit konec a táhnout. Náprstek a jehelníček: náraz | Velký uzel | Smyčka |
-| 2 | Zrcadlová síň | **rozsvítit sál:** lampa se zapálí, když ji objedu | tma, vidím jen kolem sebe a kolem rozsvícených lamp | Odraz: dělá všechno zrcadlově po mně, navedu ho do světla. Dvojčata: oba do jedné smyčky | Zrcadlo, které se dělí | |
+| 2 | Zrcadlová síň (hotovo, 28.4) | **rozsvítit sál:** lampa se zapálí, když ji objedu | tma, vidím jen kolem sebe a kolem rozsvícených lamp, ostny září vždycky | Dvojčata: obě do jedné smyčky. Odraz: do stran jede opačně než já, navedu ho do zlatého kruhu lampy. Zhasínadlo: rozrazit, než zhasne lampu | Velké zrcadlo: nalákat ke svítící lampě, oslněné rozrazit, lampa pak zhasne | |
 | 3 | Ledový sál | **vyprostit věci z ledu:** kostka praskne až na druhý náraz | podlaha klouže | Mrazík: zmrazí mi provázek, trefit nárazem. Rampouch: spadne, kde stojím | Ledové srdce | Cesta kolem světa |
 | 4 | Strojovna | **najít ztracená kolečka** a dotáhnout je provázkem do stroje | pásy unášejí yoyo i provázek | Kleště: přestřihnou provázek, náraz zezadu. Šroubek: zavrtá se do země | Lis | |
 | 5 | Ohňostroj | **zapálit rachejtle** plamenem, který nesu na provázku | plamen dohořívá | Prskavka: chytím ji a vybuchne ostatním. Bouchač: nechat v klidu a objet zdálky | Kometa | |
