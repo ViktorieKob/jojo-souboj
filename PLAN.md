@@ -393,3 +393,12 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - **Hlasitost:** Nastavení má dva posuvníky, Hudba a Zvuky (`sv.vh`, `sv.vz`).
 - **Hra z plochy:** iPhone tam hlásí menší výšku, `STA()` v `videt()` to srovná.
 - Rozhodnutí o hudbě: v levelech bude skládaná hudba se skutečnými nástroji jako v Mourkovi, Suno zůstane jen v menu.
+
+## Honička za diamantem (29. 12.)
+
+- Nahradila obě staré arkády. Diamanty jsou jen odsud. Otevře se po 2. levelu.
+- Yoyo jede samo, diamant ujíždí (`H9.D`). Přiblíží bonbony, sražení nepřátelé a turbo, zdrží náraz a pád. Chytí se provázkem, když je na dosah. Nad 30 utekl.
+- Cena roste s počtem chycených v jedné jízdě: 1, 1, 2, 2, 3 až 5. Rekord `sv.ar.h`. S půjčenými věcmi se nic neukládá.
+- Trať se staví po úsecích, každý má jiné jeviště (`HKUL`).
+- Testy: `testy/honicka.py` (roboti), `testy/honicka_dotyk.py`.
+- Kód na všechno teď přepínače i zapne, kromě Nového hráče. Triky a Výhra z Testování pryč.
