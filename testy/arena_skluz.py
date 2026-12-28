@@ -12,7 +12,7 @@ with sync_playwright() as p:
         T('touchStart',200,500)
         for i in range(n):T('touchMove',200+i*d*.6,500-i*d);pg.wait_for_timeout(w)
     P="[J.AZ.x|0,J.AZ.y|0,!!J.AZ.sl]"
-    tah(12,16,16);T('touchEnd');pg.wait_for_timeout(60);print('po puštění',pg.evaluate(P));pg.wait_for_timeout(400);print('klouže dál',pg.evaluate(P));T('touchStart',200,500);pg.wait_for_timeout(60);print('dotyk zastaví',pg.evaluate(P));T('touchEnd')
+    tah(6,42,10);T('touchEnd');pg.wait_for_timeout(60);print('po puštění',pg.evaluate(P));pg.wait_for_timeout(400);print('klouže dál',pg.evaluate(P));T('touchStart',200,500);pg.wait_for_timeout(60);print('dotyk zastaví',pg.evaluate(P));T('touchEnd')
     tah(12,8,16);pg.wait_for_timeout(500);T('touchEnd');pg.wait_for_timeout(60);print('pomalé puštění',pg.evaluate(P))
     pg.evaluate("window.ST=1");pg.wait_for_timeout(100)
     for q in ([20,0,200,0],[21,1,250,1],[23,1,300,1],[25,0,160,1],[27,1,200,2],[29,0,1,0]):
