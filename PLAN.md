@@ -1,5 +1,13 @@
 # YOYO: plán
 
+## Nový směr (28. 12. večer, autorka): YOYO jako plošinovka na šířku
+
+- Dnešní hra (Aréna, 70 levelů) se nezahazuje, půjde spustit z nastavení. Mapa, obchod, výbava, editor, coiny, diamanty a účty zůstanou, jen se přestaví na šířku.
+- Hraje se přímo za yoyo. Míchá se skákání jako v Mariovi, rytmus a tempo Geometry Dash a úkoly na způsob ohně a vody. Úkoly jsou **přímo v plošinovce**, žádné samostatné obrazovky jako v Mourkovi. Není to hra pro děti.
+- Provázek je hlavní věc: houpání na kruzích, švih po nepříteli, přitahování kostek a madel. Lepší yoyo a provázek levely ulehčí (dosah, skok, náraz navíc), každý level ale jde projít i se základní výbavou.
+- Světy: Cukrárna, Muzeum, Hudba, Galerie a další. Každý má vlastní prostředí, nepřátele, rekvizity i předměty ke sbírání.
+- Zkušební level Cukrárna je ve složce `plosinovka/` (sestaví se `sestav.sh`, testy `testy/plosinovka_*.py`). Až ho autorka schválí, přestaví se zbytek hry.
+
 Jeden společný plán. Hlavní hra je **Aréna**. Nápady na všech 100 světů jsou v `SVETY.md`, seznam všech yoyí a provázků ve `VYBAVA.md`.
 Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém hotovém a vyzkoušeném kroku se nahrávají obě místa.
 

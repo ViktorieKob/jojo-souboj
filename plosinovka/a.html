@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>YOYO na šířku, zkouška</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--c:#7ff5dc;--g:#ffcf5a;--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%;margin:0;overflow:hidden;background:#0b0709;color:#f5f3f0;font:400 16px/1.3 Outfit,Arial,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:none}
+#a{position:fixed;left:0;top:0;overflow:hidden;transform-origin:0 0}#a.ot{--st:env(safe-area-inset-right,0px);--sr:env(safe-area-inset-bottom,0px);--sb:env(safe-area-inset-left,0px);--sl:env(safe-area-inset-top,0px)}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+button{font:inherit;color:inherit;background:#0b0709a0;border:1px solid #ffffff40;border-radius:0;min-height:44px;padding:0 14px;cursor:pointer;touch-action:none}button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#hud{position:absolute;left:calc(14px + var(--sl));right:calc(14px + var(--sr));top:calc(10px + var(--st));display:flex;align-items:center;gap:14px;pointer-events:none;text-shadow:0 1px 4px #000}#hud button{pointer-events:auto}#hud .s{flex:1}#hud b{font-weight:500;font-size:19px;white-space:nowrap}
+#zl{display:flex;gap:5px}#zl i{width:16px;height:16px;transform:rotate(45deg);border:1.5px solid #ffffff70}#zl .y{background:var(--g);border-color:#fff3c8;box-shadow:0 0 10px var(--g)}
+.o{position:absolute;pointer-events:none;background:#0b070966;border:1.5px solid #ffffff55;display:grid;place-items:center;place-content:center;font-weight:500;gap:2px}
+.o svg{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#pk{left:calc(16px + var(--sl));bottom:calc(16px + var(--sb));width:178px;height:92px;clip-path:polygon(16px 0,calc(100% - 16px) 0,100% 16px,100% calc(100% - 16px),calc(100% - 16px) 100%,16px 100%,0 calc(100% - 16px),0 16px);border:0;background:#0b0709a0}#pk::after{content:'';position:absolute;inset:0;background:linear-gradient(#ffffff2c,#ffffff08);clip-path:inherit}
+#pk b{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px;background:linear-gradient(140deg,#e9fffa,var(--c) 45%,#2f8f7d);clip-path:polygon(29% 0,71% 0,100% 29%,100% 71%,71% 100%,29% 100%,0 71%,0 29%);z-index:1}
+.k{clip-path:polygon(29% 0,71% 0,100% 29%,100% 71%,71% 100%,29% 100%,0 71%,0 29%);border:0;background:linear-gradient(140deg,#ffffff40,#ffffff14 50%,#ffffff26);isolation:isolate}.k::before{content:'';position:absolute;inset:2px;clip-path:inherit;background:#140c10d0;z-index:-1}.k.on::before,.k.m::before{background:var(--b)}.k.on{color:#0b0709}
+#bj{--b:var(--c);right:calc(16px + var(--sr));bottom:calc(16px + var(--sb));width:104px;height:104px;font-size:17px}#bj svg{width:34px}
+#bp{--b:var(--g);right:calc(128px + var(--sr));bottom:calc(16px + var(--sb));width:92px;height:92px;font-size:15px}#bp svg{width:30px}#bp.m{color:#0b0709;background:#fff}
+#rada{position:absolute;left:50%;top:calc(62px + var(--st));transform:translateX(-50%);width:max-content;max-width:min(560px,80%);padding:7px 16px;background:#0b0709c4;border-left:2px solid var(--g);font-size:17px;line-height:1.25;opacity:0;transition:opacity .25s;pointer-events:none}
+#karta{position:absolute;inset:0;display:grid;place-content:center end;padding:12px calc(34px + var(--sr)) 12px 12px;background:linear-gradient(270deg,#0b0709f2 26%,#0b070900 74%)}#karta>div{display:grid;gap:11px;width:min(360px,46vmax)}h1{margin:0;font-weight:300;font-size:46px;letter-spacing:.2em;line-height:1}#karta h2{margin:0;font-weight:400;font-size:28px;line-height:1.1}#karta p{margin:0;color:#cfc8c4;font-size:15px}
+.go{background:var(--c);color:#08110f;border-color:var(--c);font-weight:600;font-size:20px;min-height:54px}.v{display:grid;grid-template-columns:1fr 1fr;gap:0}.v button{text-align:left;padding:7px 12px;line-height:1.2}.v button+button{border-left:0}.v small{display:block;font-size:13px;color:#bdb5b0}.v [aria-pressed=true]{background:#f5f3f0;color:#0b0709}.v [aria-pressed=true] small{color:#3c3532}
+#karta dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:5px 20px;font-size:17px}#karta dd{margin:0;font-weight:500}
+#zt{position:absolute;inset:0;background:#0b0709;opacity:0;pointer-events:none;transition:opacity .16s}
+</style></head><body><div id="a"><canvas id="c" aria-label="Herní scéna"></canvas><div id="zt"></div>
+<div id="hud" hidden><button id="kon">Konec</button><b id="bo"></b><span id="zl"><i></i><i></i><i></i></span><span class="s"></span><button id="hu">Hudba</button></div>
+<div id="ov" hidden><div class="o" id="pk"><b></b></div><div class="o k" id="bp"><svg viewBox="0 0 24 24"><circle cx="17" cy="5" r="3"/><path d="M15 7C9 9 14 14 8 15"/><circle cx="6" cy="18" r="3.500"/></svg>Provázek</div><div class="o k" id="bj"><svg viewBox="0 0 24 24"><path d="M12 20V5M5 11l7-7 7 7"/></svg>Skok</div></div><div id="rada" role="status"></div><div id="karta"></div></div>
+<script>
