@@ -6,7 +6,12 @@
 - Hraje se přímo za yoyo. Míchá se skákání jako v Mariovi, rytmus a tempo Geometry Dash a úkoly na způsob ohně a vody. Úkoly jsou **přímo v plošinovce**, žádné samostatné obrazovky jako v Mourkovi. Není to hra pro děti.
 - Provázek je hlavní věc: houpání na kruzích, švih po nepříteli, přitahování kostek a madel. Lepší yoyo a provázek levely ulehčí (dosah, skok, náraz navíc), každý level ale jde projít i se základní výbavou.
 - Světy: Cukrárna, Muzeum, Hudba, Galerie a další. Každý má vlastní prostředí, nepřátele, rekvizity i předměty ke sbírání.
-- Zkušební level Cukrárna je ve složce `plosinovka/` (sestaví se `sestav.sh`, testy `testy/plosinovka_*.py`). Až ho autorka schválí, přestaví se zbytek hry.
+- **Hotovo v 28.23: plošinovka je hlavní hra v `index.html`** (modul `SK_()`, světy `SKW`). Složka `plosinovka/` je původní zkouška, dál se neupravuje. Aréna a starší hry jdou zapnout v Nastavení, Hra.
+- Na šířku jsou: hlavní stránka, světy, level, obchod, výstavka, sbírka, nastavení (`LSS`, `orient()`; když je telefon na výšku, otočí se celá hra). **Zbývá na šířku: editor, zkušebna, balíčky při rozbalování, arkáda.**
+- Sbírka: poznané postavy a trofeje každého světa. Trofej přinese yoyo nebo provázek toho světa (`tf`): dort = Donut, bonboniéra = Pralinka, dóza = Makronka, třešnička = Cukrová vata, koruna = Lékořice.
+- Každé yoyo světa vypadá jako věc z toho světa (tvary `liz, donut, mak, pap`, přidané kousky `EXT`). Totéž provázky.
+- Vlastnosti výbavy jsou v levelu znát (`vyb()`): délka = dosah, pružnost = vymrštění, pevnost = jak dlouho zůstane brána, síla = dosah švihu, výdrž = vznášení při drženém Skoku, švih = skok a rychlost, velikost = sběr z dálky, životy = nárazy navíc, speciál se nabíjí bonbony.
+- Dál: víc levelů Cukrárny s boss levelem, pak Muzeum, Hudba, Galerie. Každý svět vlastní nepřátelé, úkoly, sběr, yoya i provázky.
 
 Jeden společný plán. Hlavní hra je **Aréna**. Nápady na všech 100 světů jsou v `SVETY.md`, seznam všech yoyí a provázků ve `VYBAVA.md`.
 Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém hotovém a vyzkoušeném kroku se nahrávají obě místa.
