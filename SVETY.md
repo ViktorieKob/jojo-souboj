@@ -1,8 +1,409 @@
-# 100 světů
+# Světy plošinovky
+
+Platí od 28. 12. 2026. Cíl je 100 světů, tady je prvních 30. Stavíme je po jednom a každý se nejdřív vyzkouší, pak teprve přijde další. Názvy i nápady jde měnit.
+
+## Pravidla pro každý svět
+
+1. **Deset levelů.** Každý má vlastní jméno a vlastní úkol a přidá právě jednu novou věc. Desátý je boss. Level 1 ukáže zákon světa v bezpečí, 2 až 4 ho rozvinou, 5 až 7 otočí, 8 a 9 spojí všechno dohromady.
+2. **Jeden zákon světa.** Když ho z levelu vyndám, přestane dávat smysl. Žádný svět nepřevlékne úkol z jiného.
+3. **Vlastní nepřátelé, předměty, prostředí, sběr i hudba.** Všechno kreslené ve stylu yoyí a obchodu: tmavé jeviště, reflektor, lak, sklo.
+4. **Dvě yoya.** První představuje svět na mapě a dostaneš ho za všech deset levelů. Druhé se objeví v obchodě, jakmile se svět odemkne.
+5. **Provázky jsou v sáčcích.** Provázek světa do nich přibude, když se svět odemkne.
+6. Každý level jde projít i s úplně prvním yoyem a bavlnou. Lepší výbava ho jen ulehčí.
+
+## Odměny
+
+| Za co | Co dostaneš |
+|---|---|
+| Level poprvé | 60 coinů a coin za každý bonbon |
+| Zlatý kousek (v levelu jsou tři) | 20 coinů |
+| Pátý level světa | Základní sáček: jeden provázek |
+| Celý svět | trofej, yoyo světa a Základní sáček |
+| Všech 30 zlatých kousků | druhá trofej a Stříbrný sáček |
+| Každý pátý svět | Zlatý sáček (doplní se se světem 5) |
+| Potkaná postava | objeví se ve sbírce hned, ostatní zůstanou neznámé |
+
+## Rarity a vlastnosti
+
+| Světy | Yoyo za svět | Yoyo v obchodě |
+|---|---|---|
+| 1 až 10 | neobvyklé | neobvyklé, coiny |
+| 11 až 30 | vzácné | neobvyklé až vzácné, coiny |
+| 31 až 60 | epické | vzácné, coiny |
+| 61 až 99 | legendární | epické, diamanty |
+| 100 | ultra | legendární, diamanty |
+
+Každý desátý svět dá yoyo o stupeň vzácnější. Vyšší rarita má lepší součet vlastností, ale vždycky s jednou slabinou, takže i starší yoyo má důvod vzít do ruky. Speciál yoya světa se hodí hned v dalším světě.
+
+## Hudba
+
+Jen vlastní nahrávky ze Suna, nikdy nic počítaného v telefonu. Každý svět dostane tři: **klid**, **akce**, **boss**, všechny ve stejné tónině a tempu, aby šly plynule prolnout.
+
+| Situace | Co hraje |
+|---|---|
+| Stojíš nebo se rozhlížíš | klid, tlumeně |
+| Jedeš | klid, naplno |
+| Nepřítel nablízku, houpání | akce |
+| Pás, útěk, jízda | akce, nejhlasitěji |
+| Pád | zvuk se na okamžik zavře jako pod vodou |
+| Boss | boss |
+| Cíl | hudba ustoupí fanfáře |
+
+Hlasitost a tlumení podle situace už ve hře fungují s dnešními třemi skladbami. Do zadání v Sunu se za styl světa vždycky přidá: `instrumental, no vocals, seamless loop, 60 seconds`, u akce `same key and tempo, more drums, higher energy`, u bosse `same key, heavier, menacing`.
+
+## Prvních 30 světů
+
+### 1. Cukrárna (hotovo)
+
+- **Vzhled:** noční cukrárna, lak, lízátka, dorty
+- **Zákon:** poleva chrání před tím, co má stejnou barvu
+- **Nepřátelé:** Mravenec Kostka, Vosa Medula, Metla Šlehalka. **Boss:** Velká Metla
+- **Sběr:** bonbony, zlaté pralinky
+- **Yoya:** Donut za svět, Makronka v obchodě. **Provázek:** Cukrová vata, Lékořice
+- **Hudba (Suno):** `playful dark electro swing, plucked strings, music box, sugary bells`
+- **Levely:**
+  1. Noční cukrárna: skoky a mravenci
+  2. Na kruzích: houpání
+  3. Horký karamel: poleva
+  4. Želé postel: odrazy
+  5. Mátová fontána: kostka na desku
+  6. Běžící pás: jízda bez zastavení
+  7. Vosí hlídka: švih
+  8. Červené madlo: tři brány
+  9. Šlehárna: běžící metly
+  10. Velká Metla: boss
+
+### 2. Muzeum
+
+- **Vzhled:** noční muzeum, vitríny, sametové provazy, lasery
+- **Zákon:** kdo stojí na podstavci, toho kamera nevidí
+- **Nepřátelé:** Kustod s baterkou, Rytíř, Kamera Oko. **Boss:** Faraon Ticho
+- **Sběr:** zlaté mince, tři masky
+- **Yoya:** Skarab za svět, Amfora v obchodě. **Provázek:** Muzejní lano (rudý samet)
+- **Hudba (Suno):** `mysterious heist jazz, double bass, vibraphone, brushed drums`
+- **Levely:**
+  1. Po zavíračce: vyhni se světlu baterky
+  2. Laserový sál: protančit paprsky v rytmu
+  3. Podstavec: stůj jako socha
+  4. Egyptská chodba: sypající se písek
+  5. Vitríny: provázkem otevři sklo ve správném pořadí
+  6. Dinosaurus: jízda po páteři kostry
+  7. Zbrojnice: rytíř se hne, jen když se nedíváš
+  8. Váhy: vyvaž dvě misky sebou a kostkou
+  9. Mumie: utíkej, obvaz se rozmotává
+  10. Faraon Ticho: boss, probudí ho každý hluk
+
+### 3. Hudba
+
+- **Vzhled:** koncertní sál, obří nástroje, noty ze světla
+- **Zákon:** plošiny existují jen na dobu
+- **Nepřátelé:** Metronom, Falešná nota, Paličky. **Boss:** Dirigent Forte
+- **Sběr:** noty, tři houslové klíče
+- **Yoya:** Gramodeska za svět, Tamburína v obchodě. **Provázek:** Struna (zlatá, zní při dotyku)
+- **Hudba (Suno):** `symphonic electronic groove, staccato strings, choir stabs, clear strong beat`
+- **Levely:**
+  1. Ladění: skákej na dobu
+  2. Obří klavír: zahraj melodii skoky
+  3. Bicí: buben tě vystřelí podle síly dopadu
+  4. Struny: brnkni provázkem a most se narovná
+  5. Varhany: vzduch z píšťal tě nese
+  6. Metronom: průchod jen v jednu chvíli
+  7. Gramofon: běž proti otáčkám desky
+  8. Kánon: ozvěna zopakuje tvoje skoky a otevře dveře
+  9. Ticho: bez hudby musíš rytmus držet sama
+  10. Dirigent Forte: boss, mění tempo
+
+### 4. Galerie
+
+- **Vzhled:** bílé rámy, tekoucí barvy, obrazy s hloubkou
+- **Zákon:** do obrazu se dá vejít a vyjít jinde
+- **Nepřátelé:** Kaňka, Štětec, Zloděj v pruzích. **Boss:** Mistr Falzifikát
+- **Sběr:** tuby barev, tři podpisy
+- **Yoya:** Paleta za svět, Kubus v obchodě. **Provázek:** Plátno (barví se podle světa)
+- **Hudba (Suno):** `minimal deep house with felt piano, airy textures, elegant`
+- **Levely:**
+  1. Vernisáž: obrazy jako dveře
+  2. Čerstvá barva: stopa barvy je cesta
+  3. Kubismus: pohled se otočí o čtvrt
+  4. Zátiší: skládej věci podle předlohy
+  5. Černobílý sál: vidíš jen to, co svítí
+  6. Rám: provázkem natoč obraz a podlaha se nakloní
+  7. Tečky: skákej po tečkách, které mizí
+  8. Padělek: jeden obraz ze tří je falešný
+  9. Zloděj: dohoň ho přes pět obrazů
+  10. Mistr Falzifikát: boss, kopíruje tvoje tahy
+
+### 5. Papírové město
+
+- **Vzhled:** skládaný papír, nůžky, stíny
+- **Zákon:** papír se dá švihem proříznout
+- **Nepřátelé:** Papírový drak, Nůžky. **Boss:** Skartovačka
+- **Sběr:** jeřábi z papíru
+- **Yoya:** Origami za svět, Krabice v obchodě. **Provázek:** Papírový řetěz
+- **Hudba (Suno):** `light plucky folk electronica, paper percussion, ukulele`
+- **Hlavní úkoly:** prořízni cestu, slož most, déšť rozmáčí podlahu, let na vlaštovce, útěk před skartovačkou
+
+### 6. Hodinová věž
+
+- **Vzhled:** mosaz, ciferníky, kyvadla
+- **Zákon:** páčka vrátí čas o pět vteřin
+- **Nepřátelé:** Kyvadlo, Kukačka. **Boss:** Pan Půlnoc
+- **Sběr:** kapesní hodinky
+- **Yoya:** Orloj za svět, Budík v obchodě. **Provázek:** Hodinový řetízek
+- **Hudba (Suno):** `steampunk waltz, ticking percussion, clarinet, celesta`
+- **Hlavní úkoly:** jízda na ručičce, ozubená kola, vrať zbořený most, spolupráce s vlastní minulostí, dvanáct úderů
+
+### 7. Ledový sál
+
+- **Vzhled:** led, sníh, polární světlo
+- **Zákon:** na ledu neubrzdíš, u ohně roztaješ
+- **Nepřátelé:** Mrazík, Sněžná sova. **Boss:** Rampouch Král
+- **Sběr:** vločky
+- **Yoya:** Vločka za svět, Lední kámen v obchodě. **Provázek:** Ledový vlasec
+- **Hudba (Suno):** `crystalline ambient trance, glass bells, wide pads`
+- **Hlavní úkoly:** dlouhý skluz, tání dveří ohněm, krápníky, lavina, zrcadlové jezero
+
+### 8. Neonová ulice
+
+- **Vzhled:** déšť, neony, zadní uličky
+- **Zákon:** projdeš jen zdí své barvy
+- **Nepřátelé:** Dron, Reklama. **Boss:** Vypínač
+- **Sběr:** neonové trubice
+- **Yoya:** Laser za svět, Kazeta v obchodě. **Provázek:** Neonka
+- **Hudba (Suno):** `retro synthwave, driving bass, night city`
+- **Hlavní úkoly:** přepínání barvy, střechy vlaků, výpadek proudu, honička s dronem, signál semaforů
+
+### 9. Džungle
+
+- **Vzhled:** liány, chrám, mlha
+- **Zákon:** liány drží provázek i na vrcholu houpnutí
+- **Nepřátelé:** Chameleon, Dravá kytka. **Boss:** Kamenný jaguár
+- **Sběr:** tygří oči
+- **Yoya:** Tygr za svět, Tukan v obchodě. **Provázek:** Liána
+- **Hudba (Suno):** `tribal percussion, marimba, flute, deep bass`
+- **Hlavní úkoly:** dlouhé houpání, řeka s krokodýly, chrámové kameny, neviditelný chameleon, útěk před balvanem
+
+### 10. Zrcadlová síň
+
+- **Vzhled:** fialové sklo, odrazy
+- **Zákon:** ovládáš sebe i svůj odraz naráz
+- **Nepřátelé:** Strážce, Rozbitá tvář. **Boss:** Dvojník
+- **Sběr:** střepy pravdy
+- **Yoya:** Zrcadlový tunel za svět, Hranol v obchodě. **Provázek:** Stříbrná nit
+- **Hudba (Suno):** `dark mirrored trip hop, reversed piano, breathy vocals without words`
+- **Hlavní úkoly:** dva naráz, odraz drží plošinu, křivá zrcadla, pravá a falešná cesta, souboj s odrazem
+
+### 11. Strojovna
+
+- **Vzhled:** mosaz, pára, písty
+- **Zákon:** pára tě nese, dokud tlačí
+- **Nepřátelé:** Lis, Šroubek. **Boss:** Kotel Barbar
+- **Sběr:** zlaté šrouby
+- **Yoya:** Ozubené za svět, Píst v obchodě. **Provázek:** Ocelové lanko
+- **Hudba (Suno):** `industrial breakbeat, metal hits, steam`
+- **Hlavní úkoly:** písty v rytmu, potrubí, ruční jeřáb, přetlak, jízda na pístu
+
+### 12. Podmořský sál
+
+- **Vzhled:** modrá hloubka, bubliny
+- **Zákon:** ve vodě plaveš, bublina je vzduch
+- **Nepřátelé:** Medúza, Ústřice, Úhoř. **Boss:** Oliheň Primadona
+- **Sběr:** perly
+- **Yoya:** Perla za svět, Ponorka v obchodě. **Provázek:** Mořská tráva
+- **Hudba (Suno):** `underwater dub, soft sub bass, harp, bubbles`
+- **Hlavní úkoly:** proudy, bubliny jako výtah, temná jeskyně s lucernou, vrak, vír
+
+### 13. Noční zahrada
+
+- **Vzhled:** rosa, květy, světlušky
+- **Zákon:** květ vyroste, když ho poliješ světlem
+- **Nepřátelé:** Šnek, Pavouk. **Boss:** Krtek Barón
+- **Sběr:** světlušky
+- **Yoya:** Květ za svět, Beruška v obchodě. **Provázek:** Popínavá réva
+- **Hudba (Suno):** `organic downtempo, kalimba, crickets, strings`
+- **Hlavní úkoly:** veď světlušku, rostoucí schody, pavučina, pyl, noční bouřka
+
+### 14. Sopka
+
+- **Vzhled:** čedič, láva, jiskry
+- **Zákon:** láva stoupá, nezastavuj se
+- **Nepřátelé:** Bublina, Lávový krab. **Boss:** Magma
+- **Sběr:** obsidián
+- **Yoya:** Láva za svět, Obsidián v obchodě. **Provázek:** Žhavý drát
+- **Hudba (Suno):** `epic taiko, distorted bass, low brass`
+- **Hlavní úkoly:** stoupající láva, chladnoucí kameny, gejzíry, jízda na krustě, jícen
+
+### 15. Vesmírná stanice
+
+- **Vzhled:** moduly, hvězdy, ticho
+- **Zákon:** gravitaci otočíš spínačem
+- **Nepřátelé:** Satelit, Zbloudilý robot. **Boss:** Jádro
+- **Sběr:** meteority
+- **Yoya:** Kometa za svět, Kosmonaut v obchodě. **Provázek:** Optické vlákno
+- **Hudba (Suno):** `spacey arpeggios, analog synth, weightless pads`
+- **Hlavní úkoly:** chůze po stropě, otevřený vesmír, oprav obvod, vzduch dochází, evakuace
+
+### 16. Kino
+
+- **Vzhled:** plátno, projektor, filmový pás
+- **Zákon:** film jde zastavit a přetočit
+- **Nepřátelé:** Klapka, Kaskadér. **Boss:** Režisér Střih
+- **Sběr:** filmové pásy
+- **Yoya:** Projektor za svět, Popcorn v obchodě. **Provázek:** Filmový pás
+- **Hudba (Suno):** `silent film ragtime turning into cinematic beat`
+- **Hlavní úkoly:** němý film, western, přetoč záběr, kulisy padají, závěrečné titulky
+
+### 17. Loutkové divadlo
+
+- **Vzhled:** dřevo, nitky, malá okna
+- **Zákon:** tahem za nitku pohneš celou scénou
+- **Nepřátelé:** Loutka, Nůžky. **Boss:** Loutkář
+- **Sběr:** dřevěná srdce
+- **Yoya:** Loutka za svět, Paňáca v obchodě. **Provázek:** Loutková nit
+- **Hudba (Suno):** `eerie carnival waltz, accordion, wooden percussion`
+- **Hlavní úkoly:** přetni nitku, veď loutku, obrácené jeviště, stínohra, ruce Loutkáře
+
+### 18. Šachovnice
+
+- **Vzhled:** černá a bílá, dlouhé stíny
+- **Zákon:** nepřátelé se hnou, jen když se hneš ty
+- **Nepřátelé:** Pěšec, Jezdec, Věž. **Boss:** Dáma
+- **Sběr:** šachové koruny
+- **Yoya:** Šachy za svět, Věž v obchodě. **Provázek:** Dvojbarevný splet
+- **Hudba (Suno):** `tense minimal orchestral, pizzicato, clock`
+- **Hlavní úkoly:** tah za tahem, skok jezdcem, šach v běhu, oběť figury, mat
+
+### 19. Tančírna
+
+- **Vzhled:** disko koule, světelná podlaha
+- **Zákon:** v rytmu jsi rychlejší
+- **Nepřátelé:** Diskokoule, Vyhazovač. **Boss:** DJ Nula
+- **Sběr:** desky
+- **Yoya:** Disko za svět, Roztleskávačka v obchodě. **Provázek:** Třpytka
+- **Hudba (Suno):** `funky nu disco, slap bass, claps`
+- **Hlavní úkoly:** světelná podlaha, laser v rytmu, výtah v basech, tma mezi údery, poslední píseň
+
+### 20. Knihovna
+
+- **Vzhled:** staré knihy, svíčky, žebříky
+- **Zákon:** písmena jsou plošiny a skládají slova
+- **Nepřátelé:** Mol, Inkoust. **Boss:** Tichý knihovník
+- **Sběr:** zlaté záložky
+- **Yoya:** Kniha za svět, Kalamář v obchodě. **Provázek:** Záložka
+- **Hudba (Suno):** `gentle dark chamber music, harpsichord, page rustle`
+- **Hlavní úkoly:** slož slovo, otáčení stránek, inkoustová potopa, zakázané oddělení, kniha, která čte tebe
+
+### 21. Pyramida
+
+- **Vzhled:** písek, hieroglyfy, pasti
+- **Zákon:** písek se sype a mění cestu
+- **Nepřátelé:** Skarab, Šipkař. **Boss:** Sfinga
+- **Sběr:** zlatí skarabi
+- **Yoya:** Slunce za svět, Hieroglyf v obchodě. **Provázek:** Zlatý provaz
+- **Hudba (Suno):** `middle eastern trap, oud, hand drums, deep bass`
+- **Hlavní úkoly:** sypká chodba, hádanka sfingy, zrcadla a slunce, řítící se kámen, hrobka
+
+### 22. Bouřkový mrak
+
+- **Vzhled:** šedé nebe, blesky
+- **Zákon:** blesk nabije provázek
+- **Nepřátelé:** Blesková koule, Kroupa. **Boss:** Hromobití
+- **Sběr:** kapky deště
+- **Yoya:** Blesk za svět, Kapka v obchodě. **Provázek:** Drát hromosvodu
+- **Hudba (Suno):** `stormy drum and bass, strings, thunder textures`
+- **Hlavní úkoly:** výtah z mraků, hromosvody, vítr proti, kroupy, oko bouře
+
+### 23. Kovárna
+
+- **Vzhled:** žhavé železo, kovadliny
+- **Zákon:** rozžhavené yoyo taví, studené unese úder
+- **Nepřátelé:** Kladivo, Uhlík. **Boss:** Kovář
+- **Sběr:** podkovy
+- **Yoya:** Kovadlina za svět, Podkova v obchodě. **Provázek:** Řetěz
+- **Hudba (Suno):** `heavy blues stomp, anvil hits, slide guitar`
+- **Hlavní úkoly:** žár a voda, kladiva v rytmu, odlévej most, řetězy, výheň
+
+### 24. Metro
+
+- **Vzhled:** tunely, světla vlaků
+- **Zákon:** vlaky jezdí podle řádu, nauč se ho
+- **Nepřátelé:** Krtek, Revizor. **Boss:** Poslední vlak
+- **Sběr:** žetony
+- **Yoya:** Žeton za svět, Turniket v obchodě. **Provázek:** Kabel
+- **Hudba (Suno):** `dark techno, train rhythm, station bells`
+- **Hlavní úkoly:** mezi vlaky, na střeše, výhybky, výpadek, konečná
+
+### 25. Kouzelnická věž
+
+- **Vzhled:** karty, klobouky, dým
+- **Zákon:** klobouk tě přenese do jiného
+- **Nepřátelé:** Králík, Karta. **Boss:** Velký Iluze
+- **Sběr:** esa
+- **Yoya:** Klobouk za svět, Karta v obchodě. **Provázek:** Hedvábný šátek
+- **Hudba (Suno):** `whimsical dark cabaret, theremin, piano`
+- **Hlavní úkoly:** klobouky, rozpůlená cesta, zmizelá podlaha, karetní dům, velký trik
+
+### 26. Trezor
+
+- **Vzhled:** ocel, lasery, zlato
+- **Zákon:** ticho: rychlý pohyb spustí poplach
+- **Nepřátelé:** Kamera, Zámek. **Boss:** Ředitel
+- **Sběr:** cihličky zlata
+- **Yoya:** Trezor za svět, Ingot v obchodě. **Provázek:** Titanové lano
+- **Hudba (Suno):** `slick spy funk, muted trumpet, tight drums`
+- **Hlavní úkoly:** po špičkách, laserová mříž, číselný zámek, čas do poplachu, útěk s lupem
+
+### 27. Horská dráha
+
+- **Vzhled:** koleje, žárovky, výšky
+- **Zákon:** rychlost si neseš z kopce dál
+- **Nepřátelé:** Utržený vozík, Klaun. **Boss:** Smrtící smyčka
+- **Sběr:** zlaté jízdenky
+- **Yoya:** Vozík za svět, Balonek v obchodě. **Provázek:** Kolejnice
+- **Hudba (Suno):** `fast big beat, carnival organ, adrenaline`
+- **Hlavní úkoly:** první sjezd, smyčka, přeskok koleje, tma v tunelu, rekordní jízda
+
+### 28. Křišťálová jeskyně
+
+- **Vzhled:** drúzy, ozvěny
+- **Zákon:** tón rozezní krystaly na chvíli jako plošiny
+- **Nepřátelé:** Krystalový krab, Netopýr. **Boss:** Královna drúza
+- **Sběr:** ametysty
+- **Yoya:** Ametyst za svět, Geoda v obchodě. **Provázek:** Křišťálová nit
+- **Hudba (Suno):** `ethereal glass harmonica, deep reverb, slow beat`
+- **Hlavní úkoly:** zpívající most, ozvěna ve tmě, lom světla, padající krápníky, srdce jeskyně
+
+### 29. Zatmění
+
+- **Vzhled:** černé slunce, zlatý okraj
+- **Zákon:** světlo a stín se střídají a mění, co je pevné
+- **Nepřátelé:** Požírač světla, Stín. **Boss:** Černé slunce
+- **Sběr:** sluneční prstence
+- **Yoya:** Zatmění za svět, Měsíc v obchodě. **Provázek:** Sluneční vlákno
+- **Hudba (Suno):** `dark cinematic pulse, low choir, solo cello`
+- **Hlavní úkoly:** dva světy v jednom, stínová cesta, úsvit na deset vteřin, ztracená barva, korona
+
+### 30. Velké divadlo
+
+- **Vzhled:** zlato, samet, všechna světla
+- **Zákon:** všechno, co ses naučila ve světech 1 až 29
+- **Nepřátelé:** hosté ze všech světů. **Boss:** První yoyo
+- **Sběr:** zlaté masky
+- **Yoya:** Zlatá maska za svět, Reflektor v obchodě. **Provázek:** Zlatá nit
+- **Hudba (Suno):** `grand orchestral electronic finale with full choir`
+- **Hlavní úkoly:** předehra, dějství první, dějství druhé, přídavek, První yoyo
+
+---
+
+# Zásoba nápadů pro světy 31 až 100
+
+Původní seznam z doby Arény. Co už je mezi prvními třiceti, to se odsud nebere.
+
+## 100 světů (původní návrh)
 
 **Každý svět je jeden nápad.** Má příběh a jeden zákon, který platí ve všech jeho deseti levelech a hraje podle něj i boss. Úkoly, nepřátelé a poklady se střídají, ale vždycky slouží tomu zákonu. Tabulka je návrh, pořadí i nápady se dají měnit.
 
-## Oblouk světa
+### Oblouk světa
 
 Inspirace: Nintendo staví levely na čtyřech krocích (ukaž, rozviň, otoč, uzavři) a v Celeste má každá kapitola vlastní mechaniku spojenou s tématem.
 
@@ -16,7 +417,7 @@ Každý z deseti levelů přidá nejvýš jednu novou věc a zbytek je z toho, c
 
 Zkouška, jestli svět drží pohromadě: když z levelu zákon vyndám, musí přestat dávat smysl.
 
-## První tři světy
+### První tři světy
 
 | | 1 Zákulisí | 2 Zrcadlová síň | 3 Ledový sál |
 |---|---|---|---|
@@ -26,7 +427,7 @@ Zkouška, jestli svět drží pohromadě: když z levelu zákon vyndám, musí p
 | Otočení | zlato a klece schované ve tmě | hlídky odrazu nevadí, zlato vezme on | oheň musíš zapálit, a to znamená zpomalit |
 | Boss | drží si světlo pro sebe | útočí ve dvou a trefí ho i odraz | vlny a rampouchy tě nutí být v pohybu |
 
-## Všechny světy
+### Všechny světy
 
 | č. | Svět | Vzhled | Zákon světa | Nepřítel | Poklad |
 |---|---|---|---|---|---|

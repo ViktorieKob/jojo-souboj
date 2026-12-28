@@ -14,7 +14,7 @@ with sync_playwright() as p:
             pg.touchscreen.tap(*m);pg.wait_for_timeout(450)
         S=lambda:pg.evaluate("J.scr")
         L=[S()]
-        for q in('#mapb','#svs [data-svk="1"]','#svs [data-svk="-1"]','#svsb','[data-sbz="1"]','[data-sbi="3"]','.sbo','#vys [data-vt="s"]','#vys [data-go="menu"]','.nav [data-go="shop"]'):tuk(q);L.append(S())
+        for q in('#mapb','#svs [data-svk="1"]','#svs [data-svk="-1"]','#svsb','[data-sbz="1"]','[data-sbi="0"]','.sbo','#vys [data-vt="s"]','#vys [data-go="menu"]','.nav [data-go="shop"]'):tuk(q);L.append(S())
         # posun obchodu
         m=bod('#all .t');c9=pg.evaluate("document.querySelector('#all').scrollTop");ot=h>w
         cdp=c.new_cdp_session(pg)
@@ -26,9 +26,10 @@ with sync_playwright() as p:
         cdp.send('Input.dispatchTouchEvent',{'type':'touchEnd','touchPoints':[]});pg.wait_for_timeout(500)
         print('posun',c9,pg.evaluate("document.querySelector('#all').scrollTop"),S())
         tuk('#shop [data-tab="s"]');tuk('#all .t.own');L.append(S());pg.screenshot(path=f'/tmp/w9/t{w}a.png');tuk('#shop [data-a="sback"]');tuk('#shop [data-a="sback"]');L.append(S())
+        tuk('.nav [data-go="lab"]');L.append(S()+'/zk '+str(pg.evaluate("document.querySelector('#zkt').innerText")));tuk('[data-zkk="y"][data-zks="1"]');L.append(pg.evaluate("document.querySelector('.zkv b').textContent"));tuk('.zkh [data-go]');L.append(S())
         tuk('#play');L.append(S());pg.wait_for_timeout(900)
         a=bod('#skk');d=[a[0],a[1]+45] if ot else [a[0]+45,a[1]];cdp.send('Input.dispatchTouchEvent',{'type':'touchStart','touchPoints':[{'x':d[0],'y':d[1],'id':1}]});pg.wait_for_timeout(900);j=bod('#skj');cdp.send('Input.dispatchTouchEvent',{'type':'touchStart','touchPoints':[{'x':d[0],'y':d[1],'id':1},{'x':j[0],'y':j[1],'id':2}]});pg.wait_for_timeout(250);r=pg.evaluate("EV('[P.x,P.y,K.x,K.j]')");cdp.send('Input.dispatchTouchEvent',{'type':'touchEnd','touchPoints':[]});print('hra',r);pg.screenshot(path=f'/tmp/w9/t{w}b.png')
-        pg.evaluate("EV('na(255)')");pg.evaluate("EV('K.x=1')");pg.wait_for_timeout(4500);print('konec',pg.evaluate("[document.querySelector('#card').hidden,JSON.stringify(J.sv.sk),J.sv.coins,!!J.sv.own.donut]"));pg.screenshot(path=f'/tmp/w9/t{w}c.png')
+        pg.evaluate("EV('na(147)')");pg.evaluate("EV('K.x=1')");pg.wait_for_timeout(4500);print('konec',pg.evaluate("[document.querySelector('#card').hidden,JSON.stringify(J.sv.sk),J.sv.coins,!!J.sv.own.donut]"));pg.screenshot(path=f'/tmp/w9/t{w}c.png')
         tuk('#card [data-go="svs"]');L.append(S());tuk('#svs [data-go="menu"]');tuk('#gear');tuk('[data-hr="2"]');L.append(S());pg.evaluate("document.querySelector('#card').hidden=true");pg.wait_for_timeout(300);tuk('#play');pg.wait_for_timeout(900);L.append(S());pg.screenshot(path=f'/tmp/w9/t{w}d.png');pg.evaluate("J.go('menu')");tuk('#mapb');L.append(S());pg.wait_for_timeout(500);pg.screenshot(path=f'/tmp/w9/t{w}e.png');print(L,er[:3])
         for k in 'abcde':
             f=f'/tmp/w9/t{w}{k}.png'
