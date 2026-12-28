@@ -6,7 +6,7 @@ Sloupec **Oblíbený trik** je zatím plán, všechno ostatní ve hře platí a 
 ## Pět druhů smyčky
 
 - **Smyčka:** Zatáhne se kolem všeho, co objedeš
-- **Škrtič:** Dvojnásobná síla, chytí smyčkou úplně každého
+- **Škrtič:** Dvojnásobná síla, udrží i tvrdé nepřátele, jehly a klubka
 - **Obří smyčka:** Zasáhne i nepřátele těsně kolem smyčky
 - **Prak:** Chycené vystřelí do ostatních
 - **Past:** Kdo přežije, zůstane na chvíli svázaný
@@ -17,7 +17,7 @@ Sloupec **Oblíbený trik** je zatím plán, všechno ostatní ve hře platí a 
 - **Mrazí:** Kdo smyčku přežije, zamrzne
 - **Jiskří bleskem:** Výboj přeskočí i na dva nepřátele mimo smyčku
 - **Svítí:** Oslní nepřátele u provázku, jsou pomalejší
-- **Kovový:** Smyčka chytí úplně každého, i jehlu a náprstek
+- **Kovový:** Smyčka udrží i tvrdé nepřátele, jehly a klubka
 - **Zlatý třpyt:** Z chycených padají coiny navíc
 - **Korálky:** Smyčka přitáhne korálky i z okolí
 - **Pulzuje:** Smyčka udeří dvakrát
@@ -80,7 +80,7 @@ Sloupec **Oblíbený trik** je zatím plán, všechno ostatní ve hře platí a 
 | Dlouhý provázek | Provázek je na chvíli dvakrát delší a silnější | Dvojité kolo |
 | Proměna | Pokaždé jiný speciál | Zrcadlo |
 
-## Yoya (179)
+## Yoya (180)
 
 | Yoyo | Vzácnost | Speciál | Síla | Výdrž otáček | Velikost | Švih | Umí pořád | Oblíbený trik (plán) |
 |---|---|---|---|---|---|---|---|---|
@@ -126,6 +126,7 @@ Sloupec **Oblíbený trik** je zatím plán, všechno ostatní ve hře platí a 
 | Laguna | Neobvyklé | Ohnivá stopa | 2,4 | 1,1 s | 9,8 cm | ×1,3 | Přesné | Kometa |
 | Levhart | Neobvyklé | Jed | 2,4 | 1,1 s | 10,5 cm | ×1,3 | Pružné | Spirála |
 | Limetka | Neobvyklé | Vlna | 2,4 | 1,1 s | 9,8 cm | ×1,1 | Pružné | Houpačka |
+| Makronka | Neobvyklé | Laso | 2,3 | 1,3 s | 9,8 cm | ×1,1 | Vtahuje | Cesta kolem světa |
 | Malina | Neobvyklé | Vlna | 2,4 | 1,1 s | 9,3 cm | ×1,2 | Lehké | Houpačka |
 | Meloun | Neobvyklé | Život | 2,4 | 1,1 s | 9 cm | ×1,1 | Vtahuje | Kolébka |
 | Mentol | Neobvyklé | Plné otáčky | 2,4 | 1,1 s | 9,8 cm | ×1,3 | Jedovaté | Venčení psa |

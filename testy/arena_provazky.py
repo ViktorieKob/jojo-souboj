@@ -1,7 +1,7 @@
 # Mění provázek nástroj každého světa? Délka, síla, pružnost: co se změří ve hře s krátkým a dlouhým, slabým a silným, tuhým a pružným. A projeví se materiál a vlastnost při zásahu nástrojem?
 from playwright.sync_api import sync_playwright
 D='/home/claude/jt/'
-t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("requestAnimationFrame(loop);const dt","if(window.ST)return;requestAnimationFrame(loop);const dt").replace("let lt=0;","window.J={azStart,azKrok,azNep,azNit,azVl,azMer,azSkluz,azVir2,azOhn,azUder,azLed,azKlic,AZVT,BY,SBY,AZL,T(v){T+=v},set(y,s){azY9=y;azS9=s;scr='are'},get AZ(){return AZ},get sv(){return sv}};let lt=0;",1)
+t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("requestAnimationFrame(loop);const dt","if(window.ST)return;requestAnimationFrame(loop);const dt").replace("let lt=0;","window.J={azStart,azKrok,azNep,azNit,azVl,azMer,azSkluz,azVir2,azOhn,azUder,azLed,azKlic,azLc,azRoz,azCara,AZVT,BY,SBY,AZL,T(v){T+=v},set(y,s){azY9=y;azS9=s;scr='are'},get AZ(){return AZ},get sv(){return sv}};let lt=0;",1)
 open(D+'pz.html','w',encoding='utf8').write(t)
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);pg=b.new_page(viewport={'width':393,'height':760});er=[];pg.on('pageerror',lambda e:er.append(str(e)[:300]));pg.route('**fonts.g*/**',lambda r:r.abort());pg.goto(f'file://{D}pz.html');pg.wait_for_timeout(400);pg.evaluate("window.ST=1;J.sv.t.l=1")
@@ -16,6 +16,9 @@ with sync_playwright() as p:
       'kolečko: rána Lisu':s=>{const A=nov(31,s),e=nep(A,'li',360,300,{pod:0,c:9}),h=e.hp;J.azUder(e);return+(h-e.hp).toFixed(1)},
       'plamen: vteřin':s=>{const A=nov(41,s);A.PO=[{x:360,y:600}];kr(A,1);return+A.hor.toFixed(1)},
       'výbuch: dosah':s=>{const A=nov(41,s);for(let i=0;i<40;i++)nep(A,'uz',300+i*4,300);J.azOhn(300,300,80);return A.E.filter(e=>e.hp<=0).length},
+      'čára: délka':s=>{const A=nov(61,s);A.mr=null;return J.azLc()|0},
+      'čára: rozběh na pralinku':s=>{const A=nov(61,s);A.mr=null;return J.azRoz()|0},
+      'čára: vteřin na 400':s=>{const A=nov(61,s);A.mr=null;A.x=100;A.y=500;A.im=99;A.BO=[];J.azCara([[100,500],[500,500]]);let n=0;while(A.bh&&n++<200)kr(A,1);return+(n*.016).toFixed(2)},
       'vír: do roztočení':s=>{const A=nov(51,s);let n=0;A.vx=A.vy=0;while(!(A.vi>1.15)&&n++<300){A.cil=[A.x,A.y];kr(A,1)}return+(n*.016).toFixed(2)},
       'vír: šířka':s=>{const A=nov(51,s);A.vi=1.3;for(let i=0;i<40;i++)nep(A,'uz',A.x+20+i*6,A.y);J.azVir2();return A.E.filter(e=>e.hz9>0||e.hp<=0).length}};
      for(const k in mer)o.push(k+': základ '+mer[k]({})+' | dlouhý '+mer[k](dlouhy)+' | silný '+mer[k](silny)+' | pružný '+mer[k](pruzny));return o.join('\\n')}"""))

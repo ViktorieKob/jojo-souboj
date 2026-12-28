@@ -55,6 +55,7 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
 - **Nic nesmí zakrýt hrací plochu (od 28.16):** speciál spustí jen broušený prstenec kolem yoya, jméno je vlevo dole. Nápis „víc naráz“ je menší.
 - **Odevšad vede cesta domů (od 28.17):** co jde na hlavní menu, jmenuje se „Domů“, ne „Zpět“. Karta s doporučením před levelem má nahoře Domů a Mapa.
 - **Hvězdy v testu (od 28.18):** level přeskočený přes „Všechny levely“ si hvězdy pamatuje zvlášť (`sv.azt`, `azStT`). Na mapě jsou vidět, dokud je test zapnutý, do skutečného postupu ani do účtu nejdou. Hlídá `testy/arena_hvezdy.py`.
+- **Svět 7, Cukrárna (28.19):** levely 61 až 70, `sw:'cu'`, `ob` = kolik bonbonů má objednávka, `sy` = louže sirupu. Ovládání `azCuPrst`, let `azCara` a `azBeh`, zásahy `azCuZas`. Yoyo se tu nevodí. Bonbony se liší barvou i tvarem. Hráč s chybami vyhraje 40 až 100 %, zkušený 70 až 100 %, čmárání naslepo od levelu 66 nikdy (`testy/arena_cukrarna.py`). Yoyo světa: Makronka. **Další na řadě:** svět 8 Papírové město (vrh a návrat), svět 9 Hodinová věž (čas běží, jen když se hýbeš).
 - **Po výhře se mapa sama otočí na další level,** i v testovacím režimu, kde se výhra neukládá (`testy/arena_mapa.py`).
 - **Speciál:** 18 druhů podle yoya, spouští se klepnutím.
 - **Kombo:** zásahy a korálky rychle po sobě násobí body.
@@ -140,7 +141,7 @@ Každý svět má jiný hlavní úkol. Levely 1 až 3 ho naučí, 4 až 7 rozvin
 | 4 | Strojovna (hotovo, 28.8) | **závaží:** kolečko vozím na provázku, švihem rozrážím nepřátele a vozím ho do stroje | pásy unášejí věci, z mřížek šlehá pára | Vojáček: zezadu vytáhnout klíček. Kleště: přestřihnou provázek s kolečkem. Šroub: vyleze ze země, trefit kolečkem | Lis: uteč ze stínu, po dopadu do něj švihni | |
 | 5 | Ohňostroj (hotovo, 28.8) | **plamen:** zapálím yoyo o pochodeň a sedm vteřin zapaluju rachejtle | plamen dohořívá | Bouchač: zapálit a utéct, zblízka se zapálí sám a vrátí se. Kapka: hasí plamen. Prskavka: chytit, když doutná | Kometa: jen rachejtlemi | |
 | 6 | Podmořský sál (hotovo, 28.8) | **vír:** prst na místě roztočí vír, puštění všechno odhodí; vírem se tahají perly z mušlí | mušle se zavírají | Medúza: vtáhnout a pustit. Krab: vírem na záda a pak naraz. Ježek: jen silný vír | Chobotnice: utrhnout vírem chapadla, pak ji zasáhnout | |
-| 7 | Cukrárna | **splnit objednávku:** barvy v daném pořadí | sirup lepí | Želé: dělí se na menší. Lízátko: točí se a odráží | Dort o třech patrech | |
+| 7 | Cukrárna (hotovo, 28.19) | **čára:** podržím prst, čas se skoro zastaví, nakreslím cestu a yoyo po ní proletí; objednávky bonbonů v daném pořadí | sirup yoyo zastaví | Želé: rozpůlí se. Pralinka: chce dlouhý rozběh. Lízátko: dvakrát jednou čárou | Dort: sfouknout tři svíčky jednou čárou, třikrát | |
 | 8 | Papírové město | **vystřihnout cestu** provázkem po čárkách | zdi z papíru | Vlaštovka: létá nad mapou, chytit při přistání. Skládačka: mění tvar i slabinu | Papírový drak | |
 | 9 | Hodinová věž | **doběhnout čas:** dotekem ručiček ho přidávám | ručičky smetou, co jim stojí v cestě | Kyvadlo: počkat na krajní polohu. Budík: zazvoní a přivolá další | Hodiny | |
 | 10 | Džungle | **najít ztracená vejce** podle stop | liány drží provázek | Chameleon: vidět je jen ve smyčce. Opice: krade korálky, dohnat ji | Had, který sám dělá smyčky kolem mě | Venčení psa |
