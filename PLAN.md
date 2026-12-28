@@ -381,3 +381,15 @@ Každý svět má vlastní styl čísla podle svého yoya: jiné písmo, tlouš�
 ## Viditelná plocha (28. 12.)
 
 Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto bere z `videt()`, které měří skutečně viditelnou část a hlídá změny. Test: `testy/viditelna_plocha.py`.
+
+## Boss, ovládání a zkušebna (29. 12.)
+
+- **Boss má životy v číslech** (`#bsb`) a každá rána ukáže, kolik ubrala. Velká Metla má 100 a tři fáze: skok shora na korunu (rána podle materiálu a vzácnosti, `UMAT`), vyškubnutí madla (podle pevnosti provázku), vracení kuliček šlehačky švihem. Švih a speciál ubírají vždycky. Za jedno padnutí nejvýš dvě rány shora, gumové yoyo tři.
+- **Každý další boss musí mít jiný způsob boje.** Žádný neopakuje kombinaci z jiného světa.
+- **Míří se všemi směry**, i dolů. Test `testy/plosinovka_mireni.py`.
+- **Speciál:** tlačítko má jeho znak a jméno, před levelem i na začátku je napsané, co umí. Klepnutí na nenabitý ho jen vysvětlí.
+- **Ukázka** před levelem má stejné ovladače jako hra.
+- **Zkušebna:** vlevo yoyo visí na provázku a roztáčí se tahem dolů, klepnutím stojí. Vpravo se rovnou hraje. Nahoře se přepíná yoyo a provázek. Test `testy/plosinovka_zkusebna.py`.
+- **Hlasitost:** Nastavení má dva posuvníky, Hudba a Zvuky (`sv.vh`, `sv.vz`).
+- **Hra z plochy:** iPhone tam hlásí menší výšku, `STA()` v `videt()` to srovná.
+- Rozhodnutí o hudbě: v levelech bude skládaná hudba se skutečnými nástroji jako v Mourkovi, Suno zůstane jen v menu.
