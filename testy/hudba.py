@@ -2,7 +2,7 @@
 from playwright.sync_api import sync_playwright
 import base64,numpy as np,wave
 D='/home/claude/jt/'
-t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("let lt=0;","window.J={HUD,HUA,HUB,ZVB,ZVD,ZVV,huVz,zvVz,hu,huStart,huKrok,huTik,huCink,zvuk,azStart,azKonec,go,settings,get Z(){return huZ},set ac(v){ac=v;huZ=null},get ac(){return ac},get AZ(){return AZ},get sv(){return sv},set mW(v){mW=v},wake};let lt=0;",1)
+t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("const HUDBA=0","const HUDBA=1").replace("let lt=0;","window.J={HUD,HUA,HUB,ZVB,ZVD,ZVV,huVz,zvVz,hu,huStart,huKrok,huTik,huCink,zvuk,azStart,azKonec,go,settings,get Z(){return huZ},set ac(v){ac=v;huZ=null},get ac(){return ac},get AZ(){return AZ},get sv(){return sv},set mW(v){mW=v},wake};let lt=0;",1)
 open(D+'hu.html','w',encoding='utf8').write(t)
 JM=['Zákulisí','Zrcadla','Led','Strojovna','Ohňostroj','Moře','Cukrárna','Papír','Hodiny','Nabídka']
 B64="const b64=a=>{const o=new Int16Array(a.length);for(let i=0;i<a.length;i++)o[i]=Math.max(-1,Math.min(1,a[i]))*32767;let s='';const u=new Uint8Array(o.buffer);for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(s)};"
