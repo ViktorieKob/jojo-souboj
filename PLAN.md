@@ -11,6 +11,8 @@
 - Sbírka: poznané postavy a trofeje každého světa. Trofej přinese yoyo nebo provázek toho světa (`tf`): dort = Donut, bonboniéra = Pralinka, dóza = Makronka, třešnička = Cukrová vata, koruna = Lékořice.
 - Každé yoyo světa vypadá jako věc z toho světa (tvary `liz, donut, mak, pap`, přidané kousky `EXT`). Totéž provázky.
 - Vlastnosti výbavy jsou v levelu znát (`vyb()`): délka = dosah, pružnost = vymrštění, pevnost = jak dlouho zůstane brána, síla = dosah švihu, výdrž = vznášení při drženém Skoku, švih = skok a rychlost, velikost = sběr z dálky, životy = nárazy navíc, speciál se nabíjí bonbony. Od 28.24 má každý z 18 speciálů vlastní účinek podle jména (`SPT`, `specKrok`), test `testy/plosinovka_specialy.py`.
+- **Styl levelů = styl yoyí a hlavní stránky (autorka, 28. 12. 22:20):** yoya se nemění, přizpůsobuje se level. Tmavé jeviště, reflektor jede s yoyem, lesklý lak, sklo, tenké světelné linky, pozadí kreslí `kulisy()` daného světa. Yoyo je v levelu přesně z boku. Žádné přeplněné regály ani teplé hnědé světlo.
+- Speciály mají v plošinovce vlastní názvy podle účinku (`SPJ`).
 - Dál: víc levelů Cukrárny s boss levelem, pak Muzeum, Hudba, Galerie. Každý svět vlastní nepřátelé, úkoly, sběr, yoya i provázky.
 
 Jeden společný plán. Hlavní hra je **Aréna**. Nápady na všech 100 světů jsou v `SVETY.md`, seznam všech yoyí a provázků ve `VYBAVA.md`.
