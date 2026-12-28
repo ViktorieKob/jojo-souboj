@@ -43,6 +43,8 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
 - **Ukázky objíždějí přesně po vyznačeném kruhu (od 28.3, podle nahrávky autorky):** yoyo nesmí v ukázce jet přes nepřítele (`azKruz`). Hlídá `testy/arena_napoveda.py` na 768 ukázkách s různou výbavou.
 - **Každý svět má vlastní hlavní pohyb, ne další smyčku (autorka 28. 12.: „pořád děláme jen smyčku“).** Svět 1 smyčka, svět 2 paprsek (`azPaprsek`). Než se začne stavět další svět, nejdřív se vymyslí jeho nový pohyb a uzlů v něm má být menšina.
 - **Svět 2, Zrcadlová síň:** levely 11 až 20 v `AZL`, `lm` = počet lamp, `lo` = kolik svítí od začátku, `ds` = kdo chodí mimo vlny. Novinky: 11 lampa a paprsek, 12 dvojčata, 14 Odraz, 16 zhasínadlo, 20 Velké zrcadlo. Úkol „rozsviť lampy“ počítá ty, co právě svítí. Když zhasnou všechny, jedna se po 4 vteřinách rozsvítí sama. Hráč poprvé: 57 až 100 %, nejtěžší je 19. Kroužení, mávání ani náhoda nevyhrají.
+- **Svět 3, Ledový sál (28.6):** levely 21 až 30, `led:1`, `ic` = kostky, `ra` = interval rampouchů. Novinky: 21 skluz a kostky, 22 sněhová koule, 24 rampouch, 26 brusle, 30 Ledové srdce. Led, koule, brusle i srdce jdou jen skluzem, ne věncem. Tečkovaná čára ukazuje, kam to pojede, a skluz se sám stočí k cíli, když je míření přibližné (`azSmer`). Skutečný tah prstem hlídá `testy/arena_skluz.py`. Hráč poprvé: 21 až 28 nad 70 %, 29 kolem 60 %.
+- **Míření nesmí být na milimetry (autorka 28. 12.: „to míření je takové zvláštní“):** paprsek ve světě 2 se od 28.6 sám přichytí k cíli do 17 stupňů.
 - **Po výhře se mapa sama otočí na další level,** i v testovacím režimu, kde se výhra neukládá (`testy/arena_mapa.py`).
 - **Speciál:** 18 druhů podle yoya, spouští se klepnutím.
 - **Kombo:** zásahy a korálky rychle po sobě násobí body.
@@ -57,7 +59,7 @@ Trik se dělá tahem. Nový přijde jednou za tři až osm světů. **Všechny n
 | Trik | Svět | Tah | Co udělá |
 |---|---|---|---|
 | Smyčka (hotovo) | 1 | objet dokola | zatáhne se kolem všeho uvnitř |
-| Cesta kolem světa | 3 | dvě kolečka hned za sebou | yoyo obletí na celé délce provázku a smete všechno okolo |
+| Cesta kolem světa | zatím nezařazeno (ve světě 3 ji nahradil Skluz) | dvě kolečka hned za sebou | yoyo obletí na celé délce provázku a smete všechno okolo |
 | Houpačka | 6 | rychle vlevo, vpravo, vlevo | vlna na obě strany, odhodí nepřátele |
 | Venčení psa | 10 | dlouhý rovný tah | yoyo uhání dál samo a sráží, co potká |
 | Osmička | 14 | nakreslit 8 | dvě smyčky najednou |
@@ -124,7 +126,7 @@ Každý svět má jiný hlavní úkol. Levely 1 až 3 ho naučí, 4 až 7 rozvin
 |---|---|---|---|---|---|---|
 | 1 | Zákulisí, kostymérna (hotovo) | rozplétat uzly a navlékat korálky | nit po klubkách zpomaluje | uzel: smyčka. Tuhý uzel: víc smyček. Jehla: přetrhnout nit. Klubko: chytit konec a táhnout. Náprstek a jehelníček: náraz | Velký uzel | Smyčka |
 | 2 | Zrcadlová síň (hotovo, 28.5) | **rozsvítit sál paprskem:** od svítící lampy jde světlo k yoyu a od něj rovně dál, kde stojím, tím mířím | tma, vidím jen kolem sebe, kolem lamp a v paprsku, ostny září vždycky | Dvojčata: posvítit na obě naráz. Odraz: do stran jede opačně než já, posvítit na něj. Zhasínadlo: rozrazit, než zhasne lampu | Velké zrcadlo: oslnit paprskem, pak rozrazit, lampa zhasne | |
-| 3 | Ledový sál | **vyprostit věci z ledu:** kostka praskne až na druhý náraz | podlaha klouže | Mrazík: zmrazí mi provázek, trefit nárazem. Rampouch: spadne, kde stojím | Ledové srdce | Cesta kolem světa |
+| 3 | Ledový sál (hotovo, 28.6) | **skluz:** rozjedu se, pustím prst a yoyo klouže samo, odráží se a rozbíjí led; rozbít ledové kostky | kostky stojí v cestě, z výšky padají rampouchy (stín varuje, srazí i nepřátele) | Sněhová koule: trefit skluzem, odletí jako v kulečníku. Brusle: krouží, řeže špičkou, trefit když zastaví, za jízdy z boku | Ledové srdce: prorazit skluzem štíty, pak trefit srdce | Skluz |
 | 4 | Strojovna | **najít ztracená kolečka** a dotáhnout je provázkem do stroje | pásy unášejí yoyo i provázek | Kleště: přestřihnou provázek, náraz zezadu. Šroubek: zavrtá se do země | Lis | |
 | 5 | Ohňostroj | **zapálit rachejtle** plamenem, který nesu na provázku | plamen dohořívá | Prskavka: chytím ji a vybuchne ostatním. Bouchač: nechat v klidu a objet zdálky | Kometa | |
 | 6 | Podmořský sál | **vybrat perly z mušlí**, které se zavírají | proudy | Medúza: pálí, jen když svítí. Krab: krunýř zepředu, náraz zezadu | Chobotnice, každé rameno zvlášť | Houpačka |
