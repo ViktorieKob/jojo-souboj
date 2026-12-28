@@ -54,6 +54,7 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
 - **Boss nesmí padnout na ránu (od 28.16, autorka 28. 12.: „zabít bosse jedním objetím je nesmysl“):** silná výbava ubere víc, ale vždycky jen kousek (`azBd`). Velký uzel potřebuje 6 až 9 zásahů a dvakrát se utáhne: vyhodí uzly, neútočí a nic mu neubere, dokud je nerozpletu; k tomu upadne srdíčko (`azUtah`). Zrcadlo a Srdce 3 až 4, Lis 4 až 6, Kometa 5. Ukázka v návodu bosse nedorazí, ale ubere kousek a napíše, kolik zbývá. Měřeno s nejslabší výbavou: nováček 50 až 60 %, zkušená 90 až 100 %.
 - **Nic nesmí zakrýt hrací plochu (od 28.16):** speciál spustí jen broušený prstenec kolem yoya, jméno je vlevo dole. Nápis „víc naráz“ je menší.
 - **Odevšad vede cesta domů (od 28.17):** co jde na hlavní menu, jmenuje se „Domů“, ne „Zpět“. Karta s doporučením před levelem má nahoře Domů a Mapa.
+- **Hvězdy v testu (od 28.18):** level přeskočený přes „Všechny levely“ si hvězdy pamatuje zvlášť (`sv.azt`, `azStT`). Na mapě jsou vidět, dokud je test zapnutý, do skutečného postupu ani do účtu nejdou. Hlídá `testy/arena_hvezdy.py`.
 - **Po výhře se mapa sama otočí na další level,** i v testovacím režimu, kde se výhra neukládá (`testy/arena_mapa.py`).
 - **Speciál:** 18 druhů podle yoya, spouští se klepnutím.
 - **Kombo:** zásahy a korálky rychle po sobě násobí body.
