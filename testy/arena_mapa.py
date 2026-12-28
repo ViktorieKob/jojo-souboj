@@ -18,6 +18,10 @@ with sync_playwright() as p:
     E("J.azStart(9,1)");pg.wait_for_timeout(300);E("J.AZ.k=0;J.azKonec(1)");pg.wait_for_timeout(1800);pg.click('#card [data-az=s]');sn(1500);print('konec světa',E("[J.scr,!!J.sv.own.reflektor,J.sv.lv]"));sn(4500);print('po oslavě',E("J.scr"))
     E("J.go('map')");sn(1500);print('mapa po světě',E("J.m"));E("J.mSvet(0)");sn(1500)
     E("J.go('vys')");sn(1200);E("document.querySelector('#vp').scrollTop=900");sn(300)
+    # otočení na další level i v testovacím režimu, kde se výhra neukládá
+    for n in(12,20,13):
+        if n==20:continue
+        E(f"window.__a=J.sv.t.l;J.sv.t.l=1;J.azStart({n-1},1)");pg.wait_for_timeout(200);E("J.azKonec(1)");pg.wait_for_timeout(1700);pg.click('#card [data-az=%s]'%('n' if n==12 else 's'));pg.wait_for_timeout(1700);print('po výhře',n,'v testu ukazuje level',E("J.m[0]*10+J.m[1]+1"));E("J.sv.t.l=window.__a")
     print('účet nese postup',E("Object.keys(J.stav().az2).length"),'sloučení se starým účtem',E("(()=>{const o=JSON.parse(JSON.stringify(J.stav()));delete o.az2;J.vem(o);return Object.keys(J.sv.az2).length})()"))
     for h in(0,1):E(f"J.sv.hr={h};J.go('menu')");pg.wait_for_timeout(200);E("J.go('map')");pg.wait_for_timeout(400);print('hra',h,'mapa',E("[J.scr,document.querySelector('#mp').innerText.slice(0,60)]"))
     print('chyby',er);w,h=I[0].size;n=7;R=-(-len(I)//n);o=Image.new('RGB',(w*n,h*R))
