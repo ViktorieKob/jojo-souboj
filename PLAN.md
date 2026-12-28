@@ -40,6 +40,7 @@ Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém h
 - **Stopy, světla a zrcadla jsou jen na krásu,** v aréně jsou vidět a hodnoty nemění (`testy/arena_ozdoby.py`). Stopa letí za yoyem, světlo barví jeviště, zrcadlo je broušený kruh uprostřed.
 - **Panel ve výstavce se vždycky vejde a neposouvá se** (`testy/vystavka_vejde.py`, šest telefonů i s výřezem).
 - **Nápověda se počítá z pravidel hry** (`azCesty`), i s mojí výbavou: kolikrát objet, kolikrát narazit. Ukázka předvádí přesně to, co je napsané. `testy/arena_napoveda.py` porovná všechny nepřátele se všemi yoyi a provázky (1757 kontrol) a všech 26 schopností.
+- **Ukázky objíždějí přesně po vyznačeném kruhu (od 28.3, podle nahrávky autorky):** yoyo nesmí v ukázce jet přes nepřítele (`azKruz`). Hlídá `testy/arena_napoveda.py` na 768 ukázkách s různou výbavou.
 - **Speciál:** 18 druhů podle yoya, spouští se klepnutím.
 - **Kombo:** zásahy a korálky rychle po sobě násobí body.
 - **Víc naráz (od 28.2):** kdo padne do 0,8 vteřiny po sobě, patří do jednoho řetězu, ať ho dostala smyčka, jehla, klubko, náprstek nebo speciál. Dva = coin navíc, tři = tlaková vlna, čtyři = nabitý speciál, pět = život. Velký nápis a na chvíli zpomalený čas. Velká smyčka vezme s sebou i ty, které mám objeté aspoň ze dvou pětin.
