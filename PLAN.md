@@ -512,3 +512,11 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Dovednost Můj dvojník po 5. levelu: na zemi dolů a Provázek, odraz 8 s počká, stejný pohyb k němu vrátí.
 - Boss Dvojník, 200 životů: opakuje pohyby zrcadlově, naveď ho na růžovou dlaždici. Kamera při něm drží celou arénu (`BOS.dvo.stred`).
 - Odměna: yoyo Zrcadlový tunel, trofeje Zrcadlo pravdy, Skleněná srdce, Toaletka.
+
+## Dovednosti platí všude (29. 12., verze .29.14)
+
+- Zdroj `zdroj/dovednosti.js`. Ve svém světě řídí dovednost jeho modul, v ostatních světech společná část `spolA`/`spolK`. V ukázkách a v Honičce ne.
+- Když provázek míří na nepřítele, Cákanec, Blesk ani Liána se nespustí a švih zasáhne nepřítele.
+- V Džungli je nahoru vždycky liána, blesk tam nejde.
+- Ve zkušebně z levelu jsou ukázky všech naučených dovedností, řádek se posouvá prstem.
+- Test: `testy/dovednosti_vsude.py`. Nový svět musí přidat svou dovednost i do `zdroj/dovednosti.js`.
