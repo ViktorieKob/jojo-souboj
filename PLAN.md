@@ -502,3 +502,13 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Boss Kamenný jaguár, 200 životů: zraní ho jen dopad z liány (`Q.zl9`) na drahokam, po zásahu je 3 s krytý.
 - Odměna: yoyo Tygr, trofeje Chrám v dlani, Stojan na masky, Svitky s mapami.
 - Plánovač teď hraje jen s dovednostmi, které hráč v tu chvíli opravdu má.
+
+## Svět 10: Zrcadlová síň (29. 12., verze .29.13)
+
+- Zdroj `zdroj/svet10.js`, tabulky v `zdroj/svety.js`.
+- Zákon světa: ovládáš sebe i svůj odraz.
+- Levely: odraz na desce, zmenšovací a zvětšovací zrcadla (`Q.vel`), temný odraz dvě vteřiny pozadu (`L.st10`), světelný paprsek a zrcátka (`paprz`), výměna míst, prohozené směry (`Q.ob9`), pravé a falešné zrcadlo, neviditelná skla, strážce jako schod.
+- Rozbitou tvář trefit dvakrát do 2 s. Strážce se hýbe, jen když se na něj nedíváš, provázek mu nic neudělá. Diskokoule točí paprsky.
+- Dovednost Můj dvojník po 5. levelu: na zemi dolů a Provázek, odraz 8 s počká, stejný pohyb k němu vrátí.
+- Boss Dvojník, 200 životů: opakuje pohyby zrcadlově, naveď ho na růžovou dlaždici. Kamera při něm drží celou arénu (`BOS.dvo.stred`).
+- Odměna: yoyo Zrcadlový tunel, trofeje Zrcadlo pravdy, Skleněná srdce, Toaletka.
