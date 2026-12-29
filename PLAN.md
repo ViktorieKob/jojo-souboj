@@ -772,6 +772,9 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Zkoušky: tři yoya dojedou všech pět levelů, všechny věci světa 7 všemi způsoby bez nálezu, ukázky, obrazovky a opice bez chyb.
 - **Další použité principy, neopakovat:** gejzír, curling, zmrzlý provázek jako lávka, vratká kra, spící medvěd.
 
+## 2026.12.29.53: výsledková karta po bossovi
+- Karta s odměnami je širší, nadpis má vedle sebe pralinky, odměny jsou ve sloupcích, pozadí je skoro neprůhledné. Když by se nevešla, sama se zmenší (`konVejde`). Zdroj `zdroj/stavba/pKon.py`, zkouška `testy/karta_vysledek.py`.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
