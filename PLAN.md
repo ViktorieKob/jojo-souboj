@@ -683,6 +683,14 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - V poslední části hází dvě kuličky šlehačky místo tří, pomaleji, na zem, a kroužek ukáže, kam dopadnou. Mléko ze stropu tu už není.
 - Šipka ukazuje, kam jít: do karamelu, do medu, nebo kam skočit. Texty říkají přesně, co dělat.
 
+## 2026.12.29.40: Muzeum, další čtyři levely od základu
+
+- Level 12 Neviditelný strážce: paprsky nejsou vidět, ukáže je prach z urny. Zrcadlo dotlačené pod zlatý paprsek otevře mříž odrazem.
+- Level 14 Tekoucí písek: švih do zátky nasype dunu, ta tě vyveze nahoru a pomalu ubývá. Pískem jde zasypat i kustoda.
+- Level 15 Rozbitá váza: střepy se nosí po jednom, na podstavci svítí obrys toho, který patří na řadu.
+- Level 16 Kostra se probouzí: dones jí chybějící kost, ožije a veze tě na hlavě. Provázek je otěž, držíš a hlava stoupá.
+- Zbývá: 18 skarab, 19 mumie, 20 Faraon.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

@@ -3,7 +3,7 @@ import sys
 s=open(sys.argv[1],encoding='utf8').read();D='/home/claude/jojo-souboj/zdroj/'
 B={'REKV':['rekvizity.js','kulisyveci.js'],'DOVED':['dovednosti.js'],'TECHN':['techniky.js'],'STETCE':['stetce.js'],'HONIC':['honicka.js'],'PODL':['podlahy.js']}
 for n in range(1,40):B['SVET%d'%n]=['svet%d.js'%n]
-B['SVET2']=['svet2.js','svet2n.js']
+B['SVET2']=['svet2.js','svet2n.js','svet2p.js']
 for k,F in B.items():
     a='/*'+k+'*/\n';e='/*/'+k+'*/\n'
     if a not in s:continue
