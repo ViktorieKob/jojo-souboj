@@ -481,3 +481,13 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Dovednost Bruslení po 5. levelu: za jízdy ovladač šikmo dolů, vteřinu 1,62x rychleji, dobíjí se 4 s od použití.
 - Boss Rampouch Král, 220 životů: rozjede se, přeskočit, narazí do zdi a je omráčený.
 - Odměna: yoyo Vločka, trofeje Ledová koruna, Křišťálová váza, Police s těžítky.
+
+## Svět 8: Neonová ulice (29. 12., verze .29.11)
+
+- Zdroj `zdroj/svet8.js`, tabulky v `zdroj/svety.js`.
+- Zákon světa: neonová trubice (`tub8`, `P.tr8`) yoyo chytí a veze jako kolej, skok ji pustí. Původní nápad s barvami zdí už má Galerie.
+- Levely: trubice, na červenou stůj, střecha vlaku, výpadek proudu (plošiny jen při záblesku), taxíky, výboje v zemi, dron prostřelí zdi, zrychlovače, závod se Šviháčkem.
+- Krysa bere trubičky místo srdíčka a po sražení je vrátí. Reklama přitahuje. Dron střílí kolmo dolů.
+- Dovednost Blesk po 5. levelu: ve vzduchu nahoru a Provázek, vystřelí výš.
+- Boss Vypínač, 220 životů: za světla ukáže jiskřící dlaždice, ve tmě jde zranit. Tma je `L.tm4` s `L.tm8`.
+- Odměna: yoyo Neon, trofeje Hlavní vypínač, Sbírka blesků, Věž kazet.
