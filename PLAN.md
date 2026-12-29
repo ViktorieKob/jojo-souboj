@@ -788,6 +788,13 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Zkoušky: tři yoya dojedou všech pět levelů, všechny věci světa 8 všemi způsoby bez nálezu, ukázky, obrazovky a opice bez chyb.
 - **Další použité principy, neopakovat:** rozcestí kolejí, rozsvěcování nápisu dopadem, jeřáb s krabicemi a deska na váhu, vlna v ekvalizéru, závěs pod vozidlem.
 
+## 2026.12.29.56: Neonová ulice 76 až 80, celý svět od základu
+- Zdroj `zdroj/svet8p.js`. **76 Plus a minus:** švih přepíná náboj yoya, stejná deska ho odpuzuje do výšky, opačná drží, stropní kolej drží jen opačný náboj. **77 Pinball:** páčka vystřelí tím výš, čím blíž ke špičce se skočí, nárazníky, tři terče otevřou vrata. **78 Prodlužovačka:** zástrčka se táhne za yoyem, v zásuvce pohání most, vrata nebo větrák, kabel má délku. **79 Figuríny:** hýbou se, jen když se na ně yoyo nedívá, jsou z nich schody a závaží na desku.
+- **80 Vypínač** má 110 životů místo 220 a nový způsob boje: švihem rozsvítit všechny lampy naráz, zkrat ubere 24. Vypínač je chodí zhasínat, ve třetí části jsou lampy čtyři. Šipka ukazuje nejbližší zhasnutou.
+- Oprava pro celou hru: kdo drží Skok už při dopadu, má po odrazu zase i dvojitý skok.
+- Zkoušky: tři yoya dojedou celý svět, všechny věci všemi způsoby bez nálezu, ukázky, obrazovky a opice bez chyb.
+- **Další použité principy, neopakovat:** náboj plus a minus, pinballové páčky a nárazníky, terče na dotyk, kabel se zástrčkou, figuríny podle pohledu, boss přetížený světly.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
