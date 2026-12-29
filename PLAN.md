@@ -5,7 +5,7 @@
 - Dnešní hra (Aréna, 70 levelů) se nezahazuje, půjde spustit z nastavení. Mapa, obchod, výbava, editor, coiny, diamanty a účty zůstanou, jen se přestaví na šířku.
 - Hraje se přímo za yoyo. Míchá se skákání jako v Mariovi, rytmus a tempo Geometry Dash a úkoly na způsob ohně a vody. Úkoly jsou **přímo v plošinovce**, žádné samostatné obrazovky jako v Mourkovi. Není to hra pro děti.
 - Provázek je hlavní věc: houpání na kruzích, švih po nepříteli, přitahování kostek a madel. Lepší yoyo a provázek levely ulehčí (dosah, skok, náraz navíc), každý level ale jde projít i se základní výbavou.
-- **Světy, odměny, rarity a hudba: `SVETY.md`** (prvních 30 světů, cíl 100). Svět má 10 levelů, každý s vlastním úkolem, desátý je boss.
+- **Světy, odměny, rarity a hudba: `SVETY.md` v soukromém repozitáři `yoyo-rozpis`** (prvních 30 světů, cíl 100). Svět má 10 levelů, každý s vlastním úkolem, desátý je boss.
 - Mapa je původní: yoya světů nad sebou na provázku, na yoyu je číslo levelu (`drawMap`, `SKM`). Yoyo na mapě je to, které dostaneš za celý svět.
 - **Hotovo v 28.23: plošinovka je hlavní hra v `index.html`** (modul `SK_()`, světy `SKW`). Složka `plosinovka/` je původní zkouška, dál se neupravuje. Aréna a starší hry jdou zapnout v Nastavení, Hra.
 - Na šířku jsou: hlavní stránka, světy, level, obchod, výstavka, sbírka, nastavení (`LSS`, `orient()`; když je telefon na výšku, otočí se celá hra). Zkušebna v plošinovce ukazuje yoyo z boku na krátké dráze, speciál i provázek (`demoKrok`, `zkUI`). **Zbývá na šířku: editor, balíčky při rozbalování, arkáda.**
@@ -16,15 +16,15 @@
 - Speciály mají v plošinovce vlastní názvy podle účinku (`SPJ`).
 - **Před každým levelem (autorka, 28. 12. 22:56: požadavky z Arény platí i tady):** 1. živá ukázka novinky, 2 až 3 kroky, u každého *co udělat* a *co se stane* s čísly podle mojí výbavy, dole svítí tlačítko, které se právě mačká; 2. doporučené yoyo i provázek s důvodem, tlačítko Vzít, případně co koupit, a **koho potkám, jak ho porazit a co se na něj hodí** (`UK`, `SKNE`, `SKLV`, `skPUI`). „Znovu“ jde rovnou hrát. Totéž je v levelu pod „?“ pro všechny dosavadní novinky a rozehraný level počká. Nový nepřítel = řádek v `SKNE` a `SKPR`, nový level = `UK` a `SKLV`. Hlídá `testy/plosinovka_ukazky.py` (každá ukázka musí předvést, co je napsané).
 - **Srdíčka:** 3 a k tomu, co přidá yoyo (nejvýš 6). Náraz vezme jedno a jede se dál, pád nebo spálení vezme jedno a vrátí k vlajce. V každém levelu leží aspoň jedno na doplnění, u posledního hra varuje. Když dojdou, level končí a karta řekne, co mě dostalo a jak na to.
-- **Dovednosti (autorka, 28. 12. 23:09):** každý svět naučí jednu natrvalo, seznam a techniky jsou v `SVETY.md`. První je dvojitý skok po 5. levelu Cukrárny (`skUmi`, ukázka `UK[10]`), s ním jdou posbírat tajné recepty (`rec`).
+- **Dovednosti (autorka, 28. 12. 23:09):** každý svět naučí jednu natrvalo, seznam a techniky jsou v `SVETY.md` v soukromém repozitáři `yoyo-rozpis`. První je dvojitý skok po 5. levelu Cukrárny (`skUmi`, ukázka `UK[10]`), s ním jdou posbírat tajné recepty (`rec`).
 - **Ovládání (autorka, 28. 12. 23:06):** vlevo dráha se šipkami jako v káče, ovladač je moje yoyo z boku a točí se za prstem, nahoře je nízký oblouk na míření, který se při míření rozsvítí. **Barva jeviště = barvy nasazeného yoya, jak vypadá z boku** (dva nejsilnější odstíny z obrázku; světla, lízátka, linky, hrany plošin; `jevB`). Pohled je lehce shora, vodorovná plocha je zrcadlo a yoyo se odráží jen v ní, nikdy pod ní. Rekvizity světa si barvu nechávají.
 - **Míra yo (nápad autorky, 28. 12. 23:19):** 1 yo = šířka jednoho yoya v levelu (`YO1`, `yoM`). V yo se píše délka provázku, skok i sběr, nikdy v metrech. Provázek má jednu délku (4,7 až 8 yo) a platí pro kruhy i pro útok. V ukázkách a ve zkušebně ji ukazuje pravítko z obrysů yoya.
 - **Míření (autorka, 28. 12. 23:20):** švih letí tam, kam tlačím ovladač, a zabije jen to, čeho se opravdu dotkne. Běžný provázek jen rovně, ostatní umí něco navíc (`skTyp`, `SKT`): Lovec si nepřítele najde sám, Bič švihne obloukem nad hlavu, Kopí prorazí všechny, Skokan přeskočí na dalšího, Kolotoč (od legendárních) opíše kruh. Síla yoya = kolik nepřátel srazí jeden švih. Hlídá `testy/plosinovka_svih.py`.
-- **Yoya musí mít význam (autorka, 28. 12. 23:27):** rozdíly podle rarity a materiálu, osm druhů druhého skoku (`DSKM`, `DSK`), všech 16 stálých vlastností něco dělá (`SKPA`), yoyo světa má Domov (`DOMA`). Celý plán růstu je v `SVETY.md`, část Yoya. Hlídá `testy/plosinovka_yoya.py`.
+- **Yoya musí mít význam (autorka, 28. 12. 23:27):** rozdíly podle rarity a materiálu, osm druhů druhého skoku (`DSKM`, `DSK`), všech 16 stálých vlastností něco dělá (`SKPA`), yoyo světa má Domov (`DOMA`). Celý plán růstu je v `SVETY.md` v soukromém repozitáři `yoyo-rozpis`, část Yoya. Hlídá `testy/plosinovka_yoya.py`.
 - **Zkušebna:** z výstavky, obchodu i editoru vede stejná (`zkUI`).
-- Dál: Muzeum (svět 2) podle `SVETY.md`, k němu hudba od autorky.
+- Dál: Muzeum (svět 2) podle `SVETY.md` v soukromém repozitáři `yoyo-rozpis`, k němu hudba od autorky.
 
-Jeden společný plán. Hlavní hra je **Aréna**. Nápady na všech 100 světů jsou v `SVETY.md`, seznam všech yoyí a provázků ve `VYBAVA.md`.
+Jeden společný plán. Hlavní hra je **Aréna**. Nápady na všech 100 světů jsou v `SVETY.md` v soukromém repozitáři `yoyo-rozpis`, seznam všech yoyí a provázků ve `VYBAVA.md`.
 Na webu (GitHub) i v artefaktu v Claude je vždycky stejná verze. Po každém hotovém a vyzkoušeném kroku se nahrávají obě místa.
 
 
@@ -188,7 +188,7 @@ Každý svět má jiný hlavní úkol. Levely 1 až 3 ho naučí, 4 až 7 rozvin
 | 19 | Bouřkový mrak | **nabít hromosvody** a vést blesk provázkem | vítr | Kulový blesk: jde po provázku. Mráček: rozdělit nárazem | Bouře | |
 | 20 | Loutkové divadlo | **osvobodit loutky:** přetrhnout jejich nitky | opona se zavírá | Loutka: ovládaná shora. Loutkářova ruka | Loutkář | |
 
-Světy 21 až 100 mají nápad, překážku, nepřítele a poklad v `SVETY.md` a do stejné podrobnosti se rozepíšou vždycky, než se začnou stavět. Všech 179 yoyí a 72 provázků je v `VYBAVA.md`.
+Světy 21 až 100 mají nápad, překážku, nepřítele a poklad v `SVETY.md` v soukromém repozitáři `yoyo-rozpis` a do stejné podrobnosti se rozepíšou vždycky, než se začnou stavět. Všech 179 yoyí a 72 provázků je v `VYBAVA.md`.
 
 ### Pořadí práce
 
@@ -245,7 +245,7 @@ Stav: ✓ je ve hře, ◐ je ve hře a ladí se podle hraní, ○ zbývá.
 **Světy**
 - ◐ 100 světů, hotových 6 (levely 1 až 60). Každý přinese něco nového vzhledem, mechanikou, nepřítelem nebo předměty.
 - ✓ Svět má význam: jeden příběh a jedno pravidlo pro všech deset levelů i bosse. Svět 1 tma a světlo, Svět 2 odraz, Svět 3 mráz, Svět 4 běžící pásy, Svět 5 řetězové výbuchy, Svět 6 proud.
-- ✓ Inspirace jinými hrami je popsaná v `SVETY.md`.
+- ✓ Inspirace jinými hrami je popsaná v `SVETY.md` v soukromém repozitáři `yoyo-rozpis`.
 
 ## Pravidla pro všechny levely
 
@@ -318,7 +318,7 @@ Pásy mají desky, válečky a na konci drtič, do kterého střepy padají, pro
 ## Co dál, v tomhle pořadí
 
 1. Odehrát prstem všech 60 levelů za sebou a doladit obtížnost Světů 1 až 6.
-2. Světy 7 až 9 a pak další po třech podle `SVETY.md`.
+2. Světy 7 až 9 a pak další po třech podle `SVETY.md` v soukromém repozitáři `yoyo-rozpis`.
 3. Hlídat nahoře místo: nápis, tlačítka a proužek se nesmí překrývat ani na malém telefonu.
 4. Zvuky: každý materiál, provázek, střep a trik zní jinak.
 5. Schopnosti podle rarity: běžné 1 vlastnost a speciál, ultra 4 vlastnosti a 2 speciály.
@@ -520,3 +520,7 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - V Džungli je nahoru vždycky liána, blesk tam nejde.
 - Ve zkušebně z levelu jsou ukázky všech naučených dovedností, řádek se posouvá prstem.
 - Test: `testy/dovednosti_vsude.py`. Nový svět musí přidat svou dovednost i do `zdroj/dovednosti.js`.
+
+## Rozpis světů (29. 12.)
+
+- Plán dalších světů a stránka s rozpisem jsou v soukromém repozitáři `yoyo-rozpis`. Po každém novém světě: `nastroje/export2.py`, zákon do `zakony.json`, `postav.py`, nahrát repozitář i stránku v Claude.
