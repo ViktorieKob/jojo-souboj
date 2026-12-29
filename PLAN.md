@@ -775,6 +775,13 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 ## 2026.12.29.53: výsledková karta po bossovi
 - Karta s odměnami je širší, nadpis má vedle sebe pralinky, odměny jsou ve sloupcích, pozadí je skoro neprůhledné. Když by se nevešla, sama se zmenší (`konVejde`). Zdroj `zdroj/stavba/pKon.py`, zkouška `testy/karta_vysledek.py`.
 
+## 2026.12.29.54: Ledový sál 66 až 70, celý svět od základu
+- Zdroj `zdroj/svet7p.js`. **66 Obalené yoyo:** v hlubokém sněhu se yoyo obalí, velká koule prorazí led a propadne se tenkým ledem, ale nevyskočí vysoko, švih sníh sklepe. **67 Rolba:** jede podle náklonu, drtí krápníky, nabírá závěje a vysype z nich schody. **68 Za mamutem:** vánicí se dá projít jen v jeho závětří, mamut čeká. **69 Sněžítko:** zatřesením vyletí velké vločky a pomalu klesají, skáče se po nich.
+- **70 Rampouch Král** má 110 životů místo 220 a nový způsob boje: švihem ho poslat po ledu do svítícího krystalu (24). U zhasnutého krystalu rány neberou. Šipka ukazuje, kam se postavit, na začátku každé části srdíčko.
+- Pozor: `ck(x)` bere jen souřadnice x, každé číslo je další vlajka. `dyn` přepisuje vlastnost `x0`. `B.kl` patří Metle.
+- Zkoušky: tři yoya dojedou celý svět, všechny věci všemi způsoby bez nálezu, ukázky, obrazovky a opice bez chyb.
+- **Další použité principy, neopakovat:** nabalování sněhu na yoyo, vozidlo podle náklonu, vysypané schody, pohyblivé závětří, zatřesené sněžítko, boss na skluzu do krystalu.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

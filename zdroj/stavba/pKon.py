@@ -8,4 +8,4 @@ def kon(s):
     a='#a.nizk .ho3>div{font-size:11px}';assert s.count(a)==1;s=s.replace(a,a+'\n'+CSS)
     a='function skKonec(r){';assert s.count(a)==1;return s.replace(a,JS+a)
 if __name__=='__main__':
-    import sys;open(sys.argv[2],'w').write(kon(open(sys.argv[1]).read()))
+    import sys;s=kon(open(sys.argv[1]).read());open(sys.argv[2],'w').write(s)

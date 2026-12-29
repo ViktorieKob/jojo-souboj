@@ -96,20 +96,20 @@ PO.push(
 {w:6,k:'mrz',m:'mrz7',n:['Sněhulák Mrazík','Frosty the Snowman'],p:['Létu nevěří. Říká, že je to pohádka pro malé vločky.','He does not believe in summer. He calls it a story for little snowflakes.'],z:['Skoč mu na klobouk, nebo ho sraz švihem.','Jump on his hat or whip him.']},
 {w:6,k:'tuc',m:'tuc7',n:['Tučňák Klouzek','Slider the Penguin'],p:['Chodit umí. Jen nechápe proč.','He can walk. He just does not see why.'],z:['Skoč mu na hřbet, nebo ho sraz švihem.','Jump on his back or whip him.']},
 {w:6,k:'sov',m:'sov7',n:['Sova Sněženka','Snowdrop the Owl'],p:['Vidí ve tmě, vidí v mlze, vidí i to, co jíš tajně.','She sees in the dark, in the fog, and what you snack on in secret.'],z:['Sraz ji, když se snese dolů.','Hit her when she swoops down.']},
-{w:6,k:'kra',m:'kra7',n:['Rampouch Král','King Icicle'],p:['Vládne celému sálu. Jen brzdit se nikdy nenaučil.','He rules the whole hall. He just never learned to brake.'],z:['Má 220 životů. Přeskoč ho, ať narazí do zdi, a pak do něj.','He has 220 life. Jump over him so he hits the wall, then strike.']});
+{w:6,k:'kra',m:'kra7',n:['Rampouch Král','King Icicle'],p:['Vládne celému sálu. Jen brzdit se nikdy nenaučil.','He rules the whole hall. He just never learned to brake.'],z:['Má 110 životů. Švihem ho pošli po ledu do svítícího krystalu.','He has 110 life. Whip him across the ice into the glowing crystal.']});
 TR.push(
 {w:6,k:'korunka7',m:'t_kor',n:['Ledová koruna','The Ice Crown'],p:['Projdi všech 10 levelů Ledového sálu a poraz Rampoucha Krále.','Clear all 10 Ice Hall levels and beat King Icicle.'],y:'vlocka'},
 {w:6,k:'vaza7',m:'t_vaz',n:['Křišťálová váza','The Crystal Vase'],p:['Najdi všech 30 zlatých krystalů, v každém levelu jsou tři.','Find all 30 golden crystals, three in every level.'],b:'zlato'},
 {w:6,k:'tezitka',m:'t_tez',n:['Police s těžítky','The Shelf of Snow Globes'],p:['Najdi v každém levelu těžítko. Visí vysoko, dosáhneš na něj dvojitým skokem.','Find the snow globe in every level. They hang high, reach them with a double jump.'],b:'zlato'});
 /* ---- krok ---- */
-const nep7=()=>[...nep2n(),...L.w7.filter(w=>w.rp7&&!w.st||w.rm7&&!w.st||w.mz7||w.sv7||w.tu7),...(bosZije()&&B.st==='omr'?[BT]:[])];
+const nep7=()=>[...nep2n(),...L.w7.filter(w=>w.rp7&&!w.st||w.rm7&&!w.st||w.mz7||w.sv7||w.tu7),...(bosZije()&&B.st!=='cek'?[BT]:[])];
 function zab7(o){if(o.zv===1&&L.m2.includes(o))return zab2n(o);const sv9=P.sv>0&&!Q.nespec;
  if(o.bo9){o.pr=.4;kra7R((sv9?uSvih()*(curS().fx==='treti'&&P.kr%3===0?2:1):uSpec())+6,sv9?'svih':'spec');return 1}
  if(o.rp7||o.rm7){o.st=1;o.vy=0;zvuk('sklo',.5);jis(o.x,o.h,12,C7.ledS,4);return 1}
  return 0}
 /* jak pevně yoyo drží na zemi: volá se z hlavního kroku */
 const led7=()=>P.led?(Math.abs(K.x)>.15?.36:.07):1,ryc7=()=>(P.led?1.32:1)*(Q.br7>0?1.62:1);
-function svet7a(dt){if(!P.zp7){P.zp7=1;zpet7()}mu2a(dt);const st=Q.cas9>0?0:1;P.so=0;Q.br7=Math.max(0,(Q.br7||0)-dt);Q.bn7=Math.max(0,(Q.bn7||0)-dt);const o0=Q.oh7||0;Q.oh7=Math.max(0,o0-dt);if(o0>0&&!Q.oh7)zvuk('zhas',.6);
+function svet7a(dt){if(!P.zp7){P.zp7=1;zpet7();zpet7p()}mu2a(dt);const st=Q.cas9>0?0:1;P.so=0;Q.br7=Math.max(0,(Q.br7||0)-dt);Q.bn7=Math.max(0,(Q.bn7||0)-dt);const o0=Q.oh7||0;Q.oh7=Math.max(0,o0-dt);if(o0>0&&!Q.oh7)zvuk('zhas',.6);
  P.led=P.gr&&(P.na?.k==='kra'||P.na?.k==='nak7'||P.na?.k==='gej7'||P.na?.k==='ten'||L.w7.some(w=>w.t==='led'&&P.x>w.x&&P.x<w.X&&Math.abs(P.y-RY-w.y)<.2))?1:0;
  if(P.gr&&K.y<-.42&&Math.abs(K.x)>.3&&!(Q.bn7>0)&&umBru()){Q.br7=1;Q.bn7=4;zvuk('skluz',.8);jis(P.x,P.y-.5,20,C7.ledS,6)}
  if((P.led||Q.br7>0)&&Math.abs(P.vx)>5&&P.gr&&Math.random()<dt*40)jis(P.x-P.dir*.4,P.y-.5,1,C7.ledS,3,.07);
@@ -126,32 +126,13 @@ function svet7b(dt,V){mu2b(dt,V);if(P.mr>0)return;const st=Q.cas9>0?0:1;
  for(const w of L.w7){
   if(w.t==='poh'){if(Math.abs(P.x-w.x)<.75&&P.y-w.y<2.2&&P.y>w.y){if(!(Q.oh7>6)){if(!(Q.oh7>0)){zvuk('plamen',.7);if(!DE)rad(ntx(['Yoyo hoří!','The yo-yo burns!']),1.2)}Q.oh7=7}}}
   else if(w.t==='ldz'){if(w.o){w.zv=Math.min(1,w.zv+dt*1.8);if(w.zv>.35)w.s.vyp=1}else if(Math.abs(P.x-w.x)<1.05&&P.y<6){if(Q.oh7>0){w.o=1;zvuk('syc',.9);jis(w.x,1.6,40,C7.ledS,6,.14);cink(880,.06,.4)}else if(!w.up&&Math.abs(P.vx)<1){w.up=1;rad(ntx(['Tahle stěna taje jen ohněm.','Only fire melts this wall.']),2)}}}
-  else if(w.rm7){if(w.st===1){w.vy=(w.vy||0)-30*dt*st;w.h+=w.vy*dt*st;w.Y=w.h-1.6;if(w.h-2.5<P.y+.4&&w.h>P.y&&Math.abs(P.x-w.x)<.72&&!(Q.du>0))naraz(w,'n');if(w.h<2.5){w.st=2;w.t9=0;zvuk('sklo',.6);jis(w.x,.4,26,C7.led,6,.15)}}else if(w.st===2){w.t9+=dt;if(w.t9>3.4){w.st=0;w.h=w.y;w.Y=w.y-1.6;w.tr=0}}else{if(w.tr>0){w.tr-=dt*st;if(w.tr<=0){w.st=1;w.vy=0}}else if(Math.abs(P.x-w.x)<2.2&&P.y<5){w.tr=.42;zvuk('led',.35)}}}
+  else if(w.rm7){if(w.st===1){w.vy=(w.vy||0)-30*dt*st;w.h+=w.vy*dt*st;w.Y=w.h-1.6;if(w.h-2.5<P.y+.4&&w.h>P.y&&Math.abs(P.x-w.x)<.72&&!(Q.du>0))naraz({X:w.x,Y:w.Y,dr:'ram7'},'x');if(w.h<2.5){w.st=2;w.t9=0;zvuk('sklo',.6);jis(w.x,.4,26,C7.led,6,.15)}}else if(w.st===2){w.t9+=dt;if(w.t9>3.4){w.st=0;w.h=w.y;w.Y=w.y-1.6;w.tr=0}}else{if(w.tr>0){w.tr-=dt*st;if(w.tr<=0){w.st=1;w.vy=0}}else if(Math.abs(P.x-w.x)<2.2&&P.y<5){w.tr=.42;zvuk('led',.35)}}}
   else if(w.rp7){if(w.st===1){w.vy=(w.vy||0)-28*dt;w.h+=w.vy*dt;if(w.h<w.Y0){w.h=w.Y0;w.st=2;w.s.vyp=0;zvuk('splouch',.7);zvuk('sklo',.4);jis(w.x,w.Y0,26,C7.ledS,6);Q.vl=.2}w.Y=w.h-1.2}}
   else if(w.mz7){w.yb??=zemY5(w.x);w.Y=w.yb+.95;for(const k of w.ks){k.t+=dt;k.vy-=16*dt*st;k.x+=k.vx*dt*st;k.y+=k.vy*dt*st;if(k.y<w.yb+.2){k.z=1;jis(k.x,w.yb+.2,8,C7.sni,3)}else if(Math.hypot(k.x-P.x,k.y-P.y)<.66){k.z=1;naraz(w,'n')}}w.ks=w.ks.filter(k=>!k.z);if(w.pr){w.pr+=dt;continue}const d=P.x-w.X;w.s=Math.sign(d)||1;if(Math.abs(d)<11&&Math.abs(P.y-w.yb)<7&&st){w.f-=dt*pomal(w.X);w.hz=w.f<.35;if(w.f<0){w.f=2.3;const T9=.95;w.ks.push({x:w.X+w.s*.5,y:w.yb+1.5,vx:cl(d/T9,-9,9),vy:(P.y-w.yb-1.5+8*T9*T9)/T9,t:0});zvuk('svih',.3)}}const dy=P.y-RY-w.yb;if(Math.abs(d)<.85&&dy<1.75&&dy>-.4){if(P.vy<-.5&&dy>.8){zab(w,C7.sni);P.vy=K.j?13:9.5;P.sk=0;P.gr=0;P.dj=0}else naraz(w,'n')}if(Math.abs(d)<7)poznam('mrz')}
   else if(w.sv7){if(w.pr){w.pr+=dt;w.Y-=w.pr*8*dt;continue}w.f=(w.f??w.x*.6)+dt*st*pomal(w.X);w.X+=w.s*2.8*dt*st*pomal(w.X);if(w.X>w.b)w.s=-1;if(w.X<w.a)w.s=1;const z=Math.max(0,Math.sin(w.f*1.25));w.Y=w.y+.2*Math.sin(w.f*4)-(w.y-1)*z*z*z;const dx=Math.abs(P.x-w.X),dy=P.y-w.Y;if(dx<.8&&Math.abs(dy)<.92){if(P.vy<-.5&&dy>.3){zab(w,C7.sni);P.vy=K.j?13:9.5;P.sk=0;P.gr=0;P.dj=0}else naraz(w,'n')}if(Math.abs(w.X-P.x)<6)poznam('sov')}
   else if(w.tu7){w.yb??=zemY5(w.x);w.Y=w.yb+.55;if(w.pr){w.pr+=dt;continue}w.X+=w.s*4.4*dt*st*pomal(w.X);if(w.X>w.b)w.s=-1;if(w.X<w.a)w.s=1;const dx=Math.abs(P.x-w.X),dy=P.y-RY-w.yb;if(dx<.95&&dy<.95&&dy>-.4){if(P.vy<-.5&&dy>.35){zab(w,C7.cer);P.vy=K.j?13:9.5;P.sk=0;P.gr=0;P.dj=0}else naraz(w,'n')}if(Math.abs(w.X-P.x)<6)poznam('tuc')}}}
-/* ---- boss: Rampouch Král. Rozjede se po ledu, já ho přeskočím a on nabourá do zdi. Omráčený jde zranit ---- */
-function kraKrok(dt,V){const s=L.bs,st=Q.cas9>0?0:1;B.t+=dt;B.bl=Math.max(0,(B.bl||0)-dt);for(const c of B.cis)c.t+=dt;B.cis=B.cis.filter(c=>c.t<1.1);if(B.hp<=0)return;const f=FAZ();B.hx??=s.b-4;B.sm??=-1;B.ks??=[];B.rm??=[];BT.pr=Math.max(0,BT.pr-dt);BT.X=B.hx;BT.Y=cl(P.y,.8,2.8);B.x=B.hx;B.y=1.5;
- if(B.st==='cek'){if(P.x>s.a+1.4&&P.gr){B.st=s.omr?'omr':'mir';B.t=0;if(s.omr)B.hx=s.b-3;poznam('kra');bosPas();rad(ntx(['Rampouch Král! Neumí brzdit. Přeskoč ho a nech ho nabourat do zdi.','King Icicle! He cannot brake. Jump over him and let him hit the wall.']),6)}return}
- if(P.x<s.a+.5){P.x=s.a+.5;P.vx=Math.max(0,P.vx)}if(P.x>s.b-.5){P.x=s.b-.5;P.vx=Math.min(0,P.vx)}
- if(B.st==='mir'){B.sm=Math.sign(P.x-B.hx)||B.sm;if(B.t>1.5-f*.2){B.st='jede';B.t=0;B.v=0;B.n7=(B.n7||0)+1;zvuk('skluz',.9);sum(170,2,.2,.3,300)}else if(f>1&&!B.hz&&B.t>.5){B.hz=1;for(let i=0;i<f;i++){const T9=.9+i*.22;B.ks.push({x:B.hx,y:2.6,vx:(P.x-B.hx)/T9,vy:(P.y-2.6+8*T9*T9)/T9})}zvuk('svih',.5)}}
- else if(B.st==='jede'){B.hz=0;B.v=Math.min(10.5+f*1.4,B.v+dt*17);B.hx+=B.sm*B.v*dt*st;if(Math.random()<.5)jis(B.hx-B.sm,.2,1,C7.ledS,4,.1);if(B.hx>s.b-1.5||B.hx<s.a+1.5){B.hx=cl(B.hx,s.a+1.5,s.b-1.5);B.st='omr';B.t=0;Q.vl=.6;zvuk('vybuch',.8);zvuk('sklo',.8);jis(B.hx+B.sm,2,40,C7.led,9,.18);if(f>1)for(let i=0;i<2+f;i++)B.rm.push({x:s.a+2+Math.random()*(s.b-s.a-4),h:9.5,t:.5+i*.3,vy:0});rad(ntx(['Naboural! Teď do něj!','He crashed! Hit him now!']),1.6)}}
- else if(B.st==='omr'){if(B.t>4-f*.2){B.st='mir';B.t=0;zvuk('led',.7)}}
- for(const k of B.ks){k.vy-=16*dt*st;k.x+=k.vx*dt*st;k.y+=k.vy*dt*st;if(k.y<.25){k.z=1;jis(k.x,.2,8,C7.sni,4)}else if(Math.hypot(k.x-P.x,k.y-P.y)<.66){k.z=1;naraz(B,'m')}}B.ks=B.ks.filter(k=>!k.z);
- for(const r of B.rm){if(r.t>0){r.t-=dt*st;continue}r.vy-=26*dt*st;r.h+=r.vy*dt*st;if(r.h-2.4<P.y+.4&&r.h>P.y&&Math.abs(r.x-P.x)<.72){r.z=1;naraz(B,'m')}if(r.h<2.4){r.z=1;zvuk('sklo',.4);jis(r.x,.3,18,C7.led,5)}}B.rm=B.rm.filter(r=>!r.z);
- const dx=Math.abs(P.x-B.hx),dy=P.y-RY;if(dx<1.15&&dy<3.4&&!(Q.du>0)){if(P.vy<-.5&&dy>1.9){P.vy=K.j?13:11;P.gr=0;P.dj=0;P.im=Math.max(P.im,.4);if(B.st==='omr')kra7R(uder()+6,'shora');else{zvuk('led',.6);jis(P.x,P.y-.5,10,C7.ledS,4)}}else if(dy<1.9&&dx<.88)B.st==='omr'?(P.x=B.hx+Math.sign(P.x-B.hx||1)*1.15):naraz(B,'m')}}
-function kra7R(n,jak){bosRana(n,jak,B.hx,jak==='shora'?3.4:2)}
-function kraKres(){const s=L.bs;if(!B||B.st==='kon'&&B.t>.7)return;const k=B.st==='kon'?1-B.t/.7:1,X=B.hx??s.b-4,o=B.st==='omr',j=B.st==='jede';if(B.hp>0&&B.st!=='cek')for(const x of[s.a,s.b]){dr('stl7',M(mT(x+(x===s.a?-.6:.6),0,0),mS(1.1)));for(let i=0;i<5;i++)zar(x,.4+i*.9,.3,.55+.08*Math.sin(T*6+i),C7.led,.6)}
- const m=M(mT(X+(o?Math.sin(T*30)*.03:0),j?.0:Math.abs(Math.sin(T*3))*.06,0),(B.sm??-1)>0?mY(-.25):mY(Math.PI+.25),mZ(j?-.34:o?.2+Math.sin(T*4)*.06:B.st==='mir'&&B.t>.7?.14+Math.sin(T*34)*.03:0),mS(1.12*k));dr('kra7',m,B.bl>0?[1.9,1.6,1.6]:BI,B.bl>0?.5:.03);zar(X,1.8,-.6,2.8,o?C.zelS:C7.led,.5);if(o)for(let i=0;i<4;i++){const a=T*3+i*TAU/4;dr('vlo7',M(mT(X+Math.cos(a)*.95,4.6+Math.sin(a*2)*.1,Math.sin(a)*.6),mZ(T*3),mS(.7)),C.zl,.5)}
- for(const q of B.ks||[])dr('kou',M(mT(q.x,q.y,0),mS(.36)),C7.sni,.08);for(const r of B.rm||[]){zar(r.x,.1,.2,1.2,C7.ruz,.5+.3*Math.sin(T*16),0,.5);dr('ram7',M(mT(r.x+(r.t>0?Math.sin(T*50)*.05:0),r.h,0),mS(.95)))}}
-function kraBot(skoc,chyt,o={}){const x=P.x,s=L.bs,d=B.hx-x;K.y=0;let k=0;if(P.sv>0)K.p=0;
- if(B.st==='omr'){const c=B.hx-Math.sign(d||1)*2.9;k=cl((c-x)*.9-P.vx*.16,-1,1);if(Math.abs(d)<4.4&&Math.abs(d)>1.1&&P.gr&&!(P.sv>0)&&!BT.pr){k=Math.sign(d);P.dir=k;chyt()}}
- else if(B.st==='jede'){const v=B.v+Math.abs(P.vx)*.0,p=(d*B.sm<0);k=p?-B.sm*.8:0;if(p&&Math.abs(d)<3.4+B.v*.22&&P.gr)skoc(.6)}
- else{const c=B.hx+(x<B.hx?-1:1)*8,c9=cl(c,s.a+5,s.b-5);k=cl((c9-x)*.6-P.vx*.16,-1,1)}
- for(const q of B.ks||[]){const t=(q.vy+Math.sqrt(Math.max(0,q.vy*q.vy+32*(q.y-.6))))/16,X=q.x+q.vx*t;if(t<.6&&Math.abs(X-x)<1.4)k=X>x?-1:1}for(const r of B.rm||[])if(Math.abs(r.x-x)<1.4)k=r.x>x?-1:1;K.x=k;return k}
 /* ---- kreslení ---- */
-function kres7(vi){for(const w of L.m2)mux('k',w,vi);const X0=cam.x;
+function kres7(vi){obaK7();for(const w of L.m2)mux('k',w,vi);const X0=cam.x;
  if(Q.oh7>0){const z=Q.oh7<1.6?.5+.5*Math.sin(T*22):1;for(let i=0;i<3;i++)dr('pla7',M(mT(P.x-.25+i*.25,P.y+.15,-.35+i*.3),mZ(-P.vx*.05+Math.sin(T*13+i*2)*.2),mS(.8,.9+.2*Math.sin(T*17+i*3),.8)),BI,.4,z);zar(P.x,P.y+.3,.2,2.3,C7.ohe,.6*z)}
  for(const s of L.dy){const x=(s.x+s.X)/2,w=s.X-s.x;if(!vi(x))continue;
   if(s.k==='kra'){if(!s.vyp)dr('kra9',M(mT(x,s.Y+Math.sin(T*1.6+x)*.03,0),mS(w,1-(s.hr||0)*.6,1)),BI,(s.hr||0)*.3)}
