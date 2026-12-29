@@ -753,6 +753,13 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Stěna z dílků pod sebou musí být jedna pevná věc (`arcP`), jinak se yoyo zachytí o spáru.
 - Každá změna starší věci znamená znovu `rekvizity.py` na celý svět: odhalila pád programu v levelu 42.
 
+## 2026.12.29.50: Hodinová věž od základu, levely 51 až 55
+- Zdroj `zdroj/svet6n.js`. **51 Jízda na ručičce:** korunky posouvají ručičky obřích hodin, vodorovná je most, na dvojce rampa nahoru. **52 Natáhni strojek:** běh na kole natáhne pero, to chvíli pohání vrata, výtah nebo vozík. **53 Čas jde s tebou:** hodiny jdou, jen když se yoyo hýbe (`L.st6`, `Q.st6`), nuluje se v `postav`. **54 Odbij správnou hodinu:** kolik úderů, tolikátá budka vyjede, venku zůstanou dvě. **55 Já a včerejší já:** minulé já opakuje poslední čtyři vteřiny, drží desku a dá se na něj vyskočit.
+- Svět 6 má napojené `L.m2` a po návratu k vlajce začínají stroje znovu (`P.zp6`).
+- Terče na počítání (korunka, zvon) berou nejvýš jeden zásah za půl vteřiny, odrazové provázky by jinak daly dva.
+- Vysoké zdi věže jsou domalované až dolů, budík stojí i na vyvýšené zemi.
+- Robot hráč umí levely 51 až 55 (`mj6`, `cas6x`, `zaz6` a další), tři yoya, rekvizity 78 věcí bez nálezu, ukázky 0 až 65 v pořádku.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

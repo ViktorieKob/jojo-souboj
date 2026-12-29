@@ -6,6 +6,7 @@ for n in range(1,40):B['SVET%d'%n]=['svet%d.js'%n]
 B['SVET3']=['svet3.js','svet3n.js','svet3p.js']
 B['SVET2']=['svet2.js','svet2n.js','svet2p.js','svet2q.js']
 B['SVET4']=['svet4.js','svet4n.js','svet4p.js']
+B['SVET6']=['svet6.js','svet6n.js']
 B['SVET5']=['svet5.js','svet5n.js','svet5p.js']
 for k,F in B.items():
     a='/*'+k+'*/\n';e='/*/'+k+'*/\n'
