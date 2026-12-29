@@ -677,6 +677,12 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Texty Magnetu a Zlata platí ve všech světech.
 - Zbývá: 12 lasery v prachu, 14 písek, 15 váza ze střepů, 16 kostra, 18 skarab, 19 mumie, 20 Faraon.
 
+## 2026.12.29.39: Velká Metla je férovější
+
+- Na začátku druhé i třetí části dostaneš srdíčko. Metla má 110 životů místo 130.
+- V poslední části hází dvě kuličky šlehačky místo tří, pomaleji, na zem, a kroužek ukáže, kam dopadnou. Mléko ze stropu tu už není.
+- Šipka ukazuje, kam jít: do karamelu, do medu, nebo kam skočit. Texty říkají přesně, co dělat.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

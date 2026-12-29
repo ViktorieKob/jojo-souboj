@@ -14,7 +14,7 @@ R="""(o)=>{hu=()=>{};rad=t=>{};bosPas=()=>{};window.setTimeout=()=>0;sv.eq=o.y;s
       else{const t=poly.sort((a,b)=>(Math.abs(a-x)-(Math.sign(a-x)===Math.sign(d)?-30:0))-(Math.abs(b-x)-(Math.sign(b-x)===Math.sign(d)?-30:0)))[0];K.x=Math.sign(t-x)*(Math.abs(t-x)>.3?1:0)}}
    else if(D.st==='lezi'){const[kx,ky]=[D.kx,D.ky];if(D.t>.3){const d=kx-x;K.x=Math.abs(d)>.25?Math.sign(d):0;if(P.gr&&Math.abs(d)<2.6&&hj<=0)j=1;}}
    else if(D.st==='mir'||D.st==='pada')K.x=x<D.x+.2&&x>64.8?-1:1;
-   else{K.x=Math.abs(k-x)>.4?Math.sign(k-x):0;for(const b of B.kul)if(!b.ba&&Math.hypot(b.X-x,b.Y-P.y)<3.4&&P.gr&&hj<=0)j=1}
+   else{K.x=Math.abs(k-x)>.4?Math.sign(k-x):0;for(const b of B.kul)if(!b.ba&&b.t>.3&&Math.abs(b.cx-x)<1.7)K.x=Math.sign(x-b.cx||1)}
    for(const w of L.w1)if(w.t==='skm'&&P.gr&&P.gl!==3&&hj<=0&&K.x){const e=K.x>0?w.x-x:x-w.X;if(e>-.1&&e<1.5)j=1}
    if(P.y<-.4&&P.gr&&B.st!=='toci'&&hj<=0)j=1;
    if(j&&hj<=0)hj=.34;hj-=1/120;K.jt=hj>.33?1:0;K.j=hj>0?1:0;K.pt=p&&!p0?1:0;K.p=p;const z=Q.zi;krok(1/120);if(o.tr&&i%30===0)V.push([i/120,B.st,"B",+B.x.toFixed(1),+B.y.toFixed(1),"P",+P.x.toFixed(1),+P.y.toFixed(1),P.gl,P.le?.k,Q.zi,Math.round(B.hp)]);if(Q.zi<z){const t=B.st+'/'+(Q.pr||'')+f;r[t]=(r[t]||0)+1}if(B.hp<=0){cas=Q.cas;break}}
