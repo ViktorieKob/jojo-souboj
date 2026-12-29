@@ -73,6 +73,22 @@ r("if(K.pt&&!P.la&&!(P.sv>0)&&!P.run){if(c?.t","if(K.pt&&!P.la&&!(P.sv>0)&&!P.ru
 r("const SKPR={","const SKPR={tks:['Potopila ses v tekutém písku. Přejeď ho na kouli.','You sank in the quicksand. Cross it on the ball.'],")
 r("const SKUK={","const SKUK={tks:17,")
 r("f2:['Zbystřil. Po každé ráně se od pěsti rozběhnou vlny písku, přeskoč je.','He listens harder. Each blow sends waves of sand, jump over them.']","f2:['Hlava už neklesne tak nízko. Vyskoč na ni z jeho pěsti. A přeskakuj vlny písku.','His head stays higher now. Jump up from his fist. And hop over the waves of sand.']")
+i=s.index("function honTrat(){let x=18;const R=Math.random,s=H9.u");j=s.index("function honZac(){",i);s=s[:i]+s[j:]
+r("const DILY=[];const stavej=()=>{for(const d of DILY){gl.deleteVertexArray(d.o.v);gl.deleteBuffer(d.o.b)}DILY.length=0;","const DILY=[];let STO9=null;const stavej=(OD=STO9?STO9[0]:-1e9,DO=STO9?STO9[1]:1e9)=>{const v9=x=>x>=OD&&x<DO;if(OD<-1e8){for(const d of DILY){gl.deleteVertexArray(d.o.v);gl.deleteBuffer(d.o.b)}DILY.length=0}")
+r("g=K((x+X)/2),z=-2.6,Z=s.w?1.1:ZP,a=x,b=X;","v8=v9((x+X)/2);if(!v8){x=X;continue}const g=K((x+X)/2),z=-2.6,Z=s.w?1.1:ZP,a=x,b=X;")
+r("{const x=i*14.5+5,g=K(x),z=-6.2","{const x=i*14.5+5;if(!v9(x))continue;const g=K(x),z=-6.2")
+r(" for(const h of L.hk){const g=K(h.x);g.val(.028"," for(const h of L.hk){if(!v9(h.x))continue;const g=K(h.x);g.val(.028")
+r("for(const p of L.po){if(p.o)continue;const g=new G3()","for(const p of L.po){if(p.o||!v9(p.x))continue;const g=new G3()")
+i=s.index(" if(P.x>L.cil-10&&P.gr){h.m0+=P.x;");j=s.index("\n",i);s=s[:i]+" if(P.x>L.cil-10&&P.gr&&!P.la)honDalsi();"+s[j:]
+r("honDej(k.k,HOE[k.k].n||(HOE[k.k].z?HOV[SW][1][1]:HOV[SW][2][1]))","honDej(k.k,k.n)")
+r("h.v=honRych(P.x)*(h.tu>0?1.32:honMa('med')?.87:1);","h.v=honRych(P.x)*(h.tu>0?1.32:honMa('med')?.87:honMa('proti')?.92:honMa('vitr')?1.13:1);")
+r("(honMa('med')?1.5:0);h.D+=(h.tu>0?-4.6:honMa('zpom')?-1.6:Math.max(.25,u))*dt;","(honMa('med')?1.5:honMa('proti')?.9:0);h.D+=(h.tu>0?-4.6:honMa('zpom')?-1.6:honMa('vitr')?-1.1:Math.max(.25,u*.88))*dt;")
+r("function honNaraz(d){if(P.im>0||H9.tu>0||Q.du>0)return;","function honNaraz(d){if(P.im>0||H9.tu>0||Q.du>0||honMa('duch'))return;")
+r("function nadScenou(dt){bosCis();","function nadScenou(dt){if(DE===4){if(H9?.fo9){podl9();return}honBrana()}bosCis();")
+r("function honKres(){const h=H9,x=P.x+h.D,q=1+.05*Math.sin(T*7);","function honKres(){if(H9.fo9){honKresV(x=>Math.abs(x-cam.x)<16);return}const h=H9,x=P.x+h.D,q=1+.05*Math.sin(T*7);")
+r("e:{},mi:0,vyd:0,w:-1};honEk='';","e:{},mi:0,vyd:0,w:-1};BR9=null;honEk='';")
+r(" if(!P.mr){const s=P.sq,bl="," if(!P.mr&&!(DE===4&&H9?.fo9)){const s=P.sq,bl=")
+r("#sk.hon #hoe{position:absolute;left:50%;top:56px;","#hoe:has(>:nth-child(4)) em{display:none}#sk.hon #hoe{width:max-content;position:absolute;left:50%;top:56px;")
 # boss
 r("/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')","if(L.w1.length&&bos1(dt,V))return;/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')")
 r("B.kol++;const lez=f===1||f===3&&B.kol%2;","if(L.w1.length&&(!DE||L.w1.some(w=>w.t==='kap')||U?.w===0)&&!kap1()){B.kol++;B.st='zved';B.t=0;zvuk('vybuch',.35);for(const q of[-1,1])jis(B.x+q,.3,14,C.kre,7);if(!DE&&B.kol===2)rad(ntx(['Na holé podlaze se hned zvedne. Kam ji nalákat?','It gets up at once on a bare floor. Where could you lure it?']),5);if(Math.abs(P.x-B.x)<1.45&&P.y<B.y+1.6)naraz(B,'m');return}B.kol++;B.k3=0;const lez=L.w1.length?1:f===1||f===3&&B.kol%2;")

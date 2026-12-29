@@ -698,6 +698,14 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Level 20 Faraon Ticho: 110 životů, od druhé části se na hlavu skáče z jeho pěsti. Šipka ukazuje, kam jít, na začátku každé části dostaneš srdíčko. Před ním se skládá malá váza.
 - Celé Muzeum (11 až 20) je hotové. Dál Honička.
 
+## 2026.12.29.42: Honička předělaná
+
+- Světy na sebe navazují branou se zlatým rámem: starý svět odjíždí doleva, nový vjíždí zprava, nic se nezastaví. Platí i pro stejný svět dvakrát po sobě.
+- 23 druhů úseků v zamíchaném balíčku, žádný se neopakuje, dokud nepřijdou ostatní dostupné. Nové: kopečky, plošiny, věž s pružinou, slalom, lávky, dlouhý seskok, falešná cesta, sladká vlna.
+- Každý svět má dvě vlastní vylepšení a dvě zhoršení. Nová: duch, vítr v zádech, vznášení, protivítr, bez druhého skoku, utíkající věci.
+- Sbírané věci jsou 3D předměty ze světa, 50 modelů. Zlatý kruh pomáhá, trnitý škodí. Ikona je jen nahoře.
+- Svět se staví po kouscích za jízdy, ať přechod netrhne.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
