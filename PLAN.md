@@ -798,6 +798,16 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 ## 2026.12.29.57: Neonová ulice, poslední nápis v levelu 72
 - Písmena posledního nápisu jsou blíž u sebe, nejslabší yoyo je přeskočí s rezervou.
 
+## 2026.12.29.58: Džungle od základu, levely 81 až 85
+- 81 Kokosové palmy: opice hází tam, kde stojí yoyo. Kokos v hlíně vyroste v palmu, další ji zvedne o patro, nakonec i na voru.
+- 82 Na zádech anakondy: had leze přes rokli, trny se přeskakují, místy se noří do vody.
+- 83 Žabí jazyk: moucha na provázku, žába ji chytí a přitáhne i yoyo. Červená žába je past, prochází se, když spí.
+- 84 Pavučina: jízda všemi směry, díry, pavouk běží za chvěním a švihem se dá odlákat.
+- 85 Padající velikáni: váhou v koruně se strom překlopí, spadne jako most nebo vyrazí vrata, některé kmeny se potopí.
+- Zdroj zdroj/svet9n.js, roboti a zkoušky rozšířené na 81 až 85.
+- **Další použité principy, neopakovat:** nalákané kokosy a rostoucí palmy, jízda na hadovi, přitažení jazykem, pavučina všemi směry a odlákání chvěním, překlopení stromu vahou.
+- Pro boss 90: ukázka Kamenný jaguár s yoyem faraon občas nevyjde, předělá se s bossem.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
