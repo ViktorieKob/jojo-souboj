@@ -648,6 +648,10 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 
 - Levely 1 až 10 prošlé snímky přes `testy/film.py`, plošiny a cesta jsou všude vidět. Ciferník vah je níž, aby nelezl pod srdíčka.
 
+### Bez otisků po dopadu (.29.34)
+
+- Autorka (12:37): otlačení po dopadu není hezké a nedává smysl. Na zemi po dopadu nezůstává nic; jen v některých světech se hned rozplyne prach, nota, světlo, lístky nebo vlnky (`PDO`). Útržky kolejí kratší než 1,2 se nekreslí, linky jsou bez švů.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
