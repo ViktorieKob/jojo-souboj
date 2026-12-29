@@ -830,6 +830,17 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 ## 2026.12.29.62: chybějící angličtina
 - Šest věcí z Cukrárny (tři yoya, tři provázky) mělo v angličtině české jméno nebo popis. Zkouška pred_levelem.py: 0 chyb.
 
+## 2026.12.29.63: Zrcadlová síň hotová, levely 96 až 100
+
+- Level 96 Za zrcadlem: dva pruhy, před sklem a za sklem. Švihem do zrcadla se přechází mezi nimi, vepředu platí jen růžové věci, vzadu modré.
+- Level 97 Diskotéka: světla od zrcadlové koule nesou, ale jedou proti hráči. Švih do koule je otočí.
+- Level 98 Slož obraz: dílky se otáčejí švihem, správně složený obraz otevře cestu.
+- Level 99 Souměrnost: bedna na jedné straně osy má dvojče na druhé. Co posuneš tady, posune se zrcadlově i tam, přes propast vede cesta jen po odrazech.
+- Level 100 Dvojník (110 životů): střílí, švihem se zrcadlo otočí lesklou stranou k němu a vlastní střela mu vezme 24. Zrcadlo pak chvíli není použitelné. Druhá část má dvojitou střelu, ve třetí mění strany.
+- Testovací hráč umí všech pět levelů, rekvizity 95 až 99 zkoušené oběma yoyi bez nálezu.
+- **Další použité principy, neopakovat:** dva pruhy za sklem, plošinky ze světel koule, skládání obrazu otáčením, souměrné bedny, boss zasažený vlastní střelou.
+- Od základu předělané: světy 1 až 10. Zbývá 11 Strojovna a 12 Podmořský sál.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
