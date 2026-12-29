@@ -568,7 +568,7 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - **Let je kratší:** slabší druhý skok a pomalejší pohyb po něm, kratší vznášení, křídla tři čtvrtě vteřiny, bublina necelé dvě. V Honičce jsou propasti s háčky širší, než kam se dá doletět.
 - **Techniky** `zdroj/techniky.js`, tabulka `TEC` (level: druh). Odraz od stěny (`sach`): vchod dole, nahoru skoky ze strany na stranu, ze stejné stěny podruhé ne. Splašená jízda (`spl`): zatřese se, vyrazí, na konci včas vyskočit. Útěk (`val`): něco velkého se valí za tebou až do díry. Ve světech 1 až 11, vždy dvě na svět, učí se v levelech 4, 7 a 22.
 - **Materiál u stěny** `STN`: guma se odrazí nejvýš, ale rychle klouže, kámen drží, ale odrazí nejmíň. Je to vidět v obchodě pod Stěna.
-- **Načítání** má logo, točící se yoyo a skutečná procenta přečtené hry, pak se prolne do hlavní stránky.
+- **Načítání** (.29.20): logo pod reflektorem, yoyo se kutálí zleva doprava a táhne za sebou světelnou linku, která ukazuje skutečná procenta přečtené hry. Má být distingované, bez pruhů a pestrých barev.
 - **Půlky zvlášť:** v editoru Vzor a Kreslit volba Obě, Levá, Pravá. Data: `pr` = druhá půlka, `ps` = 1, když jsou hlavní pole pravá. Tvar a materiál jsou společné.
 - Stavba: `zdroj/stavba/` jsou skripty, kterými verze vznikla z .29.18.
 - Testy: `techniky.py`, `editor_pulky.py`, `brany.py`, `dolet.py`. Plánovač dohrál všechny levely kromě 5, 8, 57 a 94, tam končí na hlavolamu, který řešit neumí. Bossové poraženi robotem všichni.
