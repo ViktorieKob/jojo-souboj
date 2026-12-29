@@ -429,3 +429,14 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Odměny: yoyo Faraon a trofeje Zlatá maska, Sbírka masek, Knihovna svitků.
 - Hudba D moll s egyptským půltónem, každý level vlastní tónina a nástroj.
 - Testy: `testy/planovac.py '[10,11]'` najde průchod kterýmkoli levelem, `testy/ukazky_svety.py 0 21`, `testy/boss_robot.py 19 62`, `testy/hudba_levely.py slozka 2`.
+
+## Svět 3: Hudba (29. 12., verze .29.6)
+
+- Zdroj `zdroj/svet3.js`, společná tabulka světů a bossů `zdroj/svety.js` (`SVK`, `BOS`). Nový svět = zápis do `SKW`, `VOC`, `SKLAD`, `SVK`, `LVS`, `UK`, `PO`, `TR`, `SKLV`, `SKNE`, `SKPR`.
+- Zákon světa: věci existují jen na dobu. Doba je `Q.dob` a drží se hudby, která opravdu zní (`testy/doba.py`).
+- Levely: blikající plošiny, obří klavír s melodií (Ovčáci/Twinkle a Óda na radost, volná díla), tympány podle síly dopadu, kytarové struny, varhany, metronom, gramofon, kánon s ozvěnou, ticho.
+- Falešná nota jde srazit jen, když svítí. Palička bije na dobu. Metronom jde jen zastavit.
+- Dovednost Dupnutí po 5. levelu: ve vzduchu ovladač dolů, ukáže schované plošiny.
+- Boss Dirigent Forte, 170 životů: přehraje rytmus na pěti bubnech, já ho zopakuju skoky, pak se zamotá a dá se švihat.
+- Nástroje `hudba/nastroje2.json` z FluidR3 GM (CC BY 3.0), poděkování je v Nastavení.
+- Odměna: yoyo Gramofon, trofeje Zlatá taktovka, Sbírka klíčů, Partitura.

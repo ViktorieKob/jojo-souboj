@@ -5,7 +5,7 @@ w,h=map(int,sys.argv[1].split('x'))
 t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("return{start:hraj,","window.EV=s=>eval(s);return{start:hraj,",1).replace("requestAnimationFrame(loop);const dt=Math.min(.03,(t-lt)/1000||0)","if(window.ST_)return;requestAnimationFrame(loop);const dt=Math.min(.03,(t-lt)/1000||0)").replace("let lt=0;function loop(t)","window.J={go,loop,SK_,EV:s=>eval(s)};let lt=0;function loop(t)");open('/home/claude/jt/m2.html','w').write(t)
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);pg=b.new_page(viewport={'width':w,'height':h});er=[];pg.on('pageerror',lambda e:er.append(str(e.stack)[:500]));pg.route('**fonts.g*/**',lambda r:r.abort());pg.goto('file:///home/claude/jt/m2.html');pg.wait_for_timeout(900);F=[]
-    J=lambda s:pg.evaluate("s=>J.EV(s)",s);J("sv.eq='donut';sv.es='vata';for(const k of['donut','faraon'])sv.own[k]=1;sv.str.vata=1;sv.t={l:1};skS().um.dvoj=skS().um.socha=1")
+    J=lambda s:pg.evaluate("s=>J.EV(s)",s);J("sv.eq='donut';sv.es='vata';for(const k of['donut','faraon'])sv.own[k]=1;sv.str.vata=1;sv.t={l:1};skS().um.dvoj=skS().um.socha=skS().um.dup=1")
     for q in sys.argv[2].split('~' if '~' in sys.argv[2] else ','):
         if q[0]=='u':
             a,k=q[1:].split('.');J("skP=null;skL=%d;go('sk')"%(int(a)-1));pg.wait_for_timeout(200);J("SK_().uvPin(%s)"%k);J("for(let i=0;i<%s*60;i++){T+=1/60;SK_().krok(1/60)}"%(sys.argv[3] if len(sys.argv)>3 else '1.6'));pg.wait_for_timeout(200)
