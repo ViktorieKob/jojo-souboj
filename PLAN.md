@@ -652,6 +652,10 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 
 - Autorka (12:37): otlačení po dopadu není hezké a nedává smysl. Na zemi po dopadu nezůstává nic; jen v některých světech se hned rozplyne prach, nota, světlo, lístky nebo vlnky (`PDO`). Útržky kolejí kratší než 1,2 se nekreslí, linky jsou bez švů.
 
+### Bonbony, na které se nedalo dosáhnout (.29.35)
+
+- Level 3: dva bonbony pod vyšším stropem visely mimo dosah menšího yoya (12:40), jsou výš. `testy/bonbony_vse.py` vypíše bonbony, které hráč nikdy nesebral (zkoušet s nejmenším dosahem, start), `testy/bonbon_dosah.py` u nich ověří, že k nim vede cesta. Pouštět u každého nového levelu.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
