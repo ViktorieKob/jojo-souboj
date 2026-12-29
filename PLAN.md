@@ -740,6 +740,12 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Provázky s obloukem (bič) trefí jen cíle nad yoyem: cíl na šikmé cestě dávat aspoň 1,1 nad ni.
 - `mu2v` (šipky bossů) se kreslí i v levelech bez věcí v `L.m2`.
 
+## 2026.12.29.48: Papírové město od základu, levely 41 až 45
+- Zdroj `zdroj/svet5n.js`. **41 První střih:** papírová věž se přelomí tam, kde ji provázek přestřihne, nízký střih = dlouhý most, vysoký = kratší, ale vede výš, švih do pahýlu ji složí znovu. **42 Na nitkách:** protiváhy vyvezou a vymrští plošinu, košík jede po nitce. **43 Skládací kniha:** stránka se obrátí jen po tvrdém dopadu a vynese podle vzdálenosti od hřbetu. **44 Papír a déšť:** kapka spustí déšť, voda zvedá loďku, ta se po 13 s rozmočí; bez vody odpluje zpátky pod kapku, takže se nedá uváznout. **45 Domek z karet:** vějíř vyskakuje v rytmu a mizí.
+- Plošina, na kterou se má najet ze země, musí mít výšku nejvýš .02.
+- V `L.m2` nikdy nepoužívat vlastnost `t` na čas, je to druh věci (čas je `tt`).
+- Robot hráč umí levely 41 až 45, tři yoya, rekvizity 78 věcí bez nálezu, ukázky 0 až 48 v pořádku.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
