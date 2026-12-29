@@ -818,6 +818,12 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Zdroj zdroj/svet9p.js, roboti 81 až 89.
 - **Další použité principy, neopakovat:** posílání světla na poupata, voda po překlápěcích listech, schování v barvě před pohledem, křehké vejce, let s tukanem, boss navnaděný provázkem pod kámen.
 
+## 2026.12.29.60: Zrcadlová síň od základu, levely 91 až 95, a přehledná obrazovka před levelem
+- Obrazovka před levelem: název a úkol levelu, srdíčka jako obrázky, vlevo tři řádky výbavy, vpravo koho hráč potká. Vejde se na všech velikostech, hlídá testy/pred_levelem.py (všechny levely, oba jazyky, všechna yoya a provázky).
+- Seznam nepřátel byl u 35 levelů jiný než skutečnost, teď se bere z levelů (testy/kdo_v_levelu.py zapisuje zdroj/stavba/kdo.json, po každé změně levelů pustit a postavit znovu). Levely 34 a 38 měly obrazovku rozbitou.
+- 91 Zastavený výbuch, 92 Překlop svět, 93 Jen v odrazu, 94 Rozladěný odraz, 95 Najdi rozdíl. Zdroj zdroj/svet10n.js, roboti 90 až 94.
+- **Další použité principy, neopakovat:** zastavené střepy, překlápění kolem osy, cesta viditelná jen v zrcadle na stropě, odraz zaražený o blok, hledání rozdílu v nekonečném sále.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
