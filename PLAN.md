@@ -714,6 +714,15 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Level 24 Obří struna: stojatá vlna. V uzlu stojíš, kmitna tě vyhodí nahoru.
 - Zbývá: 25 varhany, 26 metronom, 27 gramofon, 28 kánon, 29 ticho, 30 Dirigent.
 
+## 2026.12.29.44: Hudba 25 až 30, celý svět od základu
+- **25 Varhany:** registr (`vrhN`) přepíná jen píšťaly na svém plánku, foukat začnou až všechny naráz. Jeden hod přepne vždy jen nejbližší registr, i když má provázek odraz.
+- **26 Metronom:** švih mění tempo celého sálu (`Q.tp9`: Largo, Andante, Presto). Mříže chtějí tempo z cedule, píst v Prestu vystřelí až na zeď vysokou 11,4.
+- **27 Gramofon:** běh doleva po desce přetočí čas a rozbitý most se na pár vteřin složí.
+- **28 Kánon:** magnetofon nahraje jízdu, ozvěna pak drží desku, otevře mříž nebo udrží výtah. Výtah jede, jen dokud na desce někdo stojí, bez ozvěny se nahoru nedá dostat.
+- **29 Ticho:** plošiny i zvonky ukáže jen zvuk ze švihu a z dopadu.
+- **30 Dirigent Forte:** 110 životů, šipka na další buben po chybě nebo váhání.
+- Vysoké zdi v Hudbě sahají až dolů a mají dřevěné kazety. Zdroj `zdroj/svet3p.js`, ukázky 26 až 31, programy hráče `LV[24]` až `LV[28]`.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
