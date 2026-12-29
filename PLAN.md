@@ -824,6 +824,9 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - 91 Zastavený výbuch, 92 Překlop svět, 93 Jen v odrazu, 94 Rozladěný odraz, 95 Najdi rozdíl. Zdroj zdroj/svet10n.js, roboti 90 až 94.
 - **Další použité principy, neopakovat:** zastavené střepy, překlápění kolem osy, cesta viditelná jen v zrcadle na stropě, odraz zaražený o blok, hledání rozdílu v nekonečném sále.
 
+## 2026.12.29.61: dlouhá jména na nejmenších mobilech
+- Obrazovka před levelem: i nejdelší jména yoyí a provázků zůstanou na jednom řádku.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
