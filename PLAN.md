@@ -827,6 +827,9 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 ## 2026.12.29.61: dlouhá jména na nejmenších mobilech
 - Obrazovka před levelem: i nejdelší jména yoyí a provázků zůstanou na jednom řádku.
 
+## 2026.12.29.62: chybějící angličtina
+- Šest věcí z Cukrárny (tři yoya, tři provázky) mělo v angličtině české jméno nebo popis. Zkouška pred_levelem.py: 0 chyb.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
