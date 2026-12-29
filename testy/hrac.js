@@ -2,8 +2,8 @@
 sv.eq=o.y;sv.es=o.s;sv.own[o.y]=1;sv.str[o.s]=1;sv.t={};{const l=skS().l;for(const k in l)delete l[k];for(let i=1;i<=o.l;i++)l[i]=[1,1,1,1]}DE=0;STAV_=-1;T=100+R()*50;level(o.l);for(const q of L.po)q.o=0;novy();ST='hra';
 /* hráč: vidí hru o ZP vteřiny pozdě a mačká s chybou CH */
 const ZP=.2+R()*.06,BF=[],zpet=Math.round(ZP*120);let hj=0,p0=0,co=0,poz='';
-const vid=()=>({x:P.x,y:P.y-RY,vx:P.vx,vy:P.vy,gr:P.gr,gl:P.gl,gt:P.gt||0,le:P.le?.k,la:P.la?.t,na:P.na,kr:!!P.kr,c:Q.cas,mr:P.mr>0,W:L.w1.map(w=>({X:w.t==='srs'||w.t==='sus'?w.X:w.x,Y:w.s?w.s.Y:w.Y,u:w.u,h:w.h,on:w.t==='mle'?w.on9:w.on,st:w.st,tr:w.tr,o:w.o,p:w.p,d:w.d,zl:w.zl,vyp:w.s?.vyp,ft:w.f?.t,b:w.K?.filter(k=>!k.vi).map(k=>k.x)})),M:L.mr.map(m=>({X:m.X,pr:m.pr,k:m.ku1?kos1(m):0,h:m.h||0})),me:0});
-let S=vid(),A=null;const VV=vyb().v;let tj=-9;const skoc=(h=.42)=>{if(hj<=0&&(P.gr||P.kr||P.co>0)&&T-tj>.3){tj=T;hj=Math.max(.06,h+J(.05));A.j=1}},drz=()=>{A.p=1},ind=w=>L.w1.indexOf(w),jeW=w=>S.W[ind(w)],k=(d,m=1)=>Math.max(-m,Math.min(m,d*1.3));
+const vid=()=>({x:P.x,y:P.y-RY,vx:P.vx,vy:P.vy,gr:P.gr,gl:P.gl,gt:P.gt||0,le:P.le?.k,la:P.la?.t,na:P.na,kr:!!P.kb1,c:Q.cas,mr:P.mr>0,W:L.w1.map(w=>({X:w.t==='srs'||w.t==='sus'?w.X:w.x,Y:w.s?w.s.Y:w.Y,u:w.u,h:w.h,on:w.t==='mle'?w.on9:w.on,st:w.st,tr:w.tr,o:w.o,p:w.p,d:w.d,zl:w.zl,vyp:w.s?.vyp,ft:w.f?.t,b:w.K?.filter(k=>!k.vi).map(k=>k.x)})),M:L.mr.map(m=>({X:m.X,pr:m.pr,k:m.ku1?kos1(m):0,h:m.h||0})),me:0});
+let S=vid(),A=null;const VV=vyb().v;let tj=-9;const skoc=(h=.42)=>{if(hj<=0&&(P.gr||P.kb1||P.co>0)&&T-tj>.3){tj=T;hj=Math.max(.06,h+J(.05));A.j=1}},drz=()=>{A.p=1},ind=w=>L.w1.indexOf(w),jeW=w=>S.W[ind(w)],k=(d,m=1)=>Math.max(-m,Math.min(m,d*1.3));
 const let1=(X,y=0)=>{const d=X-S.x,h=S.y-y,D=S.vy*S.vy+68*Math.max(0,h),t=Math.max(.08,(S.vy+Math.sqrt(Math.max(0,D)))/34);return Math.max(-1,Math.min(1,d/t/VV))};
 const zemPod=x=>L.so.filter(s=>!s.vyp&&!s.le1&&x>=s.x-.1&&x<=s.X+.1&&s.Y<=S.y+.5&&!s.pd).sort((a,b)=>b.Y-a.Y)[0];
 /* úkony */

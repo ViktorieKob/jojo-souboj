@@ -81,8 +81,8 @@ const sml1=(t)=>{if(!P.gl)return;jis(P.x,P.y,30,t?C1.mle:KB[P.gl]||C1.cokS,6,.13
 /* ---- před pohybem ---- */
 function svet1a(dt){const st=Q.cas9>0?0:1,na=P.na,gr=P.gr;
  if(P.gl!==P.g0){P.g0=P.gl;P.gt=P.gl===3?20:P.gl?20:0;P.gm=P.gt}if(P.gl){P.gt-=dt;if(P.gt<=0)sml1(0)}
- P.l9=Math.max(0,(P.l9||0)-dt);if(P.me9&&Q.cas-P.me9<.12&&!P.gr){P.vy=Math.min(P.vy,4.2);P.vx=cl(P.vx,-1.6,1.6);P.dj=2}
- if(gr||P.la||P.le||P.kr)P.nv1=0;else if(P.nv1)P.x+=P.nv1*dt;
+ P.l9=Math.max(0,(P.l9||0)-dt);/* vypnutí pohybu po odrazu odpočítává tekK, ale jen tam, kde je technika */if(!L.tk.length)P.zl=Math.max(0,(P.zl||0)-dt);if(P.me9&&Q.cas-P.me9<.12&&!P.gr){P.vy=Math.min(P.vy,4.2);P.vx=cl(P.vx,-1.6,1.6);P.dj=2}
+ if(gr||P.la||P.le||P.kb1)P.nv1=0;else if(P.nv1)P.x+=P.nv1*dt;
  for(const m of L.mr)if(m.ku1&&!m.pr&&kos1(m)>0)m.X-=m.s*1.9*dt*(kos1(m)===1?1:.3)*st;
  if(P.la?.t==='st'){P.vy=14;P.vx*=Math.exp(-dt*9)}
  if(P.wr){const q=P.wr,b=q.B[0],dx=b[0]-P.x,dy=b[1]-P.y,l=Math.hypot(dx,dy),v=5.2*dt;if(P.gl!==3||P.mr>0)P.wr=null;else{if(l<=v){P.x=b[0];P.y=b[1];q.B.shift();if(!q.B.length){P.wr=null;P.vx=q.d*4}}else{P.x+=dx/l*v;P.y+=dy/l*v}P.vx=P.vy=0;P.le={s:q.s,k:'c'};P.dj=0;P.at=0;P.gr=0;P.co=0;P.vy=.0001;P.rot-=q.d*dt*9;P.wj=1}}else P.wj=0;
@@ -112,8 +112,8 @@ function svet1a(dt){const st=Q.cas9>0?0:1,na=P.na,gr=P.gr;
     s.Y=w.y0+w.h;s.y=s.Y-.3;if(on)P.y=s.Y+RY}
   else if(w.t==='mis'){if(w.on){w.f+=dt*st;w.u+=dt/2.7*st;w.wx=mix(w.x+1.2,w.X-1.2,.5-.5*Math.cos(w.f*2.2));if(w.u>1.75){w.on=0;w.u=0;w.ma=T;zvuk('splouch',.7);jis((w.x+w.X)/2,.4,40,C1.med,8,.18);rad(ntx(['Přešlehala se na máslo. Zkus to znovu a vypni dřív.','Over-whipped into butter. Try again and stop sooner.']),3.5)}}else w.u=Math.max(0,Math.min(1.15,w.u)-dt/5.6);w.s.vyp=w.u<.32?1:0;w.wy=mix(w.wy??7,w.on?.9:7,Math.min(1,dt*(w.on?5:4)))}
   else if(w.t==='fst'){const p=fz1(w.per*2,w.ph)<w.per?1:2;if(w.f.t!==p){w.f.t=p;if(Math.abs(P.x-w.x)<9)cink(p===1?523:784,.03,.3)}}
-  else if(w.t==='lin'){w.c=(w.c||0)+w.v*dt*st;const on=gr&&P.x>w.x&&P.x<w.X&&P.y<1.2;if(on&&!P.kr){P.x+=w.v*.55*dt*st;P.nv1=w.v*.55*st}for(const b of w.K)b.x+=w.v*dt*st;while(w.K.length&&w.K[0].x>w.X+1.4)w.K.shift();if(!w.K.length||w.K.at(-1).x>w.x+.4+w.v*w.per)w.K.push({x:w.x+.4,n:0});
-    const b=w.K.find(b=>b.in);if(b&&P.vy>4){b.in=0;P.kr=null;b.ven=.6;P.vx=K.x*vyb().v*.5+w.v*.6;P.y+=.3}else if(b){P.x=b.x;P.y=.12+RY;P.vx=0;P.vy=0;P.gr=1;P.co=.1;P.kr=w;P.bu=P.bu>0?P.bu:0;if(b.x>w.X-.9){b.in=0;b.vi=1;P.kr=null;pad(C1.pap,'str');return}}}
+  else if(w.t==='lin'){w.c=(w.c||0)+w.v*dt*st;const on=gr&&P.x>w.x&&P.x<w.X&&P.y<1.2;if(on&&!P.kb1){P.x+=w.v*.55*dt*st;P.nv1=w.v*.55*st}for(const b of w.K)b.x+=w.v*dt*st;while(w.K.length&&w.K[0].x>w.X+1.4)w.K.shift();if(!w.K.length||w.K.at(-1).x>w.x+.4+w.v*w.per)w.K.push({x:w.x+.4,n:0});
+    const b=w.K.find(b=>b.in);if(b&&P.vy>4){b.in=0;P.kb1=null;b.ven=.6;P.vx=K.x*vyb().v*.5+w.v*.6;P.y+=.3}else if(b){P.x=b.x;P.y=.12+RY;P.vx=0;P.vy=0;P.gr=1;P.co=.1;P.kb1=w;P.bu=P.bu>0?P.bu:0;if(b.x>w.X-.9){b.in=0;b.vi=1;P.kb1=null;pad(C1.pap,'str');return}}}
   else if(w.t==='skl'){if(w.st===1){w.a+=dt*6;if(w.a>=1){w.a=1;if(w.nn>=w.n){w.st=2;w.o=1;huCink([67,72,76]);rad(ntx(['Vosy jsou ve sklenici!','The wasps are in the jar!']),2.4)}else{w.st=3;w.c=0}}}else if(w.st===3){w.c+=dt;if(w.c>.35)w.a-=dt*3;if(w.a<=0){w.a=0;w.st=0}}else if(w.st===2)w.u=Math.min(1,w.u+dt*.55);w.b.vyp=w.u>.5?1:0;
     /* víka zavřené sklenice */if(w.a>.6&&w.u<.35)for(const x of[w.x,w.X])if(Math.abs(P.x-x)<.5&&P.y<3.3){P.x=x+(P.x<x?-.52:.52);P.vx=0}}}}
 /* ---- po pohybu ---- */
@@ -123,8 +123,8 @@ function svet1b(dt,V){const st=Q.cas9>0?0:1;if(P.gr&&!P.le)P.od1=0;
   else if(w.t==='mle'){w.on9=(!w.fa||B&&B.hp>0&&B.st!=='cek'&&FAZ()>=w.fa)&&(!w.per||fz1(w.per,w.ph)<w.on);if(w.on9&&Math.abs(P.x-w.x)<.72&&P.y<w.y+.3&&P.y>w.d-.5)sml1(1)}
   else if(w.t==='med'){if(P.gr&&P.x>w.x&&P.x<w.X&&P.y-RY<.12&&!P.mr){P.me1=(P.me1||0)+dt;P.me9=Q.cas;P.vx=cl(P.vx,-1.3,1.3);if(P.me1>1.7){P.me1=0;pad(C1.rud,'kar');return}}else if(!(P.x>w.x-1&&P.x<w.X+1))P.me1=0}
   else if(w.t==='zel'){w.z=Math.max(0,w.z-dt);if(P.gr&&P.na===w.s&&!(w.z>0)){const v=Q.vd1||0;w.kd=T;if(v>8){const n=cl(v*1.34,11,25);P.vy=n;P.gr=0;P.co=0;P.sk=0;P.dj=1;P.hv=0;w.z=1.5;w.po=1;ton('tym',Math.round(34+n),.6);jis(P.x,w.y+.7,24,C1.zel,8,.15);P.y+=.02}else w.z=.3}}
-  else if(w.t==='lin'){P.kr=P.kr===w?null:P.kr;const b=w.K.find(b=>b.in);if(b)P.kr=w;
-     else{for(const k of w.K){k.ven=Math.max(0,(k.ven||0)-dt);if(!k.vi&&!(k.ven>0)&&P.vy<=.5&&Math.abs(P.x-k.x)<1.15&&P.y-RY<1.15&&P.y-RY>-.1&&(P.vy<-.5||P.y-RY>.5)&&k.x<w.X-2){k.in=1;P.kr=w;P.la=null;w.o=1;zvuk('telo',.4);jis(k.x,.8,10,C1.pap,4);break}else if(Math.abs(P.x-k.x)<1.3&&P.y-RY<.75&&P.gr&&!(k.ven>0)){P.x=k.x+(P.x<k.x?-1.31:1.31)}}}
+  else if(w.t==='lin'){P.kb1=P.kb1===w?null:P.kb1;const b=w.K.find(b=>b.in);if(b)P.kb1=w;
+     else{for(const k of w.K){k.ven=Math.max(0,(k.ven||0)-dt);if(!k.vi&&!(k.ven>0)&&P.vy<=.5&&Math.abs(P.x-k.x)<1.15&&P.y-RY<1.15&&P.y-RY>-.1&&(P.vy<-.5||P.y-RY>.5)&&k.x<w.X-2){k.in=1;P.kb1=w;P.la=null;w.o=1;zvuk('telo',.4);jis(k.x,.8,10,C1.pap,4);break}else if(Math.abs(P.x-k.x)<1.3&&P.y-RY<.75&&P.gr&&!(k.ven>0)){P.x=k.x+(P.x<k.x?-1.31:1.31)}}}
      if(!w.K.some(k=>k.in)&&P.gr&&P.y<1.3)for(const[a,B9]of w.T)if(P.x>a&&P.x<B9&&!(P.im>0)){w.ran={x:P.x,t:T};zvuk('rana',.7);pad(C1.papT,'str');return}
      if(!w.K.some(k=>k.in))for(const[a,B9]of w.T)if(P.x>a&&P.x<B9&&P.y>=1.3&&P.y<6&&!(P.im>0)){w.ran={x:P.x,t:T};pad(C1.papT,'str');return}}
   else if(w.t==='srs'){w.f+=dt*st;if(w.st){const q=w.w;w.X=mix(w.X,(q.x+q.X)/2+Math.sin(w.f*2.3)*(q.X-q.x)*.3,Math.min(1,dt*3));w.Y=1.6+Math.sin(w.f*3.1)*.8+q.u*9;continue}
@@ -310,7 +310,7 @@ uk1(4,{n:['Polevy','Glazes'],kr:[
  {d:'ok',t:['Zvonek přepíná fontánu','The bell switches the fountain'],r:()=>['Cinkni na něj provázkem.','Ring it with your string.'],f(){zem(-14,40);fzv(12,1,7.4,3)},b({x,chyt}){const w=L.w1[0];if(P.sv>0)K.p=0;K.x=x<4.6||w.f.t===2?1:0;if(x>4.5&&w.f.t===1&&P.gr&&!(P.sv>0)&&!K.p){K.x=.5;K.y=.5;chyt()}},k:()=>P.gl===2}]});
 uk1(5,{n:['Krabice na pásu','Boxes on the Belt'],kr:[
  {d:'po',t:['Lis tě bez krabice srazí','Without a box the press gets you'],r:()=>['Spadne na všechno, co není zabalené.','It drops on everything that is not packed.'],b:'nic',f(){zem(-14,60);lin(3,40,[[10,30]],{per:6})}},
- {d:'ok',t:['Skoč do krabice','Jump into a box'],r:()=>['Pás tě veze sám. Skokem z ní zase vyletíš.','The belt carries you. Jump to pop out again.'],f(){zem(-14,60);lin(4,34,[],{per:3.4})},b({x,skoc}){const w=L.w1[0];if(P.kr){K.x=1;ub.k1=(ub.k1||0)+1;if(ub.k1>70)skoc(.2);return}if(ub.k1>70){K.x=0;return}const b=w.K.filter(k=>k.x>x+.6).sort((a,c)=>a.x-c.x)[0];if(!b)return;const d=b.x-x;K.x=P.gr?d>3?1:.5:cl((d+w.v*.3)*1.2,-1,1);if(P.gr&&d<3&&d>1.6&&x>3)skoc(.16)},k:()=>ub.k1>71&&P.gr&&!P.kr}]});
+ {d:'ok',t:['Skoč do krabice','Jump into a box'],r:()=>['Pás tě veze sám. Skokem z ní zase vyletíš.','The belt carries you. Jump to pop out again.'],f(){zem(-14,60);lin(4,34,[],{per:3.4})},b({x,skoc}){const w=L.w1[0];if(P.kb1){K.x=1;ub.k1=(ub.k1||0)+1;if(ub.k1>70)skoc(.2);return}if(ub.k1>70){K.x=0;return}const b=w.K.filter(k=>k.x>x+.6).sort((a,c)=>a.x-c.x)[0];if(!b)return;const d=b.x-x;K.x=P.gr?d>3?1:.5:cl((d+w.v*.3)*1.2,-1,1);if(P.gr&&d<3&&d>1.6&&x>3)skoc(.16)},k:()=>ub.k1>71&&P.gr&&!P.kb1}]});
 uk1(6,{n:['Sršeň a sklenice','The Hornet and the Jar'],e:'vos',kr:[
  {d:'po',t:['Karamel je láká','Caramel attracts them'],r:()=>['Sladké yoyo ucítí na dálku a letí za ním. Umyté nebo bez polevy je nezajímá.','They smell a sweet yo-yo from afar and chase it. A washed or plain one does not interest them.'],f(){zem(-14,40);font(4,1);srs(17,2,12)},b({x}){K.x=x<5.4?1:0},k:()=>L.w1[0].zl&&L.w1[0].X<11},
  {d:'ok',t:['Červené tlačítko sklapne víka','The red button shuts the lids'],r:()=>['Švihni po něm provázkem. Co je uvnitř, zůstane uvnitř.','Whip it with your string. What is inside stays inside.'],f(){zem(-14,40);skl(11,18,7.6,1);srs(14.5,1.6)},b({x,chyt}){const w=L.w1[0];if(P.sv>0)K.p=0;K.x=x<4.6||w.o?1:0;if(x>4.5&&!w.st&&P.gr&&!(P.sv>0)&&!K.p){K.x=.5;K.y=.42;chyt()}},k:()=>L.w1[0].o&&P.x>8},
