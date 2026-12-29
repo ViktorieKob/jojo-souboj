@@ -723,6 +723,11 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - **30 Dirigent Forte:** 110 životů, šipka na další buben po chybě nebo váhání.
 - Vysoké zdi v Hudbě sahají až dolů a mají dřevěné kazety. Zdroj `zdroj/svet3p.js`, ukázky 26 až 31, programy hráče `LV[24]` až `LV[28]`.
 
+## 2026.12.29.45: spouštění k roztočené Metle
+- Hráčka: „boss v cukrárně bere srdíčka, když jsem nalepená na stropě a spouštím se za ním“. Příčina: dráty měly zásah v celé šířce i výšce, koruna platila jen při rychlém pádu a po ráně na ni 2,4 s bolelo sáhnout.
+- Teď: korunu trefí i pomalé spuštění a spuštění na provázku, po čerstvé ráně jen odpruží, po drátech yoyo ze vzduchu sklouzne bez ztráty. Srdíčko bere, jen když yoyo stojí na zemi a Metla do něj najede (0,9 s po dopadu nic), a padající Metla nebere, když je yoyo na stropě.
+- Zkouška `testy/metla_spust.py`: 306 spuštění, dřív vzalo srdíčko 138, zbývající jsou jen případy, kdy yoyo po dopadu stojí a neuhne.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

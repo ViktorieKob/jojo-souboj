@@ -180,9 +180,11 @@ function bos1(dt,V){const f=FAZ(),s=L.bs,st=Q.cas9>0?0:1;if(!L.w1.some(w=>w.t===
  if(B.st==='honi'&&(f===2||f===3&&!B.k3)&&B.t>.5){B.st='toci';B.t=0;B.kl=0;if(!B.n2){B.n2=1;rad(ntx(['Roztočila se. Namoč se v medu, vyjeď na strop a skoč jí shora na korunu.','It started spinning. Dip in the honey, get up on the ceiling and drop onto its crown.']),5)}}
  if(B.st!=='toci')return 0;
  B.y=mix(B.y,2.3,Math.min(1,dt*3));const v=(f===3?2.8:2.4)*st,d=P.x-B.x;B.vx1=mix(B.vx1||0,cl(d*1.4,-v,v),Math.min(1,dt*2));B.x=cl(B.x+B.vx1*dt,66.4,80);BT.X=B.x;BT.Y=-9;
- if(Math.random()<dt*22)jis(B.x+(Math.random()-.5)*2,.4,1,C1.sme,6,.13);
- B.od=Math.max(0,(B.od||0)-dt);const K1=B.y+3.7;if(!(B.od>0)&&P.vy<-.5&&Math.abs(d)<1.4&&P.y-RY<K1+.55&&P.y-RY>K1-1.1){B.kb=(B.kb||0)+1;B.od=2.4;B.vx1=-(B.vx1||1)*1.8;bosRana(Math.round(uder()*1.25),'shora',B.x,K1);P.vy=16;P.gr=0;P.sk=0;P.dj=0;P.im=Math.max(P.im,.6);P.l9=.12;sum(200,1.4,.3,.25,110)}
- else if(Math.abs(d)<1.35&&P.y<K1-.6&&P.y>B.y-2.4&&B.y<3.4)naraz(B,'m');
+ B.zt=P.gr?(B.zt||0)+dt:0;if(Math.random()<dt*22)jis(B.x+(Math.random()-.5)*2,.4,1,C1.sme,6,.13);
+ B.od=Math.max(0,(B.od||0)-dt);const K1=B.y+3.7;const nk=Math.abs(d)<1.5&&P.y-RY<K1+.6&&P.y-RY>K1-1.3&&(P.vy<.2||P.la);
+ if(nk&&B.od>0&&B.od<2){/* koruna se ještě třese: jen odpruží, neublíží */P.vy=12;P.gr=0;P.sk=0;P.dj=0;P.la=null;P.vx=(Math.sign(d)||1)*5;zvuk('guma',.5)}
+ else if(nk&&!(B.od>0)){P.la=null;B.kb=(B.kb||0)+1;B.od=2.4;B.vx1=-(B.vx1||1)*1.8;bosRana(Math.round(uder()*1.25),'shora',B.x,K1);P.vy=16;P.gr=0;P.sk=0;P.dj=0;P.im=Math.max(P.im,.6);P.l9=.12;sum(200,1.4,.3,.25,110)}
+ else if(Math.abs(d)<1.35&&P.y<K1-.6&&P.y>B.y-2.4&&B.y<3.4){/* ze vzduchu po ní yoyo jen sklouzne, bere jen na zemi */if(P.gr&&!(B.kz>B.t)){if(Math.abs(d)<1.15&&B.zt>.9)naraz(B,'m')}else if(!P.gr&&!P.le){const D=Math.sign(d)||1;P.la=null;P.vx=D*8;P.x=Math.max(D*P.x,D*(B.x+D*1.35))*D;B.vx1=-D*2;B.kz=B.t+.9;if(!(B.kj>B.t)){B.kj=B.t+.5;zvuk('guma',.4);jis(P.x-D*.5,P.y,8,C.kre,4);if(!DE&&!B.nk9){B.nk9=1;rad(ntx(['Po drátech yoyo jen sklouzne. Miř na korunu nahoře.','The yo-yo just slides off the wires. Aim for the crown on top.']),2.6)}}}}
  if(f===3&&B.t>9){B.st='honi';B.t=0;B.k3=1;rad(ntx(['Zase loví. Slez dolů do karamelu, a až se nad tebou zatřese, uskoč.','It is hunting again. Get down into the caramel and jump aside when it shakes above you.']),6)}return 1}
 /* ===== MED: zavařovací sklenice, ponoření, obal, vlákna a stopy. Maluje se ve dvou vrstvách, za yoyem a před ním, aby bylo opravdu uvnitř ===== */
 const elp1=(x,y,rx,rz,z0=0)=>{const a=bodP(x,y,z0-rz),b=bodP(x,y,z0+rz),l=bodP(x-rx,y,z0),r=bodP(x+rx,y,z0);return{x:(l.x+r.x)/2,y:(a.y+b.y)/2,rx:(r.x-l.x)/2,ry:Math.max(1,(b.y-a.y)/2)}},

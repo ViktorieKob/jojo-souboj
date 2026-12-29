@@ -89,6 +89,7 @@ r("function honKres(){const h=H9,x=P.x+h.D,q=1+.05*Math.sin(T*7);","function hon
 r("e:{},mi:0,vyd:0,w:-1};honEk='';","e:{},mi:0,vyd:0,w:-1};BR9=null;honEk='';")
 r(" if(!P.mr){const s=P.sq,bl="," if(!P.mr&&!(DE===4&&H9?.fo9)){const s=P.sq,bl=")
 r("#sk.hon #hoe{position:absolute;left:50%;top:56px;","#hoe:has(>:nth-child(4)) em{display:none}#sk.hon #hoe{width:max-content;position:absolute;left:50%;top:56px;")
+r("if(Math.abs(P.x-B.x)<1.45&&P.y<B.y+1.6&&P.y>B.y-1.9)naraz(B,'m')}","if(Math.abs(P.x-B.x)<1.45&&P.y<B.y+1.6&&P.y>B.y-1.9&&P.le?.k!=='c')naraz(B,'m')}")
 # boss
 r("/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')","if(L.w1.length&&bos1(dt,V))return;/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')")
 r("B.kol++;const lez=f===1||f===3&&B.kol%2;","if(L.w1.length&&(!DE||L.w1.some(w=>w.t==='kap')||U?.w===0)&&!kap1()){B.kol++;B.st='zved';B.t=0;zvuk('vybuch',.35);for(const q of[-1,1])jis(B.x+q,.3,14,C.kre,7);if(!DE&&B.kol===2)rad(ntx(['Na holé podlaze se hned zvedne. Kam ji nalákat?','It gets up at once on a bare floor. Where could you lure it?']),5);if(Math.abs(P.x-B.x)<1.45&&P.y<B.y+1.6)naraz(B,'m');return}B.kol++;B.k3=0;const lez=L.w1.length?1:f===1||f===3&&B.kol%2;")
