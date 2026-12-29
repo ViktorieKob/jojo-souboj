@@ -615,6 +615,15 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Obal `obal1` (med, karamel i máta), táhnoucí se vlákna `vlakno1`, stopy `stopy1`, mléko z kohoutku `mleko1`.
 - **Hráč** `testy/hrac.py`: vidí hru o čtvrt vteřiny pozdě, mačká nepřesně, jde zamýšlenou cestou a každý level hraje mnohokrát. Vypíše, kolikrát došel a kde ztrácí srdce. Tohle je hlavní zkouška, plánovač jen hledá zkratky. `metla_robot.py` má stejné zpoždění.
 
+### Sirupový bar, fondue a podlaha každého světa (.29.29)
+
+- Přání autorky (11:38, 11:41): yoyo se neodráží tam, kde to nedává smysl, každý svět má na podlaze svůj původní jev, žlutý čtverec pod fontánami pryč, polevu spouští něco opravdu z cukrárny.
+- **Sirupový bar** `pum(x,t)`: skleněné láhve MALINA, KARAMEL, MÁTA se štítkem, obrázkem a barvou. Skok na zlatou hlavičku ji zamáčkne, sirup teče 2,6 s a yoyo se namočí průjezdem. Malina je chyták (na polevách nedrží). Level 5 dvakrát, pokaždé v jiném pořadí.
+- **Fontána na fondue** `fond2`, mezi ostrůvky **konvičky** `konv2`: kde se polevy střídají, jsou dvě, nakloní se jedna a před výměnou se zachvějí.
+- Všechny věci v Cukrárně malované ve dvou vrstvách: želé (nejdřív se prohne, pak vystřelí), souflé, šlehací mísa, krabice, lis, vosí sklenice, mramorové zásuvky.
+- **Podlahy** `zdroj/podlahy.js`: čokoláda koleje a prasklá tabulka, písek brázdy a znaky, struny osnovy a noty, tahy barev, tužka a pomačkaný papír, rysky ciferníku, rýhy po bruslení, svítící dlaždice, tráva a květy, vlny v zrcadle, rozžhavené koleje, plankton a bublinky. Zrcadlí jen Ledový sál a Zrcadlová síň (`ODR9`). Nový svět potřebuje vlastní jev.
+- Zámek pohybu po odrazu od stěny se dřív někdy neuvolnil, opraveno v .29.28. `testy/opice.py` mačká zběsile a hledá zaseknutí.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

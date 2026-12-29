@@ -3,7 +3,7 @@ s=open(sys.argv[1],encoding='utf8').read()
 def r(a,b,n=1):
     global s
     assert s.count(a)==n,(s.count(a),a[:120]);s=s.replace(a,b)
-r("/*/TECHN*/\n","/*/TECHN*/\n/*SVET1*/\n/*/SVET1*/\n")
+r("/*/TECHN*/\n","/*/TECHN*/\n/*SVET1*/\n/*/SVET1*/\n/*PODL*/\n/*/PODL*/\n")
 r("for(const q of['lz','tk','zr','wm',","for(const q of['w1','lz','tk','zr','wm',")
 r("if(L.sv2)SVK[SW].r?.();for(const v of L.vo)","if(L.sv2)SVK[SW].r?.();if(L.w1.length)rst1();for(const v of L.vo)")
 r("if(L.sv2)SVK[SW].a(dt);const by=P.gr","if(L.sv2)SVK[SW].a(dt);if(L.w1.length){svet1a(dt);if(P.mr)return}const by=P.gr")
@@ -19,8 +19,8 @@ r("if(P.vy<-.5&&dy>.12){zab(m,C.cu);P.vy=K.j?13:9.5;","if(P.vy<-.5&&dy>.12&&m.ku
 # poleva: čokoláda a ubývající kapky
 r("const c=P.gl===1?'#f28a1c':'#45e8c4';","const c=P.gl===3?'#6b3519':P.gl===1?'#f28a1c':'#45e8c4',n9=P.gm?Math.max(1,Math.ceil(7*(P.gt||0)/P.gm)):7;")
 r("g.fillStyle=c;for(let i=0;i<7;i++){const a=i*TAU/7-P.rot;","g.fillStyle=c;for(let i=0;i<n9;i++){if(n9===1&&Math.sin(T*22)>0)continue;const a=i*TAU/7-P.rot;")
-r("KB=[C.kre,C.kar,C.mat],BB=","KB=[C.kre,C.kar,C.mat,hx('#6b3519')],BB=")
-r("g.box(f.x-.9,-.01,-1.5,f.x+.9,.03,1.05,.01,k,1,.35)}","if(L.so.some(s=>s.g&&f.x>s.x&&f.x<s.X))g.box(f.x-.9,-.01,-1.5,f.x+.9,.03,1.05,.01,k,1,.35)}")
+r("KB=[C.kre,C.kar,C.mat],BB=","KB=[C.kre,C.kar,C.mat,hx('#ffb52e'),hx('#e0244f')],BB=")
+r("g.box(f.x-.9,-.01,-1.5,f.x+.9,.03,1.05,.01,k,1,.35)}","}")
 r("K[k]=0;P.im=Math.max(P.im,1);hu()}\n/* zkušebna */","K[k]=0;P.im=Math.max(P.im,1);hu();if(L.w1?.length&&RA1[STAV_])rad(ntx(RA1[STAV_]),8)}\n/* zkušebna */")
 r("z:['Skoč mu na hřbet, nebo ho švihni provázkem.','Jump on its back or whip it with the string.']","z:['Počkej, až nese kostku před sebou, a skoč mu na hřbet, nebo ho švihni.','Wait until he carries the cube in front of him, then jump on his back or whip him.']")
 r("z:['Má 100 životů. Skoč jí na korunu, vyškubni madlo a kuličky šlehačky vrať švihem.','It has 100 life. Jump on its crown, yank the handle and whip the cream balls back.']","z:['Má 130 životů. Skoč jí na korunu, když uvázne, nebo když se točí.','It has 130 life. Jump on its crown when it is stuck, or while it spins.']")
@@ -30,7 +30,13 @@ i=s.index(" if(P.gl){/* poleva: průsvitná");j=s.index("g.restore()}}",i)+len("
 s=s[:i]+" if(P.gl)obal1(q,R)}"+s[j:]
 r("function nadScenou(dt){bosCis();","function nadScenou(dt){bosCis();if(L.w1.length&&ST!=='nic')spod1();")
 r("vykres(VP,LM,E,null,1,[0,0,0,0]);nadScenou(dt)}","vykres(VP,LM,E,null,1,[0,0,0,0]);nadScenou(dt);if(L.w1.length&&ST!=='nic')vrch1()}")
-r("if(s&&P.y-RY-s.Y<2.5){const c=q.y+R","if(s&&P.y-RY-s.Y<2.5&&!L.w1.some(w=>w.in)){const c=q.y+R")
+r("if(s&&P.y-RY-s.Y<2.5){const c=q.y+R","if(s&&P.y-RY-s.Y<2.5&&!L.w1.some(w=>w.in||w.pn||w.t==='mis'&&P.x>w.x&&P.x<w.X||w.t==='zel'&&Math.abs(P.x-w.x)<1.2)){const c=q.y+R")
+r("for(const f of L.fo)if(vi(f.x)&&f.on>.02){const k=KB[f.t];","for(const f of L.fo)if(!L.w1.length&&vi(f.x)&&f.on>.02){const k=KB[f.t];")
+r("if(lv){const pr_=","if(lv&&ODR9[SW]){const pr_=")
+r("g.clip();g.globalAlpha=.5;g.translate(q.x,2*c-q.y)","g.clip();g.globalAlpha=ODR9[SW]||0;g.translate(q.x,2*c-q.y)")
+r("P.y-RY-s.Y<2.5&&!L.w1.some(w=>w.in","P.y-RY-s.Y<2.5&&ODR9[SW]&&!L.w1.some(w=>w.in")
+r("function nadScenou(dt){bosCis();if(L.w1.length&&ST!=='nic')spod1();","function nadScenou(dt){bosCis();if(ST!=='nic'&&P)podl9();if(L.w1.length&&ST!=='nic')spod1();")
+r(" for(const f of L.fo){const g=K(f.x),k=f.t===1?C.kar:C.mat;"," for(const f of L.w1.length?[]:L.fo){const g=K(f.x),k=f.t===1?C.kar:C.mat;")
 # boss
 r("/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')","if(L.w1.length&&bos1(dt,V))return;/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')")
 r("B.kol++;const lez=f===1||f===3&&B.kol%2;","if(L.w1.length&&(!DE||L.w1.some(w=>w.t==='kap')||U?.w===0)&&!kap1()){B.kol++;B.st='zved';B.t=0;zvuk('vybuch',.35);for(const q of[-1,1])jis(B.x+q,.3,14,C.kre,7);if(!DE&&B.kol===2)rad(ntx(['Na holé podlaze se hned zvedne. Kam ji nalákat?','It gets up at once on a bare floor. Where could you lure it?']),5);if(Math.abs(P.x-B.x)<1.45&&P.y<B.y+1.6)naraz(B,'m');return}B.kol++;B.k3=0;const lez=L.w1.length?1:f===1||f===3&&B.kol%2;")

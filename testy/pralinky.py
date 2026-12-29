@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 P=planovac.P
 a="const v=hodnota();N.push("
 assert P.count(a)==1
-P=P.replace(a,"const zz=L.zl[o.z],h9=hodnota(),v=P.x<zz.x-9?h9:zz.x+6-Math.hypot((P.x-zz.x),(P.y-zz.y)*1.4)+(h9-P.x)*.35;if(Q.zl[o.z]&&!P.mr)return JSON.stringify({l:o.l,z:o.z,jde:1,cas:+Q.cas.toFixed(1),h:f.h.concat(i)});N.push(")
+P=P.replace(a,"const zz=L.zl[o.z],h9=hodnota(),v=P.x<zz.x-9?h9:zz.x+6-Math.hypot((P.x-zz.x),(P.y-zz.y)*1.4)+(h9-P.x);if(Q.zl[o.z]&&!P.mr)return JSON.stringify({l:o.l,z:o.z,jde:1,cas:+Q.cas.toFixed(1),h:f.h.concat(i)});N.push(")
 P=P.replace("cil,hp:B?.hp,n,h:F[0].h})}","n,zz:L.zl[o.z]})}")
 P=P.replace("if(ST==='konec')return JSON.stringify({l:o.l,hotovo:1,","if(ST==='konec')continue;if(0)return JSON.stringify({l:o.l,hotovo:1,")
 A=sys.argv+['']*9
