@@ -766,6 +766,12 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Věci, které se počítají, přepíná jen vlastní švih (`sv6()`), ne schopnosti yoya, co míří samy.
 - **Použité principy, neopakovat:** ozvěna jízdy (Hudba), přetáčení deskou (Hudba), metronom, ticho, varhany, obrazy jako dveře, čára za yoyem, černá a bílá, triptych, zloděj v portrétech, papírová věž, protiváha, košík, stránka, loďka v dešti, vějíř karet, vlaštovka, vystřihovánky, origami, útěk se šanony, ručičky hodin, strojek na pero, čas podle pohybu, zvon a budky, písek, strom času, průvod, houpání kyvadla, nákup za čas.
 
+## 2026.12.29.52: Ledový sál 61 až 65 od základu
+- Zdroj `zdroj/svet7n.js`. **61 Gejzír:** voda stoupá a klesá, švih do vločky ji zmrazí v té výšce, ve které zrovna je. **62 Curling:** kámen do kruhů, zblízka silná rána, zdálky jemná, jízda před kamenem zametá, prasklinu přejede jen rychlý kámen. **63 Zmrzlý provázek:** švih do krystalu a provázek zmrzne v lávku od yoya přes krystal, sklon dává místo švihu. **64 Vratká kra:** plavba s vyvažováním, přisedá tuleň. **65 Nevzbuď medvěda:** hluk jízdy, dopadů a švihu, střepy křupou, závěj tlumí.
+- Dlouhé provázky berou vždy nejbližší vločku ve směru švihu. Kra se u břehu ukotví a kdo sjede z hrany, opravdu spadne.
+- Zkoušky: tři yoya dojedou všech pět levelů, všechny věci světa 7 všemi způsoby bez nálezu, ukázky, obrazovky a opice bez chyb.
+- **Další použité principy, neopakovat:** gejzír, curling, zmrzlý provázek jako lávka, vratká kra, spící medvěd.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
