@@ -3,14 +3,14 @@
 const ODR9={6:.24,9:.5},PDT=[7,6,1.6,7,8,3.4,8,2.6,9,1.2,2.8,4.2],PDZ=.24,
  pd1=(x,y,z=0)=>bodP(x,y+.012,z),
  podK=()=>{const S=Q.pd9??=[],D=Q.pd8??=[],ma=PDT[SW]||5,l=S.at(-1);while(S.length&&(T-S[0][2]>ma||S[0][2]>T||S.length>420))S.shift();while(D.length&&(T-D[0].t>ma||D[0].t>T))D.shift();
-  const na=P.gr&&!P.mr&&!P.le&&!L.po.some(p=>!p.d&&P.x>p.x&&P.x<p.X&&P.y-RY<p.y+.2)&&!L.w1.some(w=>w.t==='mis'&&P.x>w.x&&P.x<w.X||w.t==='med'&&P.x>w.x&&P.x<w.X||w.in),v9=P.na;
+  const na=P.gr&&!P.mr&&!P.le&&!L.po.some(p=>!p.d&&P.x>p.x&&P.x<p.X&&P.y-RY<p.y+.2)&&!L.w1.some(w=>w.t==='mis'&&P.x>w.x&&P.x<w.X||w.t==='med'&&P.x>w.x&&P.x<w.X||w.t==='kap'&&P.x>w.x&&P.x<w.X||w.in)&&P.na?.g&&!P.na.dy&&!P.na.vx,v9=P.na;
   if(na&&(!P.pn9||P.pn9.s!==v9)&&P.pv9<-6)D.push({x:P.x,y:P.y-RY,t:T,s:Math.min(1.6,-P.pv9/11),i:D.length});
-  if(na&&!(v9&&v9.dy&&(v9.vx||v9.k==='sus'))){const y=P.y-RY;if(!l||l[6]!==P.us9||Math.abs(l[0]-P.x)>.13){if(!P.pn9||l&&Math.abs(l[0]-P.x)>1||P.pn9.s!==v9||l&&Math.abs(l[1]-y)>.12)P.us9=(P.us9||0)+1;S.push([P.x,y,T,P.vx,Math.random(),S.length,P.us9])}P.pn9={s:v9}}else P.pn9=null;P.pv9=P.gr?0:P.vy},
+  if(na){const y=P.y-RY;if(!l||l[6]!==P.us9||Math.abs(l[0]-P.x)>.13){if(!P.pn9||l&&Math.abs(l[0]-P.x)>1||P.pn9.s!==v9||l&&Math.abs(l[1]-y)>.12)P.us9=(P.us9||0)+1;S.push([P.x,y,T,P.vx,Math.random(),S.length,P.us9])}P.pn9={s:v9}}else P.pn9=null;P.pv9=P.gr?0:P.vy},
  pdC=(z,f,s0=0)=>{/* projde stopu po úsecích: f(a, b, stáří 0 až 1) */const S=Q.pd9,ma=PDT[SW]||5;for(let i=1;i<S.length;i++){const a=S[i-1],b=S[i];if(a[6]!==b[6]||Math.abs(b[0]-cam.x)>15)continue;f(pd1(a[0],a[1],z),pd1(b[0],b[1],z),cl((T-b[2])/ma,0,1),b,a)}},
  pdL=(z,w,k)=>pdC(z,(a,b,u,q)=>{const c=k(u,q);if(!c)return;g.lineCap='butt';g.strokeStyle=c;g.lineWidth=typeof w==='function'?w(u,q):w;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x+Math.sign(b.x-a.x)*.6,b.y);g.stroke();g.lineCap='round'}),
  pdB=(f,n=1)=>{const S=Q.pd9,ma=PDT[SW]||5;for(let i=0;i<S.length;i++){const q=S[i];if((Math.floor(q[4]*997)%n)||Math.abs(q[0]-cam.x)>15)continue;f(q,cl((T-q[2])/ma,0,1),q[4])}},
  pdD=f=>{for(const d of Q.pd8)if(Math.abs(d.x-cam.x)<15)f(d,cl((T-d.t)/(PDT[SW]||5),0,1),T-d.t)};
-function podl9(){podK();if(!Q.pd9.length&&!Q.pd8.length)return;const u=px1(P.x,P.y-RY);g.save();g.lineCap='round';
+function podl9(){podK();if(!Q.pd9.length&&!Q.pd8.length)return;const u=px1(P.x,P.y-RY);g.save();/* jen pevná podlaha: nic nepřečnívá do vzduchu */g.beginPath();for(const s of L.so)if(s.g&&!s.dy&&s.X>cam.x-17&&s.x<cam.x+17){const a=pd1(s.x,s.Y,1.75),b=pd1(s.X,s.Y,1.75),c=pd1(s.X,s.Y,-1.7),d=pd1(s.x,s.Y,-1.7);g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.lineTo(c.x,c.y);g.lineTo(c.x,c.y-H*.5);g.lineTo(d.x,d.y-H*.5);g.lineTo(d.x,d.y);g.closePath()}g.clip();g.lineCap='round';
  if(SW===0){/* Cukrárna: teplé yoyo vyjíždí do čokolády koleje. Lesklé okraje, tmavé dno, hoblinky; pomalu zase ztuhne */
   for(const z of[-PDZ,PDZ]){pdL(z,u*.2,k=>`rgba(38,14,6,${.62*(1-k*k)})`);pdL(z-.075,u*.05,k=>`rgba(214,140,96,${.75*(1-k)})`);pdL(z+.1,u*.045,k=>`rgba(255,206,168,${.85*(1-k)})`);pdL(z,u*.05,k=>k<.16?`rgba(150,72,38,${1-k*6})`:null)}
   pdB((q,k,r)=>{/* hoblinka */const p=pd1(q[0]-.1+r*.2,q[1],r>.5?.62+r*.3:-.62-r*.3),R=u*(.06+.05*((r*7)%1)),a=1-k;g.save();g.translate(p.x,p.y);g.rotate(r*9);g.globalAlpha=a;g.strokeStyle='#5a2a14';g.lineWidth=R*.75;g.beginPath();g.arc(0,0,R,.2,4.6);g.stroke();g.strokeStyle='#c98a5e';g.lineWidth=R*.24;g.beginPath();g.arc(0,0,R*1.12,.5,2.7);g.stroke();g.restore()},4);

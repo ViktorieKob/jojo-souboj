@@ -624,6 +624,14 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - **Podlahy** `zdroj/podlahy.js`: čokoláda koleje a prasklá tabulka, písek brázdy a znaky, struny osnovy a noty, tahy barev, tužka a pomačkaný papír, rysky ciferníku, rýhy po bruslení, svítící dlaždice, tráva a květy, vlny v zrcadle, rozžhavené koleje, plankton a bublinky. Zrcadlí jen Ledový sál a Zrcadlová síň (`ODR9`). Nový svět potřebuje vlastní jev.
 - Zámek pohybu po odrazu od stěny se dřív někdy neuvolnil, opraveno v .29.28. `testy/opice.py` mačká zběsile a hledá zaseknutí.
 
+### Cukrářské váhy, mravenčí rytíři, nová Metla (.29.30)
+
+- Přání autorky (12:02): stopy na podlaze jen na pevné zemi. `podK` bere jen `P.na.g`, kreslení je oříznuté na obrys země, takže nic nevisí ve vzduchu ani na plošinách. Platí pro všechny světy.
+- Přání autorky (12:05): v editoru je pozadí černé (`pozadi9`, `cer`), odznaky rarit větší a čísla světlejší.
+- Level 2 = **cukrářské váhy** `vahy2`: rameno s kladkami, ciferník s ručičkou (výška misky a zbývající čas, pod třetinou zčervená a miska se chvěje), miska s krajkovou dečkou. Miska klesá pomaleji.
+- **Mravenčí rytíř** `mrav2` a kostka cukru `kostka2`: hořká čokoláda, zlatá přilba s chocholem. Stejný mravenec nese i sušenku.
+- **Velká Metla** `metla2`: chromové dráty, zlatá maska, koruna, oči podle fáze, karamel na drátech, vír. Kamera je v boji výš, aby byla vidět.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
