@@ -22,8 +22,9 @@ r("g.fillStyle=c;for(let i=0;i<7;i++){const a=i*TAU/7-P.rot;","g.fillStyle=c;for
 r("KB=[C.kre,C.kar,C.mat],BB=","KB=[C.kre,C.kar,C.mat,hx('#6b3519')],BB=")
 r("g.box(f.x-.9,-.01,-1.5,f.x+.9,.03,1.05,.01,k,1,.35)}","if(L.so.some(s=>s.g&&f.x>s.x&&f.x<s.X))g.box(f.x-.9,-.01,-1.5,f.x+.9,.03,1.05,.01,k,1,.35)}")
 r("K[k]=0;P.im=Math.max(P.im,1);hu()}\n/* zkušebna */","K[k]=0;P.im=Math.max(P.im,1);hu();if(L.w1?.length&&RA1[STAV_])rad(ntx(RA1[STAV_]),8)}\n/* zkušebna */")
-r("z:['Skoč mu na hřbet, nebo ho švihni provázkem.','Jump on its back or whip it with the string.']","z:['Počkej, až schová kostku, a skoč mu na hřbet, nebo ho švihni.','Wait until he puts the cube away, then jump on his back or whip him.']")
+r("z:['Skoč mu na hřbet, nebo ho švihni provázkem.','Jump on its back or whip it with the string.']","z:['Počkej, až nese kostku před sebou, a skoč mu na hřbet, nebo ho švihni.','Wait until he carries the cube in front of him, then jump on his back or whip him.']")
 r("z:['Má 100 životů. Skoč jí na korunu, vyškubni madlo a kuličky šlehačky vrať švihem.','It has 100 life. Jump on its crown, yank the handle and whip the cream balls back.']","z:['Má 130 životů. Skoč jí na korunu, když uvázne, nebo když se točí.','It has 130 life. Jump on its crown when it is stuck, or while it spins.']")
+r("dr(honModM(),M(b,mT(0,Math.abs","dr(m.ku1?'mra0':honModM(),M(b,mT(0,Math.abs")
 # boss
 r("/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')","if(L.w1.length&&bos1(dt,V))return;/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')")
 r("B.kol++;const lez=f===1||f===3&&B.kol%2;","if(L.w1.length&&(!DE||L.w1.some(w=>w.t==='kap')||U?.w===0)&&!kap1()){B.kol++;B.st='zved';B.t=0;zvuk('vybuch',.35);for(const q of[-1,1])jis(B.x+q,.3,14,C.kre,7);if(!DE&&B.kol===2)rad(ntx(['Na holé podlaze se hned zvedne. Kam ji nalákat?','It gets up at once on a bare floor. Where could you lure it?']),5);if(Math.abs(P.x-B.x)<1.45&&P.y<B.y+1.6)naraz(B,'m');return}B.kol++;B.k3=0;const lez=L.w1.length?1:f===1||f===3&&B.kol%2;")

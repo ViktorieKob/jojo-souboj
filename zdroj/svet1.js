@@ -33,6 +33,8 @@ mod('mad1',g=>{g.tor(.34,.075,C.cer,1,.2);g.tor(.34,.022,C.zl,1,.2,mT(0,0,.08));
 mod('met1',g=>{for(let i=0;i<6;i++)g.tor(.85,.045,C1.kov,1,.03,M(mY(i/6*Math.PI),mS(.85,1.3,1)),26,6);g.lat([[.12,1.0],[.2,1.15],[.16,1.6],[.2,2.2],[.14,9],[0,9]],14,(i)=>i<2?C.zl:C.cokS,1,.05);g.kou(.16,C.zl,1,.1,mT(0,-1.1,0),9)});
 mod('smi1',g=>{/* tuhá špička šlehačky */g.lat([[.62,0],[.66,.1],[.48,.32],[.42,.36],[.3,.6],[.24,.64],[.06,.95],[0,1]],14,C1.sme,1,.1)});
 mod('vyp1',g=>{g.box(-.32,-.42,-.2,.32,.42,.1,.06,C.lek,1,.04);g.kou(.2,BI,1,.5,mT(0,.1,.14),14);g.tor(.22,.04,C.zl,1,.1,mT(0,.1,.14),18,6);g.val(.04,12,C.zl,1,.04,mT(0,.4,-.05),6)});
+/* mravenec bez kostky na zádech */
+mod('mra0',g=>{g.kou(.34,C.mal,1,0,M(mT(-.36,.36,0),mS(1.15,.9,.9)),20);for(const x of[-.52,-.36,-.2])g.tor(.31-Math.abs(x+.36)*.25,.022,x===-.36?C.zl:C.lek,1,0,M(mT(x,.36,0),mY(Math.PI/2),mS(.9)),22,6);g.kou(.2,C.lek,1,0,mT(.06,.34,0));g.kou(.25,C.lek,1,0,M(mT(.42,.42,0),mS(1,.95,1)));for(const s of[1,-1]){g.kou(.085,C.zelS,1,.55,mT(.55,.5,s*.15),6);g.val(.02,.32,C.lek,.8,0,M(mT(.5,.6,s*.08),mZ(-.6),mX(s*.4)),5)}});
 mod('kos1',g=>{g.box(-.34,0,-.34,.34,.62,.34,.06,C.cu,1,.16);for(const[a,b]of[[-.24,.12],[.12,.36],[-.05,.5]])g.box(a,b,.335,a+.14,b+.1,.36,.01,C.malS,1,.25)});
 /* ---- stavba ---- */
 const stp1=(x,X,y=5.4)=>{/* strop, po kterém jezdí yoyo v čokoládě */const s={x,X,y,Y:60,w:1,dy:1,kom:1,vyp:0,le1:1};L.so.push(s);w1('stp',{s,x,X,y});return s},
@@ -129,7 +131,8 @@ function svet1b(dt,V){const st=Q.cas9>0?0:1;if(P.gr&&!P.le)P.od1=0;
  Q.vd1=P.gr?0:Math.max(0,-P.vy)}
 /* ---- kreslení ---- */
 function kres1(vi){const cy=cam.y;
- for(const m of L.mr)if(m.ku1&&!m.pr&&vi(m.X)){const u=kos1(m);if(u>0){dr('kos1',M(mT(m.X,(m.h||0)+1.0+u*.12+(u<1?Math.sin(T*40)*.03:0),0),mS(1.05)),BI,.12);if(u===1)zar(m.X,(m.h||0)+1.35,.5,.9,C.bi,.3)}}
+ for(const m of L.mr)if(m.ku1&&!m.pr&&vi(m.X)){/* jediná kostka: nese ji před sebou a hřbet má volný, nebo ji drží oběma nožkama nad hřbetem */const p=fz1(2.9,m.x*.53),e=q=>q*q*(3-2*q),u=p<1.15?1:p<1.5?1-e((p-1.15)/.35):p>2.5?e((p-2.5)/.4):0,d=m.s>0?1:-1,h=m.h||0,x=m.X+d*mix(.98,.02,u),y=h+mix(.1,1.06,u)+Math.sin(u*Math.PI)*.22+Math.abs(Math.sin(T*14))*.03;
+  dr('kos1',M(mT(x,y,0),mZ(-d*(1-u)*.12),mS(.8)),BI,.1);for(const z of[.24,-.24])lanko([[m.X+d*.12,h+.45,z*.6],[mix(m.X+d*.45,m.X+d*.42,u),h+mix(.62,.85,u),z],[x-d*(u>.5?-.26:.24),y+.16,z]],C.lek,.03);if(u>.95)zar(x,y+.3,.4,.8,C.bi,.25)}
  for(const w of L.w1){const c=(w.x+(w.X??w.x))/2,s=((w.X??w.x)-w.x)/2;if(Math.abs(c-cam.x)>15+Math.abs(s)&&!w.zv)continue;
   if(w.t==='stp')for(let x=w.x;x<w.X-.05;x+=1.2)for(let j=0;j<4;j++){const q=Math.min(1.2,w.X-x);if(vi(x))dr(j?'opl1':'opr1',M(mT(x+q/2,w.y+j*.9,0),mS(q,j?.9:1,1)),j?[.72-j*.16,.72-j*.16,.74-j*.16]:BI)}
   else if(w.t==='stn'){const n=Math.round((w.Y-w.y)/1.1),h=(w.Y-w.y)/n;for(let j=0;j<n;j++)dr('opl1',M(mT(c,w.y+j*h,0),mS(s*2,h,1)))}
@@ -151,7 +154,7 @@ function kres1(vi){const cy=cam.y;
      for(const[a,b]of w.T){dr('opl1',M(mT((a+b)/2,4.7,0),mS(b-a,.5,1.1)),[.35,.3,.4]);for(let x=a+1.1;x<b-.2;x+=2.1){const k=w.K.find(k=>Math.abs(k.x-x)<1.5),r=w.ran&&T-w.ran.t<.35&&Math.abs(w.ran.x-x)<1.2;const y=r?.5:k?1.22+Math.abs(k.x-x)*.9:3.1+Math.sin(T*3+x)*.12;if(vi(x))dr('lis1',mT(x,y,0))}for(const x of[a,b])zar(x,3.4,1,1,C.cer,.5)}
      for(const b of w.K)if(vi(b.x)){dr('kra1',mT(b.x,.02,0));if(b.vi||b.x>w.X-.4)dr('vik1',mT(b.x,1.05,0))}if(vi(w.X-1))dr('bal1',mT(w.X-.4,0,0))}
   else if(w.t==='kap'){dr('hrn1',M(mT(c,-.62,.1),mS(s*.96,.5,1.4)));dr('hla1',M(mT(c,.02,.1),mS(s*.92,1,1.32)),[3.2,2.6,1.2],.3);zar(c,.2,.8,s*1.3,C.kar,.4)}
-  if(w.t==='sus'){const X=w.X??w.x,b=w.kl||0,m=M(mT(X,0,0),mY(w.d>0?0:Math.PI));dr('mra',M(m,mS(1.35)));for(let i=0;i<6;i++)dr('noha',M(m,mS(1.35),mT(-.25+(i%3)*.27,.32,i<3?.16:-.16),mX(i<3?-.55:.55),mZ(Math.sin(T*13+i*2.1)*(w.p>0?0:.4))));dr('sus1',M(mT(X,1.55,0),mZ(-b*1.3+(w.p>.62&&w.d>0?Math.sin(T*45)*.06:0))));for(const x of w.B)if(vi(x)){dr('tyc1',M(mT(x,1.75,-1.1),mX(Math.PI/2)),BI);dr('seg',M(mT(x,1.8,-.2),mS(.05,9,.05)),C.zl);zar(x,1.8,.8,.8,C.cer,.4)}}}}
+  if(w.t==='sus'){const X=w.X??w.x,b=w.kl||0,m=M(mT(X,0,0),mY(w.d>0?0:Math.PI));dr('mra0',M(m,mS(1.9)));for(let i=0;i<6;i++)dr('noha',M(m,mS(1.9),mT(-.25+(i%3)*.27,.32,i<3?.16:-.16),mX(i<3?-.55:.55),mZ(Math.sin(T*13+i*2.1)*(w.p>0?0:.4))));dr('sus1',M(mT(X,1.55,0),mZ(-b*1.3+(w.p>.62&&w.d>0?Math.sin(T*45)*.06:0))));for(const x of w.B)if(vi(x)){dr('tyc1',M(mT(x,1.75,-1.1),mX(Math.PI/2)),BI);dr('seg',M(mT(x,1.8,-.2),mS(.05,9,.05)),C.zl);zar(x,1.8,.8,.8,C.cer,.4)}}}}
 /* ---- boss: Metla. Zasáhnout jde, jen když se jí dráty slepí v karamelu, nebo shora ze stropu, když se roztočí ---- */
 const kap1=()=>L.w1.some(w=>w.t==='kap'&&B.x>w.x-.5&&B.x<w.X+.5);
 function bos1(dt,V){const f=FAZ(),s=L.bs,st=Q.cas9>0?0:1;if(!L.w1.some(w=>w.t==='stp'))return 0;
@@ -208,7 +211,7 @@ lv1(9,['Velká Metla','The Grand Whisk'],['Poraz vládkyni cukrárny a získej j
 /* ---- ukázky: jen co věc dělá, ne kde je v levelu potřeba ---- */
 const uk1=(i,o)=>UK[i]={...UK[i],...o};
 uk1(0,{n:['Mravenec Kostka','Cube the Ant'],kr:[
- {d:'po',t:['Kostka nad hlavou? Neskákej','Cube over his head? Do not jump'],r:()=>['Od cukru se jen odrazíš. Počkej, až ji zase schová.','You just bounce off the sugar. Wait until he puts it away.'],b:'nic',f(){zem(-14,40);rytir(9.6,8.4,10.8)}},
+ {d:'po',t:['Kostka nad hlavou? Neskákej','Cube over his head? Do not jump'],r:()=>['Od cukru se jen odrazíš. Počkej, až ji dá zase před sebe.','You just bounce off the sugar. Wait until he carries it in front of him again.'],b:'nic',f(){zem(-14,40);rytir(9.6,8.4,10.8)}},
  {d:'ok',t:['Teď! Skoč mu na hřbet','Now! Jump on his back'],r:()=>['Zmizí a odrazí tě nahoru. Když držíš Skok, vyletíš výš.','He vanishes and bounces you up. Hold Jump to go higher.'],f(){zem(-14,40);rytir(10,9.6,10.4)},b({x,skoc}){const m=L.mr[0],p=fz1(2.9,m.x*.53);if(m.pr){K.x=1;return}K.x=x<6.6?1:0;if(P.gr&&x>=6.2&&p>1.6&&p<2)ub.g1=1;if(ub.g1){K.x=cl((m.X-x)*1.6,-1,1);if(P.gr)skoc(.2)}},k:()=>L.mr[0].pr>.6},
  {d:'ok',t:['Nebo ho švihni provázkem','Or whip him with the string'],r:V=>[`Taky jen ve chvíli, kdy kostku nedrží. Tvůj provázek měří ${yoM(V.R)}. 1 yo = šířka yoya.`,`Also only while the cube is down. Your string is ${yoM(V.R)} long. 1 yo = one yo-yo wide.`],b({x,chyt}){const m=L.mr[0];if(P.sv>0)K.p=0;K.x=m.pr?1:x<6?1:0;if(!m.pr&&x>5.9&&!(kos1(m)>0)&&P.gr&&!(P.sv>0)&&!K.p){P.dir=1;chyt()}},f(){zem(-14,40);rytir(10,9,11)},k:()=>L.mr[0].pr>.6}]});
 uk1(1,{n:['Kruh na závaží','A Ring with a Counterweight'],kr:[
