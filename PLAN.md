@@ -637,6 +637,13 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Přání autorky (12:08, 12:10): na kartě yoya i provázku jsou pod cenou stejné drahokamy schopností jako v detailu (`skK9` je jediný zdroj, `skMini` je zmenší). Zamčené karty je neukazují.
 - Klepnutí na raritu ukáže nadpis i celou první řadu. Karty jsou nižší, aby se vešly na 859 × 395 i 568 × 320.
 
+### Oprava levelu 1, původní mravenec, obchod (.29.32)
+
+- **Vzhled mravence se nemění** (12:14: "ten předtím byl dobrý"). Namalovaný rytíř z .30 zakryl sušenku na zádech, proto nešel level 1 projít. 2D malba se kreslí přes 3D, takže nová malba nesmí ležet přes 3D plošinu.
+- Tester nevidí obraz. Po každé změně kreslení povinně `testy/film.py level [[x,y],…]` a snímky si projít očima.
+- Marmeláda má vlastní text i ukázku (`mar`), v ukázce levelu 1 přibyla marmeláda a jízda na sušence. "Ukázat, jak na to" u karamelu vede na polevy.
+- Obchod (12:17): ikony schopností nad yoyem, karty skoro čtvercové. Na telefonu na výšku se hra otáčí, proto v CSS nikdy `vh`. Zkoušet i 395 × 859.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
