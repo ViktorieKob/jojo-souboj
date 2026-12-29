@@ -795,6 +795,9 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Zkoušky: tři yoya dojedou celý svět, všechny věci všemi způsoby bez nálezu, ukázky, obrazovky a opice bez chyb.
 - **Další použité principy, neopakovat:** náboj plus a minus, pinballové páčky a nárazníky, terče na dotyk, kabel se zástrčkou, figuríny podle pohledu, boss přetížený světly.
 
+## 2026.12.29.57: Neonová ulice, poslední nápis v levelu 72
+- Písmena posledního nápisu jsou blíž u sebe, nejslabší yoyo je přeskočí s rezervou.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
