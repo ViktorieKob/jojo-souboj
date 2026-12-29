@@ -451,3 +451,13 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Boss Mistr Falzifikát, 190 životů: zraní ho jen stejná barva. Od druhé fáze míchané barvy, ve třetí padělky. Louže po jeho cákanci má jeho barvu.
 - Odměna: yoyo Paleta, trofeje Paleta mistrů, Kniha podpisů, Skicák.
 - Pravidlo pro stavbu: před každou novou barvou, která se nemá smíchat, je voda. Po každém kontrolním bodě se dá potřebná barva získat znovu.
+
+## Svět 5: Papírové město (29. 12., verze .29.8)
+
+- Zdroj `zdroj/svet5.js`, tabulky v `zdroj/svety.js`.
+- Zákon světa: papír se dá prořezat, přeložit a zmáčet.
+- Levely: prořezávání stěn, mosty na nitkách, skládací kniha se záložkou (`Q.st5`), déšť, domek z karet, let na vlaštovce, stěny s dírou, létající jeřábi, útěk před skartovačkou.
+- Nůžky jde srazit zavřené, razítko, když stojí po otisku, draka švihem.
+- Dovednost Křídla po 5. levelu: ve vzduchu podržet Skok, vydrží 1,5 s.
+- Boss Skartovačka, 200 životů: pás táhne do tlamy. Přestřižená sponka dojede do zubů a stroj se na pět vteřin zasekne.
+- Odměna: yoyo Modrotisk, trofeje Papírový domek, Album známek, Plán města.
