@@ -524,3 +524,14 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 ## Rozpis světů (29. 12.)
 
 - Plán dalších světů a stránka s rozpisem jsou v soukromém repozitáři `yoyo-rozpis`. Po každém novém světě: `nastroje/export2.py`, zákon do `zakony.json`, `postav.py`, nahrát repozitář i stránku v Claude.
+
+## Svět 11: Strojovna (29. 12., verze .29.15)
+
+- Zdroj `zdroj/svet11.js`, tabulky v `zdroj/svety.js`, věci v `L.wq`.
+- Zákon světa: pára tě nese, dokud tlačí (`try`, s ventilem `v:[[skupina,stav]]`).
+- Levely: pára, písty (vystřelí), ventily, setrvačník s mostem, potrubí s křižovatkami, vozík na kolejnici, tlak v yoyu (`Q.tk11`), matice na šroubu, vor řízený stáním.
+- Lis dupne a vězí, zničí ho jen skok na hlavu. Šroubek jezdí pod zemí. Konvice prská dopředu.
+- Dovednost Pára po 5. levelu (`parK`): v rozběhu ovladač šikmo nahoru a Skok, 5 yo vysoko, dobíjí se 4 s.
+- Boss Kotel Barbar, 210 životů: zavřít švihem všechny tři ventily, přetlak mu vezme 24. Jeden občas zase otevře.
+- Odměna: yoyo Soukolí, v obchodě Převodovka (`sw:11`), trofeje Parní lokomotiva, Sada píšťal, Police olejniček.
+- Yoya připravená pro další světy mají v platformeru popisek podle svého světa (`zaSv`).
