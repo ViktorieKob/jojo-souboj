@@ -491,3 +491,14 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Dovednost Blesk po 5. levelu: ve vzduchu nahoru a Provázek, vystřelí výš.
 - Boss Vypínač, 220 životů: za světla ukáže jiskřící dlaždice, ve tmě jde zranit. Tma je `L.tm4` s `L.tm8`.
 - Odměna: yoyo Neon, trofeje Hlavní vypínač, Sbírka blesků, Věž kazet.
+
+## Svět 9: Džungle (29. 12., verze .29.12)
+
+- Zdroj `zdroj/svet9.js`, tabulky v `zdroj/svety.js`.
+- Zákon světa: po liánách se dostaneš všude, po zemi číhá všechno ostatní.
+- Levely: houpání, krokodýlí záda, dlaždice s očima a šipky, střílející květy (`kvt`), klády proti proudu, mušky ve tmě, bahno, jízda na balvanu přes trny, příliv.
+- Chameleon je skoro neviditelný, svítí mu oči. Dravou kytku jde srazit, jen když žvýká. Opice hází kokosy.
+- Dovednost Liána kdekoli po 5. levelu: ve vzduchu nahoru a Provázek, dobíjí se 4 s.
+- Boss Kamenný jaguár, 200 životů: zraní ho jen dopad z liány (`Q.zl9`) na drahokam, po zásahu je 3 s krytý.
+- Odměna: yoyo Tygr, trofeje Chrám v dlani, Stojan na masky, Svitky s mapami.
+- Plánovač teď hraje jen s dovednostmi, které hráč v tu chvíli opravdu má.
