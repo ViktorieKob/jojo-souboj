@@ -782,6 +782,12 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Zkoušky: tři yoya dojedou celý svět, všechny věci všemi způsoby bez nálezu, ukázky, obrazovky a opice bez chyb.
 - **Další použité principy, neopakovat:** nabalování sněhu na yoyo, vozidlo podle náklonu, vysypané schody, pohyblivé závětří, zatřesené sněžítko, boss na skluzu do krystalu.
 
+## 2026.12.29.55: Neonová ulice 71 až 75 od základu
+- Zdroj `zdroj/svet8n.js`. **71 Rozcestí trubic:** za jízdy se ovladačem vybírá větev, která svítí. **72 Rozsviť nápis:** písmeno se dopadem rozsvítí, dalším zhasne, vrata pustí jen celý nápis. **73 Výherní automat:** kleště visí kousek před yoyem, švih chytí krabici a dalším švihem ji pustí, ze složených krabic jsou schody, deska chce váhu. **74 Ekvalizér:** tvrdý dopad pošle vlnu, předběhnout ji a nechat se u zdi vynést. **75 Chyť si taxík:** zavěsit se pod letící taxík, ovladačem se přitahovat a spouštět.
+- Dopad na desku i při okamžitém odrazu hlásí `dop8(w)`. Dupnutí se nespustí na trubici (`P.tr8`) ani pod taxíkem (`P.tx8`).
+- Zkoušky: tři yoya dojedou všech pět levelů, všechny věci světa 8 všemi způsoby bez nálezu, ukázky, obrazovky a opice bez chyb.
+- **Další použité principy, neopakovat:** rozcestí kolejí, rozsvěcování nápisu dopadem, jeřáb s krabicemi a deska na váhu, vlna v ekvalizéru, závěs pod vozidlem.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

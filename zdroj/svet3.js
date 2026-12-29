@@ -124,7 +124,7 @@ const b3klav=({x,skoc})=>{const G=L.w3.find(w=>w.t==='kla'&&!w.o);if(!G)return;i
 function svet3a(dt){mu2a(dt);const b=TEM();Q.dob=(Q.dob||0)+dt*b/60*(Q.tp9||1);
  /* drž se hudby, která opravdu zní */if(!DE&&!Q.tp9&&NAS9.st===2&&NAS9.i>=20&&NAS9.st8&&ac?.state==='running'&&hlH()>0){const c=((NAS9.takt*8+NAS9.k)-(NAS9.nx-ac.currentTime)/NAS9.st8)/2;let d=(c-Q.dob)%4;if(d>2)d-=4;if(d<-2)d+=4;Q.dob+=d*Math.min(1,dt*5)}
  if(Q.dob<0)Q.dob+=4;const f=Q.dob%1;P.so=0;
- /* dupnutí */if(!P.gr&&!P.la&&!(P.sv>0)&&K.y<-.65&&Math.abs(K.x)<.6&&umDup()&&!Q.dup&&P.vy<9){Q.dup=1;P.vy=-21;sum(300,2,.12,.2,900)}if(Q.dup&&!P.gr)P.vy=Math.min(P.vy,-19);if(Q.dup&&P.gr){Q.dup=0;Q.vl=.5;zvuk('vybuch',.4);ton('tym',41,.9);jis(P.x,P.y-.4,30,C3.fiaS,9);for(const s of L.dy)if(s.k==='skr'&&Math.abs((s.x+s.X)/2-P.x)<15)s.zj=5;for(const e of nep())if(!e.pr&&!e.bo9&&!e.sr&&!e.mt&&Math.hypot(mist(e)[0]-P.x,mist(e)[1]-P.y)<2.6)zab(e,C3.fiaS)}
+ /* dupnutí */if(!P.gr&&!P.la&&!(P.sv>0)&&K.y<-.65&&Math.abs(K.x)<.6&&umDup()&&!P.tr8&&!P.tx8&&!Q.dup&&P.vy<9){Q.dup=1;P.vy=-21;sum(300,2,.12,.2,900)}if(Q.dup&&!P.gr)P.vy=Math.min(P.vy,-19);if(Q.dup&&P.gr){Q.dup=0;Q.vl=.5;zvuk('vybuch',.4);ton('tym',41,.9);jis(P.x,P.y-.4,30,C3.fiaS,9);for(const s of L.dy)if(s.k==='skr'&&Math.abs((s.x+s.X)/2-P.x)<15)s.zj=5;for(const e of nep())if(!e.pr&&!e.bo9&&!e.sr&&!e.mt&&Math.hypot(mist(e)[0]-P.x,mist(e)[1]-P.y)<2.6)zab(e,C3.fiaS)}
  for(const s of L.dy){if(s.k==='bli'){const on=bliOn(s);if(on&&s.vyp)s.bz=T;s.vyp=on?0:1}else if(s.k==='skr'){s.zj=Math.max(0,s.zj-dt);s.vyp=s.zj>0?0:1}}
  for(const w of L.w3){
   if(w.t==='str'){w.z=Math.max(0,w.z-dt);w.s.vyp=w.z>0?0:1}
