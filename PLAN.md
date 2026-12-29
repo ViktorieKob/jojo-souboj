@@ -440,3 +440,14 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Boss Dirigent Forte, 170 životů: přehraje rytmus na pěti bubnech, já ho zopakuju skoky, pak se zamotá a dá se švihat.
 - Nástroje `hudba/nastroje2.json` z FluidR3 GM (CC BY 3.0), poděkování je v Nastavení.
 - Odměna: yoyo Gramofon, trofeje Zlatá taktovka, Sbírka klíčů, Partitura.
+
+## Svět 4: Galerie (29. 12., verze .29.7)
+
+- Zdroj `zdroj/svet4.js`, tabulky v `zdroj/svety.js`.
+- Zákon světa: yoyo nosí barvu (`Q.ba`, bity 1 červená, 2 žlutá, 4 modrá) a maluje po zemi. Dvě kaluže se smíchají, voda barvu smyje. Závěs a barevná plošina pustí jen svoji barvu.
+- Levely: závěsy, bílé plátno na natření, míchání, zátiší podle předlohy, obrazy jako dveře, mizející tečky, sál ve tmě se svítícími cákanci, překlápěcí rámy, honička se zlodějem.
+- Kaňku srazí jen její vlastní barva. Štětec jde srazit, když si na konci dráhy máčí štětiny. Zloděj potřebuje tři švihy.
+- Dovednost Cákanec po 5. levelu: ve vzduchu ovladač dolů a Provázek, pod yoyem se namaluje plošina.
+- Boss Mistr Falzifikát, 190 životů: zraní ho jen stejná barva. Od druhé fáze míchané barvy, ve třetí padělky. Louže po jeho cákanci má jeho barvu.
+- Odměna: yoyo Paleta, trofeje Paleta mistrů, Kniha podpisů, Skicák.
+- Pravidlo pro stavbu: před každou novou barvou, která se nemá smíchat, je voda. Po každém kontrolním bodě se dá potřebná barva získat znovu.
