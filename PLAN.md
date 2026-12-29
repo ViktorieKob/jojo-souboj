@@ -418,3 +418,14 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - **Zkušebna:** každá vlastnost má svůj kámen, barvu a jméno. Písmo se zmenší samo, když je popis dlouhý (`zkFit`). Yoyo se podržením úplně zastaví a stojí.
 - **Vlastnosti provázků** platí v levelech (`SKFX`, `svihVl`), test `testy/plosinovka_vlastnosti.py`.
 - **Editor je na šířku** a jeho hodnoty i texty odpovídají dnešní hře (`EDH`). Stará ukázka z arény se nespouští.
+
+## Svět 2: Muzeum (29. 12., verze .29.5)
+
+- Zdroj světa je `zdroj/svet2.js`, do `index.html` je vložený mezi značky `/*SVET2*/`. Obecné: `SKW[].l` = svět je hotový, `VOC` = slova světa, `skL` je pořadí levelu přes všechny světy (0 až 19), `ukI()` převádí level na ukázku.
+- Zákon světa: kdo stojí na podstavci (nebo je Socha, dovednost po 5. levelu), toho hlídači nevidí.
+- Kustod (jen na čepici nebo zezadu), Kamera Oko (provázek nebo socha), Rytíř Rez (hne se, jen když se nedívám, provázek po něm sklouzne), Mumie (nejde porazit, jen zdržet).
+- Levely: lasery, sypací desky, vitríny v pořadí, páteř dinosaura, váhy, útěk před mumií.
+- Boss Faraon Ticho, 150 životů: nevidí, jen slyší. Hluk ho naláká pěstí na džbán, pak klesne hlava. Od druhé fáze vlny písku, ve třetí dvě pěsti.
+- Odměny: yoyo Faraon a trofeje Zlatá maska, Sbírka masek, Knihovna svitků.
+- Hudba D moll s egyptským půltónem, každý level vlastní tónina a nástroj.
+- Testy: `testy/planovac.py '[10,11]'` najde průchod kterýmkoli levelem, `testy/ukazky_svety.py 0 21`, `testy/boss_robot.py 19 62`, `testy/hudba_levely.py slozka 2`.
