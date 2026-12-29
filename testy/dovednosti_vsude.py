@@ -8,7 +8,7 @@ for(const lv of [104,0,12,33,46,58,62,71,83,97]){const o={};
 o.socha=pokus(lv,s=>{K.y=-1;s(40);return !!Q.so8||SW===1&&P.so});
 o.dup=pokus(lv,s=>{skok(s);K.j=0;K.y=-1;s(24);return P.vy<-15||P.gr});
 o.cak=pokus(lv,s=>{skok(s);K.j=0;K.y=-1;K.p=K.pt=1;s(4);K.p=0;return (Q.pl4||[]).length>0});
-o.vla=pokus(lv,s=>{skok(s);s(40);return P.vy>-2.2&&P.vy<0&&P.kri===1});
+o.vla=pokus(lv,s=>{skok(s);s(40);return P.vy>-2.8&&P.vy<0&&P.kri===1});
 o.bru=pokus(lv,s=>{K.x=.8;s(30);K.y=-.6;s(30);return P.vx>9.5});
 o.ble=pokus(lv,s=>{skok(s);K.j=0;s(10);K.y=1;K.p=K.pt=1;s(4);return P.vy>12||!!P.la});
 o.lia=pokus(lv,s=>{skok(s);K.j=0;s(10);K.y=.7;K.x=.7;K.p=K.pt=1;s(6);return !!P.la?.h?.dc||!!P.la});

@@ -1,0 +1,38 @@
+f='/home/claude/jojo-souboj/index.html';t=open('/home/claude/zaloha/index-2026.12.29.18.html',encoding='utf8').read()
+D='/home/claude/jojo-souboj/zdroj/'
+def r(a,b,n=1):
+    global t
+    c=t.count(a);assert c==n,(a[:160],c);t=t.replace(a,b)
+def cti(n):return open(D+n,encoding='utf8').read()
+def blok(k,s):
+    global t
+    i=t.index('/*'+k+'*/\n');e='/*/'+k+'*/\n';j=t.index(e,i)+len(e);t=t[:i]+'/*'+k+'*/\n'+s+e+t[j:]
+blok('REKV',cti('rekvizity.js')+cti('kulisyveci.js'))
+for n in range(2,13):blok('SVET%d'%n,cti('svet%d.js'%n)) if '/*SVET%d*/'%n in t else print('chybi',n)
+r("v.f();L.sv2=SW>0;zavSt();","v.f();L.sv2=SW>0;L.i9=typeof k==='number'?k:-1;zavSt();")
+r("  if(SW){if(!s.dy)SVK[SW].s(g,s,a,b,z,Z);x=X;continue}","  if(s.g&&REK[SW]?.f)REK[SW].f(g,s,a,b,z,Z);if(!s.g&&!s.dy&&REK[SW]?.s&&s.Y-s.y<1.5){if(a===s.x)polR9(g,s);x=X;continue}\n  if(SW){if(!s.dy)SVK[SW].s(g,s,a,b,z,Z);x=X;continue}")
+r("function kulisy(w,X,cy,fl,bot,c,y){","/*KULN*/\n"+cti('kulisy_navic.js')+"/*/KULN*/\nfunction kulisy(w,X,cy,fl,bot,c,y){")
+r(" if(k===6){const n9=11"," if(k===6||k===7)kulR(k,W,H0);\n if(k===6){const n9=11")
+r("/*/KULN*/\nfunction kulisy(","/*/KULN*/\n/*SCENY*/\n"+cti('sceny.js')+"/*/SCENY*/\nfunction kulisy(")
+r("o=((cam.x*7)%w2+w2)%w2;W=w2;try{for(","o=((cam.x*7)%w2+w2)%w2,sk9=s.w-6;if(SCE[sk9])scena(sk9,cam.x,W0,H,c);else{W=w2;try{for(")
+r("finally{W=W0}{const z=g.createLinearGradient(0,0,0,H);z.addColorStop(0,'#0a070900');z.addColorStop(.5,'#0a070940');z.addColorStop(1,'#0a0709f0');g.fillStyle=z;g.fillRect(0,0,W,H)}","finally{W=W0}{const z=g.createLinearGradient(0,0,0,H);z.addColorStop(0,'#0a070900');z.addColorStop(.5,'#0a070940');z.addColorStop(1,'#0a0709f0');g.fillStyle=z;g.fillRect(0,0,W,H)}}")
+r("skok((V.dt==='pruz'?14.2:11.6)+.2*V.r+(V.dom==='dvoj'?1.9:0))","P.dlz=1;skok((V.dt==='pruz'?13.2:11.3)+.12*V.r+(V.dom==='dvoj'?1.9:0))")
+r("P.hv=V.h+(V.dt==='kluz'?.8:0)","P.hv=V.h*.6+(V.dt==='kluz'?.45:0)")
+r("if(V.dt==='vypad'&&!P.run){P.vx=P.dir*14;","if(V.dt==='vypad'&&!P.run){P.vx=P.dir*12;")
+r("if(P.gr||vis){P.dj=0;P.za=0}","if(P.gr||P.la||P.run)P.dlz=0;if(P.gr||vis){P.dj=0;P.za=0}")
+r("*(SW===6&&L.sv2?ryc7():Q.br7>0?1.62:1);","*(SW===6&&L.sv2?ryc7():Q.br7>0?1.62:1)*(P.dlz&&!P.gr?.66:1);")
+r("h:.06+.55*n(s.dur,6,22)","h:.05+.3*n(s.dur,6,22)")
+r("h:[.06,.61,","h:[.05,.35,")
+r("const n=k==='kruh'?1:2,g=7.6+Math.min(3,v*.18);","const G9=v*1.42+2.6+(k==='kruh2'?v*.7:0),n=Math.max(2,Math.ceil(G9/8.4)),g=G9/n;")
+k9='/*/DOVED*/\n';r(k9,k9+"/*TECHN*/\n"+cti('techniky.js')+"/*/TECHN*/\n")
+r("for(const q of['zr','wm',","L.r9=null;for(const q of['tk','zr','wm',")
+r("L.i9=typeof k==='number'?k:-1;zavSt();","L.i9=typeof k==='number'?k:-1;if(!DE)tecPr(L.i9);zavSt();")
+r("L.ra=v.r.map(q=>[...q]);","L.ra=[...v.r,...(L.r9||[])].map(q=>[...q]);")
+r("const kx=DE===4?1:","const kx=DE===4?1:P.zl>0?0:")
+r(" if(P.bu>0){const o=!P.gr&&P.co<=0"," if(P.bu>0&&L.tk.length)tekOd(V);if(P.bu>0){const o=!P.gr&&P.co<=0")
+r("if(!DE)spolA(dt);if(L.zr.length)zavK(dt);","if(!DE)spolA(dt);if(L.tk.length)tekK(dt);if(L.zr.length)zavK(dt);")
+r("if(!DE)spolK(vi);if(L.zr.length)zavKr(vi);","if(!DE)spolK(vi);if(L.tk.length)tekKr(vi);if(L.zr.length)zavKr(vi);")
+r("j:13.5+2.4*(.11*y.r+","...stnV(y.m),j:13.5+2.4*(.11*y.r+")
+r("...(SKPA[z.pas]?[[GEM.p[z.pas],ntx(['Umí pořád','Always on']),PAS[z.pas][0],ntx(SKPA[z.pas])]]:[])];return`","...(SKPA[z.pas]?[[GEM.p[z.pas],ntx(['Umí pořád','Always on']),PAS[z.pas][0],ntx(SKPA[z.pas])]]:[]),[['#7fe0c0','M5 3v18M19 3v18M5 16l12-5M17 11l-4-1M17 11l-2 4'],ntx(['Materiál u stěny','Material on walls']),ntx(['Stěna','Wall']),S.stnT(z.m)]];return`")
+r("return{start:hraj,","return{start:hraj,stnT:m=>{const v=stnV(m),a=skCis(stnYo(v.zo),1),b=skCis(v.zk/YO1,1);return ntx([`Odraz od stěny tě vynese o ${a} yo. Dolů po ní klouže rychlostí ${b} yo za vteřinu.`,`A wall jump lifts you ${a} yo. It slides down at ${b} yo per second.`])},")
+open(f,'w',encoding='utf8').write(t)

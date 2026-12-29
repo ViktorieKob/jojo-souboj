@@ -561,8 +561,20 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Druhé yoyo světa (`sw`) se odemyká podle světa a dá se v editoru celé měnit. Zamčené zůstávají jen skutečné odměny za svět (`jeOdm`).
 - Testy: `editor_zblizka.py`, `stopy.py`, `obchod_urovne.py`.
 
-## Další na řadě (přání autorky 29. 12., 6:55 až 7:00)
+## Světy celé ze svého tématu, techniky, půlky zvlášť (29. 12., verze .29.19)
 
-- Nové techniky průběžně, ne v každém levelu: šachta mezi dvěma stěnami s vchodem dole a odrážením nahoru, jízdy na postrach (naskočíš, rozjede se, včas vyskoč), úlohy na reakci. Naučené se vrací v dalších levlech a světech.
-- Zpětně i do hotových světů 1 až 12. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
-- Materiál yoya má u každé techniky plus i mínus a je to vidět na číslech.
+- **Scény** `zdroj/sceny.js`: každý svět je místo ve dvou vrstvách, které se posouvají s kamerou. Podlahy, plošiny, háčky, ostny, kontrolní body a závory jsou z daného světa (`zdroj/rekvizity.js`, `zdroj/kulisyveci.js`).
+- **Úkoly nejde obejít:** `UKL` říká, čím se level hraje a jaká část se musí opravdu použít, jinak se neotevře závora. Silné překážky jsou pevné ze všech stran.
+- **Let je kratší:** slabší druhý skok a pomalejší pohyb po něm, kratší vznášení, křídla tři čtvrtě vteřiny, bublina necelé dvě. V Honičce jsou propasti s háčky širší, než kam se dá doletět.
+- **Techniky** `zdroj/techniky.js`, tabulka `TEC` (level: druh). Odraz od stěny (`sach`): vchod dole, nahoru skoky ze strany na stranu, ze stejné stěny podruhé ne. Splašená jízda (`spl`): zatřese se, vyrazí, na konci včas vyskočit. Útěk (`val`): něco velkého se valí za tebou až do díry. Ve světech 1 až 11, vždy dvě na svět, učí se v levelech 4, 7 a 22.
+- **Materiál u stěny** `STN`: guma se odrazí nejvýš, ale rychle klouže, kámen drží, ale odrazí nejmíň. Je to vidět v obchodě pod Stěna.
+- **Načítání** má logo, točící se yoyo a skutečná procenta přečtené hry, pak se prolne do hlavní stránky.
+- **Půlky zvlášť:** v editoru Vzor a Kreslit volba Obě, Levá, Pravá. Data: `pr` = druhá půlka, `ps` = 1, když jsou hlavní pole pravá. Tvar a materiál jsou společné.
+- Stavba: `zdroj/stavba/` jsou skripty, kterými verze vznikla z .29.18.
+- Testy: `techniky.py`, `editor_pulky.py`, `brany.py`, `dolet.py`. Plánovač dohrál všechny levely kromě 5, 8, 57 a 94, tam končí na hlavolamu, který řešit neumí. Bossové poraženi robotem všichni.
+
+## Další na řadě (přání autorky 29. 12., 7:53 a 7:56)
+
+- Honička: prolínat světy, které má hráč odemčené. Nahoře uprostřed ikonky toho, co působí, s odpočtem. Další vylepšení i zhoršení podle světa (v Cukrárně zpomalí med). Odměny za opravdu dlouhou jízdu.
+- Techniky dál přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
+- Pak svět 13, Kavárna v kuchyni.

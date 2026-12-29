@@ -99,7 +99,7 @@ UK.push(
  {d:'ok',t:['Přestřihni nitku nad pásem','Cut the thread above the belt'],r:()=>['Pás odveze sponku do tlamy a stroj se zasekne.','The belt takes the clip into her mouth and the machine jams.'],x:8,f(){zem(-14,60);L.bs={typ:'ska',a:3,b:29,hp:200,mx:200}},k:()=>B.st==='zas'},
  {d:'ok',t:['Zaseknutou švihej','Whip her while jammed'],r:()=>[`Švih ubere ${uSvih()+4}, skok shora ${uder()+4}. Zasekne se asi na pět vteřin.`,`A whip takes ${uSvih()+4}, a slam ${uder()+4}. She stays jammed for about five seconds.`],x:16,f(){zem(-14,60);L.bs={typ:'ska',a:3,b:29,hp:200,mx:200,zas:1}},k:()=>B.hp<200}]},
 {n:['Křídla','Wings'],um:'vla',kr:[
- {d:'ok',t:['Ve vzduchu podrž Skok','Hold Jump in the air'],r:()=>['Klesáš pomalu a dolétneš dál. Vydrží vteřinu a půl.','You sink slowly and fly further. It lasts a second and a half.'],b({x,skoc}){if(P.gr&&x>5.2&&x<6.6)skoc(2.6)},f(){zem(-14,6.6);zem(19,46)},k:()=>P.x>20&&P.gr}]});
+ {d:'ok',t:['Ve vzduchu podrž Skok','Hold Jump in the air'],r:()=>['Klesáš pomalu a dolétneš dál. Vydrží tři čtvrtě vteřiny.','You sink slowly and fly further. It lasts three quarters of a second.'],b({x,skoc}){if(P.gr&&x>5.2&&x<6.6)skoc(2.6)},f(){zem(-14,6.6);zem(15.4,46)},k:()=>P.x>16.4&&P.gr}]});
 
 PO.push(
 {w:4,k:'nuz',m:'nuz5',n:['Nůžky Štípa','Snippy the Scissors'],p:['Ráda by něco vystřihla, ale nikdy nepočká, až se to nakreslí.','She would love to cut something out, but never waits for the drawing.'],z:['Sraz ji, když je zavřená. Otevřená ti přestřihne provázek.','Hit her while closed. Open, she snips your string.']},
@@ -123,7 +123,7 @@ function zab5(o){const sv9=P.sv>0&&!Q.nespec;
  if(o.ra){if(o.h>.25&&sv9){zvuk('drevo',.4);return 1}return 0}
  return 0}
 function svet5a(dt){const st=Q.cas9>0?0:1,posun=(s,dx,dy)=>{if(P.gr&&P.na===s){P.x+=dx;P.y+=dy}s.x+=dx;s.X+=dx;s.Y+=dy;s.y=s.Y-.5};P.so=0;Q.st5??=0;
- /* křídla: podržený Skok při klesání */if(P.gr||P.la){Q.vl5=1.5;P.kri=0}else if(K.j&&P.vy<-1.2&&Q.vl5>0&&umVla()&&!(P.sv>0)){Q.vl5-=dt;P.vy=Math.max(P.vy,-1.7);if(!P.kri){P.kri=1;zvuk('svih',.35)}}else P.kri=0;
+ /* křídla: podržený Skok při klesání */if(P.gr||P.la){Q.vl5=.75;P.kri=0}else if(K.j&&P.vy<-1.2&&Q.vl5>0&&umVla()&&!(P.sv>0)){Q.vl5-=dt;P.vy=Math.max(P.vy,-2.6);if(!P.kri){P.kri=1;zvuk('svih',.35)}}else P.kri=0;
  for(const s of L.dy)if(s.k==='str'){const on=Q.st5===s.fi;s.u=mix(s.u,on?1:0,Math.min(1,dt*12));s.vyp=s.u>.6?0:1}
  for(const w of L.w5){if(w.zz||w.ln)w.pr=Math.max(0,(w.pr||0)-dt);
   if(w.t==='pap')w.Y=cl(P.y,.7,5);

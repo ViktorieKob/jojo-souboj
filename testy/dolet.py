@@ -1,0 +1,7 @@
+# kam až se dá doletět bez provázku: nejdelší skok + druhý skok + držení Skoku + křídla. Propasti s háčkem musí být širší.
+from playwright.sync_api import sync_playwright
+exec(open('/home/claude/jojo-souboj/testy/planovac.py').read().split('P="""')[0].replace('import json,sys,time',''))
+T9="""(()=>{const O=[];const D=(y,s,um)=>{sv.eq=y;sv.es=s;sv.own[y]=1;sv.str[s]=1;sv.t={};const l=skS().l;for(const k in l)delete l[k];for(let i=1;i<=um;i++)l[i]=[1,1,1,1];let m=0;for(const t2 of[.15,.25,.35,.45,.55]){DE=0;STAV_=-1;LVS[118]={n:['x','x'],p:['x','x'],r:[],f(){zem(-14,10);L.cil=400;zem(300,420)}};STAV_=0;level(0);for(const k of['so','bo','hk','mr','po','zr','uk'])L[k]=[];L.so.push({x:-14,X:10,y:-9,Y:0,g:1});L.cil=400;novy();ST='hra';na(1);for(const k in K)K[k]=0;K.x=1;let t=0,sk=0,x0=0;for(let i=0;i<1200;i++){T+=1/120;if(P.x>9.6&&!sk){sk=1;K.j=K.jt=1;x0=P.x;t=0}if(sk){t+=1/120;if(sk===1&&t>t2){K.j=0;sk=2}else if(sk===2){K.j=K.jt=1;sk=3}else if(sk===3&&P.vy<0&&P.y<RY){m=Math.max(m,P.x-10);break}}krok(1/120);if(P.y<-3)break}}return m.toFixed(1)};
+for(const y of['start','donut','faraon','pila','titan','korunka'])if(BY[y])O.push(y+' bez dovedností '+D(y,'bavlna',5)+' se všemi '+D(y,'bavlna',110));return O.join('\\n')})()"""
+with sync_playwright() as p:
+    b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);pg=b.new_page();pg.goto('file:///home/claude/jt/pl.html');pg.wait_for_timeout(800);pg.evaluate("window.ST_=1;J.go('menu')");print(pg.evaluate("s=>EV(s)",T9));b.close()
