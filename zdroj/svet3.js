@@ -111,8 +111,8 @@ TR.push(
 const TEM=()=>huSk[2]?(B&&B.hp>0&&B.st!=='cek'?huSk[2].bo.b+(FAZ()-1)*8:huSk[2].L[typeof STAV_==='number'&&STAV_>=20?STAV_%10:0].b):110;
 /* na jakou část doby je plošina zapnutá a kolik dob zbývá do změny */
 const bliOn=s=>Math.floor((Q.dob||0)/s.per)%2===s.fi,bliZb=s=>s.per-((Q.dob||0)%s.per);
-const nep3=()=>[...L.w3.filter(w=>(w.nt||w.pl||w.mt||w.sr)&&!(w.sr&&!w.s.vyp)),...(bosZije()&&B.st==='omr'?[BT]:[])];
-function zab3(o){const sv9=P.sv>0&&!Q.nespec;
+const nep3=()=>[...nep2n(),...L.w3.filter(w=>(w.nt||w.pl||w.mt||w.sr)&&!(w.sr&&!w.s.vyp)),...(bosZije()&&B.st==='omr'?[BT]:[])];
+function zab3(o){if(o.zv===1&&L.m2.includes(o))return zab2n(o);const sv9=P.sv>0&&!Q.nespec;
  if(o.sr){o.z=5;o.z9=T;o.s.vyp=0;o.pr=.4;setTimeout(()=>o.pr=0,400);[52,57,62,67,71,76].forEach((m,i)=>setTimeout(()=>ton('kyt',m,.6,2),i*38));jis(o.X,o.Y,16,C.zl,5);return 1}
  if(o.mt){if(!(o.st>0)){o.st=2.5;zvuk('kov',.6);cink(880,.08,.6);jis(o.X,o.Y,16,C.zl,5)}return 1}
  if(o.nt&&!o.sv){sum(500,4,.2,.25,300);o.uh=.5;if(!Q.kr9){Q.kr9=1;rad(ntx(['Uhnula. Sraz ji, když se na dobu rozsvítí.','She dodged. Hit her when she glows on the beat.']),3)}return 1}
@@ -121,7 +121,7 @@ function zab3(o){const sv9=P.sv>0&&!Q.nespec;
  return 0}
 const b3bli=({x,skoc})=>{const A=L.dy.filter(s=>s.k==='bli'),h=A.find(s=>x>s.x-.3&&x<s.X+.3),n=A.find(s=>s!==h&&s.x>x),c=n?(n.x+n.X)/2:0;if(P.gr){ub.c=n;if(!n){if(h){if(h.X-x<1.4)skoc(.6)}return}const kraj=h?(h.x+h.X)/2+.5:4.9;if(x>kraj-.2){K.x=x>kraj?-.3:0;if(n.vyp&&bliZb(n)<.42||!n.vyp&&bliZb(n)>1.1){K.x=1;skoc(.3)}}}else if(ub.c&&x<ub.c.X){const q=(ub.c.x+ub.c.X)/2-x;K.x=cl(q*1.7-P.vx*.2,-1,1)}};
 const b3klav=({x,skoc})=>{const G=L.w3.find(w=>w.t==='kla'&&!w.o);if(!G)return;if(x<G.x-3)return;const c=G.x+G.mel[G.j]*1.5+.75,d=c-x;if(P.gr){if(Math.abs(d)<4.6)skoc(Math.abs(d)<1?.12:.3);K.x=Math.abs(d)>4?Math.sign(d):0}else K.x=cl(d*1.8-P.vx*.24,-1,1)};
-function svet3a(dt){const b=TEM();Q.dob=(Q.dob||0)+dt*b/60;
+function svet3a(dt){mu2a(dt);const b=TEM();Q.dob=(Q.dob||0)+dt*b/60;
  /* drž se hudby, která opravdu zní */if(!DE&&NAS9.st===2&&NAS9.i>=20&&NAS9.st8&&ac?.state==='running'&&hlH()>0){const c=((NAS9.takt*8+NAS9.k)-(NAS9.nx-ac.currentTime)/NAS9.st8)/2;let d=(c-Q.dob)%4;if(d>2)d-=4;if(d<-2)d+=4;Q.dob+=d*Math.min(1,dt*5)}
  if(Q.dob<0)Q.dob+=4;const f=Q.dob%1;P.so=0;
  /* dupnutí */if(!P.gr&&!P.la&&!(P.sv>0)&&K.y<-.65&&Math.abs(K.x)<.6&&umDup()&&!Q.dup&&P.vy<9){Q.dup=1;P.vy=-21;sum(300,2,.12,.2,900)}if(Q.dup&&!P.gr)P.vy=Math.min(P.vy,-19);if(Q.dup&&P.gr){Q.dup=0;Q.vl=.5;zvuk('vybuch',.4);ton('tym',41,.9);jis(P.x,P.y-.4,30,C3.fiaS,9);for(const s of L.dy)if(s.k==='skr'&&Math.abs((s.x+s.X)/2-P.x)<15)s.zj=5;for(const e of nep())if(!e.pr&&!e.bo9&&!e.sr&&!e.mt&&Math.hypot(mist(e)[0]-P.x,mist(e)[1]-P.y)<2.6)zab(e,C3.fiaS)}
@@ -133,7 +133,7 @@ function svet3a(dt){const b=TEM();Q.dob=(Q.dob||0)+dt*b/60;
   else if(w.t==='kla'&&w.o&&!w.s.vyp){w.zv=(w.zv||0)+dt*1.8;if(w.zv>1)w.s.vyp=1}
   else if(w.t==='kan'&&w.o&&!w.s.vyp){w.zv=(w.zv||0)+dt*1.8;if(w.zv>1)w.s.vyp=1}}
  if(L.oz3){const H=Q.hi??=[];H.push([Q.cas,P.x,P.y,P.gr]);while(H.length&&H[0][0]<Q.cas-L.oz3)H.shift();Q.oz9=H[0]&&Q.cas-H[0][0]>L.oz3-.05?H[0]:null}}
-function svet3b(dt,V){const st=Q.cas9>0?0:1,f=Q.dob%1,by=Q.gr3;Q.gr3=P.gr;const dop=P.gr&&!by&&(Q.vy3||0)<-4;Q.vy3=P.gr?0:P.vy;
+function svet3b(dt,V){mu2b(dt,V);if(P.mr>0)return;const st=Q.cas9>0?0:1,f=Q.dob%1,by=Q.gr3;Q.gr3=P.gr;const dop=P.gr&&!by&&(Q.vy3||0)<-4;Q.vy3=P.gr?0:P.vy;
  for(const w of L.w3){
   if(w.nt){if(w.pr){w.pr+=dt;w.Y-=w.pr*12*dt;continue}w.uh=Math.max(0,(w.uh||0)-dt);w.sv=Math.floor(Q.dob)%2===0&&f<.85?1:0;const q=(w.f=(w.f??w.x)+dt*st);w.X=w.x+Math.sin(q*1.1)*.7;w.Y=w.y+Math.abs(Math.sin(Q.dob*Math.PI/2))*.35+(w.uh>0?1.5*Math.sin(w.uh*6.28):0);const dx=Math.abs(P.x-w.X),dy=P.y-w.Y;if(dx<.85&&Math.abs(dy)<.95&&!(w.uh>0)){if(P.vy<-.5&&dy>.35){if(w.sv){zab(w,C3.cer2);P.vy=K.j?13:9.5;P.sk=0;P.gr=0;P.dj=0}else{w.uh=.5;P.vy=7;P.dj=0}}else naraz(w,'n')}if(Math.abs(w.x-P.x)<6)poznam('not')}
   else if(w.pl){if(w.pr){w.pr+=dt;w.Y+=w.pr*9*dt;continue}const u=((Q.dob+(w.fi?1:0))%2),h=u<.12?u/.12:u<.42?1:u<.9?1-(u-.42)/.48:0,d=(1-Math.cos(Math.min(1,h)*Math.PI))/2;/* u=0 dopad */w.h=2.9*(1-(u<.34?1-Math.max(0,(u-.2)/.14)*0:0))*(u<.34?0:u<.9?(u-.34)/.56:u>1.82?(2-u)/.18:1);w.Y=w.h+.35;if(u<.05&&!w.uz&&Math.abs(w.x-P.x)<10){w.uz=1;ton('tym',w.fi?43:36,.5);jis(w.x,.15,6,C3.kuz,3,.1)}if(u>.5)w.uz=0;if(w.h<.9&&Math.abs(P.x-w.x)<.72&&P.y-RY<w.h+.5&&!(Q.du>0))naraz(w,'n');if(Math.abs(w.x-P.x)<6)poznam('pal')}
@@ -168,7 +168,7 @@ function dirBot(skoc,chyt,o={}){const x=P.x,s=L.bs,X=DBU(s);K.y=0;let k=0;if(P.s
  for(const n of B.fn||[])if(Math.abs(n.x-x)<1.3&&n.y<6)k=Math.sign(x-n.x||1);K.x=k;return k}
 const skoc3=o=>{K.jt=1;K.j=1;o.h=.4};
 /* ---- kreslení ---- */
-function kres3(vi){const f=(Q.dob||0)%1,pul=Math.max(0,1-f*2.4),tic=L.tic;
+function kres3(vi){for(const w of L.m2)mux('k',w,vi);const f=(Q.dob||0)%1,pul=Math.max(0,1-f*2.4),tic=L.tic;
  for(const s of L.dy)if(vi((s.x+s.X)/2)){const x=(s.x+s.X)/2,w=s.X-s.x;
   if(s.k==='bli'){const zb=bliZb(s),bz=Math.max(0,1-(T-(s.bz??-9))*2.6),c=s.fi?C3.tyr:C3.fiaS,on=!s.vyp;if(tic){if(on)dr('skl3',M(mT(x,s.Y,0),mS(w,1,1)),c,.3+bz*1.4,.12+.8*bz)}else{dr('skl3',M(mT(x,s.Y,0),mS(w,1,1)),c.map(v=>v*(on?.95:.8)),on?.1+pul*.16:0,on?(zb<.5&&Math.sin(T*30)>0?.45:.86):.13);if(on)zar(x,s.Y-.1,.4,w*.62,c,.35+.3*pul,0,.5)}}
   else if(s.k==='skr'){const on=!s.vyp;dr('skl3',M(mT(x,s.Y,0),mS(w,1,1)),C.zl,on?.12:0,on?(s.zj<1&&Math.sin(T*26)>0?.4:.9):.05);if(!on&&Math.sin(T*2+x)>.6)zar(x,s.Y,.3,.3,C.zl,.5)}
@@ -191,4 +191,4 @@ function stav3(g,s,a,b,z,Z){if(s.g){g.box(a,s.Y-.16,z,b,s.Y,Z,.02,C3.cer,1);g.bo
 function stred3(g,x,z,k){const m=mT(x,-2.4,z);if(k===1){/* kontrabas */const Q9=(r,y,sx)=>[r*sx,y];g.lat([[0,0],[1.0,.1],[1.25,.8],[.95,1.5],[.72,1.9],[.9,2.4],[.95,2.9],[.6,3.4],[0,3.5]],32,C3.dreS,1,0,M(m,mS(1,1,.4)));g.box(-.13,3.2,.0,.13,5.6,.18,.04,C3.cer,1,0,m);g.tor(.17,.07,C3.dre,1,0,M(m,mT(0,5.8,.05)),16,7);for(let i=0;i<4;i++)g.box(-.1+i*.065,.8,.46,-.085+i*.065,5.5,.475,.003,C3.str,1,.1,m);g.box(-.35,1.25,.4,.35,1.4,.52,.02,C3.kuz,.8,0,m);for(const s of[1,-1])g.box(s*.5-.03,1.5,.36,s*.5+.03,2.2,.42,.02,C3.cer,1,0,m)}
  else if(k===2){/* lesní roh a trubka na stojanu */g.val(.08,4,C.zl,1,0,mT(x,-7,z),8);g.tor(.95,.11,C.zl,1,0,M(m,mT(0,2.1,0)),40,9);g.tor(.62,.08,C.zl,1,0,M(m,mT(0,2.1,.1)),34,8);g.lat([[.09,0],[.13,.8],[.34,1.4],[.95,1.75],[.92,1.78],[.3,1.42]],32,C.zl,1,0,M(m,mT(.7,1.7,.1),mZ(-1.1),mX(.35)))}
  else if(k===3){/* věž z reproduktorů */for(let i=0;i<3;i++){g.box(-1.15,-1.6+i*1.75,-.7,1.15,.1+i*1.75,.7,.08,C3.cerS,1,0,m);const y=-.75+i*1.75;g.lat([[.68,0],[.74,.07],[.66,.1],[.3,-.12],[.24,-.02],[0,.04]],32,(q)=>q===0||q===1?C.zl:C3.cer,1,.02,M(m,mT(0,y,.7),mX(Math.PI/2)))}}}
-const rst3=()=>{for(const w of L.w3){Object.assign(w,{pr:0,j:0,o:0,zv:0,z:0,st:0,n:0,uh:0,fzs:0,on:0});if(w.t==='bub')w.s=0;else if(w.s)w.s.vyp=w.t==='str'?1:0;if(w.x!==undefined&&w.nt){w.X=w.x;w.Y=w.y}for(const d of w.D||[])d.on=d.dr=d.by=0}for(const s of L.dy)if(s.k==='skr'){s.zj=0;s.vyp=1}};
+const rst3=()=>{mu2r();for(const w of L.w3){Object.assign(w,{pr:0,j:0,o:0,zv:0,z:0,st:0,n:0,uh:0,fzs:0,on:0});if(w.t==='bub')w.s=0;else if(w.s)w.s.vyp=w.t==='str'?1:0;if(w.x!==undefined&&w.nt){w.X=w.x;w.Y=w.y}for(const d of w.D||[])d.on=d.dr=d.by=0}for(const s of L.dy)if(s.k==='skr'){s.zj=0;s.vyp=1}};

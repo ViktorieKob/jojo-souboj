@@ -706,6 +706,14 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Sbírané věci jsou 3D předměty ze světa, 50 modelů. Zlatý kruh pomáhá, trnitý škodí. Ikona je jen nahoře.
 - Svět se staví po kouscích za jízdy, ať přechod netrhne.
 
+## 2026.12.29.43: Hudba od základu, první čtyři levely
+
+- Level 21 Ladění: skákáním na měch se vysouvá snižec obřího pozounu. Když trefíš tón z notové osnovy, zůstane jako most.
+- Level 22 Obří klavír: akordy, klávesy musí být dole naráz. Jednu podrží klavírní stolička, na druhou se postavíš.
+- Level 23 Bicí: počet švihů do šlapky určí sílu, tečky ukážou dráhu a buben tě vystřelí.
+- Level 24 Obří struna: stojatá vlna. V uzlu stojíš, kmitna tě vyhodí nahoru.
+- Zbývá: 25 varhany, 26 metronom, 27 gramofon, 28 kánon, 29 ticho, 30 Dirigent.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
