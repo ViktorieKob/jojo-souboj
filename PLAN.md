@@ -471,3 +471,13 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Dovednost Návrat v čase po 5. levelu: po pádu Skok, vrátí na poslední pevné místo, dobíjí se 10 s.
 - Boss Pan Půlnoc, 210 životů: trefuje se svítící hodina na ciferníku, ručička smetá, údery pouštějí vlny, po devíti vteřinách bez zásahu si vrátí 10 životů.
 - Odměna: yoyo Orloj, trofeje Malý orloj, Věšák na klíčky, Hodinový strojek.
+
+## Svět 7: Ledový sál (29. 12., verze .29.10)
+
+- Zdroj `zdroj/svet7.js`, tabulky v `zdroj/svety.js`.
+- Zákon světa: na ledu (`led`) yoyo zrychlí a špatně brzdí (`led7`, `ryc7` v hlavním kroku). Oheň (`Q.oh7`, 7 s) taví ledové stěny i kry pod yoyem.
+- Levely: dlouhý skluz, oheň a led, rampouchy jako kameny ve vodě, tenký led, vánice, sněhová koule, kry viditelné jen v odrazu, lavina, vlny polární záře.
+- Sněhulák hází koule, tučňák klouže, sova se snáší dolů.
+- Dovednost Bruslení po 5. levelu: za jízdy ovladač šikmo dolů, vteřinu 1,62x rychleji, dobíjí se 4 s od použití.
+- Boss Rampouch Král, 220 životů: rozjede se, přeskočit, narazí do zdi a je omráčený.
+- Odměna: yoyo Vločka, trofeje Ledová koruna, Křišťálová váza, Police s těžítky.
