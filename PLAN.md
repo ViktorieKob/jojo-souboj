@@ -632,6 +632,11 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - **Mravenčí rytíř** `mrav2` a kostka cukru `kostka2`: hořká čokoláda, zlatá přilba s chocholem. Stejný mravenec nese i sušenku.
 - **Velká Metla** `metla2`: chromové dráty, zlatá maska, koruna, oči podle fáze, karamel na drátech, vír. Kamera je v boji výš, aby byla vidět.
 
+### Obchod: ikony schopností na kartě, skok na raritu (.29.31)
+
+- Přání autorky (12:08, 12:10): na kartě yoya i provázku jsou pod cenou stejné drahokamy schopností jako v detailu (`skK9` je jediný zdroj, `skMini` je zmenší). Zamčené karty je neukazují.
+- Klepnutí na raritu ukáže nadpis i celou první řadu. Karty jsou nižší, aby se vešly na 859 × 395 i 568 × 320.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
