@@ -1,0 +1,8 @@
+# honička: roboti s různou výbavou jedou, dokud diamant neuteče. Měří metry, chycené diamanty a čas
+import sys,json
+from playwright.sync_api import sync_playwright
+t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("return{start:hraj,","window.EV=s=>eval(s);return{start:hraj,",1).replace("requestAnimationFrame(loop);const dt=Math.min(.03,(t-lt)/1000||0)","if(window.ST_)return;requestAnimationFrame(loop);const dt=Math.min(.03,(t-lt)/1000||0)").replace("let lt=0;function loop(t)","window.J={go,SK_};let lt=0;function loop(t)");open('/home/claude/jt/ho.html','w').write(t)
+V=json.loads(sys.argv[1]) if len(sys.argv)>1 else [['start','bavlna'],['donut','vata'],['pila','lekorice'],['titan','duha']]
+with sync_playwright() as p:
+    b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);pg=b.new_page(viewport={'width':859,'height':395});er=[];pg.on('pageerror',lambda e:er.append(str(e.stack)[:400]));pg.route('**fonts.g*/**',lambda r:r.abort());pg.goto('file:///home/claude/jt/ho.html');pg.wait_for_timeout(900);pg.evaluate("window.ST_=1;J.go('menu');J.SK_()")
+    print(pg.evaluate("""()=>EV(`(()=>{sv.eq='titan';sv.own.titan=1;sv.es='duha';sv.str.duha=1;for(let i=1;i<=119;i++)skS().l[i]=[1,1,1,1];sv.ar.hb=[];const z0=sv.ar.z,o={},S=new Set(),E=new Set();hraj(0,4);let n=0,pad=0,la=0;const c=performance.now();while(ST==='hra'&&n<120*1500){if(H9.D>18)H9.D=12;if(n%3===0)honBot(o);T+=1/120;krok(1/120);S.add(SW);for(const k in H9.e)E.add(k);if(P.y<-6&&!la){pad++;la=1}else if(P.y>0)la=0;n++}return JSON.stringify({yo:honM(),jevist:H9.u,svetu:S.size,veci:[...E],za_vydrz:H9.vyd,celkem:sv.ar.z-z0,balicky:sv.ar.hb,padu:pad,vterin:Math.round(n/120),ms:Math.round(performance.now()-c)})})()`)"""));print(er[:3]);b.close()

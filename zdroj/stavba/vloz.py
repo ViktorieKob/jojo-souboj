@@ -1,0 +1,10 @@
+# vloží aktuální zdroje mezi značky: python3 vloz.py základ výstup
+import sys
+s=open(sys.argv[1],encoding='utf8').read();D='/home/claude/jojo-souboj/zdroj/'
+B={'REKV':['rekvizity.js','kulisyveci.js'],'DOVED':['dovednosti.js'],'TECHN':['techniky.js'],'STETCE':['stetce.js'],'HONIC':['honicka.js']}
+for n in range(2,40):B['SVET%d'%n]=['svet%d.js'%n]
+for k,F in B.items():
+    a='/*'+k+'*/\n';e='/*/'+k+'*/\n'
+    if a not in s:continue
+    i=s.index(a);j=s.index(e,i);s=s[:i]+a+''.join(open(D+f,encoding='utf8').read() for f in F)+s[j:]
+open(sys.argv[2],'w',encoding='utf8').write(s)

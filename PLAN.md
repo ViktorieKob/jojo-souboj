@@ -573,8 +573,16 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Stavba: `zdroj/stavba/` jsou skripty, kterými verze vznikla z .29.18.
 - Testy: `techniky.py`, `editor_pulky.py`, `brany.py`, `dolet.py`. Plánovač dohrál všechny levely kromě 5, 8, 57 a 94, tam končí na hlavolamu, který řešit neumí. Bossové poraženi robotem všichni.
 
-## Další na řadě (přání autorky 29. 12., 7:53 a 7:56)
+## Honička přes všechny světy (29. 12., verze .29.21)
 
-- Honička: prolínat světy, které má hráč odemčené. Nahoře uprostřed ikonky toho, co působí, s odpočtem. Další vylepšení i zhoršení podle světa (v Cukrárně zpomalí med). Odměny za opravdu dlouhou jízdu.
-- Techniky dál přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
-- Pak svět 13, Kavárna v kuchyni.
+- Zdroj `zdroj/honicka.js`. Jeviště se losují z odemčených světů (`honSvet`), nikdy dvakrát za sebou, s jejich scénou, podlahou, nepřáteli a hudbou.
+- Tabulka `HOV`: každý svět má co zpomalí na zemi (v Cukrárně med), jedno další zhoršení a jedno vlastní vylepšení. Turbo, magnet a štít jsou všude. Účinky a délky jsou v `HOE`. Nové zhoršení vystřídá předchozí, štít ho odrazí.
+- Nahoře uprostřed jsou ikony toho, co působí, s ubývajícím prstencem a vteřinami (`honIko`). Zhoršení mají šestihran.
+- Nové úseky: louže, horní cesta, ostrůvky, věc, které se vyhnout. Diamant ujíždí nejvýš o určitou rychlost, takže jde vydržet dlouho.
+- Odměny za výdrž `HOM`: 400 yo 1 diamant až 12 000 yo 35 diamantů, dál každých 5 000 yo 40. Jednou za život balíček za 2 500, 6 000 a 15 000 yo (`HOB`).
+- Od téhle verze se staví z hotové předchozí verze: `vloz.py` vymění zdroje mezi značkami. Testy `honicka.py`, `honicka_dlouha.py` (25 minut jízdy), `honicka_svety.py`.
+
+## Další na řadě
+
+- Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
+- Svět 13, Kavárna v kuchyni.
