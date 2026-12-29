@@ -746,6 +746,13 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - V `L.m2` nikdy nepoužívat vlastnost `t` na čas, je to druh věci (čas je `tt`).
 - Robot hráč umí levely 41 až 45, tři yoya, rekvizity 78 věcí bez nálezu, ukázky 0 až 48 v pořádku.
 
+## 2026.12.29.49: Papírové město 46 až 50, celý svět od základu
+- Zdroj `zdroj/svet5p.js`. **46 Let na vlaštovce:** dolů zrychlí, nahoru zpomalí, zlatá obruč ji rozjede, přes domy a pod mraky. **47 Vystřihovánky:** vystřižené okýnko spadne jako schod a zbude po něm díra, okýnka vedle díry už stříhat nejde; pod moc vysokou hromádkou přijede nový arch, z kapsy za archem se dá vždycky ven. **48 Origami:** švih přeskládá papír na jeřába (nahoru), žábu (po špendlících) a harmoniku (most), i za jízdy. **49 Útěk:** shozený šanon skartovačku na dvě vteřiny zdrží. **50 Skartovačka:** 110 životů, šipka ukazuje sponku, kterou švihnout.
+- Po návratu k vlajce se věci na jízdu vrátí na začátek (`P.zp5`), skartovačka čeká, až se yoyo rozjede.
+- Nůžky a razítka na vyvýšené zemi stojí nahoře (`w.yb`), dřív byly schované v zemi.
+- Stěna z dílků pod sebou musí být jedna pevná věc (`arcP`), jinak se yoyo zachytí o spáru.
+- Každá změna starší věci znamená znovu `rekvizity.py` na celý svět: odhalila pád programu v levelu 42.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
