@@ -596,9 +596,16 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Zdroj `zdroj/svet1.js`: věci v `L.w1`, `svet1a` před pohybem, `svet1b` po něm, `kres1` kreslí. Levely se přepisují přes `lv1`, ukázky přes `uk1`.
 - Polevy `P.gl`: 1 karamel (láká vosy), 2 máta, 3 čokoláda (lepí na stěnách a stropech). Drží 17, u čokolády 10 vteřin, kapky po obvodu ubývají, mléko ji smyje.
 - Mravenec Kostka: když drží kostku nad hlavou, odrazíš se od ní a švih neplatí.
-- 1 sušenka přes med a zásuvky, 2 kruh jako protiváha, 3 čokoláda, 4 želé vrací podle výšky dopadu, 5 polevy na přeskáčku, 6 krabice pod lisem, 7 vosy do sklenice, 8 souflé, 9 šlehací mísa, 10 Velká Metla (150 životů: karamel, pak ze stropu, pak střídavě a s mlékem).
+- 1 sušenka přes med a zásuvky, 2 kruh jako protiváha, 3 čokoláda, 4 želé vrací podle výšky dopadu, 5 polevy na přeskáčku, 6 krabice pod lisem, 7 vosy do sklenice, 8 souflé, 9 šlehací mísa, 10 Velká Metla (130 životů: karamel, pak ze stropu, pak střídavě a s mlékem).
 - Změna proti návrhu: karamel oplatky neprorazí a máta nechladí, obě polevy nesou jen po svém jezeře.
 - Testy: `planovac.py` dohraje 1 až 9, `cukrarna_robot.py` kruhy a vosy, `metla_robot.py` boss, `prehraj.py` vypíše, kudy plánovač jel (hledání zkratek).
+
+### Oprava podle prvního hraní autorky (.29.24)
+
+- Robot bez omezení nestačí: hraje na čtvrtinu vteřiny přesně. Každý level se proto zkouší i s `CLOVEK=1` (o 7 % slabší skok, rozhodnutí jen třikrát za vteřinu), pralinky se `ZLATO=1` a `pralinky.py`, bonbony s `BONBONY=3` (vypíše, co zůstalo).
+- Pralinka v levelu 1 visela výš, než se dalo vyskočit. Level 1 je mírnější: zásuvky blíž a déle otevřené, přes med bez tyčí.
+- Z jedoucí sušenky a pásu se skáče i s jejich rychlostí (`P.nv1`), dřív ujely pod yoyem.
+- Polevy vydrží déle (čokoláda 14 s, ostatní 20 s), souflé se tak rychle nespálí, zjednodušené druhé půlky levelů 3, 4, 8 a 9.
 
 ## Další na řadě
 
