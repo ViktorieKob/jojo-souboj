@@ -760,6 +760,12 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Vysoké zdi věže jsou domalované až dolů, budík stojí i na vyvýšené zemi.
 - Robot hráč umí levely 51 až 55 (`mj6`, `cas6x`, `zaz6` a další), tři yoya, rekvizity 78 věcí bez nálezu, ukázky 0 až 65 v pořádku.
 
+## 2026.12.29.51: Hodinová věž 55 až 60, celý svět od základu
+- Zdroj `zdroj/svet6p.js`. **55 Písek v komorách:** jeden písek se přesypává tam, kde yoyo je, a vyveze ho. **56 Strom času:** hodinky přidají stromu roky, semínko, stromek, strom na šplhání, padlý kmen jako most. **57 Průvod orloje:** jízda na hlavách figur, král veze, trubač u praporku vyhodí, kostlivec se rozsype. **58 Rozhoupej kyvadlo:** zabírat ve směru pohybu, vystřelí přes propast nebo prorazí zeď. **59 Čas jsou peníze:** vrata a mosty se kupují za vteřiny. **60 Pan Půlnoc:** 110 životů, šipka na svítící hodinu, vrací si jen 5 životů po dvanácti vteřinách.
+- Původní nový level 55 (minulé já) nahrazený, ozvěna už je v Hudbě (`lop`). **Před vymýšlením levelu projít seznam níž.**
+- Věci, které se počítají, přepíná jen vlastní švih (`sv6()`), ne schopnosti yoya, co míří samy.
+- **Použité principy, neopakovat:** ozvěna jízdy (Hudba), přetáčení deskou (Hudba), metronom, ticho, varhany, obrazy jako dveře, čára za yoyem, černá a bílá, triptych, zloděj v portrétech, papírová věž, protiváha, košík, stránka, loďka v dešti, vějíř karet, vlaštovka, vystřihovánky, origami, útěk se šanony, ručičky hodin, strojek na pero, čas podle pohybu, zvon a budky, písek, strom času, průvod, houpání kyvadla, nákup za čas.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
