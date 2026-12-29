@@ -114,7 +114,7 @@ MUX.brn9={r(w){w.o=0;w.s.vyp=0;w.tt=0},a(w,dt){if(w.o)w.tt+=dt;else if(P.gr&&Mat
  k(w,vi){if(!vi(w.x))return;if(!w.o){for(let i=0;i<7;i++)dr('vrk9',M(mT(w.x+.5,i*1.35,0)),BI)}else{for(let i=0;i<9;i++){const u=Math.min(1,w.tt*1.6),a=i*2.4;dr('kou',M(mT(w.x+.5+Math.cos(a)*(1.5+i*.12)*u,Math.max(.12,2-u*2+Math.sin(u*Math.PI)*(1+i*.2)),-1.3+Math.sin(a)*.4),mS(.22+.05*(i%3),.18,.22)),i%2?C9.kam:C9.kamT)}dr('sk9',M(mT(w.x+.5,-.95,0)),BI)}}};
 mod('vrk9',g=>{g.box(-.5,0,-1.2,.5,1.33,1.2,.06,C9.kamT,.7,.02);g.box(-.54,.12,-.8,.54,1.2,.95,.05,C9.kam,.8,.02);for(const s of[1,-1]){g.kou(.13,C9.zlu,1,.5,mT(-.55,.82,s*.36),9);g.box(-.6,.3,s*.3-.12,-.5,.42,s*.3+.12,.01,C9.cer,1)}g.box(-.62,.5,-.1,-.5,.8,.1,.03,C9.kamT,.8)});
 MUX.lek9={};
-const zpet9=()=>{P.mo9=P.ja9=P.sit9=null;for(const w of L.m2)if(MUX[w.t]?.r&&/9$/.test(w.t))MUX[w.t].r(w)};
+const zpet9=()=>{P.mo9=P.ja9=P.sit9=P.ve9=P.tu9=null;P.bv9=0;for(const w of L.m2)if(MUX[w.t]?.r&&/9$/.test(w.t))MUX[w.t].r(w)};
 /* ---------- levely ---------- */
 lv2(80,['Kokosové palmy','Coconut Palms'],['Nech opici zasadit palmu','Let the monkey plant a palm'],[[4,['Opice hází kokos tam, kde právě jsi. Postav se na hlínu, počkej na hod a uteč. Z kokosu vyroste palma.','The monkey throws a coconut where you are. Stand on the soil, wait for the throw and run. A palm grows from the coconut.']],[118,['Vor s hlínou tě poveze. Palmu si musíš nechat narůst cestou.','The raft with soil carries you. Let the palm grow on the way.']]],()=>{
  zem(-14,42);rada(3,15,3);opk9(27,5.9,21,41.6);pud9(37.6,2);bon(37.6,3.4,37.6,5.9,40.6,8);zlat(40.6,.8);rada(20,32,4);zem(42,60,8.2);ck(44);rada(46,57,4,9);

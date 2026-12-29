@@ -17,7 +17,7 @@ const TEC={3:['sach',{h:6}],6:['spl',{len:22,b:[.5],v:5.8}],8:['sach',{h:8.6}],
  52:['val',{len:38,v:6.7}],56:['sach',{h:9,b:[[1,3.8,4.6],[-1,6,6.8]]}],
  61:['spl',{len:30,b:[.32,.66],v:7.2}],67:['sach',{h:8,w:3}],
  71:['sach',{h:9.6,b:[[1,5,5.9]]}],76:['spl',{len:34,b:[.24,.42,.6,.8],v:8.2}],
- 82:['spl',{len:30,b:[.28,.6],v:8}],86:['sach',{h:9.8,w:2.9,b:[[-1,4.2,5]]}],
+ 82:['spl',{len:30,b:[.28,.6],v:8}],86:['sach',{h:9.2,w:2.9,b:[[1,6,6.6]]}],
  92:['val',{len:42,v:6.8}],95:['sach',{h:9.4,b:[[1,4,4.8],[-1,6.4,7.2]]}],
  101:['val',{len:42,v:6.9}],106:['sach',{h:10,b:[[-1,5,5.9]]}]};
 const TEH={sach:[['Vjeď dolů mezi stěny a skoč na jednu z nich. Pak Skok pořád znovu, z jedné na druhou až nahoru.','Roll in between the walls and jump at one of them. Then keep tapping Jump, wall to wall, all the way up.'],['Šachta. Skákej ze stěny na stěnu, ze stejné se podruhé neodrazíš.','A shaft. Jump wall to wall, you cannot push off the same wall twice.']],

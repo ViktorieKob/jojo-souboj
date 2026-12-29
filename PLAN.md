@@ -806,7 +806,17 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - 85 Padající velikáni: váhou v koruně se strom překlopí, spadne jako most nebo vyrazí vrata, některé kmeny se potopí.
 - Zdroj zdroj/svet9n.js, roboti a zkoušky rozšířené na 81 až 85.
 - **Další použité principy, neopakovat:** nalákané kokosy a rostoucí palmy, jízda na hadovi, přitažení jazykem, pavučina všemi směry a odlákání chvěním, překlopení stromu vahou.
-- Pro boss 90: ukázka Kamenný jaguár s yoyem faraon občas nevyjde, předělá se s bossem.
+
+## 2026.12.29.59: Džungle hotová, levely 86 až 90
+- 86 Mušky a poupata: ve tmě se švihem posílají mušky na poupě, rozsvícené se otevře a nese.
+- 87 Voda po listech: překlápění listů vede vodu do studny, leknín v ní stoupá. Na konci šachta.
+- 88 Kamenné oči: pyl dá yoyu barvu, když hlava kouká, schovává se před květy stejné barvy.
+- 89 Tukaní vejce: vejce praskne tvrdým dopadem, na mechu ne. Tukanka pak přenese přes rokli.
+- 90 Kamenný jaguár: 110 životů, skáče po provázku. Švihem se navnadí na dlaždici a kámen nad ní mu ubere 24.
+- Opravené texty částí u Vypínače, Rampouch Krále a jaguára, aby seděly na nové souboje. Důvod prohry otevírá správnou ukázku i u novinek Džungle.
+- Listy, mušky a návnada se řídí směrem ovladače (zam9), aby fungovaly i s provázky, které si cíl hledají samy.
+- Zdroj zdroj/svet9p.js, roboti 81 až 89.
+- **Další použité principy, neopakovat:** posílání světla na poupata, voda po překlápěcích listech, schování v barvě před pohledem, křehké vejce, let s tukanem, boss navnaděný provázkem pod kámen.
 
 ## Další na řadě
 
