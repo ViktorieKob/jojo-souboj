@@ -728,6 +728,13 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Teď: korunu trefí i pomalé spuštění a spuštění na provázku, po čerstvé ráně jen odpruží, po drátech yoyo ze vzduchu sklouzne bez ztráty. Srdíčko bere, jen když yoyo stojí na zemi a Metla do něj najede (0,9 s po dopadu nic), a padající Metla nebere, když je yoyo na stropě.
 - Zkouška `testy/metla_spust.py`: 306 spuštění, dřív vzalo srdíčko 138, zbývající jsou jen případy, kdy yoyo po dopadu stojí a neuhne.
 
+## 2026.12.29.46: Galerie od základu, levely 31 až 34
+- Zdroj `zdroj/svet4n.js`. **31 Vernisáž:** obří tuba, každý tvrdý dopad vytlačí 1,5 sloupu barvy, nejvýš 8, barva se chytí na yoyo a dvě tuby se smíchají. **32 Čerstvá barva:** celé modré plátno pruží, celé červené rozjede na rychlost 19. **33 Míchání:** kapky z trubek do rytmu, voda smyje barvu i plošinu. **34 Zátiší:** mramorový blok z kostek 1,6, jeden hod jedna kostka, horní spadnou, zlaté drží, zvonek přiveze nový kámen.
+- Barva se u vlajky uloží (`Q.bv`) a po pádu vrátí. Závěs jde zprava vždycky odhrnout, takže se nedá zaseknout bez barvy.
+- Vlajka se chytí i při doskoku až 16 dílků za ní, ve všech světech.
+- Nejslabší yoyo dvojskočí jen 4,6 vysoko, nejsilnější 7,4: schody mít do 4, zdi nad 7,4.
+- Metronom (26): poslední nota nahrazená srdíčkem.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
