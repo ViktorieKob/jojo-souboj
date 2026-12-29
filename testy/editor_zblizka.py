@@ -1,6 +1,6 @@
 import sys,time
 from playwright.sync_api import sync_playwright
-t=open(sys.argv[2] if len(sys.argv)>2 else '/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("let lt=0;","window.J={go,setLang,noveO,EV:s=>eval(s),k(v){edKd=v},get sv(){return sv}};let lt=0;",1);open('/home/claude/jt/dk.html','w').write(t)
+t=open(sys.argv[2] if len(sys.argv)>2 else '/tmp/w9/ed17.html',encoding='utf8').read().replace("let lt=0;","window.J={go,setLang,noveO,EV:s=>eval(s),k(v){edKd=v},get sv(){return sv}};let lt=0;",1);open('/home/claude/jt/dk.html','w').write(t)
 w,h=map(int,sys.argv[1].split('x'))
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);pg=b.new_page(viewport={'width':w,'height':h});er=[];pg.on('pageerror',lambda e:er.append(str(e.stack)[:500]));pg.route('**fonts.g*/**',lambda r:r.abort());pg.goto('file:///home/claude/jt/dk.html');pg.wait_for_timeout(700)
@@ -11,7 +11,7 @@ with sync_playwright() as p:
     pg.evaluate("J.sv.tu.e=1;J.sv.t.l=1;J.go('ed');J.k('y');J.noveO(0);J.EV(\"ED.L=[];ED.a='#2b3fae';ED.b='#17171c';edZm()\")");pg.wait_for_timeout(300)
     pg.evaluate("document.querySelector('.ets [data-et=z]').click()");pg.evaluate("document.querySelector('.esb [data-et=k]').click()");s()
     pg.evaluate("document.querySelector('[data-e=blizko]').click()");s()
-    bx=pg.evaluate("(()=>{const r=document.querySelector('#dk .dpl').getBoundingClientRect();return[r.left,r.top,r.width,r.height]})()");print(bx);cx=bx[0]+bx[2]/2;cy=bx[1]+bx[3]/2;R=min(bx[2],bx[3])/2-14
+    bx=pg.evaluate("(()=>{const r=document.querySelector('#dk .dpl').getBoundingClientRect();return[r.left,r.top,r.width,r.height]})()");print(bx);cx=bx[0]+pg.evaluate("J.EV('DK.sx')");cy=bx[1]+bx[3]/2;R=pg.evaluate("J.EV('dkM()*DK.B.R')")
     import math
     def tah(P):
         pg.mouse.move(*P[0]);pg.mouse.down()

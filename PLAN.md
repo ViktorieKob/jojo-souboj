@@ -555,6 +555,7 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 
 - Zdroj `zdroj/stetce.js`. V editoru Vzhled, Kreslit je tlačítko Kreslit zblízka: yoyo přes celou obrazovku, dvěma prsty přiblížit a posunout, 21 štětců, krytí, opakování dokola, zrcadlení, guma, zpět a znovu.
 - Nový tah má `t` (štětec) a body zhuštěné v textu `e`, staré tahy se kreslí jako dřív. Návrh se musí vejít do 80 kB (limit funkce `yoyo_navrh_uloz`), editor zastaví na 76 kB.
+- Šířka, krytí a dokola jsou od .29.18 svislé posuvníky přímo na ploše (`DKP`), táhne se kdekoli po sloupci.
 - Štětce skládají obrysy v rovině a z ní se maluje obrazovka i textura, proto je na yoyu přesně to, co je vidět.
 - Stopy z obchodu se kreslí i v levelech a v Honičce (`P.tr9`, `P.ji9` v `nadScenou`). Zrcadla jsou na hlavní stránce a ve Zkušebně, text v obchodě to říká správně.
 - Druhé yoyo světa (`sw`) se odemyká podle světa a dá se v editoru celé měnit. Zamčené zůstávají jen skutečné odměny za svět (`jeOdm`).
