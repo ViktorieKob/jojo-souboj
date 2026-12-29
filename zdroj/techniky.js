@@ -9,7 +9,7 @@ const SACHV=2.5,sach=(x,o={})=>{const w=o.w||2.7,h=o.h||7.4,a={x:x-.6,X:x,y:SACH
  spl=(x,len,o={})=>{const s=dyn({k:'spl',x,X:x+3.6,Y:0,t9:.6});L.tk.push({t:'spl',s,x,X:x+len,st:0,c:0,v:0,vm:o.v||7.2,B:o.b||[],nut:1});for(let i=0;i<Math.floor(len/4);i++)bon(x+5+i*4,1.1);return s},
  val=(x,len,o={})=>{L.tk.push({t:'val',x0:x-9,x:x-9,X:x+len,st:0,v:0,vm:o.v||6.5,r:1.45,a:0,s:x})};
 /* do hotových levelů se technika staví před cíl: [druh, nastavení] podle pořadí levelu */
-const TEC={3:['sach',{h:6}],6:['spl',{len:22,b:[.55]}],8:['sach',{h:8.6}],
+const TEC={3:['sach',{h:6}],6:['spl',{len:22,b:[.5],v:5.8}],8:['sach',{h:8.6}],
  12:['spl',{len:26,b:[.4,.72]}],16:['sach',{h:8,b:[[1,4.6,5.5]]}],
  21:['val',{len:36}],27:['sach',{h:8.6,w:3}],
  31:['spl',{len:28,b:[.3,.62],v:7.6}],36:['sach',{h:8.4,b:[[-1,4.4,5.3]]}],

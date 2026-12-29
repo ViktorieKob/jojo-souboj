@@ -25,6 +25,12 @@ r("K[k]=0;P.im=Math.max(P.im,1);hu()}\n/* zkušebna */","K[k]=0;P.im=Math.max(P.
 r("z:['Skoč mu na hřbet, nebo ho švihni provázkem.','Jump on its back or whip it with the string.']","z:['Počkej, až nese kostku před sebou, a skoč mu na hřbet, nebo ho švihni.','Wait until he carries the cube in front of him, then jump on his back or whip him.']")
 r("z:['Má 100 životů. Skoč jí na korunu, vyškubni madlo a kuličky šlehačky vrať švihem.','It has 100 life. Jump on its crown, yank the handle and whip the cream balls back.']","z:['Má 130 životů. Skoč jí na korunu, když uvázne, nebo když se točí.','It has 130 life. Jump on its crown when it is stuck, or while it spins.']")
 r("dr(honModM(),M(b,mT(0,Math.abs","dr(m.ku1?'mra0':honModM(),M(b,mT(0,Math.abs")
+r("bod=l=>l.t==='m1'","bod=l=>l.t==='vk'?[l.w.lx+(P.x<l.w.lx?-1:1)*(l.w.X-l.w.x)/2*.96,l.w.y+l.w.h+.2]:l.t==='m1'")
+i=s.index(" if(P.gl){/* poleva: průsvitná");j=s.index("g.restore()}}",i)+len("g.restore()}}")
+s=s[:i]+" if(P.gl)obal1(q,R)}"+s[j:]
+r("function nadScenou(dt){bosCis();","function nadScenou(dt){bosCis();if(L.w1.length&&ST!=='nic')spod1();")
+r("vykres(VP,LM,E,null,1,[0,0,0,0]);nadScenou(dt)}","vykres(VP,LM,E,null,1,[0,0,0,0]);nadScenou(dt);if(L.w1.length&&ST!=='nic')vrch1()}")
+r("if(s&&P.y-RY-s.Y<2.5){const c=q.y+R","if(s&&P.y-RY-s.Y<2.5&&!L.w1.some(w=>w.in)){const c=q.y+R")
 # boss
 r("/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')","if(L.w1.length&&bos1(dt,V))return;/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')")
 r("B.kol++;const lez=f===1||f===3&&B.kol%2;","if(L.w1.length&&(!DE||L.w1.some(w=>w.t==='kap')||U?.w===0)&&!kap1()){B.kol++;B.st='zved';B.t=0;zvuk('vybuch',.35);for(const q of[-1,1])jis(B.x+q,.3,14,C.kre,7);if(!DE&&B.kol===2)rad(ntx(['Na holé podlaze se hned zvedne. Kam ji nalákat?','It gets up at once on a bare floor. Where could you lure it?']),5);if(Math.abs(P.x-B.x)<1.45&&P.y<B.y+1.6)naraz(B,'m');return}B.kol++;B.k3=0;const lez=L.w1.length?1:f===1||f===3&&B.kol%2;")

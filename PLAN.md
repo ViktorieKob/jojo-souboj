@@ -594,9 +594,9 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 Zásady pro každý level každého světa: jeden vlastní nápad, na který hráč přijde sám; aspoň dvě místa, kde musí zastavit a počkat; nepřítel, kterého nejde jen přejet; pralinka schovaná za pochopením nápadu. Hra řešení neprozradí, rada `RA1` se ukáže, až když si hráč otevře otazník a vrátí se. Až autorka Cukrárnu odsouhlasí, stejně se předělají i další světy.
 
 - Zdroj `zdroj/svet1.js`: věci v `L.w1`, `svet1a` před pohybem, `svet1b` po něm, `kres1` kreslí. Levely se přepisují přes `lv1`, ukázky přes `uk1`.
-- Polevy `P.gl`: 1 karamel (láká vosy), 2 máta, 3 čokoláda (lepí na stěnách a stropech). Drží 17, u čokolády 10 vteřin, kapky po obvodu ubývají, mléko ji smyje.
+- Polevy `P.gl`: 1 karamel (láká vosy), 2 máta, 3 med (lepí na stěnách a stropech). Drží 20 vteřin, kapky po obvodu ubývají, mléko ji smyje.
 - Mravenec Kostka: když drží kostku nad hlavou, odrazíš se od ní a švih neplatí.
-- 1 sušenka přes med a zásuvky, 2 kruh jako protiváha, 3 čokoláda, 4 želé vrací podle výšky dopadu, 5 polevy na přeskáčku, 6 krabice pod lisem, 7 vosy do sklenice, 8 souflé, 9 šlehací mísa, 10 Velká Metla (130 životů: karamel, pak ze stropu, pak střídavě a s mlékem).
+- 1 sušenka přes marmeládu a zásuvky, 2 kruh jako protiváha, 3 sklenice medu, 4 želé vrací podle výšky dopadu, 5 polevy na přeskáčku, 6 krabice pod lisem, 7 vosy do sklenice, 8 souflé, 9 šlehací mísa, 10 Velká Metla (130 životů: karamel, pak ze stropu, pak střídavě a s mlékem).
 - Změna proti návrhu: karamel oplatky neprorazí a máta nechladí, obě polevy nesou jen po svém jezeře.
 - Testy: `planovac.py` dohraje 1 až 9, `cukrarna_robot.py` kruhy a vosy, `metla_robot.py` boss, `prehraj.py` vypíše, kudy plánovač jel (hledání zkratek).
 
@@ -606,6 +606,14 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Pralinka v levelu 1 visela výš, než se dalo vyskočit. Level 1 je mírnější: zásuvky blíž a déle otevřené, přes med bez tyčí.
 - Z jedoucí sušenky a pásu se skáče i s jejich rychlostí (`P.nv1`), dřív ujely pod yoyem.
 - Polevy vydrží déle (čokoláda 14 s, ostatní 20 s), souflé se tak rychle nespálí, zjednodušené druhé půlky levelů 3, 4, 8 a 9.
+
+### Sklenice medu a hráč místo robota (.29.27)
+
+- Přání autorky (11:11): místo čokolády med, zavařovací sklenice s víčkem, které se nejdřív omotá provázkem a odšroubuje. Všechno 100% krásné a nápady vymýšlet samostatně.
+- `skm(x, …)`: provázek (`P.la.t==='vk'`) se namotá na víčko, odjížděním se odmotává a víčko se šroubuje (`skmK`), pak luskne a zůstane ležet jako schod. Uvnitř je med hustý a ven se leze po skle, tím se hráč sám naučí lepení.
+- Yoyo se maluje přes 3D scénu, proto se věci, do kterých má padnout, malují ve 2D ve dvou vrstvách: `spod1` za yoyem, `vrch1` před ním.
+- Obal `obal1` (med, karamel i máta), táhnoucí se vlákna `vlakno1`, stopy `stopy1`, mléko z kohoutku `mleko1`.
+- **Hráč** `testy/hrac.py`: vidí hru o čtvrt vteřiny pozdě, mačká nepřesně, jde zamýšlenou cestou a každý level hraje mnohokrát. Vypíše, kolikrát došel a kde ztrácí srdce. Tohle je hlavní zkouška, plánovač jen hledá zkratky. `metla_robot.py` má stejné zpoždění.
 
 ## Další na řadě
 
