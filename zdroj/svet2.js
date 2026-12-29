@@ -132,7 +132,7 @@ TR.push(
 /* ---- krok ---- */
 const nep2=()=>[...L.ku,...L.ka,...L.vt.filter(G=>!G.o).flatMap(G=>G.K.filter(k=>!k.on)),...(L.mm?.on&&!L.mm.st?[L.mm]:[]),...(B?.dz?B.dz.filter(d=>!d.pr):[]),...L.ry];
 /* zásah provázkem nebo speciálem do věcí z muzea. Vrací 1, když je hotovo a běžné sražení se nemá spustit */
-function zab2(o){const sv9=P.sv>0&&!Q.nespec;
+function zab2(o){if(o.t==='ssl')return zab2n(o);const sv9=P.sv>0&&!Q.nespec;
  if(o.vt){o.pr=.35;setTimeout(()=>o.pr=0,350);const G=o.g;if(o.n===G.n){o.on=1;G.n++;zvuk('sklo',.5);cink([523,659,784,988][o.n-1]||784,.07,.8);jis(o.X,o.Y,22,C2.tyr,6);if(G.K.every(k=>k.on)){G.o=1;zvuk('spinac');rad(ntx(['Mříž je otevřená.','The gate is open.']),2)}}else{for(const k of G.K)k.on=0;G.n=1;sum(220,2,.3,.3,140);rad(ntx(['Špatné pořadí. Začni od jednoho světýlka.','Wrong order. Start with one light.']),2.4)}return 1}
  if(o.mm9){o.st=1.5;o.ob++;o.x-=1.6;zvuk('nit',.6);jis(o.x+.4,1.4,24,C2.obv,6,.16);return 1}
  if(o.dz){o.pr=.5;o.zv=1.7;farHluk(o.X,1);zvuk('kov',.7);cink(1318,.09,1.2);jis(o.X,o.Y,18,C.zl,6);return 1}
@@ -147,15 +147,15 @@ function svet2a(dt){/* před pohybem: plošiny a socha */
  for(const v of L.va){const m=s=>P.gr&&P.na===s?1:0,c=cl(v.d+(m(v.a)-m(v.b))*dt*1.25,-2.4,2.4);v.d=m(v.a)||m(v.b)?c:mix(v.d,0,Math.min(1,dt*.5));v.a.cY=v.y-v.d;v.b.cY=v.y+v.d}
  for(const s of L.dy){let Y=s.Y;if(s.k==='obt')Y=s.Y0+Math.sin(Q.cas*1.5-s.ph)*s.A;else if(s.k==='pan')Y=s.cY??s.Y;else if(s.k==='pis'){const na=P.gr&&P.na===s;if(s.vyp){s.t+=dt;if(s.t>2.6){s.vyp=0;s.t=0;s.pd9=0}}else{if(na&&!s.t){sum(240,3,.3,.16,120)}if(na||s.t>0)s.t+=dt;if(s.t>.05&&Math.random()<dt*24)jis(mix(s.x,s.X,Math.random()),s.Y-.3,1,C2.pis,1.5,.1);if(s.t>.8){s.vyp=1;s.t=0;jis((s.x+s.X)/2,s.Y-.1,26,C2.pis,5,.15);sum(160,3,.3,.2,80)}}}
   const d=Y-s.Y;if(d){if(P.gr&&P.na===s)P.y+=d;s.Y=Y;s.y=Y-.5}}
- for(const G of L.vt)if(G.o&&!G.s.vyp){G.z=(G.z||0)+dt*2.2;if(G.z>1)G.s.vyp=1}}
+ for(const G of L.vt)if(G.o&&!G.s.vyp){G.z=(G.z||0)+dt*2.2;if(G.z>1)G.s.vyp=1}mu2a(dt)}
 function svet2b(dt,V){/* po pohybu: hlídači, lasery, mumie */
  const st=Q.cas9>0?0:1,sk=P.so||Q.du>0;
  for(const m of L.ku){if(m.pr){m.pr+=dt;continue}if(!(m.v>0)){m.X+=m.s*1.7*dt*st*pomal(m.X);if(m.X>m.b)m.s=-1;if(m.X<m.a)m.s=1}m.Y=m.h+.8;const dx=(P.x-m.X)*m.s,dy=P.y-(m.h+.86),vi=st&&!sk&&dx>.3&&dx<5.2&&Math.abs(dy)<.35+dx*.17;videno(m,vi,dt);if(m.pr)continue;if(dopad2(m,m.h+1.2,V))continue;if(Math.abs(P.x-m.X)<.8&&P.y-RY-m.h<1.05&&P.y-RY-m.h>-.4&&!sk)naraz(m,'n')}
  for(const m of L.ka){if(m.pr){m.pr+=dt;m.Y-=m.pr*12*dt;continue}m.f=(m.f??m.ph)+dt*.95*st*pomal(m.x)*(m.v>0?.25:1);m.u=Math.sin(m.f)*m.am;const x=P.x-m.X,y=m.y-P.y,a=Math.atan2(x,y),d=Math.hypot(x,y);videno(m,st&&!sk&&y>0&&d<8&&Math.abs(a-m.u)<.24,dt)}
- for(const m of L.ry){if(m.pr){m.pr+=dt;continue}const d=P.x-m.X,zad=P.dir*(m.X-P.x)<0,jde=zad&&!sk&&st&&Math.abs(d)<13&&P.x>m.a-3&&P.x<m.b+3;m.jd=jde;if(jde){m.s=Math.sign(d)||1;m.X=cl(m.X+m.s*4.4*dt*pomal(m.X),m.a,m.b);m.kr=(m.kr||0)+dt*9;if(Math.floor(m.kr/3.14)!==m.k0){m.k0=Math.floor(m.kr/3.14);if(Math.abs(d)<9)cink(1900+Math.random()*300,.018,.08)}}m.Y=m.h+1.1;if(dopad2(m,m.h+1.75,V))continue;if(Math.abs(d)<.85&&P.y-RY-m.h<1.65&&P.y-RY-m.h>-.4)naraz(m,'n')}
+ for(const m of L.ry){if(m.pr){m.pr+=dt;continue}const d=P.x-m.X,zad=P.dir*(m.X-P.x)<0,jde=zad&&!m.zam&&!sk&&st&&Math.abs(d)<13&&P.x>m.a-3&&P.x<m.b+3;m.jd=jde;if(jde){m.s=Math.sign(d)||1;m.X=cl(m.X+m.s*4.4*dt*pomal(m.X),m.a,m.b);m.kr=(m.kr||0)+dt*9;if(Math.floor(m.kr/3.14)!==m.k0){m.k0=Math.floor(m.kr/3.14);if(Math.abs(d)<9)cink(1900+Math.random()*300,.018,.08)}}m.Y=m.h+1.1;if(m.zam)continue;if(dopad2(m,m.h+1.75,V))continue;if(Math.abs(d)<.85&&P.y-RY-m.h<1.65&&P.y-RY-m.h>-.4)naraz(m,'n')}
  for(const l of L.ls){if(l.ax)l.X=l.x+Math.sin(Q.cas*TAU/l.per+l.ph)*l.ax;else l.X=l.x;const u=(Q.cas/l.per+l.ph)%1;l.on=l.ax||l.dc>=1?1:u<l.dc?1:0;l.pr9=!l.on&&u>.86?1:0;if(l.on&&Math.abs(P.x-l.X)<.42&&P.y+RY*.7>l.y0&&P.y-RY*.7<l.y1&&!(Q.du>0))pad(null,'las')}
  {const m=L.mm;if(m){m.mm9=1;if(!m.on&&P.x>m.od&&P.x<m.do){m.on=1;m.x=Math.min(P.x-9,m.x0);sum(120,3,.6,.4,60);rad(ntx(['Mumie vstala! Uteč.','The mummy is up! Run.']),2.5)}if(m.on){m.st=Math.max(0,m.st-dt);if(P.x>m.do){m.on=0;rad(ntx(['Obvaz došel. Jsi pryč!','She ran out of bandage. You got away!']),2.5)}else{const d=P.x-m.x;if(!(m.st>0)&&st)m.x+=(d>11?9:m.v)*dt*pomal(m.x);m.X=m.x;m.Y=1.4;m.pr=0;if(d<1.3&&d>-2&&P.y<3.4&&P.im<=0&&!(Q.du>0)){m.x-=3;m.st=1.2;pad(null,'mum')}}}}}
- for(const[a,k]of[[L.ku,'kus'],[L.ka,'kma'],[L.ry,'ryt']])for(const m of a)if(!m.pr&&Math.abs(P.x-m.X)<6)poznam(k);if(L.mm?.on)poznam('mum')}
+ for(const[a,k]of[[L.ku,'kus'],[L.ka,'kma'],[L.ry,'ryt']])for(const m of a)if(!m.pr&&Math.abs(P.x-m.X)<6)poznam(k);if(L.mm?.on)poznam('mum');mu2b(dt,V)}
 /* ---- boss: Faraon Ticho. Nevidí, jen slyší. Pěst míří na poslední hluk; když trefí džbán, zraní se a hlava klesne ---- */
 const dzUb=V=>7+uSvih(),farHluk=(x,dz)=>{if(!B||B.st==='cek'||B.hp<=0)return;if(!dz&&B.dz?.some(d=>d.zv>0))return;B.hl={x,t:0,dz:dz?1:0}};
 const farDz=s=>[s.a+4,(s.a+s.b)/2,s.b-4].map(x=>({dz:1,X:x,Y:1.55,pr:0,ok:1,zv:0}));

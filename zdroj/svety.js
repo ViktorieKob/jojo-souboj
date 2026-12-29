@@ -1,5 +1,5 @@
 /* tabulka světů: a = před pohybem, b = po pohybu, k = kreslení, n = nepřátelé, z = zásah, s = podlaha, m = střední plán, mo = modely [sbírané, tři vzácné, tajné, cíl], kb = barvy propastí */
-const SVK=[null,{a:svet2a,b:svet2b,k:kres2,n:nep2,z:zab2,s:stav2,m:stred2,mo:['min','mas','svi','sark'],kb:[hx('#1c2b55'),hx('#c99a4c'),hx('#2fb5a8')]},
+const SVK=[null,{a:svet2a,b:svet2b,r:mu2r,k:kres2,n:()=>[...nep2(),...nep2n()],z:zab2,s:stav2,m:stred2,mo:['min','mas','svi','sark'],kb:[hx('#1c2b55'),hx('#c99a4c'),hx('#2fb5a8')]},
 {r:rst3,a:svet3a,b:svet3b,k:kres3,n:nep3,z:zab3,s:stav3,m:stred3,mo:['nt3','kl3','pa3','kri3'],kb:[hx('#4a2a8c'),hx('#a45a28'),hx('#2fb5a8')]},
 {r:rst4,a:svet4a,b:svet4b,k:kres4,n:nep4,z:zab4,s:stav4,m:stred4,mo:['tub4','pod4','ski4','stj4'],kb:[BA[4],BA[1],hx('#2fb5a8')]},
 {r:rst5,a:svet5a,b:svet5b,k:kres5,n:nep5,z:zab5,s:stav5,m:stred5,mo:['jer5','zna5','pla5','dum5'],kb:[hx('#2b4a78'),hx('#c89a62'),hx('#2fb5a8')]},

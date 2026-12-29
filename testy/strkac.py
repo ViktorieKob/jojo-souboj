@@ -7,7 +7,7 @@ with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);pg=b.new_page(viewport={'width':859,'height':395});er=[];pg.on('pageerror',lambda e:er.append(str(e.stack)[:300]));pg.route('**fonts.g*/**',lambda r:r.abort());pg.goto(f'file:///home/claude/jt/strk{SV}.html');pg.wait_for_timeout(900);F=[];vid=set()
     for l in range(SV*10,SV*10+10):
         pg.evaluate("s=>{window.ST_=0;J.EV(s)}","sv.t={l:1};for(let i=1;i<=119;i++)skS().l[i]=[1,1,1,1];skL=%d;skPr=1;skZ=null;go('sk')"%l);pg.wait_for_timeout(350);pg.evaluate("window.ST_=1;LP(performance.now())")
-        W=json.loads(pg.evaluate("""EV(`(()=>{const O=[];for(const p of ['w1','tk','zr','wm','wq','wz','w9','w8','w7','w6','w5','w4','w3','ku','ka','ry','ls','pd','dy','va','vt','dn','mr','vo','me','ob','ze','fo'])for(const o of L[p]||[]){if(Array.isArray(o)||typeof(o.x??o.X)!=='number')continue;O.push([p+'.'+(typeof o.t==='string'?o.t:typeof o.k==='string'?o.k:''),o.x??o.X,typeof o.X==='number'&&o.X>o.x?o.X:o.x??o.X,0])}return JSON.stringify(O)})()`)"""))
+        W=json.loads(pg.evaluate("""EV(`(()=>{const O=[];for(const p of ['w1','m2','tk','zr','wm','wq','wz','w9','w8','w7','w6','w5','w4','w3','ku','ka','ry','ls','pd','dy','va','vt','dn','mr','vo','me','ob','ze','fo'])for(const o of L[p]||[]){if(Array.isArray(o)||typeof(o.x??o.X)!=='number')continue;O.push([p+'.'+(typeof o.t==='string'?o.t:typeof o.k==='string'?o.k:''),o.x??o.X,typeof o.X==='number'&&o.X>o.x?o.X:o.x??o.X,0])}return JSON.stringify(O)})()`)"""))
         for t9,x,X,y in W:
             if t9 in vid or t9 in('w1.stp','w1.stn','w1.mle','w1.uz','w1.tyc','w1.med','w1.fst','w1.kap'):continue
             vid.add(t9)

@@ -7,7 +7,7 @@ sys.path.insert(0,'/home/claude/jojo-souboj/testy')
 from playwright.sync_api import sync_playwright
 A=sys.argv+['']*6
 JS=r"""(l,ey,es)=>{sv.eq=ey;sv.es=es;sv.own[ey]=1;sv.str[es]=1;sv.t={l:1};for(let i=1;i<=l;i++)skS().l[i]??=[1,1,1,1];const OUT=[],vide={};
-const POLE=['w1','tk','zr','wm','wq','wz','w9','w8','w7','w6','w5','w4','w3','ku','ka','ry','ls','pd','dy','va','vt','dn','hk','st','po','mr','vo','me','ob','ze','fo','be'];
+const POLE=['w1','m2','tk','zr','wm','wq','wz','w9','w8','w7','w6','w5','w4','w3','ku','ka','ry','ls','pd','dy','va','vt','dn','hk','st','po','mr','vo','me','ob','ze','fo','be'];
 const zac=()=>{DE=0;STAV_=-1;level(l);novy();ST='hra'};zac();const V=[];
 for(const p of POLE)for(const[i,o]of(L[p]||[]).entries()){const q=Array.isArray(o)?{x:o[0],X:o[1]}:o;if(typeof(q.x??q.X)!=='number')continue;const k=p+'.'+(q.t&&typeof q.t==='string'?q.t:q.k&&typeof q.k==='string'?q.k:'')+(q.vk?q.vk:'');if(vide[k])continue;vide[k]=1;V.push([p,i,k])}
 const ven=()=>{for(const s of L.so)if(!s.vyp&&(s.g||s.w||s.pd)&&P.x>s.x+.1&&P.x<s.X-.1&&P.y>s.y+.1&&P.y<s.Y-.1)return s;return null};

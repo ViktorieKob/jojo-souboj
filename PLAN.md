@@ -668,6 +668,15 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - **PRAVIDLO od autorky (12:53): testovat všechny rekvizity ve všech světech, vším možným způsobem, ne jen správně. I u každé nové věci.** `bash testy/vse.sh` před každým nahráním: `rekvizity.py` (každý druh věci v každém levelu, 9 způsobů zacházení, hlídá zaseknutí, yoyo uvnitř věci, blikání, odmrštění, pády), `strkac.py svět` (snímky nárazů, prohlédnout očima), hráč s pomalým i rychlým yoyem, boss, ukázky, dotyk, Honička.
 - Stav světů: **od základu předělaná je jen Cukrárna.** Další na řadě je Muzeum, pak postupně 3 až 12, stejným způsobem (vlastní nápad v každém levelu, malované věci, tester).
 
+## 2026.12.29.38: Muzeum od základu, první tři levely
+
+- Level 11 Stíny: lampa na kolejích zvětšuje stín pyramidy, po stínu se šplhá. Zavěšená lampa houpe stín lodi, třetí lampa natahuje most.
+- Level 13 Usměj se!: fotoaparát tě vyfotí. Fotka na zemi je závaží na kamennou desku (a kustod na ni zírá), fotka ze skoku je schod.
+- Level 17 Zbrojnice: rytíř jde za tebou, když se nedíváš. Pohledem ho zastavíš na kamenné desce, tam zůstane a neublíží.
+- Každý má tři pralinky, ukázky, nápovědu u otazníku. Testovací hráč umí celé levely, i jízdu a šachtu na konci.
+- Texty Magnetu a Zlata platí ve všech světech.
+- Zbývá: 12 lasery v prachu, 14 písek, 15 váza ze střepů, 16 kostra, 18 skarab, 19 mumie, 20 Faraon.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
