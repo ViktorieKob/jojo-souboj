@@ -6,7 +6,7 @@ mod('zvrP',g=>{for(let i=0;i<4;i++)g.tor(.2,.055,C5[i%2?'cer':'pap']||C.bi,1,.12
 REK[4]={zv:'zvrP'};
 const zavR=(x,Y,...W)=>{const s={x:x-.18,X:x+.18,y:Y,Y:60,w:1,dy:1,vyp:0};L.so.push(s);(L.zr??=[]).push({x,Y,s,W,u:0,n:0})},
  /* čím se level hraje: druh věci a jaká část se v každém úseku musí opravdu použít. Druhy: hk háčky, ze želé, jez polevy, be pásy, vo vosy, dy.x plošiny, ostatní podle t v seznamu světa */
- UKL={1:[['hk',.5]],2:[['jez',1],['hk',.5]],3:[['ze',.5]],4:[['jez',1],['hk',.5]],5:[['be',1]],6:[['vo',.5],['hk',.5]],7:[['hk',.5]],8:[['hk',.5]],
+ UKL={/* Cukrárna má závory přímo v levelech (svet1.js) */
  13:[['dy.pis',.3],['hk',.5]],14:[['hk',.5]],15:[['dy.obt',.3]],17:[['dy.pan',.4]],
  20:[['dy.bli',.4]],22:[['bub',.5]],23:[['dy.str',.4]],24:[['trb',.4]],26:[['gra',1]],28:[['dy.bli',.3]],
  30:[['dy.bpl',.4]],34:[['por',.6]],35:[['tec',.5]],37:[['ram',1]],

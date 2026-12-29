@@ -589,22 +589,16 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - „Úplně od nuly“ maže i levely, trofeje a recepty plošinovky včetně testovacích (`odNuly`, test `od_nuly.py`). Vlastní yoya z editoru zůstávají.
 - Opraven pád menu a dalších obrazovek pro hráče ve světě 2 a výš (`ZRC`, test `obrazovky_svety.py`).
 
-## Přestavba Cukrárny: návrh (29. 12., čeká na schválení autorkou, zatím nestavět)
+## Cukrárna od základu (29. 12., verze .29.23, schváleno autorkou v 9:07)
 
-Zásady pro každý level každého světa: jeden vlastní nápad, na který hráč přijde sám; aspoň dvě místa, kde musí zastavit a počkat; nepřítel, kterého nejde jen přejet; pralinka schovaná za pochopením nápadu. Nápověda řešení neprozradí, poradí až po vyžádání. Metla dnes ublíží jen zlomek otáčky, to je chyba návrhu.
+Zásady pro každý level každého světa: jeden vlastní nápad, na který hráč přijde sám; aspoň dvě místa, kde musí zastavit a počkat; nepřítel, kterého nejde jen přejet; pralinka schovaná za pochopením nápadu. Hra řešení neprozradí, rada `RA1` se ukáže, až když si hráč otevře otazník a vrátí se. Až autorka Cukrárnu odsouhlasí, stejně se předělají i další světy.
 
-Polevy: čokoláda lepí (stěny a strop), karamel ztvrdne (prorazí oplatku, ale láká vosy), máta chladí (přejede horké). Vždy jen jedna, časem okapává, mléko ji smyje.
-
-1. Noční cukrárna: mravenci nesou sušenky, na sušence se dá svézt přes rozlitý med. Zásuvky vyjíždějí a zajíždějí.
-2. Na kruzích: kruh je protiváha, když na něm visím, zvedá se jinde plošina.
-3. Hrnec čokolády: spadnout dovnitř, ulepit se, jezdit po stěně a po stropě. Kapky mléka polevu smyjí.
-4. Želé postel: odrazí tím výš, z čím větší výšky na něj dopadnu.
-5. Polevy na přeskáčku: karamelová a mátová jezera se střídají, mezi nimi teče mléko, fontány se přepínají provázkem.
-6. Balicí linka: před lisem se schovat do krabice a včas vyskočit.
-7. Vosí hlídka: sladké yoyo vosy láká, nalákat je do sklenice; umyté mlékem ho nevidí.
-8. Souflé: madlem trouby se peče schod, tvrdý dopad ho splaskne, moc dlouhé pečení spálí.
-9. Šlehárna: metla vyšlehá smetanu, až je tuhá, dá se přejít, pak zase měkne.
-10. Velká Metla: nalákat ji do karamelu, slepí se jí dráty; pak ze stropu; nakonec obojí a mléko.
+- Zdroj `zdroj/svet1.js`: věci v `L.w1`, `svet1a` před pohybem, `svet1b` po něm, `kres1` kreslí. Levely se přepisují přes `lv1`, ukázky přes `uk1`.
+- Polevy `P.gl`: 1 karamel (láká vosy), 2 máta, 3 čokoláda (lepí na stěnách a stropech). Drží 17, u čokolády 10 vteřin, kapky po obvodu ubývají, mléko ji smyje.
+- Mravenec Kostka: když drží kostku nad hlavou, odrazíš se od ní a švih neplatí.
+- 1 sušenka přes med a zásuvky, 2 kruh jako protiváha, 3 čokoláda, 4 želé vrací podle výšky dopadu, 5 polevy na přeskáčku, 6 krabice pod lisem, 7 vosy do sklenice, 8 souflé, 9 šlehací mísa, 10 Velká Metla (150 životů: karamel, pak ze stropu, pak střídavě a s mlékem).
+- Změna proti návrhu: karamel oplatky neprorazí a máta nechladí, obě polevy nesou jen po svém jezeře.
+- Testy: `planovac.py` dohraje 1 až 9, `cukrarna_robot.py` kruhy a vosy, `metla_robot.py` boss, `prehraj.py` vypíše, kudy plánovač jel (hledání zkratek).
 
 ## Další na řadě
 
