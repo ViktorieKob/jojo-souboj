@@ -661,6 +661,13 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Autorka (12:43): želé nefunguje. Dalo se do něj zajet zboku, yoyo na něm stálo a želé blikalo. Teď ho řeší `zelK`: kopečkový vršek (`zelY`) vždycky odrazí, bok je pružná stěna, barva po velkém odrazu plynule zbledne (`zelB`).
 - Tester želé dřív jen projel. `testy/zele_strkac.py` do něj naráží, tlačí a nechává na něm stát, `testy/strkac.py` totéž zkusí s každou věcí v Cukrárně a vyfotí to. **Pouštět u každé nové věci a snímky si prohlédnout.**
 
+### Sršni zůstanou v medu, tester na všechno (.29.37)
+
+- Autorka (12:52): chycené sršně mají ve sklenici zůstat. Teď se přilepí do medu na dně, sklenice se znovu otevře pro další a po poslední se zavře a odjede. Když je prázdná, hra řekne proč.
+- Provázek chytí víčko i tehdy, když ho držím už při dojezdu.
+- **PRAVIDLO od autorky (12:53): testovat všechny rekvizity ve všech světech, vším možným způsobem, ne jen správně. I u každé nové věci.** `bash testy/vse.sh` před každým nahráním: `rekvizity.py` (každý druh věci v každém levelu, 9 způsobů zacházení, hlídá zaseknutí, yoyo uvnitř věci, blikání, odmrštění, pády), `strkac.py svět` (snímky nárazů, prohlédnout očima), hráč s pomalým i rychlým yoyem, boss, ukázky, dotyk, Honička.
+- Stav světů: **od základu předělaná je jen Cukrárna.** Další na řadě je Muzeum, pak postupně 3 až 12, stejným způsobem (vlastní nápad v každém levelu, malované věci, tester).
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

@@ -58,6 +58,7 @@ r("if(L.w1.length)kres1(vi);","if(L.w1.length||SW===0&&L.mr.some(m=>m.ku1))kres1
 r("const SKPR={","const SKPR={mar:['Utopilo ti yoyo v marmeládě. Najeď mravenci na sušenku, on tě převeze.','Your yo-yo sank in the jam. Roll onto the biscuit the ant carries, he will take you across.'],")
 r("mra:0,pad:1,kar:2,mat:4","mra:0,mar:0,kar:4,mat:4")
 r("${hid||lk?'disabled':''}><canvas width=\"200\" height=\"${t==='s'?160:180}\" data-h=\"${t+y.id}\">","${hid||lk?'disabled':''}>${PL()&&!lk&&!hid?skMini(y,t==='s'):''}<canvas width=\"200\" height=\"${t==='s'?160:180}\" data-h=\"${t+y.id}\">")
+r("if(K.pt&&!P.la&&!(P.sv>0)&&!P.run){if(c?.t==='di')","if(K.p&&c?.t==='vk'&&!P.la&&!(P.sv>0))K.pt=1;/* víčko se chytí i když Provázek držím už při dojezdu */\n if(K.pt&&!P.la&&!(P.sv>0)&&!P.run){if(c?.t==='di')")
 # boss
 r("/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')","if(L.w1.length&&bos1(dt,V))return;/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')")
 r("B.kol++;const lez=f===1||f===3&&B.kol%2;","if(L.w1.length&&(!DE||L.w1.some(w=>w.t==='kap')||U?.w===0)&&!kap1()){B.kol++;B.st='zved';B.t=0;zvuk('vybuch',.35);for(const q of[-1,1])jis(B.x+q,.3,14,C.kre,7);if(!DE&&B.kol===2)rad(ntx(['Na holé podlaze se hned zvedne. Kam ji nalákat?','It gets up at once on a bare floor. Where could you lure it?']),5);if(Math.abs(P.x-B.x)<1.45&&P.y<B.y+1.6)naraz(B,'m');return}B.kol++;B.k3=0;const lez=L.w1.length?1:f===1||f===3&&B.kol%2;")
