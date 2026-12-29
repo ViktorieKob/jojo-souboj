@@ -656,6 +656,11 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 
 - Level 3: dva bonbony pod vyšším stropem visely mimo dosah menšího yoya (12:40), jsou výš. `testy/bonbony_vse.py` vypíše bonbony, které hráč nikdy nesebral (zkoušet s nejmenším dosahem, start), `testy/bonbon_dosah.py` u nich ověří, že k nim vede cesta. Pouštět u každého nového levelu.
 
+### Želé je opravdové těleso (.29.36)
+
+- Autorka (12:43): želé nefunguje. Dalo se do něj zajet zboku, yoyo na něm stálo a želé blikalo. Teď ho řeší `zelK`: kopečkový vršek (`zelY`) vždycky odrazí, bok je pružná stěna, barva po velkém odrazu plynule zbledne (`zelB`).
+- Tester želé dřív jen projel. `testy/zele_strkac.py` do něj naráží, tlačí a nechává na něm stát, `testy/strkac.py` totéž zkusí s každou věcí v Cukrárně a vyfotí to. **Pouštět u každé nové věci a snímky si prohlédnout.**
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
