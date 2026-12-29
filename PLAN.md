@@ -550,3 +550,18 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - **Všechno je z daného světa:** pozadí, podlaha, plošiny, překážky, věc na chytání provázku, kontrolní body i ostny. Hudba má mít klaviaturu, paličky, smyčce, kytaru přes velkou propast a triangl místo kruhu. Tabulka `REK` v `zdroj/rekvizity.js`, hotový je zatím jen svět 12.
 - **Žádný úkol nejde obejít.** Vysoké brány sahají až ke stropu (`zavSt`), k ostatním úkolům patří závora `zavR(x,Y,...věci)`, která se otevře až po splnění. Hotové jsou mosty na nitkách ve světě 5, zbytek se musí projít level po levelu.
 - Liána mimo Džungli neobnovuje ostatní dovednosti, dřív se s ní dalo létat donekonečna.
+
+## Kreslení zblízka, stopy v levelech, obchod podle dnešních světů (29. 12., verze .29.17)
+
+- Zdroj `zdroj/stetce.js`. V editoru Vzhled, Kreslit je tlačítko Kreslit zblízka: yoyo přes celou obrazovku, dvěma prsty přiblížit a posunout, 21 štětců, krytí, opakování dokola, zrcadlení, guma, zpět a znovu.
+- Nový tah má `t` (štětec) a body zhuštěné v textu `e`, staré tahy se kreslí jako dřív. Návrh se musí vejít do 80 kB (limit funkce `yoyo_navrh_uloz`), editor zastaví na 76 kB.
+- Štětce skládají obrysy v rovině a z ní se maluje obrazovka i textura, proto je na yoyu přesně to, co je vidět.
+- Stopy z obchodu se kreslí i v levelech a v Honičce (`P.tr9`, `P.ji9` v `nadScenou`). Zrcadla jsou na hlavní stránce a ve Zkušebně, text v obchodě to říká správně.
+- Druhé yoyo světa (`sw`) se odemyká podle světa a dá se v editoru celé měnit. Zamčené zůstávají jen skutečné odměny za svět (`jeOdm`).
+- Testy: `editor_zblizka.py`, `stopy.py`, `obchod_urovne.py`.
+
+## Další na řadě (přání autorky 29. 12., 6:55 až 7:00)
+
+- Nové techniky průběžně, ne v každém levelu: šachta mezi dvěma stěnami s vchodem dole a odrážením nahoru, jízdy na postrach (naskočíš, rozjede se, včas vyskoč), úlohy na reakci. Naučené se vrací v dalších levlech a světech.
+- Zpětně i do hotových světů 1 až 12. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
+- Materiál yoya má u každé techniky plus i mínus a je to vidět na číslech.
