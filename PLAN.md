@@ -461,3 +461,13 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Dovednost Křídla po 5. levelu: ve vzduchu podržet Skok, vydrží 1,5 s.
 - Boss Skartovačka, 200 životů: pás táhne do tlamy. Přestřižená sponka dojede do zubů a stroj se na pět vteřin zasekne.
 - Odměna: yoyo Modrotisk, trofeje Papírový domek, Album známek, Plán města.
+
+## Svět 6: Hodinová věž (29. 12., verze .29.9)
+
+- Zdroj `zdroj/svet6.js`, tabulky v `zdroj/svety.js`.
+- Zákon světa: čas se dá švihem vrátit, zpomalit a přidat.
+- Levely: jízda na ručičce, ozubená kola, páka vrátí zbořený most, kyvadla, minulé já na desce (`duc`), kukaččí budky, přesypávání písku, stopky (`Q.zp6`), odpočet do dvanácti (`L.cs6`, `Q.od6`).
+- Budík: první švih uspí, druhý srazí. Kyvadlo jde jen zastavit. Kukačka jde srazit venku z budky.
+- Dovednost Návrat v čase po 5. levelu: po pádu Skok, vrátí na poslední pevné místo, dobíjí se 10 s.
+- Boss Pan Půlnoc, 210 životů: trefuje se svítící hodina na ciferníku, ručička smetá, údery pouštějí vlny, po devíti vteřinách bez zásahu si vrátí 10 životů.
+- Odměna: yoyo Orloj, trofeje Malý orloj, Věšák na klíčky, Hodinový strojek.
