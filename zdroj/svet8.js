@@ -109,7 +109,7 @@ function zab8(o){const sv9=P.sv>0&&!Q.nespec;
  return 0}
 const tQ=()=>Q.cas9>0?0:1;
 function svet8a(dt){const st=tQ();P.so=0;Q.c8=(Q.c8||0)+dt*st;Q.bz8=Math.max(0,(Q.bz8||0)-dt);Q.tc8=Math.max(0,(Q.tc8||0)-dt);
- /* blesk */if(P.gr||P.la||P.tr8)Q.bl8=0;else if(P.sv>0&&!Q.bl8&&Math.sin(P.s0??0)>.75&&P.sv>P.sD-.06&&umBle()){Q.bl8=1;P.vy=16.5;P.sv=0;zvuk('syc',.8);cink(1318,.06,.5);for(let i=0;i<14;i++)jis(P.x+(Math.random()-.5)*.6,P.y-i*.12,1,C8.zlu,3)}
+ /* blesk */if(P.gr||P.la||P.tr8)Q.bl8=0;else if(P.sv>0&&!Q.bl8&&Math.sin(P.s0??0)>.75&&P.sv>P.sD-.06&&umBle()&&vzS('ble')){Q.bl8=1;P.vy=16.5;P.sv=0;zvuk('syc',.8);cink(1318,.06,.5);for(let i=0;i<14;i++)jis(P.x+(Math.random()-.5)*.6,P.y-i*.12,1,C8.zlu,3)}
  /* zrychlovač drží i ve vzduchu */if(Q.bz8>0&&!P.la&&!P.tr8&&Math.abs(K.x)>-1){P.vx=Math.max(P.vx,13.5*Math.min(1,.55+Q.bz8));P.dir=1}
  /* jízda po trubici */if(P.tr8){const w=P.tr8;if(P.sk===1){P.tr8=null;Q.tc8=.28;P.vx=Math.max(P.vx,w.vx9||9)}else{const l=w.S.at(-1);w.s9+=(w.v9=mix(w.v9,11.5,Math.min(1,dt*3)))*dt;if(w.s9>=l){P.tr8=null;Q.tc8=.3;const q=tBod(w,l-.05);P.vx=q[2]*w.v9;P.vy=Math.max(2.5,q[3]*w.v9)}else{const q=tBod(w,w.s9);P.x=q[0];P.y=q[1]+RY;P.vx=w.vx9=q[2]*w.v9;P.vy=q[3]*w.v9;P.co=.1;P.sk=0;P.dj=0;P.gr=0;P.rot-=dt*14;P.dir=1;if(Math.random()<dt*50)jis(P.x-.2,P.y-.5,1,N8[w.c],3,.08)}}}
  else if(!(Q.tc8>0)&&!P.gr&&!P.la&&P.vy<4)for(const w of L.w8)if(w.t==='trb'&&P.x>w.x-.7&&P.x<w.X-.6){let b=9,bi=0;for(let i=0;i<w.P.length;i++){const d=Math.hypot(w.P[i][0]-P.x,(w.P[i][1]-(P.y-RY))*1.2);if(d<b){b=d;bi=i}}if(b<.62){P.tr8=w;w.s9=w.S[bi];w.v9=Math.max(8,P.vx);P.sk=0;P.dj=0;P.sv=0;zvuk('syc',.6);cink(784+w.c*70,.05,.5);jis(P.x,P.y-.5,16,N8[w.c],5);break}}

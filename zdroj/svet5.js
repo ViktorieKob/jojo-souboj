@@ -123,7 +123,7 @@ function zab5(o){const sv9=P.sv>0&&!Q.nespec;
  if(o.ra){if(o.h>.25&&sv9){zvuk('drevo',.4);return 1}return 0}
  return 0}
 function svet5a(dt){const st=Q.cas9>0?0:1,posun=(s,dx,dy)=>{if(P.gr&&P.na===s){P.x+=dx;P.y+=dy}s.x+=dx;s.X+=dx;s.Y+=dy;s.y=s.Y-.5};P.so=0;Q.st5??=0;
- /* křídla: podržený Skok při klesání */if(P.gr||P.la){Q.vl5=.75;P.kri=0}else if(K.j&&P.vy<-1.2&&Q.vl5>0&&umVla()&&!(P.sv>0)){Q.vl5-=dt;P.vy=Math.max(P.vy,-2.6);if(!P.kri){P.kri=1;zvuk('svih',.35)}}else P.kri=0;
+ /* křídla: podržený Skok při klesání */if(P.gr||P.la){Q.vl5=.75;P.kri=0}else if(K.j&&P.vy<-1.2&&Q.vl5>0&&umVla()&&vzS('vla')&&!(P.sv>0)){Q.vl5-=dt;P.vy=Math.max(P.vy,-2.6);if(!P.kri){P.kri=1;zvuk('svih',.35)}}else P.kri=0;
  for(const s of L.dy)if(s.k==='str'){const on=Q.st5===s.fi;s.u=mix(s.u,on?1:0,Math.min(1,dt*12));s.vyp=s.u>.6?0:1}
  for(const w of L.w5){if(w.zz||w.ln)w.pr=Math.max(0,(w.pr||0)-dt);
   if(w.t==='pap')w.Y=cl(P.y,.7,5);

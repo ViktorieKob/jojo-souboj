@@ -582,6 +582,30 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Odměny za výdrž `HOM`: 400 yo 1 diamant až 12 000 yo 35 diamantů, dál každých 5 000 yo 40. Jednou za život balíček za 2 500, 6 000 a 15 000 yo (`HOB`).
 - Od téhle verze se staví z hotové předchozí verze: `vloz.py` vymění zdroje mezi značkami. Testy `honicka.py`, `honicka_dlouha.py` (25 minut jízdy), `honicka_svety.py`.
 
+## Jedna dovednost na skok, zkouška bez cizích dovedností (29. 12., verze .29.22)
+
+- V jednom výskoku platí dvojitý skok a nejvýš jedna další dovednost (`vzS`, `vzK`, `Q.vz9`). Nová se dá použít až po dopadu, zachycení nebo odrazu od stěny. Test `dolet_vse.py`.
+- Testovací režim dává jen dovednosti, které by hráč v daném levelu opravdu měl (`skUmi`).
+- „Úplně od nuly“ maže i levely, trofeje a recepty plošinovky včetně testovacích (`odNuly`, test `od_nuly.py`). Vlastní yoya z editoru zůstávají.
+- Opraven pád menu a dalších obrazovek pro hráče ve světě 2 a výš (`ZRC`, test `obrazovky_svety.py`).
+
+## Přestavba Cukrárny: návrh (29. 12., čeká na schválení autorkou, zatím nestavět)
+
+Zásady pro každý level každého světa: jeden vlastní nápad, na který hráč přijde sám; aspoň dvě místa, kde musí zastavit a počkat; nepřítel, kterého nejde jen přejet; pralinka schovaná za pochopením nápadu. Nápověda řešení neprozradí, poradí až po vyžádání. Metla dnes ublíží jen zlomek otáčky, to je chyba návrhu.
+
+Polevy: čokoláda lepí (stěny a strop), karamel ztvrdne (prorazí oplatku, ale láká vosy), máta chladí (přejede horké). Vždy jen jedna, časem okapává, mléko ji smyje.
+
+1. Noční cukrárna: mravenci nesou sušenky, na sušence se dá svézt přes rozlitý med. Zásuvky vyjíždějí a zajíždějí.
+2. Na kruzích: kruh je protiváha, když na něm visím, zvedá se jinde plošina.
+3. Hrnec čokolády: spadnout dovnitř, ulepit se, jezdit po stěně a po stropě. Kapky mléka polevu smyjí.
+4. Želé postel: odrazí tím výš, z čím větší výšky na něj dopadnu.
+5. Polevy na přeskáčku: karamelová a mátová jezera se střídají, mezi nimi teče mléko, fontány se přepínají provázkem.
+6. Balicí linka: před lisem se schovat do krabice a včas vyskočit.
+7. Vosí hlídka: sladké yoyo vosy láká, nalákat je do sklenice; umyté mlékem ho nevidí.
+8. Souflé: madlem trouby se peče schod, tvrdý dopad ho splaskne, moc dlouhé pečení spálí.
+9. Šlehárna: metla vyšlehá smetanu, až je tuhá, dá se přejít, pak zase měkne.
+10. Velká Metla: nalákat ji do karamelu, slepí se jí dráty; pak ze stropu; nakonec obojí a mléko.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

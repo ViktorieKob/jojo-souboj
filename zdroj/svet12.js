@@ -92,8 +92,8 @@ UK.push(
  {d:'ok',t:['Sleduj lasturu a švihni do té pravé','Follow the shell and whip the right one'],r:()=>['Nejdřív se ukáže, pak se lastury promíchají.','First she shows herself, then the shells get mixed.'],x:7,f(){zem(-14,60);L.bs={typ:'oli',a:3,b:22,hp:220,mx:220}},k:()=>B.hp<220},
  {d:'po',t:['Chapadla dopadnou, kde stojíš','Tentacles land where you stand'],r:()=>['Stín je prozradí o chvilku dřív.','A shadow shows them a moment early.'],b({x}){const c=(B.ch||[])[0];K.x=c&&Math.abs(c.x-x)<1.7?(x<6?1:-1):0},x:7,f(){zem(-14,60);L.bs={typ:'oli',a:3,b:22,hp:220,mx:220,ch:1}}}]},
 {n:['Bublina','The Bubble'],um:'bub',kr:[
- {d:'ok',t:['Po druhém skoku klepni ještě jednou','After the second jump tap once more'],r:()=>['Zavřeš se do bubliny. Necelé dvě vteřiny pluješ a nic ti neublíží. Dalším klepnutím praskne.','You close yourself in a bubble. For almost two seconds you float and nothing hurts you. Another tap pops it.'],b:'x',f(){}}]});
-{const U9=UK.at(-1).kr[0];U9.b=({x,skoc})=>{if(P.gr&&x>4.6&&x<6)skoc(.3);else if(!P.gr&&x>6&&!Q.bb12&&P.vy<1&&!(ub.sk9>T)){ub.sk9=T+.45;ub.n9=(ub.n9||0)+1;if(ub.n9<3){K.j=0;ub.z9=1}}if(ub.z9&&!P.gr){ub.z9++;if(ub.z9>4){skoc(.12);ub.z9=0}}};U9.f=()=>{ub.sk9=ub.n9=ub.z9=0;zem(-14,6);zem(20,44)};U9.k=()=>P.x>21&&P.gr}
+ {d:'ok',t:['Po druhém skoku klepni ještě jednou','After the second jump tap once more'],r:()=>['Zavřeš se do bubliny. Něco přes vteřinu pluješ a nic ti neublíží. Dalším klepnutím praskne.','You close yourself in a bubble. For just over a second you float and nothing hurts you. Another tap pops it.'],b:'x',f(){}}]});
+{const U9=UK.at(-1).kr[0];U9.b=({x,skoc})=>{if(P.gr&&x>4.6&&x<6)skoc(.3);else if(!P.gr&&x>6&&!Q.bb12&&P.vy<1&&!(ub.sk9>T)){ub.sk9=T+.45;ub.n9=(ub.n9||0)+1;if(ub.n9<3){K.j=0;ub.z9=1}}if(ub.z9&&!P.gr){ub.z9++;if(ub.z9>4){skoc(.12);ub.z9=0}}};U9.f=()=>{ub.sk9=ub.n9=ub.z9=0;zem(-14,6);zem(15,44)};U9.k=()=>P.x>16&&P.gr}
 PO.push(
 {w:11,k:'krm',m:'krbm',n:['Krab Cvakal','Snapper the Crab'],p:['Chodí bokem i na schůzky. Vždycky přijde vedle.','He walks sideways to every appointment and always arrives next door.'],z:['Švihem ho převrátíš na záda. Pak na něj skoč.','A whip flips him on his back. Then jump on him.']},
 {w:11,k:'uhm',m:'uhom',n:['Úhoř Zkratka','Short-Circuit the Eel'],p:['Nabíjí si jím telefon celé moře. On za to nic nemá.','The whole sea charges its phones on him. He gets nothing for it.'],z:['Zajiskří a vystřelí z díry. Dokud je venku, švihni ho.','He sparks and shoots out of his hole. Whip him while he is out.']},
@@ -118,8 +118,8 @@ function zabm(o){const sv9=P.sv>0&&!Q.nespec;
  return 0}
 /* Bublina po naučení: po posledním skoku ve vzduchu klepnout na Skok ještě jednou */
 function bubK(dt){const mx=vyb().dt==='troj'?2:1,hr=K.j&&!Q.kj12;Q.kj12=K.j;Q.bd12=Math.max(0,(Q.bd12||0)-dt);
- if(Q.bb12>0){Q.bb12-=dt;const v=vodaM();P.vy+=((1.1+(Math.abs(K.y)>.25?K.y*3:0))-P.vy)*Math.min(1,dt*8)+34*dt;P.vx=cl(P.vx,-3.6,3.6);P.im=Math.max(P.im,.12);P.hv=0;P.dj=9;if(hr||P.gr||P.la||P.tr8||Q.bb12<=0){Q.bb12=0;P.dj=mx;P.im=Math.max(P.im,.25);zvuk('koralek',.6);jis(P.x,P.y,26,CM.bub,6,.14);if(hr)P.vy=8}Q.dq12=mx;return}
- if(hr&&!P.gr&&!P.la&&!P.tr8&&!P.run&&!Q.po11&&!Q.vi12&&!Q.pn12&&(Q.dq12||0)>=mx&&P.dj>=mx&&P.dj<9&&!(Q.bd12>0)&&umBub()&&!vodaM()){Q.bb12=1.8;Q.bd12=8;P.vy=1;zvuk('splouch',.5);cink(1047,.05,.6);jis(P.x,P.y,16,CM.bub,4)}Q.dq12=P.gr?0:P.dj}
+ if(Q.bb12>0){Q.bb12-=dt;const v=vodaM();P.vy+=((1.1+(Math.abs(K.y)>.25?K.y*1.2:0))-P.vy)*Math.min(1,dt*8)+34*dt;P.vx=cl(P.vx,-3.6,3.6);P.im=Math.max(P.im,.12);P.hv=0;P.dj=9;if(hr||P.gr||P.la||P.tr8||Q.bb12<=0){Q.bb12=0;P.dj=mx;P.im=Math.max(P.im,.25);zvuk('koralek',.6);jis(P.x,P.y,26,CM.bub,6,.14);if(hr)P.vy=3.5}Q.dq12=mx;return}
+ if(hr&&!P.gr&&!P.la&&!P.tr8&&!P.run&&!Q.po11&&!Q.vi12&&!Q.pn12&&(Q.dq12||0)>=mx&&P.dj>=mx&&P.dj<9&&!(Q.bd12>0)&&umBub()&&!vodaM()&&vzS('bub')){Q.bb12=1.2;Q.bd12=8;P.vy=1;zvuk('splouch',.5);cink(1047,.05,.6);jis(P.x,P.y,16,CM.bub,4)}Q.dq12=P.gr?0:P.dj}
 function svet12a(dt){const st=tM();P.so=0;Q.cm=(Q.cm||0)+dt*st;Q.vz12??=1;bubK(dt);const H=Q.hm12??=[];H.unshift([P.x,P.y]);if(H.length>240)H.length=240;
  for(const w of L.wm){if(w.t==='vod'){if(w.c!==undefined)w.y+=cl(w.c-w.y,-3.2*dt,3.2*dt)}
   else if(w.t==='pla'){const x=w.x+nakm()*w.A;pos6(w.s,x-(w.s.x+w.s.X)/2,0)}
