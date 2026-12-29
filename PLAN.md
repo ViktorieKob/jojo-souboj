@@ -535,3 +535,18 @@ Okno Claude bývá nižší, než hlásí `innerHeight`. Rozměr hry se proto be
 - Boss Kotel Barbar, 210 životů: zavřít švihem všechny tři ventily, přetlak mu vezme 24. Jeden občas zase otevře.
 - Odměna: yoyo Soukolí, v obchodě Převodovka (`sw:11`), trofeje Parní lokomotiva, Sada píšťal, Police olejniček.
 - Yoya připravená pro další světy mají v platformeru popisek podle svého světa (`zaSv`).
+
+## Svět 12: Podmořský sál (29. 12., verze .29.16)
+
+- Zdroj `zdroj/svet12.js`, věci v `L.wm`. Zákon světa: ve vodě plaveš, bublina je vzduch (`Q.vz12`, 15 s, doplní ho proud bublin nebo hladina).
+- Levely: ponor, proudy, těžká perla na podstavec, špunt a hladina, medúzy (třetí v řadě vyhodí nejvýš), náklon lodi (`L.nk12`), víry, hejno k sasance, ponorka s torpédy.
+- Krab se musí nejdřív převrátit švihem, úhoř vyráží z díry, fugu jde srazit, jen když je malá.
+- Dovednost Bublina po 5. levelu (`bubK`): po posledním skoku ve vzduchu Skok ještě jednou, 2,5 s, dobíjí se 7 s.
+- Boss Oliheň Primadona, 220 životů: skořápky s lasturami, správná jí vezme 32.
+- Odměna: yoyo Perla, v obchodě Vlnobití (`sw:12`), trofeje Truhla z vraku, Zlaté mušle, Lahve se vzkazem.
+
+## Pravidla od autorky (29. 12., 6:21 a 6:25), platí pro každý svět
+
+- **Všechno je z daného světa:** pozadí, podlaha, plošiny, překážky, věc na chytání provázku, kontrolní body i ostny. Hudba má mít klaviaturu, paličky, smyčce, kytaru přes velkou propast a triangl místo kruhu. Tabulka `REK` v `zdroj/rekvizity.js`, hotový je zatím jen svět 12.
+- **Žádný úkol nejde obejít.** Vysoké brány sahají až ke stropu (`zavSt`), k ostatním úkolům patří závora `zavR(x,Y,...věci)`, která se otevře až po splnění. Hotové jsou mosty na nitkách ve světě 5, zbytek se musí projít level po levelu.
+- Liána mimo Džungli neobnovuje ostatní dovednosti, dřív se s ní dalo létat donekonečna.
