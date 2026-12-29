@@ -1542,7 +1542,7 @@ const miss=(a,b)=>en?`You need ${kc(b-a)} more coins`:`Chybí ti ${kc(b-a)} z ${
 const KEYS={"3da3705eaa0bf4baef01e5d75c326b029e260cc17eb91d5d563ec0fe62938be0":"q","9823097804df19e00b4cca0b901cf5045b9a6c7f2acec687e04ca86c14e0ec63":"h","de454a11f51785bee657d1c579d60e403811e327d559b78568cdf8443c3baa48":"z","46dd814434c54c8a46732d061f59d310c2381871246e615abc96781b883ac849":"d","5df6c13a261f2ce13bca7658ff9298586a34a92a7ec6aed5dd75c3bcc7120757":"k","aeb52bfa24d89d1b12b818d3f3393180c8b6da97d1d28f8e3d4627acfaa2af96":"e","7d955c19240ca780b44164fe0042fea2c78303654db4e11a9aeaeb4974497c3b":"c","ea863c76f2a18f7e4a6d2ceb014a7f31c261dd1e71ef479f97f246d5999a339f":"y","505399140fb65ad14837b43a2cdb0fee3e808ab70602cdf34a3b9d9e6cf5e349":"s","90059d015891f462a58ed20726dcc024e40fcbd409ae9081ac0b3c5be5cb92c8":"p","d9b28435fcea134aca6ffe52c4f0b2ba132245ec9409cdd92b602e03111d36c7":"w","d4011e56defb0d7dcffbae2a50f7149c6cd551552bb9bbcfb4853baaf2d9f095":"l","a92f0d171e992b61180b2fc6f7c9322a40344fbe374a67d3f3552f47d76f4a57":"n","07c73fed38282424cc16f7ca711f236420d0c8641f0d1ffb8ab52e43ce7c4c16":"*"};
 async function unlock(v){v=v.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');let ok='';try{const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(v||'-'),'PBKDF2',false,['deriveBits']),b=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode('jojo-souboj'),iterations:300000},k,256);ok=KEYS[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')]}catch{}if(ok){if(ok==='*'){TS.forEach(q=>sv.tu[q[0]]=1);sv.tu.e=1;edNew=true;TS.forEach(q=>{if(q[0]!=='n'&&!sv.t[q[0]])prep(q[0])})}else if(ok==='e'){sv.tu.e=1;save();snd(600,.3,'triangle',1200);edNew=true;return go('menu')}else{sv.tu[ok]=1;if(!sv.t[ok])prep(ok)}save();snd(600,.3,'triangle',1200);testCard()}else{const e=$('#cm');if(e){e.textContent=tt('Tenhle kód neplatí');$('#code').value=''}}}
 // Aktualizace na webu: verze.txt se porovná s VER, stará kopie v mezipaměti se obejde adresou s ?v=
-const VER='2026.12.29.25',WEB=/github\.io$/.test(location.hostname);let newVer='';
+const VER='2026.12.29.26',WEB=/github\.io$/.test(location.hostname);let newVer='';
 async function checkVer(){if(!WEB)return;try{const r=await fetch('verze.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();if(/^[0-9.]+$/.test(v)&&v!==VER){newVer=v;$('#upd').hidden=scr!=='menu'}}catch{}}
 async function update(){const b=$('#ub');if(b)b.textContent=tt('Stahuji…');save();try{await fetch(location.pathname,{cache:'reload'})}catch{}location.replace(location.pathname+'?v='+Date.now())}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkVer()});
@@ -8518,7 +8518,7 @@ const stp1=(x,X,y=5.4)=>{/* strop, po kterém jezdí yoyo v čokoládě */const 
  zas=(x,y,per,on,ph=0)=>w1('zas',{x,y,per,on,ph,s:dyn({k:'zas',x:x-1.5,X:x+1.5,Y:y}),u:0}),
  med=(x,X)=>w1('med',{x,X}),
  sus=(x,a,b,v=2.7,B=[])=>w1('sus',{x,a,b,v,B,d:1,p:0,s:dyn({k:'sus',x:x-1.25,X:x+1.25,Y:1.55})}),
- pro1=(hx_,hy,x,X,Y,o={})=>{hak(hx_,hy);return w1('pro',{h:L.hk.at(-1),hy,x,X,Y,u:0,vr:o.vr||1.05,kl:o.kl||3,s:dyn({k:'pla',x,X,Y:-3.4})})},
+ pro1=(hx_,hy,x,X,Y,o={})=>{hak(hx_,hy);return w1('pro',{h:L.hk.at(-1),hy,x,X,Y,u:0,vr:o.vr||1.05,kl:(o.kl||3)*1.35,Y0:o.Y0??-3.4,dr:0,s:dyn({k:'pla',x,X,Y:-3.4})})},
  zel1=(x,Y=0,r=1.25)=>w1('zel',{x,y:Y,r,z:0,s:dyn({k:'zel',x:x-r,X:x+r,Y:Y+.55})}),
  lin=(x,X,T1,o={})=>w1('lin',{x,X,T:T1,v:o.v||3.1,per:o.per||3.4,K:[],n:0,o:0}),
  srs=(x,y,dos=9)=>w1('srs',{x,y,X:x,Y:y,dos,f:x*.7,st:0}),
@@ -8569,7 +8569,7 @@ function svet1a(dt){const st=Q.cas9>0?0:1,na=P.na,gr=P.gr;
   if(w.t==='zas'){const f=fz1(w.per,w.ph),u=f<w.on?Math.min(1,f*5):Math.max(0,1-(f-w.on)*5);w.u=u;w.tr=f>w.on-.55&&f<w.on;w.s.vyp=u<.55?1:0;if(f<dt*1.2&&Math.abs(P.x-w.x)<8)zvuk('spinac',.18)}
   else if(w.t==='sus'){const s=w.s,on=gr&&na===s;w.X??=w.x;if(w.p>0){if(w.d>0||on||w.p>.45)w.p=Math.max(w.d<0&&!on?.45:-1,w.p-dt);w.kl=w.d<0?0:Math.max(0,1-Math.abs(w.p-.35)*2.6);s.vyp=w.d>0&&w.p<.62?1:0;if(w.p<=0){w.d*=-1;w.kl=0;s.vyp=0}}else{const v=w.v*w.d*st*(w.d<0&&!on?1.8:1);w.X+=v*dt;if(on){P.x+=v*dt;P.nv1=v}if(w.d>0?w.X>=w.b:w.X<=w.a){w.X=w.d>0?w.b:w.a;w.p=w.d>0?1.9:1}}s.x=w.X-1.25;s.X=w.X+1.25;w.on=on;
     if(on||Math.abs(P.x-w.X)<1.3&&P.y<4)for(const b of w.B)if(Math.abs(P.x-b)<.55&&P.y-RY<2.75)naraz({x:b},'s')}
-  else if(w.t==='pro'){const v=P.la?.h===w.h;w.u=cl(w.u+(v?dt/w.vr:-dt/w.kl),0,1);w.h.y=w.hy-1.15*w.u;if(w.u>.7)w.o=1;const s=w.s,Y=mix(-3.4,w.Y,w.u*w.u*(3-2*w.u)),on=gr&&na===s;s.Y=Y;s.y=Y-.35;s.vyp=w.u<.12?1:0;if(on){P.y=Y+RY;if(w.u>.25)w.o=1}}
+  else if(w.t==='pro'){const v=P.la?.h===w.h;if(v)w.dr=.7;else w.dr=Math.max(0,w.dr-dt);w.u=cl(w.u+(v?dt/w.vr:w.dr>0?0:-dt/w.kl),0,1);w.h.y=w.hy-1.15*w.u;if(w.u>.7)w.o=1;const s=w.s,Y=mix(w.Y0,w.Y,w.u*w.u*(3-2*w.u)),on=gr&&na===s;s.Y=Y;s.y=Y-.35;s.vyp=w.u<.12&&w.Y0<-1?1:0;if(on){P.y=Y+RY;if(w.u>.25)w.o=1}}
   else if(w.t==='sou'){const s=w.s,on=gr&&na===s,dr1=P.la?.t==='m1'&&P.la.w===w;
     if(w.st===2){w.c+=dt;w.h=Math.max(.3,w.h-dt*2.6);if(w.c>1.6){w.st=0;w.pe=0;w.h=.35}}
     else if(w.st===3){/* splasklé */w.c+=dt;w.h=mix(w.h,.3,Math.min(1,dt*9));if(w.c>.8)w.st=0}
@@ -8645,8 +8645,8 @@ lv1(0,['Noční cukrárna','Sweets at Night'],['Svez se na sušence přes med','
  rytir(105,101,109,1.2);rytir(111,107,116,1.2);rada(102,113,4,2);prop(118,131,1);zas(121.4,1,4.2,3);zas(127.6,1,4.2,3,2.1);bon(121.4,2.2,127.6,2.2);zem(130.6,170);ck(132.6);rytir(139,135,143);rada(134,143,3);L.cil=149});
 lv1(1,['Na kruzích','On the Rings'],['Zvedni si plošinu vlastní vahou','Lift a platform with your own weight'],[[8,['Vyskoč a drž Provázek, zachytíš se kruhu. Ovladačem nahoru a dolů se zkrátí nebo prodlouží.','Jump and hold String to catch the ring. Push the knob up or down to shorten or lengthen it.']]],()=>{
  zem(-14,12);rada(3,8,4);prop(12,21,1);hak(16.6,5.6);obl(13.5,20,5,2.6,-1);zem(21,36);ck(22.4);rytir(28,25,32);rada(24,33,4);
- prop(36,54,1);const A=pro1(40,5.8,45,48.6,.6);bon(40,3.2,42.5,3,46.8,1.8);zem(53.4,72);zav1(55,0,A);ck(57);rada(58,62,3);
- const W=pro1(68.5,6.2,62.2,65.8,3.5,{kl:3.6,vr:1.2});zem(72,78,5.8);zav1(73.6,5.8,W);bon(64,4.6,67,6.4,70,6.8);zlat(68.5,1.1);rada(73.5,77,3,6.7);srd(80);zem(78,92);ck(80.4);rec(84);rytir(86,82.6,90);
+ prop(36,54,1);const A=pro1(40,5.8,45,48.6,.6);bon(40,3.2,42.5,3,46.8,1.8);zem(53.4,72);zav1(55,0,A);ck(57);rada(57.6,61,3);
+ const W=pro1(63.6,6,66.8,70.6,2.5,{kl:4,vr:1.2,Y0:.14});zem(72,78,4.9);zav1(73.8,4.9,W);bon(63.6,2.6,66,3.8,69,3.6);zlat(69,6);rada(73.5,77,3,5.8);srd(80);zem(78,92);ck(80.4);rec(84);rytir(86,82.6,90);
  prop(92,122,1);const X=pro1(96,5.8,101,104,1,{kl:3.2}),Y=pro1(108.4,6.6,113.2,116.8,1.5,{kl:4});bon(96,3.2,102.5,2.4,108.4,3.8,115,3.8);zlat(108.4,2);zlat(115,5.4);zem(119.8,160,2.2);zav1(121.6,2.2,X,Y);ck(124);rytir(131,127,136,2.2);rada(126,137,4,3);L.cil=146});
 lv1(2,['Hrnec čokolády','The Chocolate Pot'],['Vyzkoušej, co dělá čokoláda','Find out what chocolate does'],[],()=>{
  zem(-14,12);rada(3,8,3);hrn(12);zem(15.4,24.6);ck(16.6);bon(13.7,2.2);stn1(24,25.8,7.6);const A=uz1(23,27);bon(23.4,3,23.4,5,24.9,8.6);zem(24.6,46);zav1(28,0,A);ck(30);rytir(35,32,39);rada(31,39,3);
@@ -8715,7 +8715,7 @@ uk1(9,{n:['Velká Metla','The Grand Whisk'],e:'bos',kr:[
  {d:'ok',t:['Leží? Skoč jí na korunu','Is it down? Jump on its crown'],r:()=>[`Tvoje yoyo jí skokem ubere ${uder()} ze 130, druhý skok hned za ním o čtvrtinu víc.`,`A jump with your yo-yo takes ${uder()} of 130, a second one right after it a quarter more.`],x:9,f(){zem(-14,60);L.bs={a:3,b:25,mx:130}},k:()=>B.hp<130&&B.kb>0}]});
 /* rada k levelu: ukáže se, až když si hráč otevře otazník a vrátí se do hry */
 const RA1=[['Sušenka medem propluje. Naskoč mravenci na ni a na konci neváhej.','The biscuit sails through the honey. Hop on and do not hesitate at the end.'],
-['Dokud visíš na kruhu, na druhém konci lana něco stoupá.','While you hang on a ring, something rises at the other end of its rope.'],
+['Dokud visíš na kruhu, plošina na druhém konci lana stoupá. Počkej, až bude nahoře, zhoupni se na ni a hned skoč dál.','While you hang on a ring, the platform at the other end of its rope rises. Wait until it is up, swing onto it and jump on at once.'],
 ['V čokoládě se udržíš na oplatkové stěně i na stropě. Pod stropem stačí podržet Provázek.','Covered in chocolate you stick to wafer walls and ceilings. Under a ceiling just hold String.'],
 ['Čím výš začneš padat, tím výš tě želé vrátí.','The higher you fall from, the higher the jelly sends you.'],
 ['Barvu si můžeš vyměnit i ve vzduchu, když proskočíš fontánou.','You can change colour in mid-air by jumping through a fountain.'],
