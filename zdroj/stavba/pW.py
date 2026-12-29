@@ -61,7 +61,7 @@ r("${hid||lk?'disabled':''}><canvas width=\"200\" height=\"${t==='s'?160:180}\" 
 r("if(K.pt&&!P.la&&!(P.sv>0)&&!P.run){if(c?.t==='di')","if(K.p&&c?.t==='vk'&&!P.la&&!(P.sv>0))K.pt=1;/* víčko se chytí i když Provázek držím už při dojezdu */\n if(K.pt&&!P.la&&!(P.sv>0)&&!P.run){if(c?.t==='di')")
 r("for(const q of['w1','lz'","for(const q of['w1','m2','lz'")
 r("if(L.w1.length&&ST!=='nic')spod1();if(P.mr","if(L.w1.length&&ST!=='nic')spod1();if(L.m2.length&&ST!=='nic')mu2s();if(P.mr")
-r("nadScenou(dt);if(L.w1.length&&ST!=='nic')vrch1()}","nadScenou(dt);if(L.w1.length&&ST!=='nic')vrch1();if(L.m2.length&&ST!=='nic')mu2v()}")
+r("nadScenou(dt);if(L.w1.length&&ST!=='nic')vrch1()}","nadScenou(dt);if(L.w1.length&&ST!=='nic')vrch1();if((L.m2.length||L.bs?.typ)&&ST!=='nic')mu2v()}")
 r("if(L.w1?.length&&RA1[STAV_])rad(ntx(RA1[STAV_]),8)}","{const q=L.w1?.length&&RA1[STAV_]||L.m2?.length&&RA2[STAV_];if(q)rad(ntx(q),8)}}")
 r("{a:svet2a,b:svet2b,k:kres2,n:nep2,","{a:svet2a,b:svet2b,r:mu2r,k:kres2,n:()=>[...nep2(),...nep2n()],")
 r("'8 vteřin přitahuje bonbony z dálky','Pulls candies in for 8 seconds'","'8 vteřin přitahuje z dálky všechno, co sbíráš','Pulls in everything you collect for 8 seconds'")

@@ -735,6 +735,11 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Nejslabší yoyo dvojskočí jen 4,6 vysoko, nejsilnější 7,4: schody mít do 4, zdi nad 7,4.
 - Metronom (26): poslední nota nahrazená srdíčkem.
 
+## 2026.12.29.47: Galerie 35 až 40, celý svět od základu
+- Zdroj `zdroj/svet4p.js`. **35 Obrazy jako dveře:** obraz vyplivne yoyo stejnou rychlostí, jakou do něj spadlo, výhybka přepíná, kam vede. **36 Jedním tahem:** dráha skoku tuhne v čáru, drží 14 s, nejvýš čtyři. **37 Černobílý sál:** každý skok i dvojitý prohodí černé a bílé plošiny. **38 Triptych:** švih otočí obraz o čtvrt, cesta drží, jen kam zleva navazuje, mříž chce celou. **39 Zloděj:** schovává se v portrétech, pravý se otáčí, třese se, nebo mu koukají boty. **40 Mistr Falzifikát:** 110 životů, pomalejší cákance, šipka ukazuje kaluž, kterou zrovna potřebuješ.
+- Provázky s obloukem (bič) trefí jen cíle nad yoyem: cíl na šikmé cestě dávat aspoň 1,1 nad ni.
+- `mu2v` (šipky bossů) se kreslí i v levelech bez věcí v `L.m2`.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
