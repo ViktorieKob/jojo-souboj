@@ -691,6 +691,13 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Level 16 Kostra se probouzí: dones jí chybějící kost, ožije a veze tě na hlavě. Provázek je otěž, držíš a hlava stoupá.
 - Zbývá: 18 skarab, 19 mumie, 20 Faraon.
 
+## 2026.12.29.41: Muzeum celé od základu
+
+- Level 18 Skarabova koule: na kouli běžíš obráceně, doleva jede doprava. Převeze tě přes tekutý písek, smete hlídače a v jamce otevře mříž.
+- Level 19 Mumie na nitce: každý švih odmotá kus obvazu, ten se napne jako most nebo schody a mumie je menší.
+- Level 20 Faraon Ticho: 110 životů, od druhé části se na hlavu skáče z jeho pěsti. Šipka ukazuje, kam jít, na začátku každé části dostaneš srdíčko. Před ním se skládá malá váza.
+- Celé Muzeum (11 až 20) je hotové. Dál Honička.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

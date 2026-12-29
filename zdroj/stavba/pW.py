@@ -70,6 +70,9 @@ r("const g=FAZ();if(g!==f){B.novaF=1;","const g=FAZ();if(g!==f){B.novaF=1;if(!DE
 r("if(st&&B.hn<3&&B.t>.7+B.hn*.75){B.hn++;const T9=1.05,x=B.x,y=B.y-1;B.kul.push({kul:1,X:x,Y:y,vx:(P.x-x)/T9,vy:(P.y-y+4.5*T9*T9)/T9,t:0,pr:0,r:Math.random()*6});","if(st&&B.hn<2&&B.t>.8+B.hn*1.3){B.hn++;const T9=1.5,x=B.x,y=B.y-1,cy=.65;B.kul.push({kul:1,X:x,Y:y,vx:(P.x-x)/T9,vy:(cy-y+4.5*T9*T9)/T9,cx:P.x,cy:.03,T9,t:0,pr:0,r:Math.random()*6});")
 s=s.replace("Má 130 životů. Skoč jí","Má 110 životů. Skoč jí").replace("It has 130 life. ","It has 110 life. ")
 r("if(K.pt&&!P.la&&!(P.sv>0)&&!P.run){if(c?.t","if(K.pt&&!P.la&&!(P.sv>0)&&!P.run&&!naDin()){if(c?.t")
+r("const SKPR={","const SKPR={tks:['Potopila ses v tekutém písku. Přejeď ho na kouli.','You sank in the quicksand. Cross it on the ball.'],")
+r("const SKUK={","const SKUK={tks:17,")
+r("f2:['Zbystřil. Po každé ráně se od pěsti rozběhnou vlny písku, přeskoč je.','He listens harder. Each blow sends waves of sand, jump over them.']","f2:['Hlava už neklesne tak nízko. Vyskoč na ni z jeho pěsti. A přeskakuj vlny písku.','His head stays higher now. Jump up from his fist. And hop over the waves of sand.']")
 # boss
 r("/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')","if(L.w1.length&&bos1(dt,V))return;/* nejbližší kus Metly pro švih a speciál */if(B.st==='lezi')")
 r("B.kol++;const lez=f===1||f===3&&B.kol%2;","if(L.w1.length&&(!DE||L.w1.some(w=>w.t==='kap')||U?.w===0)&&!kap1()){B.kol++;B.st='zved';B.t=0;zvuk('vybuch',.35);for(const q of[-1,1])jis(B.x+q,.3,14,C.kre,7);if(!DE&&B.kol===2)rad(ntx(['Na holé podlaze se hned zvedne. Kam ji nalákat?','It gets up at once on a bare floor. Where could you lure it?']),5);if(Math.abs(P.x-B.x)<1.45&&P.y<B.y+1.6)naraz(B,'m');return}B.kol++;B.k3=0;const lez=L.w1.length?1:f===1||f===3&&B.kol%2;")
