@@ -644,6 +644,10 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Marmeláda má vlastní text i ukázku (`mar`), v ukázce levelu 1 přibyla marmeláda a jízda na sušence. "Ukázat, jak na to" u karamelu vede na polevy.
 - Obchod (12:17): ikony schopností nad yoyem, karty skoro čtvercové. Na telefonu na výšku se hra otáčí, proto v CSS nikdy `vh`. Zkoušet i 395 × 859.
 
+### Kontrola očima (.29.33)
+
+- Levely 1 až 10 prošlé snímky přes `testy/film.py`, plošiny a cesta jsou všude vidět. Ciferník vah je níž, aby nelezl pod srdíčka.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
