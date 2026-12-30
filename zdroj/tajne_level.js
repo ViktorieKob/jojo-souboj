@@ -9,4 +9,4 @@ function tjMam(cil){if(!Q?.tn)return;Q.tn=null;skS().re[STAV_+1]=1;skU();const n
 /* nesená věc krouží kolem yoya */
 function tjNes(){if(!Q?.tn||ST==='konec')return;const a=T*3.2,x=P.x+Math.cos(a)*.95,y=P.y+.25+Math.sin(a*2)*.18,z=Math.sin(a)*.6;dr(SBN(SW)[2],M(mT(x,y,z),mY(T*2.4),mS(.5)),BI,.18,.999);zar(x,y,z,.8,C.zl,.55)}
 /* vlajka a srdíčko patří NA podlahu: na vyvýšené podlaze bývaly utopené v ní a srdíčko nešlo sebrat */
-function naZem(){const z=x=>L.so.reduce((m,s)=>s.g&&!s.dy&&s.x<=x&&s.X>=x?Math.max(m,s.Y):m,0);for(const c of L.ck_)if(typeof c==='object')c.z=z(c.x);for(const h of L.hr)h.y=Math.max(h.y,z(h.x)+.95)}
+function naZem(){vzh1();const z=x=>L.so.reduce((m,s)=>s.g&&!s.dy&&s.x<=x&&s.X>=x?Math.max(m,s.Y):m,0);for(const c of L.ck_)if(typeof c==='object')c.z=z(c.x);for(const h of L.hr)h.y=Math.max(h.y,z(h.x)+.95)}

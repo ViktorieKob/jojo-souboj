@@ -1086,6 +1086,13 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.93: levely 2 až 5 v novém vzhledu, rozpad v celém světě 1, těžší recepty
+
+- **Každý level má svou místnost** (`zdroj/kulisy1b.js`, tabulka `VA1`: barvy, pořadí kusů, velké věci vepředu; kusy nábytku `MO1`): 2 vážírna (váhy, skříň se zásuvkami), 3 medový sklad (plástve, sudy), 4 želé dílna (bábovky, válce s želé), 5 polevárna (nádrže, kotle). Ukázka před levelem má stejnou místnost. Kterou, říká `cis1()`.
+- **Rozpad patří k nepříteli, ne k levelu:** mravenec i vosa se rozpadají v celém světě 1 (i v levelech 6 až 10, v ukázkách a v Honičce). Vosa: pruhovaný krunýř, křídla, med.
+- **Recepty v levelech 1 až 5 visí nad propastí.** Zkouška `testy/tajne_zive.py level...` hledá jízdu, která recept sebere a dostane se s ním živá na pevnou zem.
+- Rychlost levelů 2 až 5 je na procesoru stejná jako u levelu 1. Další zkouška: `testy/mistnosti.py`.
+
 ## 2026.12.30.92: karta po výhře jen o tomhle levelu
 
 - Připomínka autorky: u tajné věci stálo 4 / 5 (počet za celý svět), ale karta hodnotí level. Teď je tam jen Máš / Chybí / Později. Postup sady je na mapě a ve Sbírce.
