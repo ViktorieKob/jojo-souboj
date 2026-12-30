@@ -1086,6 +1086,11 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.94: yoyo na zavřené sklenici stojí na víčku, ne za ním
+
+- **Sklenice medu:** přední sklo a víčko se kreslily přes yoyo vždycky. Teď jen když je yoyo uvnitř otevřené sklenice (`skVen(w)` v `zdroj/svet1.js`). Platí v levelu 3, u bosse, v ukázkách i ve zkušebně.
+- **Pravidlo autorky:** plocha rekvizity musí sedět u všech věcí a ve všech jejich stavech. Hlídají to `testy/sklenice.py snimek.png` (9 stavů) a `testy/stani.py od do snimek.png` (yoyo na každém druhu plošiny, snímky projít očima).
+
 ## 2026.12.30.93: levely 2 až 5 v novém vzhledu, rozpad v celém světě 1, těžší recepty
 
 - **Každý level má svou místnost** (`zdroj/kulisy1b.js`, tabulka `VA1`: barvy, pořadí kusů, velké věci vepředu; kusy nábytku `MO1`): 2 vážírna (váhy, skříň se zásuvkami), 3 medový sklad (plástve, sudy), 4 želé dílna (bábovky, válce s želé), 5 polevárna (nádrže, kotle). Ukázka před levelem má stejnou místnost. Kterou, říká `cis1()`.
