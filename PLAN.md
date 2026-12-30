@@ -956,7 +956,27 @@ Zákon světa: tíha tu míří jinam, než čekáš.
 - Sbírají se meteority, zlaté hvězdy a hvězdné mapy.
 - Zkoušky: hráčský robot projde levely 151 až 159, robot porazil Jádro se třemi yoyi, náraz do všech věcí bez nálezu, celá sada testy/vse.sh bez pádu programu.
 
+## 2026.12.30.73: svět 17, Kino, levely 161 až 170
+
+Zákon světa: film běží, jak chceš ty.
+
+- 161 Převíjení: švihem posouváš film o políčko dopředu nebo dozadu a s ním se hýbou plošiny i dveře.
+- 162 Pomíchaná políčka: obraz je rozstříhaný. Švihem prohodíš dvě políčka, až z nich vznikne cesta.
+- 163 Stíny na plátně: stín je pevný. Čím blíž je lampa, tím je větší, a vyveze tě nahoru.
+- 164 Zelené plátno: klapkou měníš pozadí. Moře, vesmír, nebo vichřice, a podle toho se hýbeš.
+- 165 Záběr: co není v záběru, neexistuje. Kameru posíláš švihem doleva a doprava.
+- 166 Kulisy padají: na zem spadne celý dům. Stůj tam, kde má okno.
+- 167 Ostření: každým skokem se zaostří druhá vrstva plošin.
+- 168 Závěrečné titulky: řádky jedou vzhůru, přelézej z jednoho na druhý.
+- 169 Film stojí, když stojíš: překážky se hýbou jen tehdy, když se hýbeš ty.
+- 170 Režisér Střih (110 života): poslouchej jeho pokyny na plátně, po třech povedených záběrech sjede dolů.
+- Dovednost Přetočení: ve vzduchu švih šikmo dolů, yoyo se vrátí tam, kde bylo před vteřinou a půl.
+- Políčka se prohazují na malém pultu nad yoyem, takže jsou všechna vidět najednou.
+- Yoyo Projektor za svět, Popcorn v obchodě, provázek Filmový pás. Nepřátelé Klapka Kousavka, Kaskadér Boule, Kelímek Křup.
+- Sbírá se popcorn, zlaté cívky a lístky do kina.
+- Zkoušky: hráčský robot se třemi yoyi projde levely 161 až 169, robot porazil Režiséra Střiha se třemi yoyi, náraz do všech věcí bez nálezu, celá sada testy/vse.sh bez pádu programu.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
-- Svět 17: návrh deseti úplně nových úkolů, pak stavba (téma podle rozpisu světů).
+- Svět 18: návrh deseti úplně nových úkolů, pak stavba (téma podle rozpisu světů).

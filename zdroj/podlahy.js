@@ -1,6 +1,6 @@
 /* ===== PODLAHY: každý svět odpovídá na jízdu po svém. Zrcadlí jen led a zrcadla.
    Q.pd9 = stopa [x, y, čas, rychlost, úsek], Q.pd8 = dopady. Yoyo má dvě půlky, proto jsou stopy dvě a mezi nimi hřbítek ===== */
-const ODR9={6:.24,9:.5},PDT=[7,6,1.6,7,8,3.4,8,2.6,9,1.2,2.8,4.2,3,4,5,6],PDZ=.24,/* dopad jen tam, kde se hned rozplyne (prach, nota, světlo, lístky, vlnky). Otisky na zemi autorka nechce */PDO=[0,1,1,0,0,0,0,1,1,1,0,1,1,1,1,1],
+const ODR9={6:.24,9:.5},PDT=[7,6,1.6,7,8,3.4,8,2.6,9,1.2,2.8,4.2,3,4,5,6,5],PDZ=.24,/* dopad jen tam, kde se hned rozplyne (prach, nota, světlo, lístky, vlnky). Otisky na zemi autorka nechce */PDO=[0,1,1,0,0,0,0,1,1,1,0,1,1,1,1,1,1],
  pd1=(x,y,z=0)=>bodP(x,y+.012,z),
  podK=()=>{const S=Q.pd9??=[],D=Q.pd8??=[],ma=PDT[SW]||5,l=S.at(-1);while(S.length&&(T-S[0][2]>ma||S[0][2]>T||S.length>420))S.shift();while(D.length&&(T-D[0].t>ma||D[0].t>T))D.shift();
   const na=P.gr&&!P.mr&&!P.le&&!L.po.some(p=>!p.d&&P.x>p.x&&P.x<p.X&&P.y-RY<p.y+.2)&&!L.w1.some(w=>w.t==='mis'&&P.x>w.x&&P.x<w.X||w.t==='med'&&P.x>w.x&&P.x<w.X||w.t==='kap'&&P.x>w.x&&P.x<w.X||w.in)&&P.na?.g&&!P.na.dy&&!P.na.vx,v9=P.na;
@@ -42,6 +42,8 @@ function podl9(){podK();{/* krátké útržky mezi skoky se nekreslí */const M=
  else if(SW===10){/* Strojovna: rozžhavené koleje chladnou, od kol lítají jiskry */
   g.globalCompositeOperation='lighter';for(const z of[-PDZ,PDZ]){pdL(z,u*.16,k=>`rgba(255,96,20,${.4*Math.pow(1-k,2)})`);pdL(z,u*.055,k=>k<.25?`rgba(255,240,190,${1-k*2})`:`rgba(255,${Math.round(150*(1-k))},30,${1-k})`)}g.globalCompositeOperation='source-over';
   pdB((q,k,r)=>{const t=T-q[2];if(t>.5)return;const p=pd1(q[0],q[1],(r-.5)*.6),x=p.x-Math.sign(q[3]||1)*t*u*(2+r*3),y=p.y-(t*5*(.6+r)-t*t*14)*u*.5;g.strokeStyle=`rgba(255,214,120,${1-t*2})`;g.lineWidth=2;g.beginPath();g.moveTo(x,y);g.lineTo(x+Math.sign(q[3]||1)*u*.13,y+u*.03);g.stroke()},2);}
+ else if(SW===16){/* Kino: na koberci zůstávají okénka filmu */
+  for(const z of[-PDZ,PDZ])pdL(z,u*.055,k=>`rgba(20,12,16,${.55*(1-k)})`);g.globalCompositeOperation='lighter';pdD((d,k,t)=>{const p=pd1(d.x,d.y,0);g.fillStyle=`rgba(255,226,150,${.7*(1-t)})`;for(let i=0;i<4;i++){const w=u*.16;g.fillRect(p.x+(i-1.5)*u*(.28+t*.3)-w/2,p.y-u*(.06+t*.25*(i%2)),w,u*.09)}});g.globalCompositeOperation='source-over'}
  else if(SW===15){/* Stanice: světelná stopa a modré kruhy */
   g.globalCompositeOperation='lighter';for(const z of[-PDZ,PDZ])pdL(z,u*.07,k=>`rgba(70,240,220,${.6*(1-k)})`);pdD((d,k,t)=>{const p=pd1(d.x,d.y,0);for(let i=0;i<2;i++){const R=u*(.25+t*(1.1+i*.5));g.strokeStyle=`rgba(90,190,255,${.75*(1-t)})`;g.lineWidth=u*.045;g.beginPath();g.ellipse(p.x,p.y,R,R*.32,0,0,TAU);g.stroke()}});g.globalCompositeOperation='source-over'}
  else if(SW===14){/* Sopka: spáry se pod kolem rozžhaví a vyletí jiskry */
