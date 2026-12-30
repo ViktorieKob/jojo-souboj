@@ -889,18 +889,15 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Level 8: poslední dvě zásuvky zůstávají vysunuté déle.
 - Level 44: nůžky stojí dál od místa, kam se padá z vysokého břehu.
 
+## 2026.12.29.69: svět 13, Kavárna v kuchyni, levely 121 až 130
+
+- Zákon: horká káva zrychlí a rozpustí máslo, studená zpomalí, teplo vyprchá. Nová dovednost po 125: Espreso, na zemi švih rovně nahoru zpomalí svět na vteřinu a půl.
+- 121 Dokud je horká, 122 Věž z cukru, 123 Toustovač, 124 Domino, 125 Páka, 126 Trik s ubrusem, 127 Na pešeka, 128 První prasknutí, 129 Poklička, 130 Kávovar Barista (110 života, tři objednávky najednou ho ucpou, rána 22).
+- Nepřátelé: Zrnko Robusta, Kapsle Pešek, Mlýnek Drtič. Yoya: Kávové za svět, Kapsle v obchodě. Provázek: Utěrková nit. Vlastní hudba, scéna, podlaha, háček, minutka, vidličky, závora.
+- Zdroje: `svet13.js` (kostra), `svet13n.js` (121 až 125), `svet13p.js` (126 až 130), `svet13u.js` (postavy, trofeje, ukázky).
+- **Další použité principy, neopakovat:** teplota yoya, věž rozpouštěná odspodu, shazované kostky do kávy, budík s výškou výstřelu, domino s mezerami, natahování páky na dálku, pomalé tažení proti trhnutí, předávání baby, zrnka praskající pod nohama, štít podle ovladače, poklička na páře, boss zahlcený úkoly.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
-- Svět 13 je rozestavěný ve `zdroj/svet13*.js` a ve hře zatím není. Staví se příkazem `W13=1 bash /tmp/w9/buildW.sh`, bez W13 vznikne dnešní hra. Hotové a robotem projeté: 121 až 125. Chybí: ukázky (cukřenka, mlýnek, páka, espreso), levely 126 až 130 a boss.
-- Svět 13, Kavárna v kuchyni. Návrh deseti levelů, principy zkontrolované proti všem seznamům „neopakovat“:
-  - 121 Dokud je horká: hrnek horké kávy yoyo zahřeje. Horké je rychlejší a projede máslem, teplo ubývá. Ledová káva zchladí.
-  - 122 Věž z cukru: komín kostek stojí v kávě a rozpouští se odspodu. Celý klesá, kdo zaváhá, nevyleze.
-  - 123 Toustovač: švihy do kolečka natočí budík na 1 až 3 dílky. Čím delší, tím výš toust vystřelí, ale na čas je potřeba na něm stát.
-  - 124 Domino: krabičky čaje. Nejdřív doplnit mezery, pak strčit do první. Spadlá řada je cesta a poslední krabička sepne vypínač.
-  - 125 Páka: švihem se provázek přichytí na páku kávovaru, jízdou pryč se natahuje. Čím dál, tím déle teče káva a zvedá hrnek. Po levelu dovednost Espreso.
-  - 126 Trik s ubrusem: pomalé tažení ubrusu přiveze věci s sebou, prudké trhnutí je nechá stát.
-  - 127 Na pešeka: kapsle dá babu, na yoyu začne tikat. Předat ji dotykem jiné kapsli dřív, než bouchne. Bouchnout má u závory.
-  - 128 První prasknutí: zrnka na plotně hnědnou a při prasknutí vyskočí i s hráčem. Černé se rozpadne.
-  - 129 Poklička: nese se na provázku jako štít proti prskajícímu oleji, směr drží ovladač. Na hrnci s vroucí vodou poskakuje.
-  - 130 Kávovar Barista (110 života): zvonkem na pultu mu hráč přidává objednávky. Každá je jeden útok navíc, tři najednou ho ucpou a dostane 22.
+- Svět 14, Noční zahrada (nápady v rozpisu, principy zkontrolovat proti všem seznamům „neopakovat“).

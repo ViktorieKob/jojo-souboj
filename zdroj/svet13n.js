@@ -3,8 +3,8 @@
    vez13 = věž z kostek cukru, klesá do kávy; cuk13 = cukřenka, švihem shodí kostku
    tou13 = toustovač s budíkem; gri13 = rozžhavený gril
    dom13 = domino z krabiček čaje; pak13 = páka kávovaru na provázku a sklenice, která se plní */
-const lis13=()=>{const sv=sv6()?1:0;if(!sv||Q.ls13===P.kr||P.mr>0)return;Q.ls13=P.kr;if(Q.pa13){MUX.pak13.pust(Q.pa13);return}const a=zam9(),n=L.m2.filter(q=>q.m13).map(q=>{const d=Math.hypot(q.X-P.x,q.Y-P.y),t=Math.atan2(q.Y-P.y,q.X-P.x)-a;return[d,Math.abs(Math.atan2(Math.sin(t),Math.cos(t))),q]}).filter(q=>q[0]<(q[2].dos||6.4)&&(q[1]<.8||q[0]<1.6)).sort((p,q)=>p[1]*4+p[0]*.1-q[1]*4-q[0]*.1)[0];if(n)MUX[n[2].t].sv(n[2])},
- zpet13=()=>{Q.pa13=null;Q.te13=0;for(const w of L.m2)if(MUX[w.t]?.r&&/13$/.test(w.t))MUX[w.t].r(w)},
+const lis13=()=>{const sv=sv6()?1:0;if(!sv||Q.ls13===P.kr||P.mr>0)return;Q.ls13=P.kr;if(Q.pa13){MUX.pak13.pust(Q.pa13);return}if(Q.ub13){MUX.ubr13.pust(Q.ub13);return}const a=zam9(),n=L.m2.filter(q=>q.m13).map(q=>{const d=Math.hypot(q.X-P.x,q.Y-P.y),t=Math.atan2(q.Y-P.y,q.X-P.x)-a;return[d,Math.abs(Math.atan2(Math.sin(t),Math.cos(t))),q]}).filter(q=>q[0]<(q[2].dos||6.4)&&(q[1]<.8||q[0]<1.6)).sort((p,q)=>p[1]*4+p[0]*.1-q[1]*4-q[0]*.1)[0];if(n)MUX[n[2].t].sv(n[2])},
+ zpet13=()=>{Q.pa13=null;Q.ub13=null;Q.ba13=0;Q.pk13=0;Q.te13=0;for(const w of L.m2)if(MUX[w.t]?.r&&/13$/.test(w.t))MUX[w.t].r(w)},
  kri13=(x,X,y,Y)=>{const s={x,X,y,Y,w:1,dy:1,vyp:0,kom:1};L.so.push(s);return s},
  na13=(w,W=1.2)=>P.gr&&Math.abs(P.x-w.x)<W&&Math.abs(P.y-RY-(w.Y9??w.y))<.3;
 /* ---- hrnek, máslo, kapky ---- */
