@@ -863,6 +863,17 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - **Další použité principy, neopakovat:** přesedání mezi protiběžnými koly, jízda vlakem s píšťalou, skoky za kapky, spojené písty, rozšroubování bosse.
 - Od základu předělané: světy 1 až 11. Zbývá 12 Podmořský sál.
 
+## 2026.12.29.66: Podmořský sál od základu, levely 111 až 115
+
+- Level 111 Jeden nádech: švihem do vaku se vydechne kus vzduchu, plný vak zvedne vrata. Některé vaky uchází. Vzduch se doplňuje v bublinách.
+- Level 112 Měsíční příliv: voda se vzdouvá pod měsícem. Švih do měsíce z vrcholu vlny ho pošle dál a kopec vody přenese hráče přes skálu. Když vlna uteče, měsíc se vrátí.
+- Level 113 Mina na provázku: švih minu uváže, plave za hráčem, další švih ji hodí. Na závalu vybuchne, umí odpálit i sousední minu. Nová se vrací na stejné místo.
+- Level 114 Velryba: veze hráče na zádech, švihem do ploutve se ponoří a vynoří. Kotvy shora, skaliska zdola, na konci hráče vyfoukne na útes. Když spadne, velryba počká.
+- Level 115 V síti: síť se zavře a jede nahoru, je potřeba přeříznout všechny uzly.
+- Hladina může být zakřivená (`hlaM`), dosah švihu u věcí v `m12` určuje `dos` (jméno `r9` patří nápovědě).
+- **Další použité principy, neopakovat:** vlastní vzduch jako platidlo, kopec vody pod měsícem, tažení miny, velryba s řízenou hloubkou, uzly ve stoupající síti.
+- Zbývá: 116 až 120 a nový souboj s Olihní Primadonou.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
