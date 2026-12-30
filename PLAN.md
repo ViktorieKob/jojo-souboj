@@ -872,7 +872,15 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Level 115 V síti: síť se zavře a jede nahoru, je potřeba přeříznout všechny uzly.
 - Hladina může být zakřivená (`hlaM`), dosah švihu u věcí v `m12` určuje `dos` (jméno `r9` patří nápovědě).
 - **Další použité principy, neopakovat:** vlastní vzduch jako platidlo, kopec vody pod měsícem, tažení miny, velryba s řízenou hloubkou, uzly ve stoupající síti.
-- Zbývá: 116 až 120 a nový souboj s Olihní Primadonou.
+
+## 2026.12.29.67: Podmořský sál hotový, levely 116 až 120. Všech 12 světů je od základu
+
+- Level 116 V bublině: zéva vydechuje velké bubliny. Bublina nese hráče i proti proudu, pomalu se zmenšuje, švihem nebo o ježka praskne.
+- Level 117 Na háčku: kdo se chytí, toho rybář navíjí nahoru. Pustit se musí před červenou značkou. Háček má vlastní model.
+- Level 118 Poklad v písku: čím blíž je poklad, tím rychleji yoyo pulzuje, švih u dna kope. Poklad pulzuje zlatě, stará bota oranžově. Místa jsou pokaždé jiná.
+- Level 119 Živá zásuvka: úhoř míří do výšky hráče. Výboj do elektrody otevře bránu.
+- Level 120 Oliheň Primadona: 110 života. Levé chapadlo vylákat doprava, pravé doleva, zauzlí se a dostane 22. Od druhé části inkoustové kaňky. Vzhled zůstal.
+- **Další použité principy, neopakovat:** let v bublině proti proudu, háček s navíjením, hledání pokladu podle pulzování, úhoř zapínající elektrody, zauzlování chapadel.
 
 ## Další na řadě
 
