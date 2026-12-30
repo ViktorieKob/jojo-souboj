@@ -628,4 +628,31 @@ r("Poslední třetina! Chvíli loví a chvíli se točí. Šipka ti ukáže kam.
 r("Last third! It hunts and spins in turns. The arrow shows you where to go.","Last third! It throws balls and then leaps faster.")
 r("if(B.st==='mir'||B.st==='pada'){o.u||=x>mid?-1:1;","if(B.st==='toci'){const t=B.sf==='let'?B.tx:B.x,e=x-t;if(B.sf==='let'){o.m9||=x<s.a+4?1:x>s.b-4?-1:Math.abs(P.vx)>1?Math.sign(P.vx):x>mid?-1:1;if(Math.abs(e)<3)X=o.m9}else if(!(o.m9=0)&&Math.abs(e)<4)X=x<s.a+3||x>s.b-3?0:Math.sign(e)||1}else if(B.st==='mir'||B.st==='pada'){o.u||=x>mid?-1:1;")
 r("(q.k?.()||U.t>11)","(q.k?.()||U.t>(q.tl||11))")
+# roztržení balíčku (roztrhni.js)
+r("/* ---------- Přehled obchodu ---------- */",open('/home/claude/jojo-souboj/zdroj/roztrhni.js',encoding='utf8').read()+"/* ---------- Přehled obchodu ---------- */")
+r("O.ph='shake';O.t=0;for(let i=0;i<5;i++)setTimeout(()=>snd(120+i*30,.09,'triangle',90+i*30,.08),i*170);return}","O.ph='shake';O.t=0;O.pr=0;O.sm=Math.random()*99|0;snd(120,.09,'triangle',100,.08);return}")
+def mezi(a,b,n):
+    global s
+    assert s.count(a)==1,(a[:60],s.count(a));i=s.index(a);j=s.index(b,i);s=s[:i]+n+s[j:]
+# na šířku
+mezi("if(u>.2){const q=g.createRadialGradient(X,H*.46,Z9*.3","const x=W*.58;g.textAlign='left';g.fillStyle='#fff';F(300,H<350?28:36);","const YA=(bx?.62:0)+(yaw-.55)+Math.sin(T*.9)*.4*(1-u),PI9=(bx?.42:.05)+(pit-.15)*.8;let kon=0;if(O.ph==='shake')kon=rzNapni(X,H*.47,Z9*1.12,YA,PI9);else drawPack(g,O.k,X,H*.47+Math.sin(T*1.4)*4,Z9*1.12,0,0,YA,PI9);\n  g.globalAlpha=1;")
+r("it','Tap the pack to open it']),x,H*.45+32);if(u>=1)next();return}" if 0 else "x,H*.45+32);if(u>=1)next();return}","x,H*.45+32);rzFx(dt);if(kon){rzPrask(X,H*.47,Z9*1.12,YA,PI9);next()}return}")
+r("R=H*.23*(.25+.75*u),px=W*.12,py=H*.66,cx=px+(X-px)*u,cy=py+(H*.44-py)*u;g.globalAlpha=u;stage(r,X,fl,W*.2);g.globalAlpha=1;drawPack(g,O.k,px,py,Z9*.62,1,0,bx?.62:Math.sin(T)*.12);","R=H*.23*Math.max(.04,rzBk(O.t/.75)),cx=X,cy=H*.44+H*.05*(1-u);g.globalAlpha=u;stage(r,X,fl,W*.2);g.globalAlpha=1;rzPap(X,cy,r,cl(O.t*2,0,1),H*.62);")
+r("{ya:(yaw-.55)+T*.7+(1-u)*9,pi:.3+(pit-.15)}","{ya:(yaw-.55)+T*.7+(1-u)*22,pi:.3+(pit-.15)}",2)
+r("Math.min(118,W*.29,H*.16)*(.3+.7*u)","Math.min(118,W*.29,H*.16)*Math.max(.04,rzBk(O.t/.75))")
+r("const R=Math.min(84,W*.21,H*.12)*(.25+.75*u);","const R=Math.min(84,W*.21,H*.12)*Math.max(.04,rzBk(O.t/.75));")
+r("puff(NAV_()?W*.36:W/2,H*.42,r);","puff(NAV_()?W*.36:W/2,H*.42,r);if(O.i)O.rz={t:0,X:NAV_()?W*.36:W/2,Y:H*.42,s:H*.2,r,K:[]};")
+r("W*.58,a=cl(O.t*3-.9,0,1);","W*.58,a=cl(O.t*3-1.2,0,1);")
+r(" for(const f of O.fx){f.x+=f.vx*dt;f.y+=f.vy*dt;f.vy+=190*dt;f.l-=dt;g.globalAlpha=cl(f.l*2,0,1);g.save();g.translate(f.x,f.y);g.rotate(f.l*7);P(g,[0,-f.z,f.z*.6,0,0,f.z,-f.z*.6,0],f.c);g.restore()}g.globalAlpha=1;O.fx=O.fx.filter(f=>f.l>0)}"," rzKres(dt);rzFx(dt)}",2)
+r("function rzKres(dt){","function rzFx(dt){for(const f of O.fx){f.x+=f.vx*dt;f.y+=f.vy*dt;f.vy+=190*dt;f.l-=dt;g.globalAlpha=cl(f.l*2,0,1);g.save();g.translate(f.x,f.y);g.rotate(f.l*7);P(g,[0,-f.z,f.z*.6,0,0,f.z,-f.z*.6,0],f.c);g.restore()}g.globalAlpha=1;O.fx=O.fx.filter(f=>f.l>0)}\nfunction rzKres(dt){")
+# na výšku
+mezi("{const bx=PST[O.k].box,z=s*(bx?1.15:1.55)*(1+u*.08);","g.textAlign='center';g.fillStyle='#fff';g.font='600 34px","const bx=PST[O.k].box,z=s*(bx?1.15:1.55),YA=(bx?.62:0)+(yaw-.55)+Math.sin(T*.9)*.4*(1-u),PI9=(bx?.42:.05)+(pit-.15)*.8,Y9=H*(bx?.53:.5);let kon=0;if(O.ph==='shake')kon=rzNapni(X,Y9,z,YA,PI9);else drawPack(g,O.k,X,Y9,z,0,0,YA,PI9);g.globalAlpha=1;")
+r("X,H*.155+30)}if(u>=1)next();return}","X,H*.155+30)}rzFx(dt);if(kon){rzPrask(X,Y9,z,YA,PI9);next()}return}")
+r("const b1=O.i?1:u,by=H*(.54+.36*b1);g.globalAlpha=1;const y0=H*.9-s*.45,cy=y0+(H*.36-y0)*u;","g.globalAlpha=1;const y0=H*.5,cy=y0+(H*.36-y0)*u;rzPap(X,cy,r,cl(O.t*2,0,1),H*.42);")
+mezi("g.globalAlpha=1;{const bx=PST[O.k].box,z=s*(1.25-(bx?.72:.55)*b1)","const a=cl(O.t*3-.9,0,1);g.globalAlpha=a;g.textAlign='center';","g.globalAlpha=1;\n  ")
+# ikona Obchodu: celé yoyo a cívka provázku; balíček, který čeká, je v obchodě nahoře a svítí, počet je i na záložce
+r("drawPack(x1,n?Object.keys(sv.pk).filter(k=>sv.pk[k]).at(-1):'platno',44,60,54);yo3(x1,y,108,66,36,{yaw:.6,pit:.14,rot:.4,t:1,sl:0});","spool(x1,SBY[sv.es],112,58,37,{ya:.5,pi:.3,t:1});yo3(x1,y,57,66,33,{yaw:.62,pit:.14,rot:.4,t:1,sl:0});")
+r("$('#all').innerHTML=`<h2>${tt('Balíčky za odměnu')}</h2>${['platno','stribro','zlato','tajna','velka'].map(k=>bx(k,PACK[k])).join('')}","const PO9=['platno','stribro','zlato','tajna','velka'],CE9=freeP()?[]:PO9.filter(k=>sv.pk[k]);$('#all').innerHTML=`${CE9.length?`<h2 class=\"cek\">${ntx(['Čeká na otevření','Ready to open'])}</h2>${CE9.map(k=>bx(k,PACK[k]).replace('class=\"pk\"','class=\"pk cek\"')).join('')}`:''}<h2>${tt('Balíčky za odměnu')}</h2>${PO9.filter(k=>!CE9.includes(k)).map(k=>bx(k,PACK[k])).join('')}")
+r("function shopView(){akVse();","function shopView(){akVse();{const n=pkN(),b=document.querySelector('#shop [data-tab=\"p\"]');n?b.dataset.n=n:delete b.dataset.n}")
+r("<div class=\"p\" id=\"menu\">","<style>#shop [data-tab][data-n]::after{content:attr(data-n);display:inline-grid;place-items:center;min-width:20px;height:20px;margin-left:7px;padding:0 5px;box-sizing:border-box;border-radius:10px;background:#ffcf5a;color:#1a1206;font-size:13px;font-weight:600;line-height:1}#a #bg{top:-9px!important;right:auto!important;left:calc(50% + min(21px,2.2vw))!important;min-width:19px!important;width:auto!important;height:19px!important;line-height:19px!important;padding:0 5px!important;box-sizing:border-box;font-size:12.5px!important}h2.cek{color:#ffcf5a!important}.pk.cek{box-shadow:0 0 0 1px var(--k),0 0 26px -4px var(--k)}@media (prefers-reduced-motion:no-preference){.pk.cek .go{animation:cek9 1.6s ease-in-out infinite}}@keyframes cek9{50%{box-shadow:0 0 22px var(--k)}}</style>\n<div class=\"p\" id=\"menu\">")
 open(sys.argv[2],'w',encoding='utf8').write(s)

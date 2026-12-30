@@ -89,6 +89,6 @@ Potřebují Python a Playwright s Chromiem, cesty mají taky napevno.
 
 1. HOTOVO (.96): dort v cíli, mravenci s kostkou, zvonečky, sodovka místo mléka.
 2. HOTOVO (.97): Velká Metla bez stropu, krabička s nájezdem po zemi, obojí ve 3D.
-3. **Balíčky** (celá hra): balíček se napne, roztrhne, vyletí světlo a věc se roztočí. Vzácnější má větší show.
+3. HOTOVO (.98) **Balíčky** (celá hra): balíček se napne, roztrhne, vyletí světlo a věc se roztočí. Vzácnější má větší show.
 4. **Noví nepřátelé ve světě 1:** šnek s donutem místo ulity a želé, které se zásahem rozdělí na dvě. Nejdřív poslat obrázek.
 5. **3D sklenice medu, želé a souflé**, obrázek staré a nové vedle sebe. Zbytek rekvizit až po schválení.

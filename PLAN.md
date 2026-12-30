@@ -1086,6 +1086,12 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.98: roztržení balíčku a nový balíček v Obchodě (`zdroj/roztrhni.js`)
+- Rozbalování (všechny balíčky a bedýnky, z obchodu i po výhře, na šířku i na výšku): balíček se napíná a šev praská světlem, roztrhne se na kusy obalu, záblesk a kruhy, věc vyletí a roztočí se. Vzácnější věc: delší napětí, víc paprsků, kruhů, střípků a tónů. Omezený pohyb v systému: krátce, bez letících kusů a záblesku. Šance a odměny beze změny.
+- Číslo u Obchodu = neotevřené balíčky. V Obchodě jsou nově první, pod nadpisem „Čeká na otevření“, svítí, a číslo je i na záložce Balíčky.
+- Ikona Obchodu: nasazené yoyo a cívka nasazeného provázku, celé. Číslo je v rohu mimo ikonu.
+- Zkoušky: `testy/balicky.py [snimek] [s|v] [balíčky]`, `testy/obchod_ceka.py [slozka]`.
+
 ## 2026.12.30.97: Velká Metla a krabička, nové ovládání a 3D (`zdroj/metla.js`)
 - **Metla bez stropu:** karamelový strop i mísy s medem z arény zmizely. První třetina jako dřív (nalákat do karamelu). Potom stav `toci`: roztočí se a skáče za yoyem (3 skoky, v poslední třetině 4 rychlejší), kruh na zemi ukazuje dopad, když je nahoře, jde pod ní projet. Na zemi jen odstrčí. Pak se motá (`lezi`, `B.mo`) a koruna je na dosah. Když skočí do karamelu, přilepí se hned. V poslední třetině střídá kuličky a skoky. Zapíná to `L.bs.tc`.
 - **Metla je 3D** (`mt3*`, `metla3()`), vzhled podle původní malované. Život 110 zůstal.
