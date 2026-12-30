@@ -1086,6 +1086,13 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.99: noví nepřátelé světa 1 a cestička k bedýnce (`zdroj/nepratele1.js`)
+- **Šnek Donut** (`m.n9='sne'`, stavba `sne(x,a,b,h)`): zásah ho srazí a donut se odkutálí (`Q.dn9`), skokem směrem jízdy, provázkem od yoya. Srazí mravence, vosy i želíčka.
+- **Želíčko Hopík** (`'zem'`, `zem9(...)`): hopsá, zásahem se rozdělí na dvě malá (`m.ma`), ta jsou 0,6 s nezranitelná a neškodná (`m.gr9`), pak stačí jeden zásah.
+- Jsou v levelech 2 až 10, v ukázkách levelu 2 a 4, na obrazovce před levelem, ve Sbírce a v Honičce v Cukrárně (tam se želíčko jen rozprskne). Mravenců je zhruba třetina.
+- Mapa světů: místo teček proužek k odměnám (recept, 10 dílků, bedýnka v půlce, trofej na konci), klepnutí otevře Sbírku, Tajné.
+- Zkouška: `testy/nepratele1.py [snimek]`.
+
 ## 2026.12.30.98: roztržení balíčku a nový balíček v Obchodě (`zdroj/roztrhni.js`)
 - Rozbalování (všechny balíčky a bedýnky, z obchodu i po výhře, na šířku i na výšku): balíček se napíná a šev praská světlem, roztrhne se na kusy obalu, záblesk a kruhy, věc vyletí a roztočí se. Vzácnější věc: delší napětí, víc paprsků, kruhů, střípků a tónů. Omezený pohyb v systému: krátce, bez letících kusů a záblesku. Šance a odměny beze změny.
 - Číslo u Obchodu = neotevřené balíčky. V Obchodě jsou nově první, pod nadpisem „Čeká na otevření“, svítí, a číslo je i na záložce Balíčky.

@@ -90,5 +90,9 @@ Potřebují Python a Playwright s Chromiem, cesty mají taky napevno.
 1. HOTOVO (.96): dort v cíli, mravenci s kostkou, zvonečky, sodovka místo mléka.
 2. HOTOVO (.97): Velká Metla bez stropu, krabička s nájezdem po zemi, obojí ve 3D.
 3. HOTOVO (.98) **Balíčky** (celá hra): balíček se napne, roztrhne, vyletí světlo a věc se roztočí. Vzácnější má větší show.
-4. **Noví nepřátelé ve světě 1:** šnek s donutem místo ulity a želé, které se zásahem rozdělí na dvě. Nejdřív poslat obrázek.
+4. HOTOVO (.99), obrázek poslaný **Noví nepřátelé ve světě 1:** šnek s donutem místo ulity a želé, které se zásahem rozdělí na dvě. Nejdřív poslat obrázek.
 5. **3D sklenice medu, želé a souflé**, obrázek staré a nové vedle sebe. Zbytek rekvizit až po schválení.
+
+**Dárek k novému světu 1 (přání autorky, udělat hned po bodu 5):** každý hráč jednou dostane krabičku s yoyem a balíček zdarma a hezkou tabulku, že svět 1 je nově udělaný, s tlačítkem začít ho znovu. Postup se nemaže.
+
+**Dárek za registraci (přání autorky, spolu s dárkem k světu 1):** kdo si založí účet, dostane jednou 500 coinů a 5 diamantů a hra mu řekne, že jsou za registraci. Kdo už účet měl dřív, dostane je teď také a taky se to dozví.

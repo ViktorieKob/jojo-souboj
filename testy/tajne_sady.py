@@ -33,7 +33,7 @@ with sync_playwright() as p:
         if q[0]>1:pr.append((w+1,q))
     ok('text se vejde na malý iPhone',not pr,pr)
     G("skW=0;sbI=7;sbUI()");pg.wait_for_timeout(400);s('sbirka_chybi')
-    G("go('svs')");pg.wait_for_timeout(700);s('mapa');ok('bedýnka na mapě',pg.locator('.tjm .y').count()==5)
+    G("go('svs')");pg.wait_for_timeout(700);s('mapa');ok('bedýnka na mapě svítí, trofej ještě ne',pg.locator('.tjc9 .tjo.y').count()==1 and pg.locator('.tjc9 .tjo').count()==2)
     G("tab='p';go('shop')");pg.wait_for_timeout(900);pg.evaluate("document.querySelector('[data-pk=tajna]')?.scrollIntoView({block:'center'})");pg.wait_for_timeout(500);s('obchod');ok('bedýnky v obchodě',pg.locator('[data-pk=tajna]').count()==1 and pg.locator('[data-pk=velka]').count()==1)
     co=G("sv.coins");G("openPack('velka')");pg.wait_for_timeout(500);s('otevreni');ok('coiny z bedýnky',G("sv.coins")==co+200,G("sv.coins"));G("O.i=O.L.length;O.ph='end';oEnd()");pg.wait_for_timeout(600);s('otevreno')
     ok('po otevření jsou vidět i tlačítka',pg.evaluate("[...document.querySelectorAll('#card .kb button')].every(e=>e.getBoundingClientRect().bottom<=innerHeight+1)"))
