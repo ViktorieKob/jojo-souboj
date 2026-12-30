@@ -22,8 +22,11 @@ with sync_playwright() as p:
     r=G("(()=>{const o=skS(),z=[],bal=k=>z.push(k);o.re={};for(const i of[1,2,3,4])o.re[i]=1;tjOdm(o,bal);const a=z.length;o.re[5]=1;tjOdm(o,bal);const b=z.join();tjOdm(o,bal);const c=z.length;for(const i of[11,21,31,41])o.re[i]=1;tjOdm(o,bal);tjOdm(o,bal);return[a,b,c,z.join(),cistSk(o).be]})()");ok('bedýnky za 5 věcí a 5 světů, každá jednou',r[:4]==[0,'tajna',1,'tajna,velka'] and r[4]=={'s1':1,'v5':1},r)
     r=G("(()=>{const z=[];for(let i=0;i<3;i++){const q=roll('velka')[0].id;z.push(q);sv.str[q]=1}const n=['platno','stribro','zlato','tajna'].some(k=>{for(let i=0;i<3000;i++)if(roll(k).some(o=>z.includes(o.id)))return 1});for(const q of z)delete sv.str[q];return[z.join(),!!n,TJT.length,TJT.every(r=>r.length===4&&r.every(Boolean))]})()");ok('Velká bedýnka dá tři různé provázky, jinde nejsou',r[0].count(',')==2 and len(set(r[0].split(',')))==3 and not r[1],r);ok('170 textů ve dvou jazycích',r[2]==170 and r[3],r)
     r=G("(()=>{const a=cist({ver:4,sk:{v:2,re:{1:1},be:{s1:1}},pk:{tajna:2}}),b=cist({ver:4,sk:{v:2,re:{2:1},be:{v5:1}},pk:{velka:1}}),c=slouc(a,b);return[c.sk.be,c.pk.tajna,c.pk.velka]})()");ok('účet: postup ze dvou míst se spojí',r==[{'s1':1,'v5':1},2,1],r)
+    # karta po výhře: jen tenhle level, bedýnka řekne, z kterého světa je
+    G("(()=>{const o=skS();o.re={1:1,2:1,3:1};for(let i=11;i<16;i++)o.re[i]=1;o.be={};sv.pk.tajna=0})()");pg.evaluate("ST_=0;requestAnimationFrame(J.G('loop'))");G("skW=0;skL=1;go('sk')");G("SK_().konec();skKonec({i:1,bo:33,vse:33,zl:2,pad:2,cas:48,co:1})");pg.wait_for_timeout(2500);pg.mouse.click(300,180);pg.wait_for_timeout(9000)
+    r=pg.evaluate("[document.querySelectorAll('#card .kv b')[1].textContent,[...document.querySelectorAll('#card .skn span')].map(e=>e.textContent).join()]");ok('karta: recept jen za tenhle level, bedýnka má svět',r[0]=='Máš' and 'Muzeum: 5 tajných' in r[1],r);s('karta')
     # sbírka
-    pg.evaluate("ST_=0");G("sv.pk.tajna=1;sv.pk.velka=1;(()=>{const o=skS();for(let i=1;i<=170;i++)if(i%4)o.re[i]=1})();skW=0;sbZ=2;sbI=0;go('sb');requestAnimationFrame(loop)");pg.wait_for_timeout(900);s('sbirka')
+    G("sv.pk.tajna=1;sv.pk.velka=1;(()=>{const o=skS();for(let i=1;i<=170;i++)if(i%4)o.re[i]=1})();skW=0;sbZ=2;sbI=0;go('sb')");pg.wait_for_timeout(900);s('sbirka')
     pr=[]
     for w in range(17):
         q=G("(()=>{skW=%d;let m=0,k='';for(let i=0;i<10;i++){sbI=i;sbUI();const e=$('#sbp'),v=e.scrollHeight-e.clientHeight;if(v>m){m=v;k=i}}return[m,k]})()"%w)

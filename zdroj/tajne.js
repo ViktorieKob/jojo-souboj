@@ -3,7 +3,7 @@
 const TJV=[5,10,15],tjSvetu=()=>SKW.reduce((a,_,w)=>a+(skRe(w)>0?1:0),0),tjCil=()=>TJV.find(m=>m>tjSvetu())||TJV.at(-1),tjIk={};
 const tjBed=k=>tjIk[k]??=(()=>{const c=document.createElement('canvas');c.width=c.height=96;drawPack(c.getContext('2d'),k,48,52,38);return c.toDataURL()})();
 /* co hráč právě dostal: zavolá se po každém dohraném levelu, takže dostane i to, co našel dřív */
-function tjOdm(o,bal){SKW.forEach((_,w)=>{const k='s'+(w+1);if(!o.be[k]&&skRe(w)>=5){o.be[k]=1;bal('tajna')}});for(const m of TJV)if(!o.be['v'+m]&&tjSvetu()>=m){o.be['v'+m]=1;bal('velka')}}
+function tjOdm(o,bal){SKW.forEach((_,w)=>{const k='s'+(w+1);if(!o.be[k]&&skRe(w)>=5){o.be[k]=1;bal('tajna',[ntx(SKW[w].n)+': 5 tajných věcí',ntx(SKW[w].n)+': 5 secret items'])}});for(const m of TJV)if(!o.be['v'+m]&&tjSvetu()>=m){o.be['v'+m]=1;bal('velka',[`Tajné věci z ${m} světů`,`Secret items from ${m} worlds`])}}
 /* tečky: kolik z pěti už mám */
 const tjPet=n=>`<span class="tjp">${[0,1,2,3,4].map(i=>`<i${i<n?' class="y"':''}></i>`).join('')}</span>`;
 const tjMapa=w=>`<span class="tjm" role="img" aria-label="${PACK.tajna.n} ${Math.min(5,skRe(w))} / 5"><img class="ikv" src="${tjBed('tajna')}" alt="">${tjPet(skRe(w))}</span>`;

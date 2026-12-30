@@ -1086,6 +1086,11 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.92: karta po výhře jen o tomhle levelu
+
+- Připomínka autorky: u tajné věci stálo 4 / 5 (počet za celý svět), ale karta hodnotí level. Teď je tam jen Máš / Chybí / Později. Postup sady je na mapě a ve Sbírce.
+- U Tajné bedýnky je napsané, za který svět je (přijde i za starší nálezy odjinud). Bedýnka na kartě už není useknutá.
+
 ## 2026.12.30.91: tajné sady, bedýnky a čtení receptů
 
 - **Nápad autorky.** 5 tajných věcí v jednom světě = Tajná bedýnka (provázek, 60 coinů, občas yoyo). Všech 10 = trofej a balíček jako dřív. Aspoň jedna věc z 5, 10 a 15 různých světů = Velká tajná bedýnka (200 coinů a provázek, který jinde není: Zlatá pečeť, Šifra, Půlnoční klíč). Starší nálezy se počítají, bedýnky za ně přijdou po nejbližší výhře. Vydané bedýnky jsou v `sk.be`.

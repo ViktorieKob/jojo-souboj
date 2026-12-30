@@ -1,6 +1,6 @@
 # Kde se skončilo a jak pokračovat
 
-Stav k 30. 12. 2026, večer. Venku je verze **2026.12.30.91**. Hotové jsou body 1 až 8, pokračuje se bodem 9 nebo 10.
+Stav k 30. 12. 2026, večer. Venku je verze **2026.12.30.92**. Hotové jsou body 1 až 8, pokračuje se bodem 9 nebo 10.
 Plán a historie verzí jsou v `PLAN.md`. Hra je teď plošinovka na šířku, 17 světů po 10 levelech. `README.md` popisuje starší podobu.
 
 ## Požadavky od prvního hráče
