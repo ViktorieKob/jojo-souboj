@@ -23,7 +23,7 @@ def most(r):
         except AssertionError as e:print('SQL',f,str(e)[:300]);return r.fulfill(status=400,json={'code':'SQL'})
         return r.fulfill(body=o,content_type='application/json')
     if u.startswith('https://test.github.io/yoyo/'):
-        return r.fulfill(body='2026.12.30.105' if 'verze.txt' in u else t,content_type='text/html')
+        return r.fulfill(body='2026.12.30.106' if 'verze.txt' in u else t,content_type='text/html')
     r.abort()
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);S=[]
@@ -35,7 +35,7 @@ with sync_playwright() as p:
         if SN:pg.wait_for_timeout(1300);pg.screenshot(path=f'{SN}/poz_{n}.png')
     def kod(pg,k):
         pg.evaluate("J.G('settings()')");pg.fill('#code',k);pg.click('#cf button');pg.wait_for_timeout(2600)
-    V,Ev=hrac('Tvurkyne',",tu:{e:1}")
+    V,Ev=hrac('Tvurkyne',",tu:{e:1,o:1}")
     if CA=='1':
         A,Ea=hrac('Anna');Ev("rpc('yoyo_kod_nastav',{token:acc.k,kod:'zkusebnikod77'}).then(dlNacti)");V.wait_for_timeout(800);Ev("dlSpr()");V.wait_for_timeout(1200)
         # pozvánka
@@ -64,10 +64,10 @@ with sync_playwright() as p:
     else:
         N,En=hrac('Nova');ok(not En("!$('#ned').hidden||!$('#nspr').hidden"),'běžný hráč nevidí editor ani přehled');ok(Ev("$('#nspr').hidden"),'tvůrkyně bez kódu přehled nevidí')
         # kód
-        Ev("testCard()");V.click('[data-dl=kk]');f(V,'kod');V.fill('#dlo','kratky');V.click('[data-dl=ku]');V.wait_for_timeout(300);ok('10' in V.inner_text('#dlm'),'krátký kód odmítne');V.fill('#dlo','Zkušební Kód 77');V.click('[data-dl=ku]');V.wait_for_selector('.dlr>button',timeout=20000)
+        Ev("testCard()");V.click('[data-dl=kk]');f(V,'kod');V.fill('#dlo','kratky');V.click('#dlf .go');V.wait_for_timeout(300);ok('10' in V.inner_text('#dlm'),'krátký kód odmítne');V.fill('#dlo','Zkušební Kód 77');V.click('#dlf .go');V.wait_for_selector('.dlr>button',timeout=20000)
         ok(Ev("scr==='ed'&&edM==='s'") and V.locator('.dlr>button').count()==4,'po nastavení se otevře přehled se 4 hráči');f(V,'hraci');V.locator('.dlr>button',has_text='Anna').click();f(V,'hrac');V.click('#card [data-dl=zav]')
         # úplně nový účet s kódem
-        kod(N,'spatnykod1234');ok('neplatí' in N.inner_text('#cm') and En("$('#nspr').hidden"),'špatný kód nepustí');kod(N,'Zkušební Kód 77');ok(En("scr==='ed'&&edM==='s'") and N.locator('.dlr>button').count()==4,'nový účet se kódem dostane do přehledu')
+        kod(N,'Přehled');ok(N.get_attribute('#dlo','autocomplete')=='current-password' and N.get_attribute('#dlu','autocomplete')=='username','slovo přehled otevře okno pro Hesla');f(N,'zadat');N.fill('#dlo','Zkušební Kód 77');N.click('#dlf .go');N.wait_for_selector('.dlr>button',timeout=20000);ok(En("edM==='s'"),'a kód z Hesel pustí dovnitř');sql("delete from public.yoyo_spravci where hrac=(select id from public.yoyo_hraci where jmeno='Nova')");En("dlT=-1e9;go('menu')");N.wait_for_timeout(2500);kod(N,'spatnykod1234');ok('neplatí' in N.inner_text('#cm') and En("$('#nspr').hidden"),'špatný kód nepustí');kod(N,'Zkušební Kód 77');ok(En("scr==='ed'&&edM==='s'") and N.locator('.dlr>button').count()==4,'nový účet se kódem dostane do přehledu')
         # běžný editor tvůrkyně
         Ev("go('menu')");V.click('#ned');V.wait_for_timeout(1500);ok(Ev("edM===''") and V.locator('[data-ek]').count()==5,'běžný editor je jako dřív');V.click('[data-e=nove]');V.click('[data-et=u]');ok(V.locator('[data-e=moje]').count()==1 and 'Pustit všem' in V.inner_text('.ed3'),'i se svými tlačítky')
     for n,pg in S:
@@ -75,6 +75,6 @@ with sync_playwright() as p:
     if CA=='2':
         # malý telefon
         for n,pg in S:pg.context.close()
-        M,Em=hrac('Tvurkyne',",tu:{e:1}",667,375);M.click('#nspr');M.wait_for_timeout(1800);f(M,'maly_hraci');M.click('[data-dl=tab][data-id=z]');f(M,'maly_poz');M.click('[data-dl=pn]');f(M,'maly_nova')
+        M,Em=hrac('Tvurkyne',",tu:{e:1,o:1}",667,375);M.click('#nspr');M.wait_for_timeout(1800);f(M,'maly_hraci');M.click('[data-dl=tab][data-id=z]');f(M,'maly_poz');M.click('[data-dl=pn]');f(M,'maly_nova')
     b.close()
 print('CHYB',ch)

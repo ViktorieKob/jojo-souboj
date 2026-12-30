@@ -1,0 +1,22 @@
+# Bez kódu je v Nastavení jen políčko. Tlačítka tvůrkyně odemkne jen její kód: python3 testovani_kod.py KÓD (do repozitáře ho nepsat)
+import sys,json
+from playwright.sync_api import sync_playwright
+t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("let lt=0;","window.J={G:s=>eval(s)};let lt=0;",1);ch=0
+def ok(d,*a):
+    global ch;ch+=not d;print('ok   ' if d else 'CHYBA',*a)
+def srv(r):
+    u=r.request.url
+    if 'rpc/' not in u:return r.fulfill(body=t,content_type='text/html') if '/yoyo/' in u and 'verze' not in u else r.abort()
+    f=u.split('rpc/')[1];r.fulfill(json={'postup':None,'verze':0,'heslo':1,'klicu':0} if f=='nacti_yoyo' else {'verze':1} if f=='uloz_yoyo' else [] if f=='yoyo_vitrina' else {'chyba':'NESMI'})
+with sync_playwright() as p:
+    b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader'])
+    for tu in({},{'e':1}):
+        c=b.new_context(viewport={'width':852,'height':393});pg=c.new_page();er=[];pg.on('pageerror',lambda e:'audio data' in str(e.message) or er.append(str(e.message)));c.route('**/*',srv);E=lambda s:pg.evaluate("s=>J.G(s)",s)
+        pg.add_init_script("if(!localStorage.jojo7){localStorage.setItem('yoyo-ucet','%s');localStorage.setItem('jojo7','%s')}"%(json.dumps({'id':'A','k':'k','m':'Hrac'}),json.dumps({'ver':4,'auk':1,'tu':tu,'sk':{'v':2,'be':{'s901':1,'s902':1}}})));pg.goto('https://test.github.io/yoyo/',wait_until='commit');pg.wait_for_function("window.J&&J.G(\"cloud==='ok'\")",timeout=30000)
+        E("settings()");ok(pg.locator('#code').count()==1 and pg.locator('#card [data-a=tcard]').count()==0,'jen políčko na kód',tu)
+        pg.fill('#code','spatny');pg.click('#cf button');pg.wait_for_timeout(1500);ok(pg.locator('#card [data-a=tcard]').count()==0,'špatný kód nic neodemkne')
+        pg.fill('#code',sys.argv[1]);pg.click('#cf button');pg.wait_for_timeout(1500);ok(pg.locator('[data-vk=otevri],[data-dl=kk]').count()==2,'kód tvůrkyně odemkne obě tlačítka');ok(E("$('#ned').hidden")==(not tu) or not tu,'editor zůstal na svém kódu')
+        for e in er:ok(False,e)
+        c.close()
+    b.close()
+print('CHYB',ch)

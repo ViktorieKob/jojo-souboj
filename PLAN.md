@@ -1086,6 +1086,10 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.106: kód k přehledu přes Hesla v iPhonu
+- Okno kódu je teď opravdový formulář s políčkem na heslo (`new-password`), takže telefon nabídne silné heslo a uloží ho pod jménem „YOYO přehled". Na jiném účtu stačí do Tajného kódu napsat `přehled` a otevře se okno, které Hesla vyplní. Napsat kód rovnou do Tajného kódu jde dál.
+- Tlačítka „Co je venku“ a „Kód k přehledu hráčů“ odemyká vlastní tajný kód (`tu.o`), editorový kód je neukáže. **Bez zadaného kódu hráč vidí v Nastavení jen políčko na kód.** Odemčení patří zařízení, ne účtu (tak to autorka chce). Uložit cokoliv může stejně jen účet tvůrkyně, to hlídá databáze. Zkouška `testy/testovani_kod.py`.
+
 ## 2026.12.30.105: pozvánky do editoru, došlé návrhy a přehled hráčů
 - Kód `zdroj/dilna.js`, databáze `supabase/10_yoyo_pozvanky.sql` (jen nové tabulky a funkce). Obrazovky používají rozložení editoru. `edM`: '' běžný editor, 'h' pozvaný hráč, 's' přehled, 'd' úprava došlého návrhu.
 - **Přístup tvůrkyně je na kód, ne na účet** (její přání): kód nastaví v Nastavení → Testování → Kód k přehledu hráčů, potom ho jde zadat jako Tajný kód na kterémkoliv účtu. Aspoň 10 znaků, v databázi jen otisk (bcrypt), 5 špatných pokusů na účet = čtvrt hodiny pauza, nový kód zruší ostatní přístupy. Nastavit ho může jen účet `tvurce`. Kód nikdy nepsat do repozitáře.
