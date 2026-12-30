@@ -882,6 +882,13 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Level 120 Oliheň Primadona: 110 života. Levé chapadlo vylákat doprava, pravé doleva, zauzlí se a dostane 22. Od druhé části inkoustové kaňky. Vzhled zůstal.
 - **Další použité principy, neopakovat:** let v bublině proti proudu, háček s navíjením, hledání pokladu podle pulzování, úhoř zapínající elektrody, zauzlování chapadel.
 
+## 2026.12.29.68: opravy ve starších levelech
+
+- Level 17: rozbitý rytíř, kterého potřebuje kamenná deska, se po chvilce složí. Dřív zůstal rozbitý a brána se už nedala otevřít. Zkouška `testy/rytir_zpet.py`.
+- Level 25: švih přepne registr na té straně, kam míří ovladač v okamžiku švihu.
+- Level 8: poslední dvě zásuvky zůstávají vysunuté déle.
+- Level 44: nůžky stojí dál od místa, kam se padá z vysokého břehu.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

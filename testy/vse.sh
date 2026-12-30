@@ -13,3 +13,4 @@ echo "== HRÁČ"; grep -h "LEVEL\|konec" /tmp/vse/hrac*.txt
 echo "== UKÁZKY s chybou"; grep -c "NE" /tmp/vse/ukazky.txt; echo "== OBRAZOVKY"; tail -n1 /tmp/vse/obrazovky.txt; echo "== BOSS"; cat /tmp/vse/boss.txt; echo "== OPICE"; tail -n1 /tmp/vse/opice.txt; echo "== OD NULY"; tail -n5 /tmp/vse/od_nuly.txt; echo "== HONIČKA"; tail -n1 /tmp/vse/honicka.txt
 python3 testy/pred_levelem.py > /tmp/vse/pred.txt 2>&1; echo "== OBRAZOVKA PŘED LEVELEM"; tail -n1 /tmp/vse/pred.txt; python3 testy/kdo_v_levelu.py > /tmp/vse/kdo.txt 2>&1; echo "== KOHO POTKÁŠ"; tail -n1 /tmp/vse/kdo.txt
 echo "== PÁDY PROGRAMU"; grep -l "Traceback\|TypeError\|ReferenceError" /tmp/vse/*.txt
+echo "== RYTÍŘ SE VRACÍ"; python3 testy/rytir_zpet.py | tr "|" "\n" | grep -c ROZBITÝ
