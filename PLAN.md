@@ -841,6 +841,18 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - **Další použité principy, neopakovat:** dva pruhy za sklem, plošinky ze světel koule, skládání obrazu otáčením, souměrné bedny, boss zasažený vlastní střelou.
 - Od základu předělané: světy 1 až 10. Zbývá 11 Strojovna a 12 Podmořský sál.
 
+## 2026.12.29.64: Strojovna od základu, levely 101 až 105
+
+- Level 101 Řemen: švihem se yoyo napojí na kolo a je motorem. Ovladač do strany vysouvá most, zvedá výtah, řídí vozík mezi lisy. Jednou táhne řemen dvě věci proti sobě a hledá se střed.
+- Level 102 Slévárna: prázdná forma nenese. Švih do pánve nalije kov do formy, která jede pod ní, po vychladnutí se na odlitku jede.
+- Level 103 Pod lisem: lis udělá z yoya placku. Projede škvírou, pára ji unese, ve vzduchu plachtí. Zelená tryska ji nafoukne.
+- Level 104 Regulátor: čím rychleji se točí, tím výš a dál jsou misky. Zpomalováním vezou ke středu.
+- Level 105 Děrný štítek: šipkami se naprogramuje plošina. Každý hlavolam má řešení ověřené výpočtem, ve třetím jsou dvě šipky zrezlé.
+- Na nízkou plošinu se vjede ze země bez skoku (`vjed`).
+- Bedny v levelu 99 jsou z broušeného skla.
+- **Další použité principy, neopakovat:** yoyo jako motor na řemeni, lití kovu do jedoucích forem, placka a plachtění, odstředivé misky, naprogramovaná plošina.
+- Zbývá: 106 až 110 a nový souboj s Kotlem Barbarem.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
