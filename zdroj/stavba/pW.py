@@ -426,4 +426,54 @@ r(".gh.g4{",""".aks{color:#a7adbb;text-decoration:line-through;text-decoration-c
 .cer{display:flex;gap:6px;align-items:stretch}.cer .cei{display:flex!important;flex-direction:row!important;align-items:center;gap:6px;flex:1 1 90px;min-width:0}.cei input{width:100%;min-width:0}.cer button{flex:none;padding:0 9px!important;font-size:13.5px;min-height:38px}#edo .ek2:has([data-ei=akod]) label{display:flex!important;flex-direction:row;align-items:center;gap:6px;font-size:13px}#edo .ek2:has([data-ei=akod]) input{flex:1;min-width:0}.cst{margin:0;font-size:13.5px;line-height:1.3;color:#cfd4df}.cst b{color:#fff}.ceo{color:#8fe3a8}.ces{color:#ffb08a}
 #uvb{position:absolute;left:50%;top:14px;transform:translateX(-50%);z-index:3;min-height:44px;padding:0 22px;border:1px solid #ffffff55;background:#17131c;color:#fff;font:500 16px Outfit,Arial,sans-serif}
 .gh.g4{""")
+# ===== 30. 12. večer: požadavky od prvního hráče =====
+# 1. odraz: dokud yoyo stoupá rychleji, než umí skok nebo druhý skok, klepnutí se ignoruje a skok se nespotřebuje. Krátké klepnutí odraz nezkrátí
+r("L.ob.find(o=>!(o.p>T)&&","P.vy<13.6&&L.ob.find(o=>!(o.p>T)&&")
+r("if(P.gr||P.co>0){P.dj=0;skok()}","if(!P.gr&&P.vy>=V.j)P.bu=0;else if(P.gr||P.co>0){P.dj=0;P.vd9=0;skok()}")
+r("&&!P.la&&umDvoj()){P.dj=","&&!P.la&&umDvoj()&&P.vy<dv9(V)){P.vd9=P.vy;P.dj=")
+r("skok((V.dt==='pruz'?13.2:11.3)+.12*V.r+(V.dom==='dvoj'?1.9:0));","skok(dv9(V));")
+r("/* ===== krok ===== */","/* rychlost druhého skoku */const dv9=V=>(V.dt==='pruz'?13.2:11.3)+.12*V.r+(V.dom==='dvoj'?1.9:0);\n/* ===== krok ===== */")
+r("if(P.sk&&!K.j&&P.vy>5){P.vy=5;P.sk=0}","if(P.sk&&!K.j&&P.vy>5){P.vy=Math.min(P.vy,Math.max(5,P.vd9||0));P.sk=0}")
+# 2. hudba: iPhone zvuk přeruší (hovor, Siri, zamčení, jiná aplikace). Pustit ho smí až zvednutí prstu, ne jeho položení. Zvuk se hlídá a v nejhorším se založí nový
+r("let ac;function wake(){try{ac??=new AudioContext();if(ac.state!=='running')ac.resume().catch(()=>{})}catch{}}","""let ac;function wake(){try{ac??=new AudioContext();if(ac.state!=='running')ac.resume().catch(()=>{})}catch{}}
+/* hlídač zvuku: ct, pt = kdy se zvukové hodiny naposledy hnuly, zas = stojí, i když tvrdí, že běží, nz = kolik dotyků po sobě nepomohlo */
+const ZH={ct:-1,pt:0,zk:0,zk2:-999,zas:0,nz:0,nove:0};
+/* nový zvuk místo zaseknutého. Stažené skladby a nástroje zůstanou, jen se znovu zapojí */
+function acNovy(){const S=ac;try{S?.close?.().catch(()=>{})}catch{}ac=new AudioContext();ZH.ct=-1;ZH.pt=performance.now();ZH.zas=ZH.nz=0;ZH.nove++;hu.s=hu.g=hu.f=null;hu.c='';hu.cil=-1;hu.mf=0;NAS9.g=null;NAS9.v=NAS9.ff=undefined;NAS9.kl='';NAS9.nx=0;zvN.clear();for(const k in hu.B)hu.B[k].t=-99;NAS9.t=-99;ac.resume().catch(()=>{})}
+/* každé zvednutí prstu, klepnutí a klávesa */
+function acDotyk(){try{if(!ac)return wake();if(document.hidden)return;if(ac.state==='running'&&!ZH.zas){ZH.nz=0;return}const n=performance.now();if(n-ZH.zk2<400)return;ZH.zk2=n;if(ZH.zas||ac.state==='closed'||ZH.nz>=2)return acNovy();ZH.nz++;ac.resume().catch(()=>{})}catch{}}
+for(const t of['touchend','pointerup','click','keydown'])document.addEventListener(t,acDotyk,{capture:true,passive:true});
+/* i bez dotyku: jednou za vteřinu zkusit pustit přerušený zvuk a poznat ten, který stojí */
+function acHlidej(){if(!ac||document.hidden){ZH.pt=performance.now();return}const n=performance.now();if(ac.state!=='running'){ZH.ct=-1;ZH.pt=n;if(n-ZH.zk>1000&&ac.state!=='closed'){ZH.zk=n;ac.resume().catch(()=>{})}return}
+ ZH.nz=0;if(ac.currentTime!==ZH.ct){ZH.ct=ac.currentTime;ZH.pt=n;ZH.zas=0}else if(!ZH.zas&&n-ZH.pt>1500){ZH.zas=1;const S=ac;S.suspend().then(()=>S.resume()).catch(()=>{})}
+ /* stahování, které se při přerušení nikdy nedokončilo, zkusit znovu */for(const o of[NAS9,...Object.values(hu.B)])if(o.st===1){o.od??=n;if(n-o.od>30000){o.od=undefined;o.st=0;o.t=-99}}else o.od=undefined}""")
+r("setInterval(()=>{try{huTik()}catch(e){hu.er=String(e)}},45);","setInterval(()=>{try{acHlidej();huTik()}catch(e){hu.er=String(e)}},45);")
+r("if(document.hidden)ac?.suspend?.().catch(()=>{});else if(ac)ac.resume().catch(()=>{})});","if(document.hidden)ac?.suspend?.().catch(()=>{});else if(ac){ZH.zk=0;ZH.nz=0;ac.resume().catch(()=>{})}});addEventListener('pageshow',()=>{if(ac&&ac.state!=='running'&&!document.hidden)ac.resume().catch(()=>{})});")
+# 3. tabule v menu visí uprostřed výšky, ne nalepená dole. --P výška tabule, --zv kolik je pod ní, --bk okraj po stranách (na počítači není přes celou půlku)
+r("""#a.nizk .ho3>div{font-size:11px}""","""#a.nizk .ho3>div{font-size:11px}
+#a.sir #menu{--P:274px;--n:10px;--q:110px;--o:186px;--po:0px;--zv:max(calc(var(--ib) + 8px),calc((100% - 44px - var(--P))/2 - var(--po)));--bk:max(0px,calc((50% - 640px)/2))}#a.nizk #menu{--P:230px;--n:8px;--q:90px;--o:154px}#a.sir #menu:has(:is(#upd,#tsb):not([hidden])){--po:8px}
+#a.sir #menu .nav{bottom:calc(var(--zv) + var(--n))}#a.sir #menu .pl{bottom:calc(var(--zv) + var(--q))}#a.sir #menu .now{bottom:calc(var(--zv) + var(--o))}#a.sir #menu :is(.now,.pl,.nav){left:calc(50% + 8px + var(--bk));right:calc(var(--R) + 4px + var(--bk))}
+#a.sir #menu::before{top:calc(100% - var(--P) - var(--zv));bottom:var(--zv)}#a.sir #menu::after{bottom:calc(var(--P) + var(--zv) - 2px)}#a.sir #menu::before,#a.sir #menu::after{left:calc(50% - 10px + var(--bk));right:calc(var(--R) - 10px + var(--bk))}
+@media(min-height:600px) and (orientation:landscape){#a.sir #menu{--P:330px;--n:16px;--q:142px;--o:234px}#a.sir #menu .pl button{min-height:72px;font-size:18px}#a.sir #menu .pl .go{font-size:24px}#a.sir #menu .nav{padding-top:12px}#a.sir #menu .nav canvas{width:88px}#a.sir #menu .nav span{font-size:15px!important}}""")
+# 4. sekání na počítači: brzdí jen počet bodů obrazu. Velké okno má strop a když snímky nestíhají, ostrost se po krocích sníží. Když to nepomůže (třeba úsporný režim iPhonu drží 30 snímků), vrátí se zpátky
+import re
+n0=s.count('devicePixelRatio||1')
+for a_ in ("mx=640}={}){const S=Math.min(mx,Math.ceil(r*3.4*Math.min(2,devicePixelRatio||1)/16)*16)","function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1)","{if(!zP||zg.isContextLost())return false;const D=Math.min(2,devicePixelRatio||1)","D=Math.min(2,devicePixelRatio||1),pal=N.flatMap"):
+    r(a_,a_.replace('Math.min(2,devicePixelRatio||1)','ostr()'))
+r("const d=Math.min(devicePixelRatio||1,2);velikost(W*d,H*d)","const d=ostr();velikost(W*d,H*d)",2)
+r("const d=Math.min(2,devicePixelRatio||1);SKO.velikost(W*d,H*d)","const d=ostr();SKO.velikost(W*d,H*d)",2)
+r("function size(){const r=cv","""/* ostrost obrazu */const KVA={k:1,t:0,n:0,D:[],pr:0,zp:0,do:0,dob:0,s:''},ostr=()=>Math.min(2,devicePixelRatio||1,Math.sqrt(3.7e6/Math.max(1,(W||1)*(H||1))))*KVA.k;
+function kvaNa(k){KVA.k=k;size();if(scr==='sk'&&SKO&&SKO.st!=='nic'){const d=ostr();SKO.velikost(W*d,H*d)}KVA.D.length=0;KVA.t=performance.now()+700}
+/* ms = jak dlouho trval snímek. Rozhoduje prostřední hodnota ze 70 snímků, takže jedno škubnutí nic nezmění */
+function kvaTik(ms,t){const Z=KVA,s=scr+(scr==='sk'?!!skZ+''+!!skK:'');if(s!==Z.s){Z.s=s;Z.t=t+1500;Z.D.length=0;if(Z.pr){Z.pr=0}return}if(document.hidden||t<Z.t||t<Z.do)return;if(ms>400){Z.D.length=0;return}Z.D.push(ms);if(Z.D.length<70&&!(Z.D.length>=24&&t-Z.t>2200))return;
+ const m=[...Z.D].sort((a,b)=>a-b)[Z.D.length>>1];Z.D.length=0;
+ if(Z.pr){/* pomohlo minulé ubrání? */const p=Z.pr;Z.pr=0;if(m>p*.9){Z.do=t+90000;return kvaNa(Z.zp)}}
+ if(m>22&&Z.k>.5){Z.pr=m;Z.zp=Z.k;Z.dob=t;Z.str=Z.k;return kvaNa(Z.k>.9?.68:.5)}
+ /* zpátky nahoru až po půl minutě klidu a jen jednou za čas */if(m<17.6&&Z.k<1&&t-Z.dob>30000){Z.dob=t+60000;kvaNa(Z.k<.6?.68:1)}}
+function size(){const r=cv""")
+# při ubrané ostrosti se stíny počítají jen v každém druhém snímku
+r("gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.viewport(0,0,VS,VS);gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(P2.p);gl.uniformMatrix4fv(P2.u.LM,false,LM);","const st9=!(lv&&KVA.k<1&&LM9&&(st8^=1));if(!lv)LM9=null;else if(st9)LM9=LM;else LM=LM9;gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.viewport(0,0,VS,VS);if(st9)gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(P2.p);gl.uniformMatrix4fv(P2.u.LM,false,LM);")
+r("for(const d of D)kr(P2.u,d.o,J);for(const f of FR)if(f[4]>=1)kr(P2.u,D3[f[0]],f[1]);","if(st9){for(const d of D)kr(P2.u,d.o,J);for(const f of FR)if(f[4]>=1)kr(P2.u,D3[f[0]],f[1])}")
+r("function vykres(VP,LM,E,o_,lv,bg){","let LM9=null,st8=0;function vykres(VP,LM,E,o_,lv,bg){")
+r("const dt=Math.min(.03,(t-lt)/1000||0);lt=t;T+=dt;if(W){","const dt=Math.min(.03,(t-lt)/1000||0);if(lt&&W)kvaTik(t-lt,t);lt=t;T+=dt;if(W){")
 open(sys.argv[2],'w',encoding='utf8').write(s)

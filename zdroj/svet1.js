@@ -68,7 +68,7 @@ const kos1=m=>{const p=fz1(3.5,m.x*.53);return p<1.15?1:p<1.45?.5:0};
    Po velkém odrazu 1,5 s tuhne a pak odráží jen málo */
 const zelY=(w,x)=>{const d=Math.abs(x-w.x),v=w.y+.86;return d<.8?v:v-.75*((d-.8)/.95)**2},
  zelK=(w,dt)=>{w.z=Math.max(0,w.z-dt);if(w.pn||P.mr>0||P.la?.t==='zel')return;const dx=P.x-w.x,d=Math.abs(dx),s9=dx<0?-1:1,b=P.y-RY,Y=zelY(w,P.x),kr=w.r*1.06+HX;if(d>=kr||P.y<w.y||b>Y+.02)return;
-  if(b>Y-.34-Math.max(0,-P.vy)*dt*1.5&&P.vy<=1&&d<1.72&&(!P.gr||b>w.y+.55)){/* shora */const v=Math.max(-P.vy,P.gr?Q.vd1||0:0),sil=v>8&&!(w.z>0),n=sil?cl(v*1.34,11,25):7.5;w.sil=sil?cl((v-6)/14,.3,1):.32;w.bk=0;w.pn={n,t:0,q:0,s:w.sil};P.y=Y+RY;P.vy=0;P.gr=0;P.co=0;P.sk=0;P.dj=1;P.hv=0;P.pz1=w;if(sil){w.z=1.5;w.po=1;ton('tym',Math.round(34+n),.6);jis(P.x,w.y+.95,24,C1.zel,8,.15)}else ton('tym',44,.3);if(d>.9)P.vx-=s9*(d-.9)*4;return}
+  if(b>Y-.34-Math.max(0,-P.vy)*dt*1.5&&P.vy<=1&&d<1.72&&(!P.gr||b>w.y+.55)){/* shora */const v=Math.max(P.gr?0:dop9(w.y+.86),P.gr?Q.vd1||0:0),sil=v>8&&!(w.z>0),n=sil?cl(v*1.34,11,25):7.5;w.sil=sil?cl((v-6)/14,.3,1):.32;w.bk=0;w.pn={n,t:0,q:0,s:w.sil};P.y=Y+RY;P.vy=0;P.gr=0;P.co=0;P.sk=0;P.dj=1;P.hv=0;P.pz1=w;if(sil){w.z=1.5;w.po=1;ton('tym',Math.round(34+n),.6);jis(P.x,w.y+.95,24,C1.zel,8,.15)}else ton('tym',44,.3);if(d>.9)P.vx-=s9*(d-.9)*4;return}
   /* z boku: promáčkne se, zavlní a vrátí yoyo zpátky */
   const pr9=kr-d,v=-P.vx*s9;if(v>.6&&!(T-(w.kb||-9)<.12)){w.kb=T;w.kd=T;w.bk=s9*cl(v/9,.25,1);w.sil=.3;P.vx=s9*Math.max(3.2,v*.62);zvuk('splouch',Math.min(.4,.1+v*.03));if(v>4)jis(P.x-s9*.4,P.y,8,C1.zel,4,.1)}
   P.x+=s9*Math.min(pr9,Math.max(dt*9,pr9*Math.min(1,dt*22)))};

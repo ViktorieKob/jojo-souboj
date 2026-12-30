@@ -1,20 +1,20 @@
 # Kde se skončilo a jak pokračovat
 
-Stav k 30. 12. 2026, 14:30. Venku je verze **2026.12.30.82**. Žádná práce na hře není rozdělaná.
+Stav k 30. 12. 2026, 14:30. Venku je verze **2026.12.30.83**. Hotové jsou body 1 a 2, pokračuje se bodem 3.
 Plán a historie verzí jsou v `PLAN.md`. Hra je teď plošinovka na šířku, 17 světů po 10 levelech. `README.md` popisuje starší podobu.
 
-## Požadavky od prvního hráče (zatím není hotové nic)
+## Požadavky od prvního hráče
 
 Autorka schválila tohle pořadí.
 
 ### Chyby
 
-1. **Želatiny.** Yoyo se má odrazit samo a stejně vysoko, i když hráč ve vzduchu mačká Skok.
+1. **HOTOVO (.83). Želatiny.** Yoyo se má odrazit samo a stejně vysoko, i když hráč ve vzduchu mačká Skok.
    - Příčina podle kódu: druhý skok nastaví svislou rychlost zhruba na 11 až 13, i když yoyo letí z odrazu rychlostí až 25. Klepnutí těsně nad želatinou navíc zpomalí pád, a tím oslabí další odraz (`zelK` ve `zdroj/svet1.js` počítá sílu z rychlosti dopadu).
    - Návrh: dokud yoyo stoupá z odrazu rychleji, než umí druhý skok, klepnutí ignorovat a skok nespotřebovat. Sílu odrazu počítat z nejvyššího bodu letu.
    - Ověřit všechna odrážedla ve všech 17 světech, jednou bez mačkání a jednou s mačkáním. Vyjít se dá z `testy/rekvizity.py`.
-   - Nesmí se prodloužit nejdelší dolet (`testy/dolet_vse.py`: start 15.2, donut 15.3, titan 21.3, faraon 17.4), jinak půjdou obejít úkoly.
-2. **Hudba občas sama přestane hrát.**
+   - Nesmí se prodloužit nejdelší dolet (`testy/dolet_vse.py`: start 15.2, donut 15.3, titan 23.0, faraon 17.4), jinak půjdou obejít úkoly.
+2. **HOTOVO (.83), čeká na potvrzení na iPhonu. Hudba občas sama přestane hrát.**
    - Pravděpodobná příčina, neověřená: iPhone zvuk přeruší a hra ho obnoví jen při některých dotycích (`wake()`) nebo po návratu z pozadí.
    - Návrh: obnovit zvuk při každém dotyku a hlídat změnu stavu zvuku. Potvrdit musí autorka na iPhonu.
 3. **Malý tutoriál je zčásti pod ovládacími tlačítky.** Příčina není zjištěná. Projít všechny ukázky (0 až 186) na displeji 402×874 s výřezem 62 nahoře a 34 dole.
@@ -57,6 +57,7 @@ Potřebují Python a Playwright s Chromiem, cesty mají taky napevno.
 
 - **Vždycky před nahráním:** `python3 testy/start.py`, musí skončit CHYB 0.
 - Po změně pohybu: `python3 testy/planovac.py '[]'`, potom `dolet_vse.py`, `rekvizity.py` a `hrac.py`.
+- Odrážedla: `odrazy.py 0 169`. Zvuk: `hudba_vydrzi.py`. Rychlost kreslení: `plynulost.py`.
 - Po změně obrazovek: `posouvani.py 402 874 100 rychle`, `editor_vejde.py`, `detail_vejde.py`, `stitky.py`.
 - Obchod a editor: `akce.py`, `editor_body.py`, `vydani.py`.
 

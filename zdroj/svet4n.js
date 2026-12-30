@@ -10,11 +10,11 @@ const tuba4=(x,c,y=0)=>{const w=m2('tub4',{x,c,y,h:0,n:0,kl:0});w.S=dyn({k:'tub4
  stnY=(x,c,y)=>{stn4(x,c);const w=L.w4.at(-1);w.y=y;w.s.y=y;w.s.Y=y+40},kalY=(x,c,y,w=2)=>L.w4.push({t:'kal',x,y,c,w});
 /* ---- tuba ---- */
 MUX.tub4={r(w){w.h=w.n=w.kl=w.na=0;w.vy=0;w.S.Y=w.y+1.5},
- a(w,dt,st){if(!P.gr)w.vy=P.vy;if(w.kl>0)w.kl-=dt*st;else w.n=Math.max(0,w.n-(P.gr&&P.na===w.S?.4:2.6)*dt*st);const h=mix(w.h,w.n,Math.min(1,dt*7)),d=h-w.h;w.h=h;if(P.gr&&P.na===w.S)P.y+=d;w.S.Y=w.y+1.5+h;w.S.y=w.S.Y-.5},
+ a(w,dt,st){if(!P.gr)w.vy=-dop9(w.S.Y);if(w.kl>0)w.kl-=dt*st;else w.n=Math.max(0,w.n-(P.gr&&P.na===w.S?.4:2.6)*dt*st);const h=mix(w.h,w.n,Math.min(1,dt*7)),d=h-w.h;w.h=h;if(P.gr&&P.na===w.S)P.y+=d;w.S.Y=w.y+1.5+h;w.S.y=w.S.Y-.5},
  b(w,dt){const na=P.gr&&P.na===w.S;if(na){barva4(w.c,P.x,P.y-.4);if(!w.na&&w.vy<-6){const p=w.n;w.n=Math.min(8,w.n+1.5);w.kl=1.5;w.zm=1;zvuk('splouch',.6);cink(392*Math.pow(1.12,w.n),.06,.5);jis(P.x,w.S.Y+.1,20,BA[w.c],6,.15);if(p<8&&w.n>=8&&!DE)rad(ntx(['Víc už v tubě není. Teď nahoru!','The tube is empty. Now up!']),1.6)}}w.na=na;w.zm=Math.max(0,(w.zm||0)-dt*3)},s(w){kresTub(w)}};
 /* ---- plátno ---- */
 MUX.plt4={r(w){w.N.fill(0);w.c=w.g0=w.sp=w.od=0;w.vy=0},
- a(w){if(!P.gr)w.vy=P.vy},
+ a(w){if(!P.gr)w.vy=-dop9(w.y)},
  b(w,dt){const v=P.gr&&P.x>w.x-.2&&P.x<w.X+.2&&Math.abs(P.y-RY-w.y)<.12,d9=v&&!w.g0;w.g0=v?1:0;w.od=Math.max(0,w.od-dt*2.4);if(!v){w.sp=0;return}
   if(Q.ba){const i=cl(Math.floor((P.x-w.x)/(w.X-w.x)*w.N.length),0,w.N.length-1);for(const j of[i,i+Math.sign(P.vx)])if(j>=0&&j<w.N.length&&w.N[j]!==Q.ba){w.N[j]=Q.ba;cink(523+j*22,.03,.25)}const c=w.N.every(n=>n===w.N[0])?w.N[0]:0;if(c!==w.c){w.c=c;if(c===4||c===1){huCink([67,72,76]);rad(ntx(c===4?['Celé modré plátno pruží!','A fully blue canvas is springy!']:['Celé červené plátno tě rozjede!','A fully red canvas speeds you up!']),2)}else if(c&&!DE)rad(ntx(['Tahle barva nic neumí. Zkus čistou modrou nebo červenou.','This colour does nothing. Try pure blue or red.']),2.6)}}
   if(w.c===4&&d9&&w.vy<-5){P.vy=30;P.gr=0;P.sk=0;P.dj=0;P.co=0;w.od=1;w.ox=P.x;zvuk('guma');ton('tym',45,.6);jis(P.x,w.y+.1,26,BA[4],8,.16)}

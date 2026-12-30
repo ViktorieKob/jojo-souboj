@@ -1,6 +1,8 @@
+/* síla dopadu na výšku Y podle nejvyššího bodu letu: klepnutí na Skok ani vznášení těsně nad odrážedlem ji nezmenší */
+const dop9=Y=>Math.max(-P.vy,Math.min(24,Math.sqrt(68*Math.max(0,(P.vr9??P.y)-RY-Y))));
 /* v jednom skoku jen jedna dovednost, a jen dokud nejsem ve vzduchu moc dlouho. Skládat se nesmí, jinak se přeletí celý úkol */
 const vzS=k=>{if(DE===3)return 1;if(Q.vz9&&Q.vz9!==k)return 0;if(!Q.vz9&&(P.at||0)>1.5)return 0;Q.vz9=k;P.dl9=1;return 1},
- vzK=(dt,vis)=>{/* po vyčarované liáně letí yoyo jen o málo rychleji než jinak a druhý skok neobnoví */if(P.la?.h?.dc)P.dc9=1;else if(P.dc9===1){P.dc9=2;const m=vyb().v*1.1;P.vx=cl(P.vx,-m,m);P.vy=Math.min(P.vy,11)}if(P.gr||vis)P.dc9=0;if(P.gr||vis||P.tr8||P.run||P.vy-(P.vp9??0)>5&&!P.dl9&&!P.dc9){P.at=0;Q.vz9=0}else P.at=(P.at||0)+dt;P.vp9=P.vy;P.dl9=0};
+ vzK=(dt,vis)=>{/* nejvyšší bod letu od posledního odrazu, na druhém skoku nezáleží */if(P.gr||P.la||P.le||P.tr8||P.mr>0||P.vy-(P.vp9??0)>5&&!P.dl9||Math.abs(P.y-(P.y99??P.y))>1)P.vr9=P.y;else P.vr9=Math.max(P.vr9??P.y,P.y);P.y99=P.y;P.vd9=(P.vd9||0)-34*dt;/* po vyčarované liáně letí yoyo jen o málo rychleji než jinak a druhý skok neobnoví */if(P.la?.h?.dc)P.dc9=1;else if(P.dc9===1){P.dc9=2;const m=vyb().v*1.1;P.vx=cl(P.vx,-m,m);P.vy=Math.min(P.vy,11)}if(P.gr||vis)P.dc9=0;if(P.gr||vis||P.tr8||P.run||P.vy-(P.vp9??0)>5&&!P.dl9&&!P.dc9){P.at=0;Q.vz9=0}else P.at=(P.at||0)+dt;P.vp9=P.vy;P.dl9=0};
 /* ===== Dovednosti platí navždy a všude. Ve svém světě je řídí jeho modul, jinde tahle společná část (v ukázkách a v Honičce ne) ===== */
 const spW=(w,k)=>SW!==w&&skUmi(k);
 function spolA(dt){Q.zp6??=0;/* liána odjinud neobnoví ostatní dovednosti, jinak by se dalo létat donekonečna */const la=P.la&&!P.la.h?.dc,vz=!P.gr&&!P.la&&!P.tr8,mir=()=>nep().some(o=>{if(o.pr)return 0;const[x,y]=mist(o),dx=x-P.x,dy=y-P.y,a=Math.atan2(dy,dx)-P.s0;return Math.hypot(dx,dy)<6.2&&Math.abs(Math.atan2(Math.sin(a),Math.cos(a)))<.32});

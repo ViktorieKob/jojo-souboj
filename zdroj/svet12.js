@@ -119,7 +119,7 @@ function zabm(o){if(o.zv===1&&L.m2.includes(o))return zab2n(o);const sv9=P.sv>0&
 /* Bublina po naučení: po posledním skoku ve vzduchu klepnout na Skok ještě jednou */
 function bubK(dt){const mx=vyb().dt==='troj'?2:1,hr=K.j&&!Q.kj12;Q.kj12=K.j;Q.bd12=Math.max(0,(Q.bd12||0)-dt);
  if(Q.bb12>0){Q.bb12-=dt;const v=vodaM();P.vy+=((1.1+(Math.abs(K.y)>.25?K.y*1.2:0))-P.vy)*Math.min(1,dt*8)+34*dt;P.vx=cl(P.vx,-3.6,3.6);P.im=Math.max(P.im,.12);P.hv=0;P.dj=9;if(hr||P.gr||P.la||P.tr8||Q.bb12<=0){Q.bb12=0;P.dj=mx;P.im=Math.max(P.im,.25);zvuk('koralek',.6);jis(P.x,P.y,26,CM.bub,6,.14);if(hr)P.vy=3.5}Q.dq12=mx;return}
- if(hr&&!P.gr&&!P.la&&!P.tr8&&!P.run&&!Q.po11&&!Q.vi12&&!Q.pn12&&(Q.dq12||0)>=mx&&P.dj>=mx&&P.dj<9&&!(Q.bd12>0)&&umBub()&&!vodaM()&&vzS('bub')){Q.bb12=1.2;Q.bd12=8;P.vy=1;zvuk('splouch',.5);cink(1047,.05,.6);jis(P.x,P.y,16,CM.bub,4)}Q.dq12=P.gr?0:P.dj}
+ if(hr&&!P.gr&&!P.la&&!P.tr8&&!P.run&&!Q.po11&&!Q.vi12&&!Q.pn12&&(Q.dq12||0)>=mx&&P.dj>=mx&&P.dj<9&&!(Q.bd12>0)&&P.vy<5.01&&umBub()&&!vodaM()&&vzS('bub')){Q.bb12=1.2;Q.bd12=8;P.vy=1;zvuk('splouch',.5);cink(1047,.05,.6);jis(P.x,P.y,16,CM.bub,4)}Q.dq12=P.gr?0:P.dj}
 function svet12a(dt){const st=tM();P.so=0;Q.cm=(Q.cm||0)+dt*st;Q.vz12??=1;bubK(dt);if(!P.zp12){P.zp12=1;zpet12()}lis12();mu2a(dt);if(P.mr>0)return;const H=Q.hm12??=[];H.unshift([P.x,P.y]);if(H.length>240)H.length=240;
  for(const w of L.wm){if(w.t==='vod'){if(w.c!==undefined)w.y+=cl(w.c-w.y,-3.2*dt,3.2*dt)}
   else if(w.t==='pla'){const x=w.x+nakm()*w.A;pos6(w.s,x-(w.s.x+w.s.X)/2,0)}

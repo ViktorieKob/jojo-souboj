@@ -1048,6 +1048,17 @@ Zákon světa: film běží, jak chceš ty.
 - Zaseknuté načítání: hra si sama jednou stáhne čerstvou verzi, podruhé ukáže tlačítko Načíst znovu.
 - Zkoušky `testy/akce.py`, `testy/start.py` (i návrh s akcí).
 
+## 2026.12.30.83: odraz, hudba, tabule v menu, plynulost na počítači
+
+- **Odraz:** dokud yoyo stoupá rychleji, než umí druhý skok, klepnutí na Skok se ignoruje a skok se nespotřebuje. Krátké klepnutí odraz nezkrátí. Platí všude (úprava v `krok`). Bublina se ve vzduchu spustí až při pomalém stoupání, dřív odraz zastavila.
+- Želatina, buben, pružné plátno a tuba počítají sílu z nejvyššího bodu letu (`dop9` ve `zdroj/dovednosti.js`), takže ji klepnutí ani vznášení těsně nad nimi nezmenší.
+- Zkouška `testy/odrazy.py`: najde odrážedla ve všech 17 světech a porovná odraz s mačkáním a bez něj.
+- Nejdelší dolet se nezměnil. `dolet_vse.py` teď u Titanu najde 23.0 místo 21.3, ale stejné tahy dají 23.0 i ve verzi .82, zkouška je dřív jen nenašla.
+- **Hudba:** iPhone smí zvuk pustit až při zvednutí prstu, hra to zkoušela při položení. Teď se obnovuje při každém zvednutí prstu, klepnutí i sama každou vteřinu. Když zvuk stojí, i když tvrdí, že běží, založí se nový (`acHlidej`, `acDotyk`, `acNovy`). Zkouška `testy/hudba_vydrzi.py`. Na iPhonu musí potvrdit autorka.
+- **Menu:** tabule visí uprostřed výšky, na počítači není přes celou půlku a má větší ikonky.
+- **Plynulost:** velké okno má strop počtu bodů, a když snímky nestíhají, ostrost se sama sníží a po čase vrátí (`KVA`, `ostr`, `kvaTik`). Když to nepomáhá (úsporný režim iPhonu), zůstane ostrá. Zkouška `testy/plynulost.py`.
+- Stavba `zdroj/stavba/buildW.sh` sama doplní číslo verze a zkontroluje kód.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
