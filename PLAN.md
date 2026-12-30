@@ -983,6 +983,11 @@ Zákon světa: film běží, jak chceš ty.
 - Texty bere ze stejného místa jako detail yoya a provázku, takže se nemůžou rozejít.
 - Provázky, které švihnou celý kruh, mají vlastní ikonku. Dřív měly stejnou jako rovný švih a jiné.
 
+## 2026.12.30.75: na kartičce yoya jen speciál
+
+- V obchodě je na kartičce yoya jen ikonka speciálu. Druhý skok, stálou schopnost a odraz od stěny má každé yoyo, proto jsou až v detailu.
+- Přehled ikonek nahoře v obchodě to říká stejně.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

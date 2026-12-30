@@ -267,6 +267,7 @@ if 1:
     r("if(q.um===16){","if(q.um===17){for(const s of[0,1]){x.beginPath();x.moveTo(56+s*34,30);x.lineTo(24+s*34,56);x.lineTo(56+s*34,82);x.closePath();x.stroke()}return}if(q.um===16){")
 # ===== Přehled ikonek v obchodě =====
 r("const skMini=(z,j)=>{","/*IKONKY*/\n/*/IKONKY*/\nconst skMini=(z,j)=>{")
+r(":SK_().vyb(z,SBY[sv.es]));return`<i class=\"mi9\"",":SK_().vyb(z,SBY[sv.es])).slice(0,j?9:1);return`<i class=\"mi9\"")
 r("return j?[[GEM.s[azTyp(z)],ntx(['Švih','Whip'])","return j?[[GEM.s[skTyp(z)],ntx(['Švih','Whip'])")
 r("s:{bod:['#ffe0a0','M21 21C","s:{kruh:['#ffcf3d','M20 12a8 8 0 1 1-2.5-5.800M18 2v5h-5M12 11.500a.8.8 0 1 0 .01 0'],bod:['#ffe0a0','M21 21C")
 r("$('#all').innerHTML=RAR.map((q,r)=>{const L=A.filter(y=>y.r===r),V=","$('#all').innerHTML=skLeg(tab==='s')+RAR.map((q,r)=>{const L=A.filter(y=>y.r===r),V=")
