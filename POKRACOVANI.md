@@ -1,6 +1,6 @@
 # Kde se skončilo a jak pokračovat
 
-Stav k 30. 12. 2026, 14:30. Venku je verze **2026.12.30.84**. Hotové jsou body 1 až 3, pokračuje se bodem 4.
+Stav k 30. 12. 2026, 14:30. Venku je verze **2026.12.30.85**. Hotové jsou body 1 až 5, pokračuje se bodem 6.
 Plán a historie verzí jsou v `PLAN.md`. Hra je teď plošinovka na šířku, 17 světů po 10 levelech. `README.md` popisuje starší podobu.
 
 ## Požadavky od prvního hráče
@@ -21,14 +21,22 @@ Autorka schválila tohle pořadí.
 
 ### Radost ze hry
 
-4. **Výraznější odměna za výhru.**
-5. **Animace při postupu do dalšího levelu**, efektní roztočení yoya. Spojit s odměnou do jedné krátké scény, která jde přeskočit.
+4. **HOTOVO (.85). Výraznější odměna za výhru**, i v samotném levelu u cíle. Žádné oznámení typu „Level je hotový“.
+5. **HOTOVO (.85). Animace při postupu do dalšího levelu**, efektní roztočení yoya. Spojit s odměnou do jedné krátké scény, která jde přeskočit.
 6. **Šťavnatější sbírání bonbonů a coinů:** jiskry, poskočení, tón stoupající s každým dalším kouskem. Potichu.
 7. **Zvuk roztočeného yoya** v menu, výstavce, zkušebně a na dalších vhodných místech, potichu.
 
 ### Ozdoba
 
 8. **Různé vystřelení provázku** podle provázku. Jen vzhled, síla stejná.
+
+### Potom (autorka schválila 30. 12., až po bodech 4 až 8)
+
+9. **Pozvaný hráč v editoru.** Kód pozvánky pro jednoho hráče s účtem, jde zrušit. Hráč yoyo navrhne se vším všudy a pošle autorce. Nemůže ho vydat ani si žádné přivlastnit, ani svoje. Autorka návrh vydá, upraví, nebo vrátí se vzkazem.
+   - U vydaného yoya je napsané, kdo ho navrhl.
+   - **Zdarma ho nedostane nikdo automaticky, ani autor.** Autorka při vydání sama vybere hráče, kteří ho dostanou, a můžou to být i jiní než autor. Jinak by si někdo navrhl nejlepší yoyo a hned ho měl.
+   - Všechno hlídá databáze, ne jen hra.
+10. **Přehled hráčů jen pro autorku.** Ikona vedle editoru po zadání kódu. Data ale pustí databáze jen účtu s právem tvůrkyně, samotný kód nestačí. Hráčům to napsat u založení účtu.
 
 ## Pravidla autorky
 
@@ -57,7 +65,7 @@ Potřebují Python a Playwright s Chromiem, cesty mají taky napevno.
 
 - **Vždycky před nahráním:** `python3 testy/start.py`, musí skončit CHYB 0.
 - Po změně pohybu: `python3 testy/planovac.py '[]'`, potom `dolet_vse.py`, `rekvizity.py` a `hrac.py`.
-- Odrážedla: `odrazy.py 0 169`. Zvuk: `hudba_vydrzi.py`. Rychlost kreslení: `plynulost.py`. Ukázky před levelem: `ukazky_vejdou.py 0`, `1` a `2` (tři displeje, jdou pustit najednou).
+- Odrážedla: `odrazy.py 0 169`. Zvuk: `hudba_vydrzi.py`. Rychlost kreslení: `plynulost.py`. Cíl a výhra: `finale.py`. Ukázky před levelem: `ukazky_vejdou.py 0`, `1` a `2` (tři displeje, jdou pustit najednou).
 - Po změně obrazovek: `posouvani.py 402 874 100 rychle`, `editor_vejde.py`, `detail_vejde.py`, `stitky.py`.
 - Obchod a editor: `akce.py`, `editor_body.py`, `vydani.py`.
 

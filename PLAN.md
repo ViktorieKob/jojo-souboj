@@ -1066,6 +1066,15 @@ Zákon světa: film běží, jak chceš ty.
 - Zkouška `testy/ukazky_vejdou.py` projde všech 187 ukázek na třech displejích, česky i anglicky.
 - Pozor: `plosinovka_ukazky.py` hlásí 8 nesplněných kroků se základní výbavou (ukázky 3, 7, 8, 10, 16, 32, 142, 149). Stejně to hlásí i verze .82 a .83. Zatím nezjištěno, jestli je chyba v ukázkách, nebo ve zkoušce.
 
+## 2026.12.30.85: cíl v levelu a finále po výhře
+
+- **Cíl přímo v levelu** (`zdroj/cil.js`): yoyo vystřelí provázek, udělá dvě zrychlující světelné smyčky, rozezní cíl a vyletí nahoru z obrazu. Tlačítka se na tu chvíli schovají.
+- **Finále** (`zdroj/finale.js`) na to naváže: yoyo spadne shora na jeviště světa, roztočí se, vybuchnou světla. Dopadnou zlaté věci z levelu, přiletí coiny a světlo přeběhne po provázku k dalšímu levelu. Teprve potom přijede tabule. Celé trvá 3,7 vteřiny, klepnutím se přeskočí. Prvního půl vteřiny klepnutí neplatí, protože hráč ještě mačká Skok.
+- **Autorka nechce oznámení typu „Level je hotový“.** Místo něj je krátký výkřik podle jízdy (`finKrik`).
+- Kdo má v telefonu vypnuté animace, vidí rovnou tabuli.
+- Odměny ani počty coinů se nezměnily, jen se ukazují.
+- Zkouška `testy/finale.py`.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

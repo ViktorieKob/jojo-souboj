@@ -487,4 +487,19 @@ r("<b>${ntx(q.t)}</b>${ntx(q.r(V))}</span></button>`","<b>${ntx(q.t)}</b><i>${nt
 r("e.querySelector('.uns [aria-pressed=true]')?.scrollIntoView(","uvVejde(e.querySelector('.unp'));e.querySelector('.uns [aria-pressed=true]')?.scrollIntoView(")
 r("function skPUI(){","""function uvVejde(u){const l=u.querySelector('.unl'),bs=[...l.children],pl=()=>[...u.children].reduce((a,c)=>a+(c===l?l.scrollHeight:c.offsetHeight),0)+(u.children.length-1)*7>u.clientHeight-20;if(!pl())return;let m;const zm=()=>{m=0;l.style.height='';for(const b of bs){for(const c of bs)c.classList.toggle('on',c===b);m=Math.max(m,[...bs].reduce((a,c)=>a+c.offsetHeight,0)+(bs.length-1)*3)}for(const c of bs)c.classList.toggle('on',c===bs[0]);return[...u.children].reduce((a,c)=>a+(c===l?m:c.offsetHeight?c.offsetHeight+5:0),0)>u.clientHeight-20};u.classList.add('hus');if(zm()){u.classList.add('hu2');zm()}l.style.height=m+'px'}
 function skPUI(){""")
+# 6. finále po výhře (zdroj/finale.js): velké roztočení, výbuch světel a cesta k dalšímu levelu, teprve potom tabule
+r("function konKres(dt){const K=skK,t0=K.t;","/*FINALE*/\n/*/FINALE*/\nfunction konKres(dt){if(skK.fi)return finKres(dt);const K=skK,t0=K.t;if(K.rv>.02){K.ro+=K.rv*dt;K.rv*=Math.exp(-dt*1.6)}")
+r("5+(t-.55)*2.2","5+(t-.55)*2.2+(K.ro||0)")
+r("sv:sv9});","sv:sv9,fi:{i:i9,kr:finKrik(r,{sv:i9===9,rek:nej,i}),mz:V9k.mz,mk:V9k.mk,co:free()?0:co,zl:r.zl,da:dal,ho:A.map(Boolean)}});finStart();")
+r("#card.kon .kn{width:50%!important","#card.kon.fin .kn{display:none!important}#card.kon .kn{width:50%!important")
+# 7. cíl přímo v levelu (zdroj/cil.js): smyčky na provázku a odlet nahoru
+r("function krok(dt){for(const p of FXp)","/*CIL*/\n/*/CIL*/\nfunction krok(dt){for(const p of FXp)")
+r("if(ST==='konec'){P.sq*=","if(ST==='konec'&&P.fk){cilK(dt);return}if(ST==='konec'){P.sq*=")
+r("cink(523,.07,1.2);cink(784,.06,1.4);cink(1046,.05,1.6);setTimeout(()=>{if(scr==='sk')kartaKonec()},1300)}","{const ko9=cilStart();if(!P.fk){cink(523,.07,1.2);cink(784,.06,1.4);cink(1046,.05,1.6)}setTimeout(()=>{if(scr==='sk')kartaKonec()},ko9)}}")
+r("#card.kon.fin .kn{display:none!important}","#card.kon.fin .kn{display:none!important}#sk :is(.sko,#skh2,#skr,#hoh){transition:opacity .25s}#sk.fcil :is(.sko,#skh2,#skr){opacity:0!important;pointer-events:none!important}")
+r("function kartaKonec(){ST='nic';","function kartaKonec(){$('#sk').classList.remove('fcil');ST='nic';")
+r("$('#sk').classList.toggle('hon',de===4);","$('#sk').classList.toggle('hon',de===4);$('#sk').classList.remove('fcil');")
+r("dr(SW?SVK[SW].mo[3]:'dort',mT(L.cil,0,-.6))","dr(SW?SVK[SW].mo[3]:'dort',cilM())")
+r(" if(P.la){const b=bod(P.la),v="," if(ST==='konec'&&cilD(R,lin));else if(P.la){const b=bod(P.la),v=")
+r("if((L.m2.length||L.bs?.typ)&&ST!=='nic')mu2v()}","if((L.m2.length||L.bs?.typ)&&ST!=='nic')mu2v();cilTma()}")
 open(sys.argv[2],'w',encoding='utf8').write(s)
