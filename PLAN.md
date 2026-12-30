@@ -1086,6 +1086,14 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.95: levely 6 až 10 v novém vzhledu, Velká Metla se rozletí na kusy
+
+- **Místnosti** (`zdroj/kulisy1c.js`, připojuje se k `VA1` a `MO1`): 6 balírna, 7 vosí skleník, 8 pekárna, 9 šlehárna, 10 sál Velké Metly. Stejné jsou i v ukázkách; ukázka dvojitého skoku je v balírně, protože se učí před levelem 6. Celý svět 1 má teď nový vzhled.
+- **Velká Metla:** každá rána urazí kousky zlata a šlehačky (`metRana`), poslední ji rozebere na dráty, korunu, masku a rukojeť (`metKon`). Síla, život ani vzhled se nezměnily.
+- **Recepty 6 až 10** jsou nad propastí, nad horkým karamelem nebo mezi metlami.
+- Zkoušky: `testy/metla_konec.py snimek.png`, `testy/mistnosti.py` (levely 1 až 10). `testy/tajne_zive.py` nově uzná i odevzdání rovnou u vlajky.
+- **Zbývá ve světě 1:** kreslená cukrárna v menu, na mapě, ve sbírce, po výhře a v Honičce.
+
 ## 2026.12.30.94: yoyo na zavřené sklenici stojí na víčku, ne za ním
 
 - **Sklenice medu:** přední sklo a víčko se kreslily přes yoyo vždycky. Teď jen když je yoyo uvnitř otevřené sklenice (`skVen(w)` v `zdroj/svet1.js`). Platí v levelu 3, u bosse, v ukázkách i ve zkušebně.

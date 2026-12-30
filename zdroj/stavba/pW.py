@@ -519,7 +519,7 @@ r("/*PROVAZ*/\n/*/PROVAZ*/\n","/*KULISY1*/\n/*/KULISY1*/\n/*PROVAZ*/\n/*/PROVAZ*
 r("uniform float e2,T,TK;uniform highp","uniform float e2,T,TK,S1;uniform highp")
 r("float hl=smoothstep(-14.,-1.,w.z);","float hl=S1>.5?.42+.58*smoothstep(-13.5,-2.,w.z):smoothstep(-14.,-1.,w.z);")
 r("K=mix(K,c*1.9,clamp(m.y+e2,0.,1.));K*=smoothstep(-9.5,-1.2,w.y)*.94+.06;","""if(S1>.5){vec3 tl=vec3(1.,.66,.36);float lx=(floor((w.x-1.4)/5.6+.5))*5.6+1.4;for(int i=-1;i<2;i++){vec3 l=vec3(lx+float(i)*5.6,4.3,-7.)-w;float d2=dot(l,l);l/=sqrt(d2);K+=c*mix(tl,vec3(1.,.55,.5),.3)*(max(dot(N,l),0.)*.85+.15)*8./(3.+d2)*(1.-.6*smoothstep(-3.,0.,w.z));K+=tl*m.x*pow(max(dot(N,normalize(l+V)),0.),90.)*2.2/(1.+d2*.03);}
-if(N.y>.9&&R.z<-.05){float t9=(-7.-w.z)/R.z;vec3 h=w+R*t9;float X=mod(h.x-1.4+2.8,5.6)-2.8;if(t9>0.){float a9=exp(-(X*X*1.6+(h.y-4.3)*(h.y-4.3)*.5));K+=tl*a9*.38*m.x;}t9=(-13.-w.z)/R.z;h=w+R*t9;K+=(S1<1.5?vec3(.20,.075,.13):S1<2.5?vec3(.05,.15,.16):S1<3.5?vec3(.22,.115,.03):S1<4.5?vec3(.14,.065,.24):vec3(.045,.10,.21))*m.x*(.35+.65*smoothstep(9.,1.,h.y))*(.7+.3*sin(h.x*1.1));}}
+if(N.y>.9&&R.z<-.05){float t9=(-7.-w.z)/R.z;vec3 h=w+R*t9;float X=mod(h.x-1.4+2.8,5.6)-2.8;if(t9>0.){float a9=exp(-(X*X*1.6+(h.y-4.3)*(h.y-4.3)*.5));K+=tl*a9*.38*m.x;}t9=(-13.-w.z)/R.z;h=w+R*t9;K+=(S1<1.5?vec3(.20,.075,.13):S1<2.5?vec3(.05,.15,.16):S1<3.5?vec3(.22,.115,.03):S1<4.5?vec3(.14,.065,.24):S1<5.5?vec3(.045,.10,.21):S1<6.5?vec3(.24,.05,.10):S1<7.5?vec3(.05,.15,.07):S1<8.5?vec3(.25,.09,.04):S1<9.5?vec3(.13,.14,.18):vec3(.19,.05,.08))*m.x*(.35+.65*smoothstep(9.,1.,h.y))*(.7+.3*sin(h.x*1.1));}}
 if(TK<-.5){float q9=pow(1.-max(dot(N,V),0.),2.5);vec3 G=env(R)*(.10+.55*q9)+vec3(1.,.8,.6)*sp*.7;if(S1>.5){float lx=(floor((w.x-1.4)/5.6+.5))*5.6+1.4;G+=vec3(1.,.7,.4)*pow(max(dot(R,normalize(vec3(lx,4.3,-5.)-w)),0.),60.);}G+=vec3(.5,.55,.65)*q9*.22;o=vec4(pow(G,vec3(.6)),1.);return;}
 K=mix(K,c*1.9,clamp(m.y+e2,0.,1.));if(S1>.5){float z9=smoothstep(-4.6,-6.5,w.z);K=mix(K,vec3(dot(K,vec3(.3,.59,.11))),z9*.16)*(1.-.36*z9)+vec3(.020,.007,.016)*z9;}K*=S1>.5?smoothstep(-10.,-3.2,w.y)*.95+.05:smoothstep(-9.5,-1.2,w.y)*.94+.06;""")
 r("gl.uniform1i(u.Z,0);","gl.uniform1i(u.Z,0);const n1=lv&&N1();gl.uniform1f(u.S1,n1?1+cis1():0);")
@@ -612,4 +612,7 @@ r("if(c.on&&Math.abs(c.x-cam.x)<16)di(c.x,1.6,2.6)","if(c.on&&Math.abs(c.x-cam.x
 r("bal=k=>{if(!sv.bk)addPk(k);nv.push({b:k,n:ntx(['Dostáváš','You get'])","bal=(k,t)=>{if(!sv.bk)addPk(k);nv.push({b:k,n:ntx(t||['Dostáváš','You get'])")
 r("drawPack(x,q.b,58,52,46)","PST[q.b]?.box?drawPack(x,q.b,58,48,37):drawPack(x,q.b,58,52,46)",2)
 r("for(const v of L.vo)if(vi(v.X)&&!(v.pr>.8)){","for(const v of L.vo)if(vi(v.X)&&!(v.pr>.8)&&!(v.pr&&!SW)){")
+# Velká Metla: kousky při ráně a velký rozpad na konci
+r("function bosRana(n,jak,x,y){if(!bosZije())return;const f=FAZ();","function bosRana(n,jak,x,y){if(!bosZije())return;metRana(n,x??B.x,y??B.y);const f=FAZ();")
+r("if(B.hp<=0){B.st='kon';B.t=0;B.kul=[];","if(B.hp<=0){B.st='kon';B.t=0;B.kul=[];metKon();")
 open(sys.argv[2],'w',encoding='utf8').write(s)
