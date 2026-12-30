@@ -102,9 +102,9 @@ const RF=[
 /* mozaika ze zrcadel */(g,s,a,b,z,Z)=>{for(let x=Math.ceil(a/1.1)*1.1;x<b-1.0;x+=1.1){if(x-a<.05)continue;const i=Math.round(x/1.1);for(let j=0;j<4;j++){const q=z+.55+j*1.28;g.lat([[0,0],[.6,0],[.55,.01],[0,.012]],4,[CZ.sklT.map(v=>v*1.35),CZ.fia,CZ.sklT,CZ.skl.map(v=>v*.8)][(((i+j*2)%4)+4)%4],1,.08,M(mT(x+.55,s.Y+.001,q),mS(.86,1,1)))}}},
 null];
 REK[0]={h:'r1h',t:'r1t',zv:'r1z'};REK[8]={v:'r9v',t:'r9t',zv:'r9z'};for(const i of[1,2,3,4,5,6,7,9,10]){const n=i+1;REK[i]={...REK[i],h:`r${n}h`,v:`r${n}v`,t:`r${n}t`,zv:REK[i]?.zv||`r${n}z`}}
-for(let i=0;i<11;i++){REK[i].s=RS[i];REK[i].f=RF[i]}REK[11].zv='dvkm';REK[12]={h:'hakk',v:'vlak',t:'trnk',zv:'zvrk'};REK[13]={h:'hakg',v:'vlag',t:'trng',zv:'zvrg'};REK[14]={h:'hak15',v:'vla15',t:'trn15',zv:'zvr15'};
+for(let i=0;i<11;i++){REK[i].s=RS[i];REK[i].f=RF[i]}REK[11].zv='dvkm';REK[12]={h:'hakk',v:'vlak',t:'trnk',zv:'zvrk'};REK[13]={h:'hakg',v:'vlag',t:'trng',zv:'zvrg'};REK[14]={h:'hak15',v:'vla15',t:'trn15',zv:'zvr15'};REK[15]={h:'hak16',v:'vla16',t:'trn16',zv:'zvr16'};
 mod('dvkm',g=>{for(let i=0;i<4;i++)g.kou(.13,i%2?CM.per:CM.tyr,1,.35,mT(0,.12+i*.25,0),10)});
-const vyR=[2.6,2.3,2.5,2.0,1.95,1.3,1.9,1.6,1.9,2.4,2.15,2.2,1.6,2.0,1.9];REK.forEach((r,i)=>r.vy=vyR[i]);
+const vyR=[2.6,2.3,2.5,2.0,1.95,1.3,1.9,1.6,1.9,2.4,2.15,2.2,1.6,2.0,1.9,2.0];REK.forEach((r,i)=>r.vy=vyR[i]);
 /* jedna plošina: vybere předmět podle místa, široké mezery ve světě 3 překlene kytara */
 const polR9=(g,s)=>{const w=s.X-s.x,m=mT((s.x+s.X)/2,s.Y,0),S9=REK[SW].s;if(SW===2&&w>=3.6)return kytR(g,m,w);S9[Math.abs(Math.round(s.x*1.7))%S9.length](g,m,w)};
 /* plošiny na dobu ve světě 3 jsou kameny xylofonu */

@@ -937,7 +937,26 @@ Zákon světa: láva tuhne tam, kde nejsi.
 - Zkoušky: hráčský robot se třemi yoyi projde levely 141 až 149, náraz do všech věcí bez nálezu, celá sada testy/vse.sh bez pádu programu.
 - Ověřeno i ze světa 14: všechny zlaté čtyřlístky v levelech 134 a 139 se dají sebrat.
 
+## 2026.12.30.72: svět 16, Vesmírná stanice, levely 151 až 160
+
+Zákon světa: tíha tu míří jinam, než čekáš.
+
+- 151 Vzhůru nohama: světelné clony a panely obracejí tíhu, jezdí se střídavě po podlaze a po stropě.
+- 152 Akce a reakce: v beztíži tě švih odstrčí na opačnou stranu. Jinak se tam řídit nedá.
+- 153 Planetky: každá přitahuje k sobě. Obejdeš ji dokola a skočíš na další.
+- 154 Přechodová komora: otevřená jsou vždycky jen jedna vrata. Únik vzduchu vystřelí ven všechno, co se nedrží.
+- 155 Robotická ruka: u pultu neřídíš sebe, ale ruku, která staví bedny.
+- 156 Zmenšovač: malé yoyo projde trubkou a vynese ho větrák, velké prorazí přepážku.
+- 157 Přistání: modul s tahem a palivem. Dosednout se musí pomalu. Palivo se doplní na zemi.
+- 158 Laso: s tryskami létáš volně a dron chytíš tím, že ho obletíš dokola.
+- 159 Jeden modul: pružina, kotva, nebo tryska. Do yoya se vejde jen jeden, další si vezmeš u stojanu a o předchozí přijdeš.
+- 160 Jádro (110 života): bojuje se na kulaté dráze kolem něj. Vypneš čtyři pojistky a udeříš do otevřeného oka.
+- Dovednost Otočení gravitace: na zemi švih šikmo dolů, yoyo na chvilku spadne nahoru a u stropu se vteřinu udrží.
+- Yoyo Kometa za svět, Kosmonaut v obchodě, provázek Optické vlákno. Nepřátelé Satelit Špion, Vysavač Hltavec, Sliz Trojočko.
+- Sbírají se meteority, zlaté hvězdy a hvězdné mapy.
+- Zkoušky: hráčský robot projde levely 151 až 159, robot porazil Jádro se třemi yoyi, náraz do všech věcí bez nálezu, celá sada testy/vse.sh bez pádu programu.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
-- Svět 16: návrh deseti úplně nových úkolů, pak stavba (téma podle rozpisu světů).
+- Svět 17: návrh deseti úplně nových úkolů, pak stavba (téma podle rozpisu světů).
