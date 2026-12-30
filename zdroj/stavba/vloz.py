@@ -4,7 +4,7 @@ s=open(sys.argv[1],encoding='utf8').read();D='/home/claude/jojo-souboj/zdroj/'
 B={'REKV':['rekvizity.js','kulisyveci.js'],'DOVED':['dovednosti.js'],'TECHN':['techniky.js'],'STETCE':['stetce.js'],'HONIC':['honicka.js'],'PODL':['podlahy.js'],'IKONKY':['ikonky.js','vydani.js','akce.js']}
 for n in range(1,40):B['SVET%d'%n]=['svet%d.js'%n]
 B['SVET3']=['svet3.js','svet3n.js','svet3p.js']
-B['SVET1']=['svet1.js','metla.js','nepratele1.js']
+B['SVET1']=['svet1.js','metla.js','nepratele1.js','rekv1.js']
 B['SVET2']=['svet2.js','svet2n.js','svet2p.js','svet2q.js']
 B['SVET4']=['svet4.js','svet4n.js','svet4p.js']
 B['SVET6']=['svet6.js','svet6n.js','svet6p.js']
@@ -20,7 +20,7 @@ B['SVET15']=['svet15.js','svet15n.js','svet15p.js','svet15u.js']
 B['SVET16']=['svet16.js','svet16n.js','svet16p.js','svet16u.js']
 B['SVET17']=['svet17.js','svet17n.js','svet17p.js','svet17u.js']
 B['SVET5']=['svet5.js','svet5n.js','svet5p.js']
-B['TOCENI']=['toceni.js','tajne_texty.js','tajne.js'];B['KULISY1']=['kulisy1.js','kulisy1b.js','kulisy1c.js'];B['PROVAZ']=['provaz.js'];B['SBER']=['bonbon.js','sber.js','tajne_level.js'];B['CIL']=['cil.js'];B['FINALE']=['finale.js']
+B['TOCENI']=['toceni.js','tajne_texty.js','tajne.js','darky.js'];B['KULISY1']=['kulisy1.js','kulisy1b.js','kulisy1c.js'];B['PROVAZ']=['provaz.js'];B['SBER']=['bonbon.js','sber.js','tajne_level.js'];B['CIL']=['cil.js'];B['FINALE']=['finale.js']
 for k,F in B.items():
     a='/*'+k+'*/\n';e='/*/'+k+'*/\n'
     if a not in s:continue

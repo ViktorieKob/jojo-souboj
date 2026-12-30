@@ -1086,6 +1086,13 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.100: sklenice medu, želé a souflé ve 3D, dárky (`zdroj/rekv1.js`, `zdroj/darky.js`)
+- **Rekvizity ve 3D** (autorka schválila): `rek3()` kreslí `skm`, `zel` a `sou` v GL, nárazové plochy se neměnily. Sklo = položka `dr` s tk -1 (přičítá se jen odlesk). Yoyo je na plátně nad scénou, proto ho uvnitř medu a želé zastírá `zast9` jen v jeho obrysu.
+- **Dárek za registraci:** 500 coinů a 5 diamantů, jednou na účet, i zpětně. Příznak `sv.sk.be.s902`.
+- **Dárek k nové Cukrárně** (Krabička s yoyem a Stříbrný balíček, okno s tlačítkem Hrát svět 1): hotový, ale VYPNUTÝ (`DAR1=0`). Zapnout, až bude celý svět 1 ve 3D. Příznaky `s901` (má), `s903` (začal až po novince).
+- Krabička zdarma: `sv.pk.krabicka`, v Obchodě mezi čekajícími, otevře se bez placení.
+- Zkoušky: `testy/darky.py [slozka] [cast]`, `testy/sklenice.py`.
+
 ## 2026.12.30.99: noví nepřátelé světa 1 a cestička k bedýnce (`zdroj/nepratele1.js`)
 - **Šnek Donut** (`m.n9='sne'`, stavba `sne(x,a,b,h)`): zásah ho srazí a donut se odkutálí (`Q.dn9`), skokem směrem jízdy, provázkem od yoya. Srazí mravence, vosy i želíčka.
 - **Želíčko Hopík** (`'zem'`, `zem9(...)`): hopsá, zásahem se rozdělí na dvě malá (`m.ma`), ta jsou 0,6 s nezranitelná a neškodná (`m.gr9`), pak stačí jeden zásah.
