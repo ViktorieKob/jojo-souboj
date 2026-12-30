@@ -1,6 +1,6 @@
 # Kde se skončilo a jak pokračovat
 
-Stav k 30. 12. 2026, 14:30. Venku je verze **2026.12.30.83**. Hotové jsou body 1 a 2, pokračuje se bodem 3.
+Stav k 30. 12. 2026, 14:30. Venku je verze **2026.12.30.84**. Hotové jsou body 1 až 3, pokračuje se bodem 4.
 Plán a historie verzí jsou v `PLAN.md`. Hra je teď plošinovka na šířku, 17 světů po 10 levelech. `README.md` popisuje starší podobu.
 
 ## Požadavky od prvního hráče
@@ -17,7 +17,7 @@ Autorka schválila tohle pořadí.
 2. **HOTOVO (.83), čeká na potvrzení na iPhonu. Hudba občas sama přestane hrát.**
    - Pravděpodobná příčina, neověřená: iPhone zvuk přeruší a hra ho obnoví jen při některých dotycích (`wake()`) nebo po návratu z pozadí.
    - Návrh: obnovit zvuk při každém dotyku a hlídat změnu stavu zvuku. Potvrdit musí autorka na iPhonu.
-3. **Malý tutoriál je zčásti pod ovládacími tlačítky.** Příčina není zjištěná. Projít všechny ukázky (0 až 186) na displeji 402×874 s výřezem 62 nahoře a 34 dole.
+3. **HOTOVO (.84). Malý tutoriál byl zčásti pod ovládacími tlačítky.** Kamera v ukázce míří níž, ovladač je menší a kroky se vejdou do tabule.
 
 ### Radost ze hry
 
@@ -57,7 +57,7 @@ Potřebují Python a Playwright s Chromiem, cesty mají taky napevno.
 
 - **Vždycky před nahráním:** `python3 testy/start.py`, musí skončit CHYB 0.
 - Po změně pohybu: `python3 testy/planovac.py '[]'`, potom `dolet_vse.py`, `rekvizity.py` a `hrac.py`.
-- Odrážedla: `odrazy.py 0 169`. Zvuk: `hudba_vydrzi.py`. Rychlost kreslení: `plynulost.py`.
+- Odrážedla: `odrazy.py 0 169`. Zvuk: `hudba_vydrzi.py`. Rychlost kreslení: `plynulost.py`. Ukázky před levelem: `ukazky_vejdou.py 0`, `1` a `2` (tři displeje, jdou pustit najednou).
 - Po změně obrazovek: `posouvani.py 402 874 100 rychle`, `editor_vejde.py`, `detail_vejde.py`, `stitky.py`.
 - Obchod a editor: `akce.py`, `editor_body.py`, `vydani.py`.
 

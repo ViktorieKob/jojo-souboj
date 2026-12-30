@@ -476,4 +476,15 @@ r("gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.viewport(0,0,VS,VS);gl.clear(gl.DEPT
 r("for(const d of D)kr(P2.u,d.o,J);for(const f of FR)if(f[4]>=1)kr(P2.u,D3[f[0]],f[1]);","if(st9){for(const d of D)kr(P2.u,d.o,J);for(const f of FR)if(f[4]>=1)kr(P2.u,D3[f[0]],f[1])}")
 r("function vykres(VP,LM,E,o_,lv,bg){","let LM9=null,st8=0;function vykres(VP,LM,E,o_,lv,bg){")
 r("const dt=Math.min(.03,(t-lt)/1000||0);lt=t;T+=dt;if(W){","const dt=Math.min(.03,(t-lt)/1000||0);if(lt&&W)kvaTik(t-lt,t);lt=t;T+=dt;if(W){")
+# 5. ukázka před levelem: ovladač zakrýval yoyo i zem. Kamera v ukázce míří níž (zem je na obrázku výš) a ovladač je menší
+r("BOS[L.bs.typ]?.cam??(P.le?-1.6:.9):0));const k=1-Math.exp","BOS[L.bs.typ]?.cam??(P.le?-1.6:.9):0))-(DE===3?UVY:0);const k=1-Math.exp")
+r("cam.x=P.x+6.2;cam.y=2.35;","cam.x=P.x+6.2;cam.y=2.35-UVY;")
+r("function uvSpust(w){","const UVY=1.15;/* o kolik níž míří kamera v ukázce */function uvSpust(w){")
+r(".unk{position:absolute;",".uok{transform:scale(.76);margin-right:-41px}.uot{transform:scale(.8);margin-left:-36px}.unk{position:absolute;")
+# moc kroků na malý displej: popis má jen krok, který se právě předvádí. Výška seznamu je pevná, ať nic neposkakuje
+r(".unh b{color:#fff",".unl{flex:0 1 auto;min-height:0;grid-auto-rows:max-content}.unp>:not(.unl){flex:none}.unp.hus{gap:5px}.unp.hus h2{font-size:21px}.unp.hus h2 img{width:36px;height:36px;margin:-5px 0}.unp.hu2 h2{font-size:18px}.unp.hu2 .unl button{font-size:12.5px;line-height:1.18;gap:7px;min-height:30px!important}.unp.hu2 .unl svg{width:20px;height:20px}.unp.hu2 .unl b{font-size:14px}.unp.hu2 .go{min-height:46px}.unp.hus .unl{align-content:start;grid-auto-rows:max-content;gap:3px;overflow-y:auto;scrollbar-width:none;touch-action:pan-y}.unp.hus .unl button{min-height:34px!important;padding-top:4px;padding-bottom:4px}.unp.hus .unl button:not(.on) i{display:none}.unp.hus :is(.ac,.unh){display:none}.unl i{font-style:normal}.unh b{color:#fff")
+r("<b>${ntx(q.t)}</b>${ntx(q.r(V))}</span></button>`","<b>${ntx(q.t)}</b><i>${ntx(q.r(V))}</i></span></button>`")
+r("e.querySelector('.uns [aria-pressed=true]')?.scrollIntoView(","uvVejde(e.querySelector('.unp'));e.querySelector('.uns [aria-pressed=true]')?.scrollIntoView(")
+r("function skPUI(){","""function uvVejde(u){const l=u.querySelector('.unl'),bs=[...l.children],pl=()=>[...u.children].reduce((a,c)=>a+(c===l?l.scrollHeight:c.offsetHeight),0)+(u.children.length-1)*7>u.clientHeight-20;if(!pl())return;let m;const zm=()=>{m=0;l.style.height='';for(const b of bs){for(const c of bs)c.classList.toggle('on',c===b);m=Math.max(m,[...bs].reduce((a,c)=>a+c.offsetHeight,0)+(bs.length-1)*3)}for(const c of bs)c.classList.toggle('on',c===bs[0]);return[...u.children].reduce((a,c)=>a+(c===l?m:c.offsetHeight?c.offsetHeight+5:0),0)>u.clientHeight-20};u.classList.add('hus');if(zm()){u.classList.add('hu2');zm()}l.style.height=m+'px'}
+function skPUI(){""")
 open(sys.argv[2],'w',encoding='utf8').write(s)

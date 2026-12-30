@@ -1059,6 +1059,13 @@ Zákon světa: film běží, jak chceš ty.
 - **Plynulost:** velké okno má strop počtu bodů, a když snímky nestíhají, ostrost se sama sníží a po čase vrátí (`KVA`, `ostr`, `kvaTik`). Když to nepomáhá (úsporný režim iPhonu), zůstane ostrá. Zkouška `testy/plynulost.py`.
 - Stavba `zdroj/stavba/buildW.sh` sama doplní číslo verze a zkontroluje kód.
 
+## 2026.12.30.84: ukázka před levelem není pod ovladačem
+
+- Příčina: ovladač na obrázku zakrýval zem i yoyo ve 292 z 309 kroků. Kamera v ukázce teď míří níž (`UVY`), takže zem je na obrázku výš, a ovladač je menší.
+- U ukázek s více kroky text přetékal nahoře z tabule, na malém iPhonu asi u 80 ukázek. Když se kroky nevejdou, popis má jen ten, který se právě předvádí (`uvVejde`, třídy `hus` a `hu2`).
+- Zkouška `testy/ukazky_vejdou.py` projde všech 187 ukázek na třech displejích, česky i anglicky.
+- Pozor: `plosinovka_ukazky.py` hlásí 8 nesplněných kroků se základní výbavou (ukázky 3, 7, 8, 10, 16, 32, 142, 149). Stejně to hlásí i verze .82 a .83. Zatím nezjištěno, jestli je chyba v ukázkách, nebo ve zkoušce.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
