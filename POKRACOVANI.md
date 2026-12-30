@@ -36,6 +36,8 @@ Autorka schválila tohle pořadí.
    - U vydaného yoya je napsané, kdo ho navrhl.
    - **Zdarma ho nedostane nikdo automaticky, ani autor.** Autorka při vydání sama vybere hráče, kteří ho dostanou, a můžou to být i jiní než autor. Jinak by si někdo navrhl nejlepší yoyo a hned ho měl.
    - Všechno hlídá databáze, ne jen hra.
+   - **Počet (autorka, 30. 12.):** u každé pozvánky autorka nastaví, kolik yoyí smí hráč vytvořit. Limit hlídá databáze, ne jen hra.
+   - **Cizí yoya nevidí:** pozvaný hráč v editoru nevidí žádná ostatní yoya, jen svoje návrhy. Umí jen vytvořit yoyo a poslat ho autorce na schválení.
 10. **Přehled hráčů jen pro autorku.** Ikona vedle editoru po zadání kódu. Data ale pustí databáze jen účtu s právem tvůrkyně, samotný kód nestačí. Hráčům to napsat u založení účtu.
 11. **Nový vzhled levelů a zásahů.** Level 1 HOTOVÝ (.89, autorka schválila). Dál zbytek světa 1 (levely 2 až 10) a sladit kreslené kulisy cukrárny v menu, na mapě, ve sbírce a po výhře. Kód `zdroj/kulisy1.js`, zapíná ho `N1()`.
     Potom svět 2, další světy až bude spokojená. Yoya a postavy se nemění, ostatní levely zatím zůstávají.
