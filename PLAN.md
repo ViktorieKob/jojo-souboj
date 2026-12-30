@@ -1040,6 +1040,14 @@ Zákon světa: film běží, jak chceš ty.
 - **Před každým nahráním pouštět `testy/start.py`**: start se všemi druhy návrhů v paměti, prázdná i rozehraná hra, web i Claude, dvakrát po sobě.
 - Co čte `nactiNavrhy` a `cistX`, musí být v kódu nad nimi (`const` níž ještě neexistuje).
 
+## 2026.12.30.82: hlídání ceny a akce
+
+- Editor má záložku Cena. Hlídá, jestli cena sedí ke vzácnosti (`ceRoz`, meze změřené na věcech ze hry), a ukáže cenu podle bodů (`ceBody`). Když nesedí, je u záložky vykřičník. Uložit jde i tak. Počítat sama teď počítá z bodů.
+- Akce: nová cena, od, do. V obchodě je běžná cena přeškrtnutá, vedle nová, na kartičce červený štítek se slevou, nahoře oddíl Akce, na tlačítku do kdy platí, v menu u Obchodu nápis Akce. Pro yoya, provázky, stopy, světla i zrcadla. Kód `zdroj/akce.js`.
+- Po skončení se vrátí běžná cena sama. Vylepšení yoya a coiny za dvojníka se počítají z běžné ceny.
+- Zaseknuté načítání: hra si sama jednou stáhne čerstvou verzi, podruhé ukáže tlačítko Načíst znovu.
+- Zkoušky `testy/akce.py`, `testy/start.py` (i návrh s akcí).
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

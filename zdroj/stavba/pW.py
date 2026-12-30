@@ -385,4 +385,45 @@ r(".gh.g4{",""".vys9{text-align:center;padding:26px 0}.vys9 h2{font-size:34px;fo
 @media(orientation:landscape) and (max-width:759px),(orientation:portrait) and (max-height:759px){#a.sir #card.vyd{grid-template-columns:122px minmax(0,1fr);gap:9px}.vyr{grid-template-columns:minmax(0,1fr) 78px}.vyr b{grid-row:1}.vyr>div{grid-row:2;grid-column:1/3;grid-template-columns:repeat(10,1fr)}}
 .gh.g4{""")
 r("\nnactiNavrhy();\nlet sv=","\n/* jeden špatný návrh nesmí zastavit celou hru */try{nactiNavrhy()}catch(e){console.error('NAVRHY '+e.stack)}\nlet sv=")
+# ===== CENA A AKCE: zdroj/akce.js =====
+r("y.pk=o.bl;return y}","y.pk=o.bl;return akDej(y,o)}")
+r("S.pk=o.bl;return S}","S.pk=o.bl;return akDej(S,o)}")
+r("else if(o.cs.length>1)z.seg=o.cs}return z}","else if(o.cs.length>1)z.seg=o.cs}return akDej(z,o)}")
+r(" return{h,...(Array.isArray(o.bo)"," return{h,...(akCis(o.ak)?{ak:akCis(o.ak)}:{}),...(Array.isArray(o.bo)")
+r("y.ar?ZAB(18)+' '+y.ar:`<i class=\"cn\"></i>${kc(y.p)}${wait","y.ar?akS(y)+ZAB(18)+' '+y.ar:`${akS(y)}<i class=\"cn\"></i>${kc(y.p)}${wait")
+r("<b>${hid?tt(t==='s'?'Tajný':'Tajné'):y.n}</b>","${own||lk?'':akStit(y)}<b>${hid?tt(t==='s'?'Tajný':'Tajné'):y.n}</b>")
+r("cenaT=q=>q.dia?ZAB(19)+' '+q.dia:'<i class=\"cn\"></i>'+kc(q.p)","cenaT=q=>q.dia?ZAB(19)+' '+q.dia:'<i class=\"cn\"></i>'+kc(q.p),cenaTS=q=>akS(q)+cenaT(q)")
+r("m?tt('Máš'):cenaT(v)}</span></button>`","m?tt('Máš'):cenaTS(v)}</span></button>`")
+r("<canvas width=\"200\" height=\"168\" data-an=\"${v.id}\"></canvas><b>","<canvas width=\"200\" height=\"168\" data-an=\"${v.id}\"></canvas>${m?'':akStit(v)}<b>")
+r("function kosOver(){const k=tab,L=kosL(k);TQ.length=0;$('#all').innerHTML=RAR.map(","function kosOver(){const k=tab,L=kosL(k),dl=v=>`<button class=\"t q${v.r}\" data-kt=\"${v.id}\"><canvas width=\"200\" height=\"168\" data-an=\"${v.id}\"></canvas>${akStit(v)}<b>${tt(v.n)}</b><span>${cenaTS(v)}</span></button>`;TQ.length=0;$('#all').innerHTML=akSek(akL(k),dl)+RAR.map(")
+r("+(tab==='y'?stVeta():'')+RAR.map(","+(tab==='y'?stVeta():'')+(tab==='y'&&stF>=0?'':akSek(akL(tab),y=>tile(tab==='s'?'s':'y',y)))+RAR.map(")
+r("chybi({dia:s.ar}):tt('Koupit za')+' '+ZAB(19)+' '+s.ar}</button>`","chybi({dia:s.ar}):tt('Koupit za')+' '+ZAB(19)+' '+s.ar}${akR(s)}</button>`")
+r("miss(sv.coins,s.p):buyT(s.p)}</button>`","miss(sv.coins,s.p):buyT(s.p)}${akR(s)}</button>`")
+r("chybi({dia:y.ar}):tt('Koupit za')+' '+ZAB(19)+' '+y.ar}</button>`","chybi({dia:y.ar}):tt('Koupit za')+' '+ZAB(19)+' '+y.ar}${akR(y)}</button>`")
+r("miss(sv.coins,y.p):buyT(y.p)}</button>`","miss(sv.coins,y.p):buyT(y.p)}${akR(y)}</button>`")
+r("${maNa(q)?tt('Koupit za')+' '+cenaT(q):chybi(q)}</button>`}","${maNa(q)?tt('Koupit za')+' '+cenaT(q):chybi(q)}${akR(q)}</button>`}")
+r("const upCost=(y,s)=>Math.round((y.p*","const upCost=(y,s)=>Math.round(((y.z0?.p||y.p)*")
+r("Math.round(s.p*.04)*10","Math.round((s.z0?.p||s.p)*.04)*10")
+r("function shopView(){","function shopView(){akVse();")
+r("function menu(){","function menu(){akVse();{const b=$('#bga');b.hidden=!['y','s','st','sv','po'].some(k=>akL(k).length);b.textContent=ntx(['Akce','Sale'])}")
+r("<i id=\"bg\" hidden></i>","<i id=\"bg\" hidden></i><i id=\"bga\" hidden></i>")
+r("function cenaSama(o){let k=1,z;","function cenaSama(o){if(PL()&&o.typ!=='k')return ceBody(o);let k=1,z;")
+r("return d.ob===1?'<i class=\"cn\"></i>'+kc(d.p):d.ob===2?ZAB(14)+' '+kc(d.di):od(z)}","{const a=d.ob&&akBezi(d.ak,ceTed(d)),s=a?`<s class=\"aks\">${kc(ceTed(d))}</s>`:'';return d.ob===1?s+'<i class=\"cn\"></i>'+kc(a?d.ak.p:d.p):d.ob===2?s+ZAB(14)+' '+kc(a?d.ak.p:d.di):od(z)}}")
+for q in ("if(edT==='g')h=edKde();if(edT==='u')h=edJm();const pos","if(edT==='g')h=edKde();if(edT==='u')h=edJm();\n const pos","if(edT==='g')h=edKde();if(edT==='u')h=edJm();\n if(ARE()"):r(q,"if(edT==='a')h=edCena();"+q)
+r("!'hgu'.includes(edT)","!'hgua'.includes(edT)")
+r("[['z','Vzhled'],['g','Kde'],['u','Jméno']].map(","[['z','Vzhled'],['a',ceTab()],['g','Kde'],['u','Jméno']].map(")
+r("['o','Schopnosti'],['g','Kde'],['u','Jméno']].map(","['o','Schopnosti'],['a',ceTab()],['g','Kde'],['u','Jméno']].map(")
+r("['f','Vlastnost'],['g','Kde'],['u','Jméno']]","['f','Vlastnost'],['a',ceTab()],['g','Kde'],['u','Jméno']]")
+r("<label class=\"ekv\">${tt('Cena')}${o.ob===1?edIn('p',o.p):edIn('di',o.di,4)}</label><button data-vb=\"au\" data-v=\"1\" aria-pressed=\"${!!o.au}\">${tt('Sama')}</button>","")
+r("if(o&&d.ei){edZ=1;keS.z=null;","if(o&&d.ei){edZ=1;keS.z=null;if(/^ak/.test(d.ei))return void akIn(o,d.ei,t.value);setTimeout(()=>ceObnov(o));")
+r("function spol(d){const o=OB();if(!o)return false;const u=()=>{snd(500,.05);uiO();return true};","function spol(d){const o=OB();if(!o)return false;const u=()=>{snd(500,.05);uiO();return true};if(d.akc!==undefined||d.akp){akKlik(o,d);return u()}")
+# zaseknuté načítání se zachrání samo: chyba při startu nebo dlouhé čekání stáhne čerstvou hru, podruhé nabídne tlačítko
+r("},40)}</script>","},40);/* záchrana */const W=/github\\.io$/.test(location.hostname),H=()=>document.getElementById(\"a\").classList.contains(\"hot\"),Z=async()=>{try{await fetch(location.pathname,{cache:\"reload\"})}catch(e){}location.replace(location.pathname+\"?v=\"+Date.now())};let bz=0;const X=()=>{if(bz||H())return;bz=1;let k=0;try{k=+sessionStorage.uvz||0;sessionStorage.uvz=k+1}catch(e){k=1}if(W&&!k)return Z();let L=\"cs\";try{L=JSON.parse(localStorage.getItem(\"jojo7\")||\"{}\").lang||L}catch(e){}const b=document.createElement(\"button\");b.id=\"uvb\";b.textContent=L===\"en\"?\"Load again\":\"Načíst znovu\";b.onclick=()=>W?Z():location.reload();p.after(b)};addEventListener(\"error\",e=>{if(e.message&&!H())setTimeout(X,1500)});addEventListener(\"DOMContentLoaded\",()=>setTimeout(X,9000))}</script>")
+r(".gh.g4{",""".aks{color:#a7adbb;text-decoration:line-through;text-decoration-color:#ff7b86;margin-right:5px;font-weight:400}.akb{display:inline-block;font-style:normal;font-size:12px;font-weight:600;line-height:1.2;padding:2px 7px;color:#fff;background:linear-gradient(180deg,#ff5b74,#d81f46 48%,#b9123a 50%,#e2345a);box-shadow:inset 0 1px 0 #ffffff80;white-space:nowrap}
+.t{position:relative}.t>.akb{position:absolute;left:0;top:7px;z-index:2}#a #buy .go .akr{display:block!important;width:100%;text-align:center;font-size:12.5px;font-weight:600;line-height:1.15;opacity:1;color:#2a0510;text-shadow:none;margin:1px 0 0}#a #buy .go .akr s{color:#2a0510}.akr s{text-decoration-color:#d81f46}#a #buy .go:disabled .akr,#a #buy .go:disabled .akr s{color:#ffb3be}#a.sir #buy .go:has(.akr){display:block;line-height:1.1;padding:3px 8px;height:46px!important;min-height:46px!important;max-height:46px}#buy .go:has(.akr) .cn{vertical-align:-3px}#buy .go:has(.akr) .di{vertical-align:-5px;margin-top:-4px}
+#a.sir #all .aksek{padding:0 0 10px;margin-bottom:4px;border-bottom:1px solid #ff5b7455}#a.sir #all .aksek .rh h2{color:#ff8d9e}
+#bga{position:absolute;left:50%;top:0;transform:translateX(-50%);font-style:normal;font-size:12px;font-weight:600;padding:1px 8px;color:#fff;background:linear-gradient(180deg,#ff5b74,#d81f46 48%,#b9123a 50%,#e2345a);box-shadow:inset 0 1px 0 #ffffff80}#bga[hidden]{display:none}
+.cer{display:flex;gap:6px;align-items:stretch}.cer .cei{display:flex!important;flex-direction:row!important;align-items:center;gap:6px;flex:1 1 90px;min-width:0}.cei input{width:100%;min-width:0}.cer button{flex:none;padding:0 9px!important;font-size:13.5px;min-height:38px}#edo .ek2:has([data-ei=akod]) label{display:flex!important;flex-direction:row;align-items:center;gap:6px;font-size:13px}#edo .ek2:has([data-ei=akod]) input{flex:1;min-width:0}.cst{margin:0;font-size:13.5px;line-height:1.3;color:#cfd4df}.cst b{color:#fff}.ceo{color:#8fe3a8}.ces{color:#ffb08a}
+#uvb{position:absolute;left:50%;top:14px;transform:translateX(-50%);z-index:3;min-height:44px;padding:0 22px;border:1px solid #ffffff55;background:#17131c;color:#fff;font:500 16px Outfit,Arial,sans-serif}
+.gh.g4{""")
 open(sys.argv[2],'w',encoding='utf8').write(s)
