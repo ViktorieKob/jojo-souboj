@@ -82,3 +82,16 @@ Potřebují Python a Playwright s Chromiem, cesty mají taky napevno.
 2. Zvednout číslo verze na dvou místech: `VER` v `index.html` a soubor `verze.txt`. Musí být stejné, jinak hráči nedostanou aktualizaci.
 3. Pustit `testy/start.py`, commitnout a nahrát na `main`. Web se přepne za pár minut.
 4. Stejný `index.html` nahrát i do Claude.
+
+## Zpětná vazba z hraní po .95 (zatím nezačato, čeká na souhlas autorky)
+
+**Upřesnění vzhledu:** pozadí smí být 2D, ve všech světech. Ve 3D s efekty mají být herní rekvizity a vše na hracím poli. Nové 3D místnosti pro světy 2 až 17 se NEDĚLAJÍ. Malované (2D) rekvizity jsou hlavně ve světech 1 až 3, částečně 4 až 6.
+
+- **Dort v cíli je utopený v podlaze** ve 27 levelech s vyvýšeným koncem (`cilM` bere y = 0): 1-2, 1-4, 1-8, 3-4, 11-3, 13-2/3/5/8/9, 14-1/2/5/6/9, 15-4/8, 16-3/4/9, 17-1/2/3/4/5/7/8.
+- **Mravenec s kostkou nad hlavou** zásah odrazí (`zab1`, `kos1(o)>.7`). Hráč to bere jako chybu.
+- **Zvonečky** reagují nejasně, prověřit všechny.
+- **Bílý proud** (mléko, smývá polevu) není k poznání.
+- **Krabice na pásu:** kostrbaté nastupování.
+- **Svět 1:** skoro jen mravenci, přidat další nepřátele.
+- **Velká Metla:** yoyo v polevě se samo lepí na strop, souboj frustruje. Má být zábavný, ne těžší.
+- **Balíčky:** pořádné roztržení a vylétnutí věci.
