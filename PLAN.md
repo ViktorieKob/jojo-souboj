@@ -853,6 +853,16 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - **Další použité principy, neopakovat:** yoyo jako motor na řemeni, lití kovu do jedoucích forem, placka a plachtění, odstředivé misky, naprogramovaná plošina.
 - Zbývá: 106 až 110 a nový souboj s Kotlem Barbarem.
 
+## 2026.12.29.65: Strojovna hotová, levely 106 až 110
+
+- Level 106 Soukolí: švih do středu kolo připojí a vyklopí sedačky. Sousední kola se točí proti sobě, přesedá se tam, kde se potkají.
+- Level 107 Vlak: rozjede se s hráčem, píšťala na lokomotivě zvedá závory, pytle se přeskakují, v tunelu se musí být dole na vagónu. Po pádu vlak čeká ve stanici.
+- Level 108 Čtyři kapky: z louže čtyři kapky oleje, skok jednu setřese, zrezlý kloub jednu spotřebuje. Výtah, mosty a vrata na táhlech.
+- Level 109 Spojené písty: píst pod hráčem klesá a zvedá ostatní, kohout je zastaví. Nejvyšší poloha je omezená tak, aby z každého stavu vedla cesta dál.
+- Level 110 Kotel Barbar (110 životů): pět plátů, na každém šroub. Švihem se yoyo napojí a ovladačem ho vytočí po směru šipek, každý šroub bere 22. Uhlíky, od druhé části vlny páry, u posledního šroubu dva uhlíky naráz.
+- **Další použité principy, neopakovat:** přesedání mezi protiběžnými koly, jízda vlakem s píšťalou, skoky za kapky, spojené písty, rozšroubování bosse.
+- Od základu předělané: světy 1 až 11. Zbývá 12 Podmořský sál.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
