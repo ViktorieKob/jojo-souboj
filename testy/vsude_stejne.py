@@ -2,7 +2,7 @@
 import sys
 from playwright.sync_api import sync_playwright
 from PIL import Image
-t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("return{start:hraj,","window.EV=s=>eval(s);return{start:hraj,",1).replace("let lt=0;function loop(t)","window.J={G:s=>eval(s)};let lt=0;function loop(t)").replace("function provO(A,B,R,e,S){","function provO(A,B,R,e,S){window.PRV9=(window.PRV9||0)+1;window.PRS9=S.id||S.n;").replace("function rozpad(o,x,y){","function rozpad(o,x,y){window.ROZ9=(window.ROZ9||0)+1;").replace("requestAnimationFrame(loop);const dt=Math.min(.03,(t-lt)/1000||0)","if(window.ST_)return;requestAnimationFrame(loop);const dt=Math.min(.03,(t-lt)/1000||0)")
+t=open('/home/claude/jojo-souboj/index.html',encoding='utf8').read().replace("return{start:hraj,","window.EV=s=>eval(s);return{start:hraj,",1).replace("let lt=0;function loop(t)","window.J={G:s=>eval(s)};let lt=0;function loop(t)").replace("function provO(A,B,R,e,S,tk=e-.06,zp=0,zb=9,vl=0){","function provO(A,B,R,e,S,tk=e-.06,zp=0,zb=9,vl=0){window.PRV9=(window.PRV9||0)+1;window.PRS9=S.id||S.n;").replace("function rozpad(o,x,y){","function rozpad(o,x,y){window.ROZ9=(window.ROZ9||0)+1;").replace("requestAnimationFrame(loop);const dt=Math.min(.03,(t-lt)/1000||0)","if(window.ST_)return;requestAnimationFrame(loop);const dt=Math.min(.03,(t-lt)/1000||0)")
 open('/home/claude/jt/vs9.html','w').write(t);ch=0;I=[]
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader'])

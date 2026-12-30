@@ -1086,6 +1086,14 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.103: provázek vždycky vystřelí ven a vrátí se
+
+- Každý švih letí rovně od yoya, na konci se zastaví a vrátí se (`SVK9` = fáze, `svihKrok`). Bič už nejezdí od země nad hlavu a Kolotoč kolem yoya.
+- Druhy se liší efektem (`provaz.js`): Rovný hvězda, Lovec zaměřovač, Bič prásknutí, Kopí hrot, Skokan pružina, Kolotoč kruh. Bič a Kolotoč trefí na konci i okolo špičky (`SVR9`), Kolotoč si bez míření najde nejbližšího, Bič nejbližšího před sebou a nad sebou. Texty v obchodě upravené.
+- Provázek je lano (`vln9`): ven se vlní jemně, zpátky se povolí a vlny běží k yoyu. Efekty jedou po stejné vlně.
+- Barva na podlaze v Galerii zůstává, autorka ji schválila.
+- Zkouška `testy/svih_rovne.py`.
+
 ## 2026.12.30.102: propasti nejde přeskočit, šnek a mravenec na dvě trefy, bez stop na zemi
 
 - **Propasti s kroužkem** (levely 2, 15, 17, 20, 34) mají 24 m a tři kroužky za sebou, zbytek levelu je posunutý. Nejsilnější yoyo se všemi dovednostmi doletí nejvýš asi 22 m. Hlídá `testy/propasti.py` (šířky ve všech levelech; s čísly levelů zkouší přeskočení bez kroužků). U vah brání závora.
