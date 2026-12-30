@@ -16,10 +16,12 @@ with sync_playwright() as p:
                 for e in pg.evaluate("[...document.querySelectorAll('#ets [data-et],.ets [data-et]')].map(q=>q.dataset.et)"):
                     pg.click(f'.ets [data-et={e}]');pg.wait_for_timeout(120)
                     q=pg.evaluate("()=>{const e=document.querySelector('#edo');e.scrollLeft=60;const x=e.scrollLeft;e.scrollLeft=0;return[e.scrollWidth-e.clientWidth,x,e.scrollHeight-e.clientHeight]}")
+                    u=pg.evaluate("[...document.querySelectorAll('.bor>span,.bor>b')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.innerText)")
+                    if u:o.append(f'uříznuté {k}{e} {u}')
                     if q[0]>0 or q[1]>0:o.append(f'STRANA {k}{e} {q[0]}')
                     if e in'hof' and q[2]>0:o.append(f'výška {k}{e} +{q[2]}')
                     if L=='cs' and vw in(395,320) and e in'hof':
-                        if e=='h':pg.evaluate("()=>{const i=document.querySelectorAll('.apr input')[0];i.value=+i.max*.8;i.dispatchEvent(new Event('input',{bubbles:true}))}")
+                        if e=='h':pg.evaluate("()=>document.querySelector('[data-bo][data-bd=\"-1\"]:not(:disabled)').click()")
                         pg.wait_for_timeout(300);pg.screenshot(path='/tmp/v.png');I.append(Image.open('/tmp/v.png').convert('RGB'))
             print(vw,vh,L,o or 'vejde se vše');pg.close()
     print('chyby',er);h=max(i.height for i in I);o=Image.new('RGB',(sum(i.width+16 for i in I),h));x=0

@@ -19,3 +19,26 @@ let stM=null;const stI=y=>{stM??=stZ();const z=stM[y.id];if(!z)return-1;const b=
 stStit=y=>{const i=PL()?stI(y):-1;return i<0?'':`<em class="sti" style="--g:${stG(i)[2]}">${stS(i,14)}${ntx(STI[i][1])}</em>`};
 let stF=-1;const stRada=()=>PL()?`<div class="stf" role="group" aria-label="${ntx(['Vybrat yoya podle toho, v čem jsou dobrá','Pick yo-yos by what they are good at'])}"><button aria-pressed="${stF<0}" data-stf="-1">${ntx(['Vše','All'])}</button>${STI.map((q,i)=>`<button aria-pressed="${stF===i}" data-stf="${i}">${stS(i,16)}${ntx(q[1])}</button>`).join('')}</div>${stF>=0?`<p class="stp">${ntx(STI[stF][2])}</p>`:''}`:'';
 document.addEventListener('click',e=>{const b=e.target.closest('[data-stf]');if(!b)return;const A=$('#all'),y=A.scrollTop;stF=+b.dataset.stf===stF?-1:+b.dataset.stf;snd(500,.06);overview();A.scrollTop=Math.min(y,A.querySelector('.stf').offsetTop)});
+
+/* ---- body v editoru: v každé vzácnosti se dá dojít jen tam, kam dojdou yoya a provázky ve hře ----
+   [vzácnost][hodnota] = stupně. Yoyo: síla švihu, výška skoku, na bosse, srdíčka, nabití. Provázek: dosah v cm, brána, vymrštění */
+const BOT=[[
+[[1,2],[2.45,2.57,2.68],[9,12],[0,1],[9,8]],[[1,2],[2.4,2.6,2.78],[9,12,16],[0,1,2],[10,9,8,7]],[[1,2,3],[2.5,2.7,2.88],[10,13,17],[0,1,2],[10,9,8,7]],
+[[2,3],[2.6,2.8,2.98],[12,16,20],[0,1,2],[10,9,8,7]],[[2,3],[2.75,2.9,3.08],[14,17,20],[0,1,2],[10,9,8,7]],[[3,4],[3.15],[28,29],[1,2],[8]]],[
+[[175,190,205],[2,3],[1,1.15,1.3]],[[195,215,235],[2,3,4],[1.1,1.3,1.5]],[[215,240,270],[3,4,5],[1.1,1.3,1.5]],[[235,260,285],[4,5,6],[1.2,1.4,1.7]],[[250,260,270],[4,5],[1.4,1.55,1.7]],[[280,290],[5,6],[1.7,1.9]]]],
+BOL=[[3,6,7,6,6,1],[2,3,4,4,3,2]];
+function boH(j,r,i,n){const A=BOT[j][r][i];return A[cl(n|0,0,A.length-1)]}
+/* nejvýš tolik bodů, kolik vzácnost dovolí */
+function boC(b,r,j){let z=BOL[j][r];return BOT[j][r].map((A,i)=>{const n=cl(b[i]|0,0,Math.min(A.length-1,z));z-=n;return n})}
+function boVyb(y,v){const L=(sv.own[y.id]||1)-1,h=i=>boH(0,y.r,i,y.bo[i]);v.ks=h(0)+(y.pas==='free'?1:0);v.j=Math.sqrt(h(1)*68*YO1);v.st=h(3)+(y.pas==='life'?1:0);v.nb=Math.max(4,h(4)-Math.round(L*.7));return v}
+const boBl=(A,v)=>A.reduce((m,a,i)=>Math.abs(a-v)<Math.abs(A[m]-v)-1e-6?i:m,0);
+/* body návrhu, i takového, co je ještě nemá: nejbližší stupeň */
+function boZ(o){if(o.typ==='s')return[o.cm,o.pev,o.pru].map((v,i)=>boBl(BOT[1][o.r][i],v));if(o.bo)return o.bo.slice();const y=edY(),v=SK_().vyb(y,SBY.bavlna);return[v.ks-(y.pas==='free'?1:0),v.j*v.j/68/YO1,v.ud,v.st-(y.pas==='life'?1:0),v.nb].map((v,i)=>boBl(BOT[0][o.r][i],v))}
+const boS=(b,r)=>{b=boC(b,r,1);return{cm:boH(1,r,0,b[0]),pev:boH(1,r,1,b[1]),pru:boH(1,r,2,b[2])}};
+function boDej(o,b){if(o.typ==='s')Object.assign(o,boS(b,o.r));else{o.bo=boC(b,o.r,0);o.h={}}}
+function boLos(r,j){const b=BOT[j][r].map(()=>0);for(let z=BOL[j][r],k=0;z>0&&k<99;k++){const i=Math.random()*b.length|0;if(b[i]<BOT[j][r][i].length-1){b[i]++;z--}}return b}
+function boKlik(o,i,d){const j=o.typ==='s'?1:0,b=boZ(o),z=BOL[j][o.r]-b.reduce((a,c)=>a+c,0);if(d>0&&z<=0)return;b[i-1]=cl(b[i-1]+d,0,BOT[j][o.r][i-1].length-1);edZ=1;boDej(o,b);if(j)epMeni();else{naCenu(o);edSt9()}}
+function boPan(j){const o=j?EP:ED,T=BOT[j][o.r],b=boZ(o),z=Math.max(0,BOL[j][o.r]-b.reduce((a,c)=>a+c,0)),v=SK_().vyb(j?BY[sv.eq]:edY(),j?epS():SBY[sv.es]),
+ G9=j?GEM.hs:[0,1,2,3].map(stG).concat([['Nabití','Charge','#ffcf5a',GK.hvez]]),N=j?SKJ[1]:[...SKJ[0],['Nabití','Charge']],
+ H=j?SKHS.map(([,h,u])=>(u==='×'?'×':'')+skCis(h(v),1)+(u===' s'?u:u===' yo'?'\u00a0yo':'')):[SKH[0],SKH[2],SKH[4],SKH[5]].map(([,h,u])=>skCis(h(v),u===0?0:1)).concat(v.nb);
+ return`<div class="bok"><span>${ntx(['Každá vzácnost má svůj počet bodů.','Each rarity has its own number of points.'])}</span><span>${ntx(['Zbývá','Left'])} <b>${z}/${BOL[j][o.r]}</b></span></div><div>${T.map((A,i)=>{const q=G9[i],m=A.length-1,B=(d,t,x)=>`<button data-bo="${i+1}" data-bd="${d}" aria-label="${ntx(N[i])} ${t}" ${x?'disabled':''}>${t}</button>`;return`<div class="bor" style="--g:${q[2]}"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${q[2]}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${q[3]}"/></svg>${ntx(N[i])}</span>${m?B(-1,'−',b[i]<=0)+`<i>${A.slice(1).map((_,k)=>`<s class="${k<b[i]?'on':''}"></s>`).join('')}</i>`+B(1,'+',b[i]>=m||z<=0):`<em>${ntx(['Vždycky nejvyšší','Always the highest'])}</em>`}<b>${H[i]}</b></div>`}).join('')}</div>`}

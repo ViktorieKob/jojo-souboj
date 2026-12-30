@@ -1006,6 +1006,15 @@ Zákon světa: film běží, jak chceš ty.
 - Level 3: kdo zeď přeskočil bez čokolády, zůstal před zavřenou bránou. Brána se teď otevře i jemu.
 - Zkouška `testy/detail_vejde.py`: detail všech yoyí a provázků, česky i anglicky, čtyři velikosti.
 
+## 2026.12.30.78: editor s body
+
+- Hodnoty v editoru jsou stejné jako v detailu: síla švihu, výška skoku, na bosse, srdíčka a k tomu nabití speciálu. Provázek má dosah, bránu a vymrštění. Přidává a ubírá se tlačítky plus a minus.
+- Každá vzácnost má svůj počet bodů (`BOL`): yoya 3, 6, 7, 6, 6, 1 a provázky 2, 3, 4, 4, 3, 2. Stupně (`BOT`) nejdou přes nejlepší yoyo a provázek stejné vzácnosti.
+- Body se ukládají v návrhu jako `bo`. Starší návrhy a původní yoya bez bodů mají hodnoty jako dřív, dokud se jim v editoru nezmění hodnota, tvar, materiál nebo vzácnost.
+- Tvar mění jen vzhled. Materiál rozhoduje o druhém skoku.
+- Magnet nejde dát zároveň jako speciál i jako stálou schopnost. Kostka limit dodržuje.
+- Zkouška `testy/editor_body.py`.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
