@@ -28,7 +28,7 @@ function edCena(){const o=OB();if(jeU(o)&&jeOdm(zakl(o.id))||o.id==='start'||o.o
  <div class="ekr"><span>${ntx(['Akce','Sale'])}</span><div class="vb r2"><button data-akc="0" aria-pressed="${!a}">${tt('Ne')}</button><button data-akc="1" aria-pressed="${!!a}">${ntx(['Zlevnit','Lower the price'])}</button></div></div>${a?`<div class="ekr"><span>${ntx(['Nová cena','New price'])}</span><div class="cer"><label class="cei">${I}${edIn('akp',a.p)}</label>${[20,30,50].map(n=>`<button data-akp="${n}">−${n} %</button>`).join('')}</div></div><div class="ekr ek2"><label>${tt('Od')}<input type="date" data-ei="akod" value="${a.od}"></label><label>${tt('Do')}<input type="date" data-ei="akdo" value="${a.do}"></label></div><p class="cst" id="akst">${akStav(o)}</p>`:''}`}
 function akZl(o,n){const v=ceTed(o)*(1-n/100);return Math.max(1,o.ob===2?Math.round(v):v>=20?kulC(v):Math.round(v))}
 function akPlus(n){const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
-function akKlik(o,d){edZ=1;keS.z=null;if(d.akp&&o.ak)o.ak.p=akZl(o,+d.akp);else if(d.akc==='0')delete o.ak;else if(d.akc==='1'&&!o.ak)o.ak={p:akZl(o,30),od:dnes(),do:akPlus(7)}}
+function akKlikE(o,d){edZ=1;keS.z=null;if(d.akp&&o.ak)o.ak.p=akZl(o,+d.akp);else if(d.akc==='0')delete o.ak;else if(d.akc==='1'&&!o.ak)o.ak={p:akZl(o,30),od:dnes(),do:akPlus(7)}}
 /* psaní do políček: 1 = vyřízeno tady */
 function akIn(o,k,v){if(o.ak){if(k==='akod')o.ak.od=v;else if(k==='akdo')o.ak.do=v;else if(k==='akp'){const n=parseInt(v);if(n>0)o.ak.p=Math.min(n,99999)}}ceObnov(o);return/^ak/.test(k)}
 function ceObnov(o){const a=$('#cst'),b=$('#akst');if(a)a.innerHTML=ceStav(o);if(b)b.innerHTML=akStav(o)}

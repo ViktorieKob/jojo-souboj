@@ -7,7 +7,7 @@ const darPo=()=>Object.values(skS().l||{}).some(q=>q&&q[0]>0)||sv.lv>1||sv.best>
  darZn=()=>{if(!DAR1)return;if(!darPo())sv.nv9=1;else if(sv.nv9){if(!skS().be.s901)skS().be.s903=1;sv.nv9=0;save()}},
  darPr=n=>{darZn();sv.nv9=0;darN=n},
  darOba=f=>{for(const o of[sv,sv.bk])if(o)f(o)};
-function darTik(){if(scr!=='menu'||!PL()||sv.np||!$('#card').hidden||!$('#dar').hidden||document.hidden)return;if(acc&&cloud!=='ok')return;darZn();const B=skS().be;
+function darTik(){if(scr!=='menu'||!PL()||sv.np||/* při testování má hra jen zkušební příznaky a dárek by se rozdal znovu */sv.bk||!$('#card').hidden||!$('#dar').hidden||document.hidden)return;if(acc&&cloud!=='ok')return;darZn();const B=skS().be;
  if(acc&&!B.s902){B.s902=1;darOba(o=>{o.coins=(o.coins||0)+500});sv.ar.z+=5;save();return darOkno('r')}
  if(DAR1&&!B.s901&&!B.s903&&darPo()&&(acc||!lget('yoyo-dar'))){B.s901=1;lset('yoyo-dar',1);addPk('krabicka');addPk('stribro');darOkno('s')}}
 function darOkno(k){const e=$('#dar'),r=k==='r',n=darN;darN=0;

@@ -23,13 +23,13 @@ def most(r):
         except AssertionError as e:print('SQL',f,str(e)[:300]);return r.fulfill(status=400,json={'code':'SQL'})
         return r.fulfill(body=o,content_type='application/json')
     if u.startswith('https://test.github.io/yoyo/'):
-        return r.fulfill(body='2026.12.30.107' if 'verze.txt' in u else t,content_type='text/html')
+        return r.fulfill(body='2026.12.30.109' if 'verze.txt' in u else t,content_type='text/html')
     r.abort()
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);S=[]
     def hrac(n,ex="",w=852,h=393):
         c=b.new_context(viewport={'width':w,'height':h},device_scale_factor=1.5);pg=c.new_page();pg.set_default_timeout(9000);pg.er=[];pg.on('pageerror',lambda e:'audio data' in str(e.message) or pg.er.append((str(e.message)+' '+str(e.stack))[:400]));pg.on('console',lambda m:m.type=='error' and m.text and 'net::' not in m.text and pg.er.append(m.text[:300]));c.route('**/*',most)
-        pg.add_init_script("if(!localStorage.jojo7){localStorage.setItem('yoyo-ucet',JSON.stringify(%s));localStorage.setItem('jojo7',JSON.stringify({ver:4,auk:1,sk:{v:2,be:{s901:1,s902:1},l:{1:[30,3,0,20],2:[20,2,0,20]}}%s}))}"%(json.dumps({'id':U[n]['id'],'k':U[n]['token'],'m':n}),ex))
+        pg.add_init_script("if(!localStorage.jojo7){localStorage.setItem('yoyo-ucet',JSON.stringify(%s));localStorage.setItem('jojo7',JSON.stringify({ver:4,auk:1,aid:'%s',sk:{v:2,be:{s901:1,s902:1},l:{1:[30,3,0,20],2:[20,2,0,20]}}%s}))}"%(json.dumps({'id':U[n]['id'],'k':U[n]['token'],'m':n}),U[n]['id'],ex))
         pg.goto('https://test.github.io/yoyo/',wait_until='commit');E=lambda s:pg.evaluate("s=>J.G(s)",s);pg.wait_for_function("window.J&&J.G(\"cloud==='ok'\")",timeout=20000);pg.wait_for_timeout(1500);S.append((n,pg));return pg,E
     def f(pg,n):
         if SN:pg.wait_for_timeout(1300);pg.screenshot(path=f'{SN}/poz_{n}.png')

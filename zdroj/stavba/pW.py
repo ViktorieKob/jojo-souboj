@@ -416,7 +416,7 @@ r("['o','Schopnosti'],['g','Kde'],['u','Jméno']].map(","['o','Schopnosti'],['a'
 r("['f','Vlastnost'],['g','Kde'],['u','Jméno']]","['f','Vlastnost'],['a',ceTab()],['g','Kde'],['u','Jméno']]")
 r("<label class=\"ekv\">${tt('Cena')}${o.ob===1?edIn('p',o.p):edIn('di',o.di,4)}</label><button data-vb=\"au\" data-v=\"1\" aria-pressed=\"${!!o.au}\">${tt('Sama')}</button>","")
 r("if(o&&d.ei){edZ=1;keS.z=null;","if(o&&d.ei){edZ=1;keS.z=null;if(/^ak/.test(d.ei))return void akIn(o,d.ei,t.value);setTimeout(()=>ceObnov(o));")
-r("function spol(d){const o=OB();if(!o)return false;const u=()=>{snd(500,.05);uiO();return true};","function spol(d){const o=OB();if(!o)return false;const u=()=>{snd(500,.05);uiO();return true};if(d.akc!==undefined||d.akp){akKlik(o,d);return u()}")
+r("function spol(d){const o=OB();if(!o)return false;const u=()=>{snd(500,.05);uiO();return true};","function spol(d){const o=OB();if(!o)return false;const u=()=>{snd(500,.05);uiO();return true};if(d.akc!==undefined||d.akp){akKlikE(o,d);return u()}")
 # zaseknuté načítání se zachrání samo: chyba při startu nebo dlouhé čekání stáhne čerstvou hru, podruhé nabídne tlačítko
 r("},40)}</script>","},40);/* záchrana */const W=/github\\.io$/.test(location.hostname),H=()=>document.getElementById(\"a\").classList.contains(\"hot\"),Z=async()=>{try{await fetch(location.pathname,{cache:\"reload\"})}catch(e){}location.replace(location.pathname+\"?v=\"+Date.now())};let bz=0;const X=()=>{if(bz||H())return;bz=1;let k=0;try{k=+sessionStorage.uvz||0;sessionStorage.uvz=k+1}catch(e){k=1}if(W&&!k)return Z();let L=\"cs\";try{L=JSON.parse(localStorage.getItem(\"jojo7\")||\"{}\").lang||L}catch(e){}const b=document.createElement(\"button\");b.id=\"uvb\";b.textContent=L===\"en\"?\"Load again\":\"Načíst znovu\";b.onclick=()=>W?Z():location.reload();p.after(b)};addEventListener(\"error\",e=>{if(e.message&&!H())setTimeout(X,1500)});addEventListener(\"DOMContentLoaded\",()=>setTimeout(X,9000))}</script>")
 r(".gh.g4{",""".aks{color:#a7adbb;text-decoration:line-through;text-decoration-color:#ff7b86;margin-right:5px;font-weight:400}.akb{display:inline-block;font-style:normal;font-size:12px;font-weight:600;line-height:1.2;padding:2px 7px;color:#fff;background:linear-gradient(180deg,#ff5b74,#d81f46 48%,#b9123a 50%,#e2345a);box-shadow:inset 0 1px 0 #ffffff80;white-space:nowrap}
@@ -727,4 +727,28 @@ r("${TS.some(q=>sv.tu[q[0]])||sv.tu.e?`<button data-a=\"tcard\"","${TS.some(q=>s
 r("<p id=\"cm\" class=\"sm\" role=\"status\"></p>","<p id=\"cm\" class=\"sm\" role=\"status\"></p>${sv.tu.e?`<button data-dl=\"ve\" style=\"width:100%;margin-top:4px\">${ntx(['Vypnout editor','Turn the editor off'])}</button>`:''}")
 r("if(TS.some(q=>sv.tu[q[0]])||sv.tu.e)testCard()","if(TS.some(q=>sv.tu[q[0]])||sv.tu.o)testCard()")
 r("${tt('Vypnout všechno a hrát normálně')}</button>`:''}","${tt('Vypnout všechno a hrát normálně')}</button>`:''}<button data-dl=\"vt\">${ntx(['Zamknout Testování','Lock Testing'])}</button>")
+# zadané kódy patří účtu, ne zařízení
+r("function napoj(){if(sv.aid&&","function napoj(){if(sv.aid!==acc.id)dlTu(sv.aid,acc.id);if(sv.aid&&")
+r("konec();sv.aid=null;sv.bk=sv.np=null;","dlTu(sv.aid,'');konec();sv.aid=null;sv.bk=sv.np=null;")
+# generátor: level jen do posledního hotového (17 světů = 170), názvy anglicky nebo česky podle přepínače
+r("const naCenu=","const lvMx=()=>{try{return SKW.filter(s=>s.l).length*SKN||170}catch{return 170}},lvLos=r=>Math.max(1,Math.round(lvMx()*rnd(...[[.01,.15],[.05,.3],[.2,.5],[.35,.7],[.55,.88],[.75,1]][r])));\nconst naCenu=")
+r("n(o.lvl,1,1000,1)","n(o.lvl,1,lvMx(),1)",4)
+r("smz:0,lvl:Math.max(1,Math.round(CENA[r][1]*rnd(.8,1.6)))","smz:0,lvl:lvLos(r)")
+r("lvl:Math.max(1,Math.round(CENP[r][1]*rnd(.8,1.6)))","lvl:lvLos(r)")
+r("{p:99999,di:9999,lvl:1000,on:1000}[d.ei]","{p:99999,di:9999,lvl:lvMx(),on:o.om===2?lvMx()/SKN:lvMx()}[d.ei]")
+r("const nahJm=()=>{const k=druhO(OB()),e=en?1:0,","const jmEn=()=>lget('yoyo-jm-cs')!==1,nahJm=()=>{const k=druhO(OB()),en=jmEn(),e=en?1:0,")
+r("aria-label=\"${tt('Náhodné jméno')}\">${KOSTKA}</button></div>","aria-label=\"${tt('Náhodné jméno')}\">${KOSTKA}</button><button data-e=\"jmjaz\" aria-label=\"${ntx(['Jazyk náhodných jmen','Language of random names'])}\">${jmEn()?'EN':'CZ'}</button></div>")
+r("if(d.e==='kostka'){","if(d.e==='jmjaz'){poleO();lset('yoyo-jm-cs',jmEn()?1:null);const m9=jmEn()?ntx(['Kostka teď háže anglická jména.','The dice now rolls English names.']):ntx(['Kostka teď háže česká jména.','The dice now rolls Czech names.']);uiO();snd(500,.06);edSay(m9);return true}\n if(d.e==='kostka'){")
+r(".ejm{display:grid;grid-template-columns:1fr 54px;",".ejm{display:grid;grid-template-columns:1fr 54px 54px;")
+# náhled před levelem byl rozmazaný: malý obrázek novinky nechal celou scénu na 256 bodech. Scéna si velikost drží sama
+r("function velikost(w,h){const a=","function velikost(w,h){velK(w,h)}\nfunction velK(w,h){const a=")
+r("function obr(z,q,zn,S,ya){velikost(S,S);","function obr(z,q,zn,S,ya){velK(S,S);")
+r("c=BI,s=1,y=.62){velikost(S,S);","c=BI,s=1,y=.62){velK(S,S);")
+r("function kresli(dt){FR=[];GW=[];","function kresli(dt){{const d9=ostr();velK(W*d9,H*d9)}FR=[];GW=[];")
+# obchod: vestavěná yoya a provázky chtěly level až 1000, hotových je 170
+r("LR=[[1,80],[8,200],[25,380],[60,560],[120,780],[250,1000]]","LR=[[1,40],[5,70],[15,100],[30,130],[55,155],[80,170]]")
+# nové v obchodě po dohraném levelu
+r("function skKonec(r){const o=skS(),","function skKonec(r){const nvP=nvK(),o=skS(),")
+r("if(!free()&&co)sv.coins+=co;save();","if(!free()&&co)sv.coins+=co;nvNa(nvP);save();")
+r("#dar .dy{","#dar .nvb{width:min(90%,340px)!important}#dar .nvp{display:inline-flex;align-items:center;gap:5px;margin-left:14px;color:#fff}#dar .nvc{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}#dar .nvc button{width:58px;min-height:52px;height:52px;padding:2px;margin:0;display:grid;place-items:center}#dar .nvc canvas{width:50px!important;height:44px;margin:0!important;filter:none;animation:none}#dar .dy{")
 open(sys.argv[2],'w',encoding='utf8').write(s)

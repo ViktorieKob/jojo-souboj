@@ -1086,6 +1086,16 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.109: zadané kódy patří účtu
+- Kód zadaný na účtu platí jen pro něj (`dlTu`, `yoyo-tu-<id>`). Při přepnutí nebo odhlášení se odemčené věci schovají a s účtem se vrátí. Pamatuje se to v zařízení, na jiném telefonu se kód zadá jednou znovu.
+
+- **Editor:** kostka háže jména anglicky, tlačítko EN/CZ vedle ní to přepne (`jmEn`). Level pro obchod i odměnu je nejvýš počet hotových levelů (`lvMx`, teď 170), kostka ho volí podle vzácnosti (`lvLos`). Zkouška `testy/editor_generator.py`.
+
+- **Náhled před levelem byl rozmazaný:** `obr`/`kus` přepnuly společné plátno na 256 bodů a scéna v něm zůstala. První náhled si navíc bral šířku z menu. Teď si `kresli` bere skutečnou velikost okna v každém snímku. Zkouška `testy/nahled_ostry.py`.
+- **Nové v obchodě** (`zdroj/novinky.js`): po dohraném levelu okénko s tím, co se odemklo ke koupi, s cestou rovnou na detail. Vestavěná yoya a provázky mají level nejvýš 170 (dřív až 1000, polovina nešla nikdy koupit). Zkouška `testy/novinky.py`.
+- **Honička nešla z menu pustit** (od .82): funkce `akKlik` byla ve hře dvakrát, akce v obchodě přebily Honičku. „Co je venku" se s kódem tvůrkyně neotevřelo. Zkouška `testy/tlacitka_menu.py` proklepe menu a hlídá dvojitá jména funkcí.
+- Dárek za registraci se při zapnutém testování přičítal znovu, opraveno.
+
 ## 2026.12.30.108: zadané kódy jdou zase vypnout
 - Nastavení má u odemčeného editoru tlačítko „Vypnout editor", Testování má „Zamknout Testování". Opraveno: s kódem tvůrkyně se Testování z Nastavení podruhé neotevřelo. Zkouška `testy/testovani_kod.py`.
 
@@ -1094,7 +1104,7 @@ Zákon světa: film běží, jak chceš ty.
 
 ## 2026.12.30.106: kód k přehledu přes Hesla v iPhonu
 - Okno kódu je teď opravdový formulář s políčkem na heslo (`new-password`), takže telefon nabídne silné heslo a uloží ho pod jménem „YOYO přehled". Na jiném účtu stačí do Tajného kódu napsat `přehled` a otevře se okno, které Hesla vyplní. Napsat kód rovnou do Tajného kódu jde dál.
-- Tlačítka „Co je venku“ a „Kód k přehledu hráčů“ odemyká vlastní tajný kód (`tu.o`), editorový kód je neukáže. **Bez zadaného kódu hráč vidí v Nastavení jen políčko na kód.** Odemčení patří zařízení, ne účtu (tak to autorka chce). Uložit cokoliv může stejně jen účet tvůrkyně, to hlídá databáze. Zkouška `testy/testovani_kod.py`.
+- Tlačítka „Co je venku“ a „Kód k přehledu hráčů“ odemyká vlastní tajný kód (`tu.o`), editorový kód je neukáže. **Bez zadaného kódu hráč vidí v Nastavení jen políčko na kód.** Od .109 patří odemčení účtu. Uložit cokoliv může stejně jen účet tvůrkyně, to hlídá databáze. Zkouška `testy/testovani_kod.py`.
 
 ## 2026.12.30.105: pozvánky do editoru, došlé návrhy a přehled hráčů
 - Kód `zdroj/dilna.js`, databáze `supabase/10_yoyo_pozvanky.sql` (jen nové tabulky a funkce). Obrazovky používají rozložení editoru. `edM`: '' běžný editor, 'h' pozvaný hráč, 's' přehled, 'd' úprava došlého návrhu.
