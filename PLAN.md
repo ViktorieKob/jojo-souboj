@@ -1086,6 +1086,13 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.89: nový vzhled levelu 1 a sbírání podle světa
+
+- **Level 1 (schváleno autorkou podle ukázky):** 3D noční cukrárna, lesklá podlaha s odrazy, houpající se lampy, pára z pece, rozpad mravence na kousky (`zdroj/kulisy1.js`, zapíná `N1()`). Platí i v ukázce před levelem a ve zkušebně. Ostatní levely mají zatím starý vzhled.
+- **Sbírání (všech 17 světů):** bonbon se rozbalí a obal odletí, pralinka praskne a vyteče karamel. Každý další svět má vlastní (tabulka `SBA` v `zdroj/sber.js`): mince, noty, barva, jeřáb odletí, kolečka, led, neon, listí, střepy, šrouby, bubliny, káva, světlušky, uhlíky, hvězdy, popcorn.
+- Zlatý kousek se rozletí na skutečné střípky svého modelu a yoyo je nasaje. Tajný předmět a srdíčko yoyo obletí a vletí do něj.
+- Počty, dosah ani odměny se nezměnily. Zkoušky: `testy/sbirani_svety.py` (volitelně snímek všech světů), `testy/vsude_stejne.py`.
+
 ## 2026.12.30.88: každý provázek vystřelí jinak
 
 - `zdroj/provaz.js`: tvar podle druhu (rovný švih, Lovec, Bič, Kopí, Skokan, Kruh), částice podle materiálu (blesk, plamínky, vločky, perly, rosa, pěna, svatozář, neon, třpyt a další), barvy z provázku. Ukáže se při švihu i při chycení kruhu.

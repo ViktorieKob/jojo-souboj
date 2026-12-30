@@ -1,6 +1,6 @@
 # Kde se skončilo a jak pokračovat
 
-Stav k 30. 12. 2026, 14:30. Venku je verze **2026.12.30.88**. Hotové jsou body 1 až 8, pokračuje se bodem 9 nebo 10.
+Stav k 30. 12. 2026, večer. Venku je verze **2026.12.30.89**. Hotové jsou body 1 až 8, pokračuje se bodem 9 nebo 10.
 Plán a historie verzí jsou v `PLAN.md`. Hra je teď plošinovka na šířku, 17 světů po 10 levelech. `README.md` popisuje starší podobu.
 
 ## Požadavky od prvního hráče
@@ -37,7 +37,7 @@ Autorka schválila tohle pořadí.
    - **Zdarma ho nedostane nikdo automaticky, ani autor.** Autorka při vydání sama vybere hráče, kteří ho dostanou, a můžou to být i jiní než autor. Jinak by si někdo navrhl nejlepší yoyo a hned ho měl.
    - Všechno hlídá databáze, ne jen hra.
 10. **Přehled hráčů jen pro autorku.** Ikona vedle editoru po zadání kódu. Data ale pustí databáze jen účtu s právem tvůrkyně, samotný kód nestačí. Hráčům to napsat u založení účtu.
-11. **Nový vzhled levelů a zásahů.** UKÁZKA levelu 1 je hotová ve větvi `ukazka-level1`, do hry (main) jde až po schválení autorkou. Kód `zdroj/kulisy1.js`, zapíná ho `N1()`.
+11. **Nový vzhled levelů a zásahů.** Level 1 HOTOVÝ (.89, autorka schválila). Dál zbytek světa 1 (levely 2 až 10) a sladit kreslené kulisy cukrárny v menu, na mapě, ve sbírce a po výhře. Kód `zdroj/kulisy1.js`, zapíná ho `N1()`.
     Potom svět 2, další světy až bude spokojená. Yoya a postavy se nemění, ostatní levely zatím zůstávají.
     Pozadí má světlo předpočítané (`zapec1`) a dostavuje se za jízdy (`kulS`), jinak by se hra sekala.
 
