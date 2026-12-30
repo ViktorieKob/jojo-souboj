@@ -916,7 +916,28 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Když švih míří na věc ze zahrady, nespustí se přitom žádná jiná dovednost.
 - Zkoušky: hráčský robot s třemi yoyi projde levely 131 až 139, Krtka porazí za 24 až 34 vteřin, náraz do všech věcí bez nálezu, ukázky, obrazovky a tabulky postav v pořádku.
 
+## 2026.12.30.71: svět 15, Sopka, levely 141 až 150
+
+Zákon světa: láva tuhne tam, kde nejsi.
+
+- 141 Kůra: deska na lávě roste, když na ní nikdo není, a pod yoyem taje. Střídáním dvou desek se dá vylézt nahoru.
+- 142 Dupni: dopad z výšky zatřese horou. Čím vyšší pád, tím vzdálenější krápníky spadnou do lávy a stojí v ní jako kameny.
+- 143 Kouřové kroužky: proletíš kroužkem a poslouchá tě směr, kterým míří.
+- 144 Srážka desek: švihem posouváš zemské desky. Kde se srazí, vyroste hora, kde se rozejdou, je průrva.
+- 145 Lávové bubliny: spojíš dvě v jednu, větší vystoupá výš.
+- 146 Mlok jde domů: ohnivzdorný mlok jde pořád dopředu a otvírá cestu. Švihem ho otočíš.
+- 147 Balvan: valí se za tebou. Schovej se do výklenku a nech ho prorazit cestu.
+- 148 Doutnák: jiskra běží po šňůře k náložím. Stihni stát na poklopu, až dorazí.
+- 149 Fénixovo vejce: hodíš vejce, skočíš do lávy a znovu se narodíš tam, kde vejce leží.
+- 150 Magma (110 života): polyká, co na ni padá. Žhavé kameny odpaluješ, studené jí necháš, až ztuhne.
+- Dovednost Žhavý kotouč: vteřina plné jízdy yoyo rozžhaví, první nepřítel se o něj popálí.
+- Yoyo Láva za svět, Obsidián v obchodě, provázek Žhavý drát. Nepřátelé Krab Žhavák, Uhlík Skokan, Netopýr Popelka.
+- Sbírají se uhlíky, zlaté krystaly a zkameněliny. Dotyk lávy bere srdíčko hned u hladiny a vrací k vlajce.
+- Magma: červené kruhy ukazují, kam plivanec dopadne. Testovací robot ji devětkrát z devíti porazil za 41 až 59 vteřin.
+- Zkoušky: hráčský robot se třemi yoyi projde levely 141 až 149, náraz do všech věcí bez nálezu, celá sada testy/vse.sh bez pádu programu.
+- Ověřeno i ze světa 14: všechny zlaté čtyřlístky v levelech 134 a 139 se dají sebrat.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
-- Svět 15, Sopka: návrh deseti úplně nových úkolů, pak stavba.
+- Svět 16: návrh deseti úplně nových úkolů, pak stavba (téma podle rozpisu světů).
