@@ -23,7 +23,7 @@ def most(r):
         except AssertionError as e:print('SQL',f,str(e)[:300]);return r.fulfill(status=400,json={'code':'SQL'})
         return r.fulfill(body=o,content_type='application/json')
     if u.startswith('https://test.github.io/yoyo/'):
-        return r.fulfill(body='2026.12.30.106' if 'verze.txt' in u else t,content_type='text/html')
+        return r.fulfill(body='2026.12.30.107' if 'verze.txt' in u else t,content_type='text/html')
     r.abort()
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=swiftshader','--enable-unsafe-swiftshader']);S=[]
@@ -40,6 +40,8 @@ with sync_playwright() as p:
         A,Ea=hrac('Anna');Ev("rpc('yoyo_kod_nastav',{token:acc.k,kod:'zkusebnikod77'}).then(dlNacti)");V.wait_for_timeout(800);Ev("dlSpr()");V.wait_for_timeout(1200)
         # pozvánka
         V.click('[data-dl=tab][data-id=z]');V.click('[data-dl=pn]');V.fill('#dlj','Anička');V.click('[data-dl=pl]');V.click('[data-dl=pv]');V.wait_for_timeout(1500);K=V.inner_text('.kd');ok(len(K)==16,'kód pozvánky',len(K));f(V,'pozvanka');V.click('#card [data-dl=zav]');f(V,'pozvanky')
+        V.click('[data-dl=pn]');ok(V.locator('[data-dl=pv1]').count()==3 and V.locator('#dlj').is_visible(),'nová pozvánka nabízí ostatní hráče');f(V,'vyber0');V.locator('[data-dl=pv1]',has_text='Nova').click();ok(not V.locator('#dlj').is_visible() and V.inner_text('#dlg')=='Pozvat','po výběru se zve přímo');f(V,'vyber1');V.click('#dlg');V.wait_for_timeout(1800);ok(V.locator('.dlr>button').count()==2,'pozvánka je v seznamu')
+        N,En=hrac('Nova');N.wait_for_timeout(1500);ok('pozvánku do editoru' in N.inner_text('#card') and En("!$('#ned').hidden"),'pozvaný dostane oznámení a editor bez kódu');N.click('#card [data-dl=zav]');N.wait_for_timeout(1800);ok(En("$('#card').hidden"),'oznámení jen jednou');S.pop()[1].context.close()
         kod(A,'YOYO-22222-22222');ok('neplatí' in A.inner_text('#cm'),'vymyšlená pozvánka neplatí');kod(A,K);f(A,'prijeti');ok(Ea("!$('#card').hidden&&!$('#ned').hidden"),'hráč dostal editor');A.click('[data-dl=ed]');A.wait_for_timeout(900);f(A,'prazdno')
         ok(A.locator('#edp [data-eo],#edp [data-en],#edp [data-ek]').count()==0,'cizí yoya ani jiné druhy nevidí')
         def navrh(j):
@@ -60,7 +62,7 @@ with sync_playwright() as p:
         B,Eb=hrac('Borek');B.wait_for_timeout(2500);f(B,'dar');ok(Eb("!$('#dar').hidden&&Object.keys(sv.own).some(k=>k.startsWith('n_'))"),'Borek dostal dárek');B.click('[data-dl=dhr]');B.wait_for_timeout(1200);ok(Eb("sv.eq.startsWith('n_')&&$('#dar').hidden"),'a hraje s ním');Eb("vOpen()");f(B,'vystavka')
         Ea("go('menu');dlT=-1e9;vitrina()");A.wait_for_timeout(3500);ok(Ea("$('#dar').hidden&&!Object.keys(sv.own).some(k=>k.startsWith('n_'))"),'autorka návrhu ho sama nedostala')
         # zrušení
-        Ev("go('menu')");V.click('#nspr');V.wait_for_timeout(1500);V.click('[data-dl=tab][data-id=z]');V.locator('.dlr>button').click();V.click('[data-dl=pr]');V.wait_for_timeout(1800);Ea("dlT=-1e9");A.wait_for_timeout(2500);ok(Ea("$('#ned').hidden"),'po zrušení pozvánky editor zmizí')
+        Ev("go('menu')");V.click('#nspr');V.wait_for_timeout(1500);V.click('[data-dl=tab][data-id=z]');V.locator('.dlr>button',has_text='Anna').click();V.click('[data-dl=pr]');V.wait_for_timeout(1800);Ea("dlT=-1e9");A.wait_for_timeout(2500);ok(Ea("$('#ned').hidden"),'po zrušení pozvánky editor zmizí')
     else:
         N,En=hrac('Nova');ok(not En("!$('#ned').hidden||!$('#nspr').hidden"),'běžný hráč nevidí editor ani přehled');ok(Ev("$('#nspr').hidden"),'tvůrkyně bez kódu přehled nevidí')
         # kód

@@ -38,6 +38,11 @@ insert into vys select 'dar došel jen jemu',public.yoyo_moje_dilna(pg_temp.tk('
 insert into vys select 'cizí nevidí Aniny návrhy',public.yoyo_moje_dilna(pg_temp.tk('B'))->'navrhy'='[]';
 select pg_temp.z('zrušit pozvánku',public.yoyo_pozv_zmen(pg_temp.tk('V'),(public.yoyo_dilna(pg_temp.tk('V'))->'pozvanky'->0->>'id')::uuid,9,true),null);
 select pg_temp.z('po zrušení neposlat',public.yoyo_posli_navrh(pg_temp.tk('A'),'n_aaaaaa3',(pg_temp.tk('d'))::jsonb),'NESMI');
+-- pozvání hráčů s účtem
+select pg_temp.z('cizí nepozve přímo',public.yoyo_pozv_hracum(pg_temp.tk('B'),array[gen_random_uuid()],1),'NESMI'),pg_temp.z('neznámého pozvat nejde',public.yoyo_pozv_hracum(pg_temp.tk('V'),array[gen_random_uuid()],1),'DATA'),pg_temp.z('nikoho pozvat nejde',public.yoyo_pozv_hracum(pg_temp.tk('V'),'{}',1),'DATA');
+select pg_temp.z('pozvat přímo',public.yoyo_pozv_hracum(pg_temp.tk('V'),(select array_agg((x->>'id')::uuid) from jsonb_array_elements(public.yoyo_dilna(pg_temp.tk('V'))->'hraci') x where x->>'jmeno'='Borek'),1),null);
+insert into vys select 'přímo pozvaný má editor bez kódu',public.yoyo_moje_dilna(pg_temp.tk('B'))->>'pocet'='1' and public.yoyo_moje_dilna(pg_temp.tk('N'))->>'pocet'='0';
+insert into vys select 'přímá pozvánka neukazuje kód',public.yoyo_dilna(pg_temp.tk('V'))::text !~ 'primo[0-9a-f]';
 -- kód přehledu
 select pg_temp.z('přehled před kódem ani tvůrkyni',public.yoyo_prehled(pg_temp.tk('V')),'NESMI'),pg_temp.z('krátký kód ne',public.yoyo_kod_nastav(pg_temp.tk('V'),'kratky'),'KRATKY');
 select pg_temp.z('nastavit kód',public.yoyo_kod_nastav(pg_temp.tk('V'),'Zkusebni Kod-77 x'),null);
