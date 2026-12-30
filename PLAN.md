@@ -976,6 +976,13 @@ Zákon světa: film běží, jak chceš ty.
 - Sbírá se popcorn, zlaté cívky a lístky do kina.
 - Zkoušky: hráčský robot se třemi yoyi projde levely 161 až 169, robot porazil Režiséra Střiha se třemi yoyi, náraz do všech věcí bez nálezu, celá sada testy/vse.sh bez pádu programu.
 
+## 2026.12.30.74: přehled ikonek v obchodě
+
+- Nahoře v obchodě u yoyí i u provázků je panel „Co znamenají ikonky“. Skupiny jsou ve stejném pořadí jako ikonky na kartičkách, u každé ikonky je jméno a věta.
+- Panel je při první návštěvě otevřený, tlačítkem Schovat zůstane jen úzký řádek. Hra si to pamatuje zvlášť pro yoya a pro provázky.
+- Texty bere ze stejného místa jako detail yoya a provázku, takže se nemůžou rozejít.
+- Provázky, které švihnou celý kruh, mají vlastní ikonku. Dřív měly stejnou jako rovný švih a jiné.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
