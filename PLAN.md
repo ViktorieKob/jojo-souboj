@@ -1075,6 +1075,22 @@ Zákon světa: film běží, jak chceš ty.
 - Odměny ani počty coinů se nezměnily, jen se ukazují.
 - Zkouška `testy/finale.py`.
 
+## 2026.12.30.86: šťavnatější sbírání
+
+- `zdroj/sber.js`: kousek poskočí a vletí do yoya, jiskry v barvě kousku. S každým dalším v řadě stoupá tón, po vteřině bez sběru začne znovu. Každý pátý v řadě se ukáže u yoya (5×, 10×). Počet kousků ani nabíjení speciálu se nezměnily.
+- V levelech leží bonbony (nebo věci světa), coiny ne. Ty se počítají až po výhře a přilétají ve finále.
+- Zkouška `testy/sbirani.py`.
+
+## 2026.12.30.87: zvuk roztočeného yoya
+
+- `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
+- Zkouška `testy/toceni.py`.
+
+## 2026.12.30.88: každý provázek vystřelí jinak
+
+- `zdroj/provaz.js`: tvar podle druhu (rovný švih, Lovec, Bič, Kopí, Skokan, Kruh), částice podle materiálu (blesk, plamínky, vločky, perly, rosa, pěna, svatozář, neon, třpyt a další), barvy z provázku. Ukáže se při švihu i při chycení kruhu.
+- Jen vzhled. Zkouška `testy/vystreleni.py` ověřuje, že kreslení nemění pohyb ani dosah.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

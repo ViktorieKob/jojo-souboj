@@ -19,7 +19,7 @@ B['SVET15']=['svet15.js','svet15n.js','svet15p.js','svet15u.js']
 B['SVET16']=['svet16.js','svet16n.js','svet16p.js','svet16u.js']
 B['SVET17']=['svet17.js','svet17n.js','svet17p.js','svet17u.js']
 B['SVET5']=['svet5.js','svet5n.js','svet5p.js']
-B['CIL']=['cil.js'];B['FINALE']=['finale.js']
+B['TOCENI']=['toceni.js'];B['PROVAZ']=['provaz.js'];B['SBER']=['sber.js'];B['CIL']=['cil.js'];B['FINALE']=['finale.js']
 for k,F in B.items():
     a='/*'+k+'*/\n';e='/*/'+k+'*/\n'
     if a not in s:continue
