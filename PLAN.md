@@ -1086,6 +1086,15 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.104: zbytek rekvizit světa 1 ve 3D a dárek k nové Cukrárně
+
+- Nový modul `zdroj/rekv2.js` (`rek4`): cukrářské váhy s řetězy a ciferníkem, konvičky a fontána s polevou, louže polevy, láhve sirupu s pumpičkou, sodovka, mísa se šlehačkou, budík, vosí sklenice, karamel u Metly. Malované verze jsou ze `svet1.js` pryč. Nárazové plochy ani pravidla se nezměnily.
+- Tekoucí věci mají v osvětlení vlnky, které běží dolů (šestý údaj `dr` = 2).
+- Budík: pole, kdy šlehač vypnout, je zelené. Sklenice počítá chycené sršně obrázky včel místo čísla. Sirup má na štítku obrázek místo nápisu.
+- Yoyo ve šlehačce a v medu zakrývá jen jeho obrys (`zastM`, `zastS`).
+- Dárek k nové Cukrárně je zapnutý (`DAR1=1`): Krabička s yoyem a Stříbrný balíček, jednou, pro hráče s aspoň jedním dohraným levelem.
+- Zkouška `testy/rekvizity_foto.py`. Kreslení na procesoru je asi o desetinu pomalejší, na iPhonu neověřeno.
+
 ## 2026.12.30.103: provázek vždycky vystřelí ven a vrátí se
 
 - Každý švih letí rovně od yoya, na konci se zastaví a vrátí se (`SVK9` = fáze, `svihKrok`). Bič už nejezdí od země nad hlavu a Kolotoč kolem yoya.

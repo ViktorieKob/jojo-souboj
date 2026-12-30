@@ -4,7 +4,7 @@ s=open(sys.argv[1],encoding='utf8').read();D='/home/claude/jojo-souboj/zdroj/'
 B={'REKV':['rekvizity.js','kulisyveci.js'],'DOVED':['dovednosti.js'],'TECHN':['techniky.js'],'STETCE':['stetce.js'],'HONIC':['honicka.js'],'PODL':['podlahy.js'],'IKONKY':['ikonky.js','vydani.js','akce.js']}
 for n in range(1,40):B['SVET%d'%n]=['svet%d.js'%n]
 B['SVET3']=['svet3.js','svet3n.js','svet3p.js']
-B['SVET1']=['svet1.js','metla.js','nepratele1.js','rekv1.js']
+B['SVET1']=['svet1.js','metla.js','nepratele1.js','rekv1.js','rekv2.js']
 B['SVET2']=['svet2.js','svet2n.js','svet2p.js','svet2q.js']
 B['SVET4']=['svet4.js','svet4n.js','svet4p.js']
 B['SVET6']=['svet6.js','svet6n.js','svet6p.js']

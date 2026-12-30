@@ -91,7 +91,7 @@ Potřebují Python a Playwright s Chromiem, cesty mají taky napevno.
 2. HOTOVO (.97): Velká Metla bez stropu, krabička s nájezdem po zemi, obojí ve 3D.
 3. HOTOVO (.98) **Balíčky** (celá hra): balíček se napne, roztrhne, vyletí světlo a věc se roztočí. Vzácnější má větší show.
 4. HOTOVO (.99), obrázek poslaný **Noví nepřátelé ve světě 1:** šnek s donutem místo ulity a želé, které se zásahem rozdělí na dvě. Nejdřív poslat obrázek.
-5. HOTOVO (.100), schváleno. **Zbývá ve 3D:** váhy (`vahy2`), konvice a fontána (`konv2`, `fond2`), sklenice na sršně (`skl2`), šlehací mísa a budík (`smet2`, `budik1`), louže polevy (`jez2`), kapátko (`kap2`), pumpa (`pum2`), sodovka (`mleko1`). Až budou, zapnout dárek k Cukrárně (`DAR1=1` v `zdroj/darky.js`). Původní zadání bodu: **3D sklenice medu, želé a souflé**, obrázek staré a nové vedle sebe. Zbytek rekvizit až po schválení.
+5. HOTOVO (.100 a .104): ve světě 1 jsou ve 3D všechny herní rekvizity (`zdroj/rekv1.js`, `rekv2.js`) a dárek k nové Cukrárně je zapnutý (`DAR1=1` v `zdroj/darky.js`).
 
 **Dárek k novému světu 1 (přání autorky, udělat hned po bodu 5):** každý hráč jednou dostane krabičku s yoyem a balíček zdarma a hezkou tabulku, že svět 1 je nově udělaný, s tlačítkem začít ho znovu. Postup se nemaže.
 

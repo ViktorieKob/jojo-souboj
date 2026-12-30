@@ -688,4 +688,8 @@ r("if(p>-.3&&p<d+.45&&Math.abs(dx*s-dy*c)<sir){P.hit++","if(p>-.3&&p<d+.45&&Math
 r("Array.from({length:9},(_,i)=>{const t=i/8;const w=Math.sin(t*7+P.sv*30)*.65*t*(1-t),","Array.from({length:29},(_,i)=>{const t=i/28,w=vln9(t),")
 r("['Švihne obloukem od země až nad hlavu.','Sweeps an arc from the ground to above your head.']","['Vyletí rovně a na konci práskne. Trefí i ty, kdo stojí kolem.','Shoots straight out and cracks at the end. It also hits whoever stands around.']")
 r("['Opíše celý kruh kolem tebe.','Draws a full circle around you.']","['Vyletí k nejbližšímu nepříteli a na konci opíše kruh. Smete i ty okolo.','Shoots at the nearest enemy and draws a circle at the end. Sweeps up those nearby too.']")
+# rekvizity 2: tekoucí poleva a voda, vlnky běží dolů po proudu (šestý údaj dr = 2)
+r("if(TK>.5){N=normalize(N+vec3(","if(TK>1.5){float v9=1.-N.y*N.y;N=normalize(N+vec3((sin(w.y*5.+T*11.+w.x*3.)*.2+sin(w.y*11.+T*17.)*.09)*v9+sin(w.x*2.1+T*1.3+w.z)*.05,0.,(sin(w.y*7.+T*13.+w.z*4.)*.16)*v9+sin(w.z*2.6-T*1.1+w.x*1.4)*.06));}else if(TK>.5){N=normalize(N+vec3(")
+r("if(f[4]===1){na_(f[2],f[3],1,0);","if(f[4]===1){na_(f[2],f[3],1,f[5]===2?2:0);")
+r("na_(f[2],f[3],f[4],sk9?-1:0)","na_(f[2],f[3],f[4],sk9?-1:f[5]===2?2:0)")
 open(sys.argv[2],'w',encoding='utf8').write(s)

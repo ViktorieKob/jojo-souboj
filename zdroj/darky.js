@@ -1,8 +1,8 @@
 /* ===== DÁRKY: k nové Cukrárně (Krabička s yoyem a Stříbrný balíček) a za registraci (500 coinů a 5 diamantů) =====
    Každý jen jednou. Příznaky jsou v sv.sk.be, protože ty přežijí slučování postupu z více zařízení: s901 = dárek k Cukrárně, s902 = za registraci, s903 = hráč začal až po novince, dárek k ní nedostane.
    S účtem se čeká na načtený postup, bez účtu si to pamatuje i telefon (yoyo-dar), aby odhlášení nerozdávalo dárky znovu. */
-/* DAR1: dárek k Cukrárně se rozdává, až bude CELÁ hotová (i zbytek rekvizit ve 3D). Pak změnit na 1. */
-let darN=0,DAR1=0;
+/* DAR1 = 1: dárek k celé nové Cukrárně se rozdává (od .104, autorka schválila). 0 = vypnuto. */
+let darN=0,DAR1=1;
 const darPo=()=>Object.values(skS().l||{}).some(q=>q&&q[0]>0)||sv.lv>1||sv.best>0,
  darZn=()=>{if(!DAR1)return;if(!darPo())sv.nv9=1;else if(sv.nv9){if(!skS().be.s901)skS().be.s903=1;sv.nv9=0;save()}},
  darPr=n=>{darZn();sv.nv9=0;darN=n},
