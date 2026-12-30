@@ -539,4 +539,17 @@ r("jis(z.x,z.y,40,C.zl,8,.16);cink(780","jis(z.x,z.y,14,C.zl,6,.12);sbRoz(z.x,z.
 r("h.pr=1;jis(h.x,h.y,44,C.zl,8,.16);","h.pr=1;sbCel(SBN(SW)[2],h.x,h.y,C.zl);jis(h.x,h.y,20,C.zl,7,.14);")
 r("Q.zi++;jis(h.x,h.y,30,C.cer,6,.15);","Q.zi++;sbCel('srd',h.x,h.y,C.cer);jis(h.x,h.y,14,C.cer,5,.12);")
 r("postav(k,v);stavej()}}","postav(k,v);stavej();sbPri()}}")
+# 13. nový bonbon (zdroj/bonbon.js), ikonky sbíraných věcí v liště a na mapě
+r("dr=(o,m,b=BI,e=0,a=1,tk=0)=>FR.push([o,m,b,e,a,tk])","dr=(o,m,b=BI,e=0,a=1,tk=0)=>o==='bon'||o==='obal9'||o==='jad9'?bonD(o,m,b,e,a,tk):FR.push([o,m,b,e,a,tk])")
+r("const KCH={};function kusC(","""/* ikonka sbírané věci z jejího skutečného modelu, oříznutá na míru; co ještě nemám, je šedé */
+const IKV={};function ikVe(n){return IKV[n]??=(()=>{const S=256,a=kusC(n,undefined,S,1,n==='bon'?.25:.5,n==='bon'?1.7:1.5),d=a.getContext('2d').getImageData(0,0,S,S).data;let x0=S,y0=S,x1=0,y1=0;for(let y=0;y<S;y++)for(let x=0;x<S;x++)if(d[(y*S+x)*4+3]>40){x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}const w=Math.max(8,x1-x0,y1-y0)+4,q=document.createElement('canvas');q.width=q.height=88;const c=q.getContext('2d');c.translate(44,44);if(n==='bon')c.rotate(-.42);c.imageSmoothingQuality='high';c.drawImage(a,(x0+x1-w)/2,(y0+y1-w)/2,w,w,-44,-44,88,88);return q.toDataURL()})()}
+const ikIm=(n,t,zn=1)=>`<img class="ikv" src="${ikVe(n)}" alt="${t}"${zn?'':' data-ne'}>`,ikSb=w=>SK_().sbn(w),ikTri=(w,n)=>`<span class="ik3" role="img" aria-label="${ntx(VO(w).zl)} ${n} / 3">${[0,1,2].map(i=>ikIm(ikSb(w)[1],'',i<n?1:0)).join('')}</span>`;
+const KCH={};function kusC(""")
+r("skDia(l?.[1]||0)","ikTri(mW,l?.[1]||0)")
+r("${ntx(VO(mW).zl)} ${hp} / 30, ${ntx(VO(mW).re)} ${skRe(mW)} / 10","${ikIm(ikSb(mW)[1],ntx(VO(mW).zl))} ${hp} / 30 ${ikIm(ikSb(mW)[2],ntx(VO(mW).re))} ${skRe(mW)} / 10")
+r("const b=ntx(VO(SW).bo)+' '+Q.bo+' / '+L.bo.length","const b=SW+' '+Q.bo+' / '+L.bo.length")
+r("$('#skb').innerHTML=(hB=b).replace(/^\\S+ /,q=>'<span>'+q+'</span>')","$('#skb').innerHTML=(hB=b).replace(/^\\S+ /,ikIm(ikSb(SW)[0],ntx(VO(SW).bo)))")
+r("return{start:hraj,honCil,","return{start:hraj,sbn:SBN,honCil,")
+r("cam.z=0;const d=ostr();velikost(W*d,H*d);","cam.z=0;if(de!==4){const n=ikSb(SW),l=$('#skl').style;ikVe(n[0]);l.setProperty('--zi',`url(${ikVe(n[1])})`);}const d=ostr();velikost(W*d,H*d);")
+r("#skl i{width:14px;height:14px;transform:rotate(45deg);border:1.5px solid #ffffff70}#skl .y{background:#ffcf5a;border-color:#fff3c8;box-shadow:0 0 10px #ffcf5a}","#skb{display:flex;align-items:center;gap:7px}.ikv{width:30px;height:30px;object-fit:contain;flex:none;filter:saturate(1.4) drop-shadow(0 1px 3px #000a)}.ikv[data-ne]{filter:grayscale(1) brightness(.75);opacity:.45}.ik3{display:inline-flex;gap:3px}.ik3 .ikv{width:26px;height:26px}.svr .ikv{width:20px;height:20px;vertical-align:-5px;margin-left:6px}#skl i{width:27px;height:27px;background:var(--zi) center/contain no-repeat;filter:grayscale(1) brightness(.75);opacity:.5}#skl .y{opacity:1;filter:saturate(1.4) drop-shadow(0 0 6px #ffcf5a);animation:ikp .5s cubic-bezier(.3,1.6,.5,1)}@keyframes ikp{0%{transform:scale(.4)}55%{transform:scale(1.45)}}")
 open(sys.argv[2],'w',encoding='utf8').write(s)

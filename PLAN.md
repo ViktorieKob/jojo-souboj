@@ -1086,6 +1086,12 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.90: nový bonbon a ikonky v liště
+
+- **Bonbon (přání autorky, starý byl moc obyčejný):** lesklé tělo se zatočenými pruhy a zlatou linkou, zlaté stažení, nařasené vějíře se zlatým lemem, pět barev (`zdroj/bonbon.js`). Vybírá ho `dr()`, takže platí všude: level, ukázky, zkušebna, scéna po výhře, rozbalení při sběru.
+- **Horní lišta:** místo slova „Bonbony“ a kosočtverců jsou ikonky toho, co se v daném světě sbírá (běžná věc a tři zlaté; nesebraná je šedá, sebraná poskočí a svítí). Stejné ikonky jsou na mapě světů. Kreslí je `ikVe()` z modelu věci, nový svět je dostane sám.
+- Zkouška: `testy/ikonky_sberu.py` (volitelně složka na snímky).
+
 ## 2026.12.30.89: nový vzhled levelu 1 a sbírání podle světa
 
 - **Level 1 (schváleno autorkou podle ukázky):** 3D noční cukrárna, lesklá podlaha s odrazy, houpající se lampy, pára z pece, rozpad mravence na kousky (`zdroj/kulisy1.js`, zapíná `N1()`). Platí i v ukázce před levelem a ve zkušebně. Ostatní levely mají zatím starý vzhled.
