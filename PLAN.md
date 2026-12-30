@@ -1033,6 +1033,13 @@ Zákon světa: film běží, jak chceš ty.
 - Mapa u světa, na který hráč ještě nedošel, píše, že má nejdřív projít předchozí svět.
 - Zkouška `testy/vydani.py` (napodobený server, i starší verze hry).
 
+## 2026.12.30.81: hra se zase načte
+
+- Chyba od .78: návrh s body uložený v editoru se při startu četl dřív, než existovala tabulka `BOT`/`BOL`, a hra zůstala viset na 94 %. Tabulka je teď před `cistX`.
+- `nactiNavrhy()` je v pojistce, jeden špatný návrh hru nezastaví.
+- **Před každým nahráním pouštět `testy/start.py`**: start se všemi druhy návrhů v paměti, prázdná i rozehraná hra, web i Claude, dvakrát po sobě.
+- Co čte `nactiNavrhy` a `cistX`, musí být v kódu nad nimi (`const` níž ještě neexistuje).
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

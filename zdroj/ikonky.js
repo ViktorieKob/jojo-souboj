@@ -22,14 +22,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-stf]');if(
 
 /* ---- body v editoru: v každé vzácnosti se dá dojít jen tam, kam dojdou yoya a provázky ve hře ----
    [vzácnost][hodnota] = stupně. Yoyo: síla švihu, výška skoku, na bosse, srdíčka, nabití. Provázek: dosah v cm, brána, vymrštění */
-const BOT=[[
-[[1,2],[2.45,2.57,2.68],[9,12],[0,1],[9,8]],[[1,2],[2.4,2.6,2.78],[9,12,16],[0,1,2],[10,9,8,7]],[[1,2,3],[2.5,2.7,2.88],[10,13,17],[0,1,2],[10,9,8,7]],
-[[2,3],[2.6,2.8,2.98],[12,16,20],[0,1,2],[10,9,8,7]],[[2,3],[2.75,2.9,3.08],[14,17,20],[0,1,2],[10,9,8,7]],[[3,4],[3.15],[28,29],[1,2],[8]]],[
-[[175,190,205],[2,3],[1,1.15,1.3]],[[195,215,235],[2,3,4],[1.1,1.3,1.5]],[[215,240,270],[3,4,5],[1.1,1.3,1.5]],[[235,260,285],[4,5,6],[1.2,1.4,1.7]],[[250,260,270],[4,5],[1.4,1.55,1.7]],[[280,290],[5,6],[1.7,1.9]]]],
-BOL=[[3,6,7,6,6,1],[2,3,4,4,3,2]];
 function boH(j,r,i,n){const A=BOT[j][r][i];return A[cl(n|0,0,A.length-1)]}
 /* nejvýš tolik bodů, kolik vzácnost dovolí */
-function boC(b,r,j){let z=BOL[j][r];return BOT[j][r].map((A,i)=>{const n=cl(b[i]|0,0,Math.min(A.length-1,z));z-=n;return n})}
 function boVyb(y,v){const L=(sv.own[y.id]||1)-1,h=i=>boH(0,y.r,i,y.bo[i]);v.ks=h(0)+(y.pas==='free'?1:0);v.j=Math.sqrt(h(1)*68*YO1);v.st=h(3)+(y.pas==='life'?1:0);v.nb=Math.max(4,h(4)-Math.round(L*.7));return v}
 const boBl=(A,v)=>A.reduce((m,a,i)=>Math.abs(a-v)<Math.abs(A[m]-v)-1e-6?i:m,0);
 /* body návrhu, i takového, co je ještě nemá: nejbližší stupeň */
