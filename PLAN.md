@@ -996,6 +996,16 @@ Zákon světa: film běží, jak chceš ty.
 - Výdrž se v detailu píše na dvě desetinná místa, aby byl vidět rozdíl.
 - Zkouška `testy/stitky.py`: každé yoyo má štítek, sedí s hodnotou a výběr ukáže přesně ta správná.
 
+## 2026.12.30.77: přehledný detail yoya
+
+- V detailu yoya jsou jen tři věci celou větou (speciál, druhý skok, umí pořád) a čtyři čísla: síla švihu, výška skoku, na bosse, srdíčka. To, v čem yoyo vyniká, svítí. Vedle čísla je rozdíl proti nasazenému yoyu.
+- Pryč jsou Výdrž (jak dlouho se yoyo vznášelo při držení Skoku) a Sběr (z jaké dálky sbíralo). Obojí mají teď všechna yoya stejné. Odraz od stěny je taky pro všechna stejný a v detailu se nepíše.
+- Vtahuje se jmenuje Magnet. Čtyři yoya, která by měla Magnet dvakrát, mají jiný speciál: Popcorn Výbuch, Kosmonaut Meteory, Obsidián Skleněné střepy, Beruška Roj.
+- Štítky jsou čtyři: Silák, Skokan, Na bosse, Tvrďák (Bruiser, High jumper, Boss hitter, Survivor). Tabulka `SILA` je přepočítaná, nejdelší dolet je stejný.
+- Na nižším displeji se detail sám zmenší (`skVejde`), aby byla vidět i čísla.
+- Level 3: kdo zeď přeskočil bez čokolády, zůstal před zavřenou bránou. Brána se teď otevře i jemu.
+- Zkouška `testy/detail_vejde.py`: detail všech yoyí a provázků, česky i anglicky, čtyři velikosti.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

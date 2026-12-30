@@ -146,7 +146,7 @@ function svet1b(dt,V){const st=Q.cas9>0?0:1;if(P.gr&&!P.le)P.od1=0;
   else if(w.t==='sou'){if(P.gr&&P.na===w.s&&!w.na9&&(Q.vd1||0)>15&&w.st===0&&w.h>.8){w.st=3;w.c=0;zvuk('syc',.5);jis(P.x,w.y0+w.h,26,C1.tes,6,.14);rad(ntx(['Souflé splasklo. Dopadni zlehka.','The soufflé sank. Land gently.']),2.6)}w.na9=P.gr&&P.na===w.s;if(w.na9&&w.h>w.H*.5)w.o=1}
   else if(w.t==='mis'){if(P.x>w.x&&P.x<w.X){if(w.on&&Math.abs(P.x-w.wx)<1.25)naraz(w,'m');if(P.gr&&P.na===w.s)w.po=1;if(P.y<-1.1){pad(C1.sme,'pad');return}}if(w.po&&P.x>w.X&&P.gr)w.o=1}
   else if(w.t==='met'){const f=fz1(w.per,w.ph),d=f<w.dn;w.tr=!d&&f>w.per-.45;w.Y=mix(w.Y,w.y+(d?1.25:6),Math.min(1,dt*(d?13:7)));if(d&&f<dt*1.3&&Math.abs(P.x-w.x)<9)zvuk('telo',.35);if(Math.abs(P.x-w.x)<.98&&P.y>w.Y-1.75&&P.y<w.Y+9)naraz(w,'m')}
-  else if(w.t==='uz'){if(P.le&&P.x>w.x&&P.x<w.X)w.o=1}}
+  else if(w.t==='uz'){if(P.x>w.x&&P.x<w.X&&(P.le||w.za&&P.gr&&P.x>w.za))w.o=1}}
  Q.vd1=P.gr?0:Math.max(0,-P.vy)}
 /* ---- kreslení ---- */
 function kres1(vi){const cy=cam.y;
@@ -391,7 +391,7 @@ lv1(1,['Cukrářské váhy','The Sweet Scales'],['Zavěs se na váhy a zvedni si
  const W=pro1(63.6,6,66.8,70.6,2.5,{kl:4,vr:1.2,Y0:.14});zem(72,78,4.9);zav1(73.8,4.9,W);bon(63.6,2.6,66,3.8,69,3.6);zlat(69,6);rada(73.5,77,3,5.8);srd(80);zem(78,92);ck(80.4);rec(84);rytir(86,82.6,90);
  prop(92,124,1);const X=pro1(96,5.8,101.6,107,.2,{kl:4.6}),Y=pro1(110.6,6.4,115,120.6,.8,{kl:4.8});bon(96,3.2,104,2.4,110,3.8,117,3.8);zlat(110,2);zlat(117,4.8);zem(121.8,160,1.2);zav1(124,1.2,X,Y);ck(126);rytir(134,130,139,1.2);rada(128,140,4,2);L.cil=149});
 lv1(2,['Sklenice medu','The Honey Jar'],['Otevři sklenici a vyzkoušej, co umí med','Open the jar and find out what honey does'],[],()=>{
- zem(-14,12);rada(3,8,3);skm(12);zem(12,24.6);ck(16.9);bon(13.8,3.6);stn1(24,25.8,7.6);const A=uz1(23,27);bon(23.4,3,23.4,5,24.9,8.6);zem(24.6,46);zav1(28,0,A);ck(30);rytir(39,36.4,43);rada(31,39,3);
+ zem(-14,12);rada(3,8,3);skm(12);zem(12,24.6);ck(16.9);bon(13.8,3.6);stn1(24,25.8,7.6);const A=uz1(23,27.6);A.za=25.8;/* kdo zeď zvládne i bez čokolády, nezůstane před bránou uvězněný */bon(23.4,3,23.4,5,24.9,8.6);zem(24.6,46);zav1(28,0,A);ck(30);rytir(39,36.4,43);rada(31,39,3);
  skm(46);bon(47.8,3.6);zem(46,56);ck(50.8);prop(56,80,0);stp1(53.4,80.5,5.6);const Z=uz1(62,74);mle(62.5,3.4,1.2,0,5.4,-6);mle(72,3.4,1.2,1.7,5.4,-6);rada(57,79,8,4.3);zlat(67.3,4.5);zem(80,98);zav1(82,0,Z);ck(84);srd(86);rec(91);rytir(92,88.5,96);
  skm(98);zem(98,109);ck(102.8);prop(109,140,0);stp1(106.6,118,5.6);stp1(118,124,8.4);stp1(124,140.4,5.6);const Q1=uz1(125,137);mle(113.4,3.4,1.2,0,5.4,-6);mle(130.6,3.4,1.2,1.7,5.4,-6);rada(109,117,3,4.3);bon(119.4,7.15,122.6,7.15);zlat(121,7.2);rada(126,138,5,4.3);zlat(134.6,4.4);zem(140,190);zav1(142,0,Q1);ck(144);rada(145,151,3);rytir(153,150,157);L.cil=161});
 lv1(3,['Želé postel','Jelly Bed'],['Najdi, odkud se dopadá nejtvrději','Find where you land the hardest'],[],()=>{

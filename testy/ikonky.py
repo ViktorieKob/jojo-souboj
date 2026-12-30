@@ -5,7 +5,7 @@ with sync_playwright() as p:
         pg=b.new_page(viewport={'width':w,'height':h});er=[];pg.on('pageerror',lambda e:er.append(str(e)[:200]));pg.route('**fonts.g*/**',lambda r:r.abort());pg.goto('file:///home/claude/jt/med.html');pg.wait_for_timeout(1200);R=[]
         for la in ['cs','en']:
             pg.evaluate("s=>J.EV(s)",f"setLang('{la}');shopAll=true;tab='y';go('shop');0")
-            for tb,n in [('y',4),('s',2)]:
+            for tb,n in [('y',3),('s',1)]:
                 pg.evaluate("s=>J.EV(s)",f"tab='{tb}';shopView();0")
                 for i in range(n):
                     pg.evaluate(f"document.querySelector('[data-lgi=\"{i}\"]').click()")
