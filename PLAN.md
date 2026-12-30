@@ -988,6 +988,14 @@ Zákon světa: film běží, jak chceš ty.
 - V obchodě je na kartičce yoya jen ikonka speciálu. Druhý skok, stálou schopnost a odraz od stěny má každé yoyo, proto jsou až v detailu.
 - Přehled ikonek nahoře v obchodě to říká stejně.
 
+## 2026.12.30.76: štítky a výběr yoyí v obchodě
+
+- Každé yoyo má na kartičce štítek, v čem je lepší než většina yoyí stejné vzácnosti: Silák, Plachtař, Skokan, Sběrač, Na bosse, Tvrďák. Anglicky Bruiser, Floater, High jumper, Collector, Boss hitter, Survivor.
+- Nad yoyi je řádek s výběrem. Klepnutí nechá jen yoya s daným štítkem, prázdné vzácnosti se schovají.
+- Štítky se počítají ze skutečných hodnot (`stZ` v `zdroj/ikonky.js`). 52 yoyí bylo ve všem průměrných, dostala malý přídavek k jedné hodnotě (tabulka `SILA`). Skok nikomu nepřibyl a nejdelší dolet je stejný jako předtím.
+- Výdrž se v detailu píše na dvě desetinná místa, aby byl vidět rozdíl.
+- Zkouška `testy/stitky.py`: každé yoyo má štítek, sedí s hodnotou a výběr ukáže přesně ta správná.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
