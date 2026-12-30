@@ -1023,6 +1023,16 @@ Zákon světa: film běží, jak chceš ty.
 - Nic se neposouvá do strany jen o kousek: editor, jeho záložky i ostatní obrazovky. Hlídá `testy/posouvani.py` (projde obrazovky, na každé klepne na všechny druhy tlačítek).
 - Nová obrazovka se seznamem má použít stejné rozložení.
 
+## 2026.12.30.80: Co je venku
+
+- Nastavení, Testování, Co je venku: po zadání kódu editoru (nebo kódu na všechno) se dá vybrat, které světy a levely lidé hrají. Ostatní mají nápis Coming soon na mapě, ve sbírce i v obchodě. Kód `zdroj/vydani.js`.
+- Uložit pro všechny smí jen účet tvůrkyně na webu. Data leží mezi návrhy (`yoyo_navrhy`, id `n_vydanilevelu`, pole `vy.v`), databáze se neměnila. Verze v Claude na server nemá přístup, tam jde jen zkouška v zařízení.
+- Zkusit jen u mě: zámky jen v tomhle zařízení. Se zapnutým Všechny levely se hrají i zamčené.
+- Zamčený level uprostřed světa se přeskočí, další vydaný se odemkne po předchozím vydaném. Level 1 je venku vždycky.
+- Dokud nic uloženého není, je venku všechno. Potom je každý nový svět zamčený, dokud ho tvůrkyně nepustí.
+- Mapa u světa, na který hráč ještě nedošel, píše, že má nejdřív projít předchozí svět.
+- Zkouška `testy/vydani.py` (napodobený server, i starší verze hry).
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.

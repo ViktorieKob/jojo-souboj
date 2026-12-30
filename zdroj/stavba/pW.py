@@ -351,4 +351,35 @@ r(".gh.g4{","""#a.sir #shop.sezn,#a.sir #ed:has(#edp.sez){--rl:126px;--sl:calc(v
 #a.sir #edp:not(.sez)>#edo{gap:7px;padding-top:2px;padding-bottom:0}#card,#card:has([data-sl]),#card.azn9,.und,#sbp,#svp,#vp,#tl,#ml2{overflow-x:hidden!important}
 @media(orientation:landscape) and (max-width:759px),(orientation:portrait) and (max-height:759px){#shf .stf span{display:none}#a.sir #ed #edp.sez>.erb small{display:none}}@media(max-width:381px),(max-height:381px){#a.sir #edp:not(.sez)>.ets button{font-size:13.5px;padding:0 2px}}
 .gh.g4{""")
+# ===== CO JE VENKU: zdroj/vydani.js =====
+r("dal=z&&z.i<SKN-1","dal=z&&veDal(z.i)>=0")
+r("skHot=()=>{const l=skS().l;let n=0;while(l[n+1])n++;return n}","skHot=()=>{const l=skS().l;let n=0;while(l[n+1]||!veL(n)&&veDal(n)>=0)n++;return n}")
+r("skO=(w,i)=>i===0&&w===0||!!skS().l[skG(w,i-1)]||!!sv.t.l","skO=(w,i)=>{const g=w*SKN+i,p=vePred(g);return veL(g)&&(p<0||!!skS().l[p+1]||!!sv.t.l)}")
+r("skDal=()=>Math.min(skVse()-1,skHot())","skDal=()=>{const i=Math.min(skVse()-1,skHot());return veL(i)?i:Math.max(0,vePred(i))}")
+r("svetOk=w=>w<mN()&&mO(w*10+1)","svetOk=w=>w<mN()&&(PL()?Array.from({length:SKN},(_,i)=>i).some(i=>skO(w,i)):mO(w*10+1))")
+r("dal=i<skVse()-1","dal=veDal(i)>=0")
+r("skL=Math.min(skVse()-1,skI()+1)","skL=(n=>n<0?skI():n)(veDal(skI()))")
+r("const honMam=()=>Math.min(SKW.filter(s=>s.l).length,(skHot()/10|0)+1,HOV.length)","const honWs=()=>{const n=Math.min(SKW.filter(s=>s.l).length,(skHot()/10|0)+1,HOV.length),A=Array.from({length:n},(_,i)=>i).filter(veSv);return A.length?A:[0]}")
+r("const n=honMam();if(!H9.ws)H9.ws=[];if(!H9.ws.length){H9.ws=Array.from({length:n},(_,i)=>i)","const A9=honWs(),n=A9.length;if(!H9.ws)H9.ws=[];if(!H9.ws.length){H9.ws=A9")
+r("(PL()&&y.sw?skHot()>=(y.sw-1)*SKN:","(PL()&&y.sw?skHot()>=(y.sw-1)*SKN&&veSv(y.sw-1):")
+r("${fromT(odL(y),y.p)}","${PL()&&y.sw&&!veSv(y.sw-1)?CSOON:fromT(odL(y),y.p)}")
+r("const zaSv=y=>{if(y.sw)return(en?","const zaSv=y=>{{const w=y.sw?y.sw-1:SKW.findIndex(s=>s.y===y.id);if(w>=0&&!veSv(w))return CSOON}if(y.sw)return(en?")
+r("<h2>${ntx(V.n)}</h2>${skDia(l?.[1]||0)}</div><p>${op?ntx(V.p):ntx(['Nejdřív projdi předchozí level.','Finish the previous level first.'])}</p><p class=\"ac\">${tt('Nové')}: ${ntx(SK_().UK[ukI(mW*10+i)].n)}</p>","<h2>${veL(mW*10+i)?ntx(V.n):CSOON}</h2>${veL(mW*10+i)?skDia(l?.[1]||0):''}</div><p>${!veL(mW*10+i)?ntx(['Tenhle level ještě není venku.','This level is not out yet.']):op?ntx(V.p):ntx(['Nejdřív projdi předchozí level.','Finish the previous level first.'])}</p>${veL(mW*10+i)?`<p class=\"ac\">${tt('Nové')}: ${ntx(SK_().UK[ukI(mW*10+i)].n)}</p>`:''}")
+r("data-skh=\"1\" ${op?'':'disabled'}>${op?tt('Hrát'):tt('Zamčeno')}","data-skh=\"1\" ${op?'':'disabled'}>${op?tt('Hrát'):veL(mW*10+i)?tt('Zamčeno'):CSOON}")
+r(":`<p>${ntx(['Tenhle svět se teprve chystá.','This world is still being made.'])}</p>`}`",":mW<mN()&&veSv(mW)?`<p>${ntx(['Nejdřív projdi předchozí svět.','Finish the previous world first.'])}</p>`:`<div class=\"vys9\"><h2>${CSOON}</h2><p>${ntx(['Tenhle svět ještě není venku.','This world is not out yet.'])}</p></div>`}`")
+r("function sbUI(){const s=SKW[skW],","function sbUI(){const s0=SKW[skW],s=veSv(skW)?s0:{...s0,l:0},")
+r("d=`<h2>${ntx(s.n)}</h2><p>${ntx(['Tenhle svět se teprve chystá.","d=`<h2>${CSOON}</h2><p>${ntx(['Tenhle svět ještě není venku.")
+r("'This world is still being made. It will have","'This world is not out yet. It will have")
+r("const old=lget('yoyo-vitrina')||[];lset('yoyo-vitrina',a);","return vitZ(vyVem(a))}catch{}}async function vitZ(a){try{const old=lget('yoyo-vitrina')||[];lset('yoyo-vitrina',a);")
+r("for(const q of j.navrhy||[])if(NID.test(q.id)&&","for(const q of j.navrhy||[])if(q.id!==VYID&&NID.test(q.id)&&")
+r("document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkVer()});","document.addEventListener('visibilitychange',()=>{if(!document.hidden){checkVer();vitrina()}});")
+r("${tOn()?`<button data-a=\"toff\">","${sv.tu.e&&PL()?`<button data-vk=\"otevri\">${ntx(['Co je venku: vybrat světy a levely pro lidi','What is out: pick worlds and levels for people'])}</button>`:''}${tOn()?`<button data-a=\"toff\">")
+r(".gh.g4{",""".vys9{text-align:center;padding:26px 0}.vys9 h2{font-size:34px;font-weight:300;letter-spacing:.04em}
+#a.sir #card.vyd{display:grid;grid-template-columns:154px minmax(0,1fr);gap:14px;align-items:stretch;justify-content:stretch;align-content:stretch;grid-template-rows:minmax(0,1fr);overflow:hidden!important;padding-top:10px;padding-bottom:0;text-align:left}#a.sir #card.vyd[hidden]{display:none}#a.sir #card.vyd>*{max-width:none;align-self:stretch;height:auto;min-height:0;width:auto;margin:0}
+.vyp{display:flex;flex-direction:column;gap:7px;padding-bottom:calc(8px + var(--ib));min-height:0}.vyp span{flex:1}.vyp h2{font-size:19px;margin-top:2px}.vyp p{margin:0;font-size:13.5px;line-height:1.25;color:#dfe3ec}.vyp .vym{color:#ffd98a}.vyp .vym:empty{display:none}#a.sir #card.vyd .vyp button{min-height:40px;height:auto;padding:4px 8px;font-size:14.5px;line-height:1.15;width:100%;margin:0}
+.vyl{overflow:hidden auto;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch;padding-bottom:calc(12px + var(--ib));display:grid;gap:5px;align-content:start;pointer-events:auto}
+.vyr{display:grid;grid-template-columns:minmax(0,1fr) auto 86px;gap:8px;align-items:center;padding:3px 0;border-bottom:1px solid #ffffff14}.vyr b{font-size:14px;font-weight:500;line-height:1.12;color:#fff}.vyr>div{display:grid;grid-template-columns:repeat(10,31px);gap:3px}
+#a.sir #card.vyd .vyr button{min-height:36px;height:36px;padding:0;margin:0;width:100%;font-size:13.5px;background:#141018;border:1px solid #ffffff26;color:#9aa1b1;box-shadow:none}#a.sir #card.vyd .vyr button[aria-pressed=true]{background:color-mix(in srgb,var(--q) 42%,#0a0709)!important;border-color:var(--q);color:#fff!important}#a.sir #card.vyd .vyr button:disabled{opacity:1}#a.sir #card.vyd .vyr button.ven{background:#f3f0fa!important;color:#0b0b0e}#a.sir #card.vyd .vyr button.cast{color:#ffd98a;border-color:#ffd98a88}
+@media(orientation:landscape) and (max-width:759px),(orientation:portrait) and (max-height:759px){#a.sir #card.vyd{grid-template-columns:122px minmax(0,1fr);gap:9px}.vyr{grid-template-columns:minmax(0,1fr) 78px}.vyr b{grid-row:1}.vyr>div{grid-row:2;grid-column:1/3;grid-template-columns:repeat(10,1fr)}}
+.gh.g4{""")
 open(sys.argv[2],'w',encoding='utf8').write(s)
