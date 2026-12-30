@@ -1,0 +1,68 @@
+# Kde se skončilo a jak pokračovat
+
+Stav k 30. 12. 2026, 14:30. Venku je verze **2026.12.30.82**. Žádná práce na hře není rozdělaná.
+Plán a historie verzí jsou v `PLAN.md`. Hra je teď plošinovka na šířku, 17 světů po 10 levelech. `README.md` popisuje starší podobu.
+
+## Požadavky od prvního hráče (zatím není hotové nic)
+
+Autorka schválila tohle pořadí.
+
+### Chyby
+
+1. **Želatiny.** Yoyo se má odrazit samo a stejně vysoko, i když hráč ve vzduchu mačká Skok.
+   - Příčina podle kódu: druhý skok nastaví svislou rychlost zhruba na 11 až 13, i když yoyo letí z odrazu rychlostí až 25. Klepnutí těsně nad želatinou navíc zpomalí pád, a tím oslabí další odraz (`zelK` ve `zdroj/svet1.js` počítá sílu z rychlosti dopadu).
+   - Návrh: dokud yoyo stoupá z odrazu rychleji, než umí druhý skok, klepnutí ignorovat a skok nespotřebovat. Sílu odrazu počítat z nejvyššího bodu letu.
+   - Ověřit všechna odrážedla ve všech 17 světech, jednou bez mačkání a jednou s mačkáním. Vyjít se dá z `testy/rekvizity.py`.
+   - Nesmí se prodloužit nejdelší dolet (`testy/dolet_vse.py`: start 15.2, donut 15.3, titan 21.3, faraon 17.4), jinak půjdou obejít úkoly.
+2. **Hudba občas sama přestane hrát.**
+   - Pravděpodobná příčina, neověřená: iPhone zvuk přeruší a hra ho obnoví jen při některých dotycích (`wake()`) nebo po návratu z pozadí.
+   - Návrh: obnovit zvuk při každém dotyku a hlídat změnu stavu zvuku. Potvrdit musí autorka na iPhonu.
+3. **Malý tutoriál je zčásti pod ovládacími tlačítky.** Příčina není zjištěná. Projít všechny ukázky (0 až 186) na displeji 402×874 s výřezem 62 nahoře a 34 dole.
+
+### Radost ze hry
+
+4. **Výraznější odměna za výhru.**
+5. **Animace při postupu do dalšího levelu**, efektní roztočení yoya. Spojit s odměnou do jedné krátké scény, která jde přeskočit.
+6. **Šťavnatější sbírání bonbonů a coinů:** jiskry, poskočení, tón stoupající s každým dalším kouskem. Potichu.
+7. **Zvuk roztočeného yoya** v menu, výstavce, zkušebně a na dalších vhodných místech, potichu.
+
+### Ozdoba
+
+8. **Různé vystřelení provázku** podle provázku. Jen vzhled, síla stejná.
+
+## Pravidla autorky
+
+- Odpovídat česky, krátce, bez odborných slov. Hraje se na iPhonu na výšku, hra se sama otočí na šířku.
+- Styl „Reflektor“: tmavé jeviště, světla, lesklý lak, tenké písmo, všechno působí 3D. Nic dětského, žádné napodobování značek.
+- **Neměnit vzhled yoyí ani hotových postav**, dokud si o to neřekne.
+- GitHub a Claude mají mít stejnou verzi. Kdo do Claude nahrávat nemůže, řekne jí to.
+- Před prací `git pull`, žádný force push, nepřepisovat hru starší kopií.
+- Coiny jen z levelů, diamanty jen z Honičky. Úkol v levelu nesmí jít obejít. Boss má nejvýš 110 života.
+- Všechny texty česky i anglicky, bez rodu, a musí přesně sedět s hrou. Zvuky potichu.
+- Produkty mají mít na obrazovce nejvíc místa, žádné obří lišty, nic se nesmí posouvat jen o kousek.
+- Repozitář je veřejný: nic tajného do něj nepsat. Co je tajné, řekne autorka přímo.
+- Nové světy jen na její pokyn (další na řadě je Loutkové divadlo).
+
+## Jak se hra staví
+
+Zdroje jsou ve `zdroj/*.js`, stavba ve `zdroj/stavba/` (`pW.py`, `vloz.py`, `pKon.py`, `buildW.sh`). Stavba vychází ze starší verze hry **2026.12.29.22**, tu najdeš v historii gitu, a skripty mají cesty napevno (`/tmp/w9`, `/home/claude/zaloha`, `/home/claude/jojo-souboj`).
+
+- Nejlepší je měnit `zdroj/*.js` nebo přidat úpravu na konec `pW.py` a hru znovu postavit. Ruční změnu v `index.html` by příští stavba přepsala.
+- Kdo stavbu nerozchodí, může upravit přímo `index.html`, ale stejnou změnu musí zapsat i do `zdroj/` a poznamenat to v `PLAN.md`.
+- Co se čte hned při startu (`nactiNavrhy`, `cistX`, `dejX`), nesmí používat `const` z pozdějšího místa v kódu. Na tom hra 30. 12. spadla.
+
+## Zkoušky
+
+Potřebují Python a Playwright s Chromiem, cesty mají taky napevno.
+
+- **Vždycky před nahráním:** `python3 testy/start.py`, musí skončit CHYB 0.
+- Po změně pohybu: `python3 testy/planovac.py '[]'`, potom `dolet_vse.py`, `rekvizity.py` a `hrac.py`.
+- Po změně obrazovek: `posouvani.py 402 874 100 rychle`, `editor_vejde.py`, `detail_vejde.py`, `stitky.py`.
+- Obchod a editor: `akce.py`, `editor_body.py`, `vydani.py`.
+
+## Nová verze
+
+1. Zapsat ji do `PLAN.md` před „Další na řadě“.
+2. Zvednout číslo verze na dvou místech: `VER` v `index.html` a soubor `verze.txt`. Musí být stejné, jinak hráči nedostanou aktualizaci.
+3. Pustit `testy/start.py`, commitnout a nahrát na `main`. Web se přepne za pár minut.
+4. Stejný `index.html` nahrát i do Claude.
