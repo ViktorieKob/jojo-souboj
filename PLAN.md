@@ -1086,6 +1086,13 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.96: opravy podle zpětné vazby z hraní
+- **Dort v cíli** stojí na podlaze ve všech 170 levelech (`L.cz` v `naZem`, `cilM`); ve 27 levelech s vyvýšeným koncem byl utopený.
+- **Mravenec s kostkou nad hlavou:** první zásah (skok i provázek) roztříští cukr (`kosR`, `m.nk`), mravenec se 0,9 s motá a nezraní, druhý zásah ho rozbije. S kostkou před sebou stačí jeden.
+- **Zvonečky** zazvoní i dotykem yoya. Sklenice se zavře, jen když je v ní sršeň, jinak se hned ukáže rada.
+- **Sodovka místo mléka:** průhledný proud s bublinkami, pěna a 3D sifon s páčkou (`sif1`, `sif1p`, `SIFZ`). Funkce stejná: smyje polevu.
+- Zkouška `testy/opravy96.py`. Starých 8 nesrovnalostí v `plosinovka_ukazky.py` je stejných jako v .95.
+
 ## 2026.12.30.95: levely 6 až 10 v novém vzhledu, Velká Metla se rozletí na kusy
 
 - **Místnosti** (`zdroj/kulisy1c.js`, připojuje se k `VA1` a `MO1`): 6 balírna, 7 vosí skleník, 8 pekárna, 9 šlehárna, 10 sál Velké Metly. Stejné jsou i v ukázkách; ukázka dvojitého skoku je v balírně, protože se učí před levelem 6. Celý svět 1 má teď nový vzhled.

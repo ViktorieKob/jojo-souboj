@@ -615,4 +615,9 @@ r("for(const v of L.vo)if(vi(v.X)&&!(v.pr>.8)){","for(const v of L.vo)if(vi(v.X)
 # Velká Metla: kousky při ráně a velký rozpad na konci
 r("function bosRana(n,jak,x,y){if(!bosZije())return;const f=FAZ();","function bosRana(n,jak,x,y){if(!bosZije())return;metRana(n,x??B.x,y??B.y);const f=FAZ();")
 r("if(B.hp<=0){B.st='kon';B.t=0;B.kul=[];","if(B.hp<=0){B.st='kon';B.t=0;B.kul=[];metKon();")
+# mravenec s kostkou nad hlavou: první zásah rozbije cukr, druhý mravence; dort v cíli na podlaze
+r("for(const m of L.mr)m.X=m.x,m.s=1;","for(const m of L.mr)m.X=m.x,m.s=1,m.nk=0;")
+r("m.ku1&&kos1(m)>.7){P.vy=9.5;P.sk=0;P.gr=0;jis(m.X,1.2,10,C.cu,5,.08);cink(1568,.05,.3)}","m.ku1&&kos1(m)>.7){kosR(m);P.vy=K.j?13:10.5;P.sk=0;P.gr=0;P.dj=0}")
+r("sum(240,1.4,.3,.14,120)}else naraz(m,'n')}}","sum(240,1.4,.3,.14,120)}else if(!(m.nk&&omr(m)))naraz(m,'n')}}")
+r("zar(L.cil,4,-1.8,4.5","zar(L.cil,(L.cz||0)+4,-1.8,4.5")
 open(sys.argv[2],'w',encoding='utf8').write(s)
