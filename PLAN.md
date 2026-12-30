@@ -897,7 +897,26 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 - Zdroje: `svet13.js` (kostra), `svet13n.js` (121 až 125), `svet13p.js` (126 až 130), `svet13u.js` (postavy, trofeje, ukázky).
 - **Další použité principy, neopakovat:** teplota yoya, věž rozpouštěná odspodu, shazované kostky do kávy, budík s výškou výstřelu, domino s mezerami, natahování páky na dálku, pomalé tažení proti trhnutí, předávání baby, zrnka praskající pod nohama, štít podle ovladače, poklička na páře, boss zahlcený úkoly.
 
+## 2026.12.30.70: svět 14, Noční zahrada, levely 131 až 140
+
+- 131 Půjčené světlo: květ roste jen, dokud má světlo. Švihem se světlo dá i vezme zpátky, takže se nosí od květu ke květu.
+- 132 Houby po dešti: kde yoyo dopadne na vlhkou hlínu, vyroste houba. Každý další dopad ji zvětší a odraz je vyšší, po třetím praskne.
+- 133 Prak: yoyo se přiváže k proutku, odjede dozadu a pustí se. Tečky ukazují let, vzdálenost určuje sílu i úhel.
+- 134 Housenka má hlad: prokousává živý plot a švih jí ukáže směr. Její chodba je cesta.
+- 135 Souhvězdí: dvě světlušky se propojí provázkem a čára unese. Drží jen dvě poslední čáry.
+- 136 Tři semínka: fazole roste nahoru, dýně pruží, šlahoun vede do strany. Hráč vybírá, co kam zasadí.
+- 137 Nebuď nejvyšší: blesk uhodí do nejvyšší věci v okolí. Schovat se k vyšší, nebo sklonit slunečnici a nalákat blesk na korouhvičku, která otevře závoru.
+- 138 Včelí tanec: včela tancem ukáže směr a počtem zavrtění vzdálenost ke správnému květu.
+- 139 Můry: letí za světýlkem, které hráč hází, a vezou ho na zádech.
+- 140 Krtek Barón (110 života): květináči mu hráč zakrývá díry, až zbude jediná a v ní uvázne.
+- Dovednost Kořen: na zemi švih šikmo nahoru, před yoyem na čtyři vteřiny vyroste schod.
+- Yoyo Květ za svět, Beruška v obchodě, provázek Popínavá réva. Nepřátelé Šnek Expres, Pavouk Tkadlec, Ježek Bodlin.
+- Sbírají se světlušky, zlaté čtyřlístky a sáčky se semínky. Hudba složená pro celý svět i bosse.
+- Oprava pohybu pro všechny světy: v úzké šachtě z kostek se yoyo mohlo zaklínit o hranu, teď se nahoru vyhoupne, jen když je nad ním volno.
+- Když švih míří na věc ze zahrady, nespustí se přitom žádná jiná dovednost.
+- Zkoušky: hráčský robot s třemi yoyi projde levely 131 až 139, Krtka porazí za 24 až 34 vteřin, náraz do všech věcí bez nálezu, ukázky, obrazovky a tabulky postav v pořádku.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
-- Svět 14, Noční zahrada (nápady v rozpisu, principy zkontrolovat proti všem seznamům „neopakovat“).
+- Svět 15, Sopka: návrh deseti úplně nových úkolů, pak stavba.

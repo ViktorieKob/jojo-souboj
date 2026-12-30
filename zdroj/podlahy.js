@@ -1,6 +1,6 @@
 /* ===== PODLAHY: každý svět odpovídá na jízdu po svém. Zrcadlí jen led a zrcadla.
    Q.pd9 = stopa [x, y, čas, rychlost, úsek], Q.pd8 = dopady. Yoyo má dvě půlky, proto jsou stopy dvě a mezi nimi hřbítek ===== */
-const ODR9={6:.24,9:.5},PDT=[7,6,1.6,7,8,3.4,8,2.6,9,1.2,2.8,4.2,3],PDZ=.24,/* dopad jen tam, kde se hned rozplyne (prach, nota, světlo, lístky, vlnky). Otisky na zemi autorka nechce */PDO=[0,1,1,0,0,0,0,1,1,1,0,1,1],
+const ODR9={6:.24,9:.5},PDT=[7,6,1.6,7,8,3.4,8,2.6,9,1.2,2.8,4.2,3,4],PDZ=.24,/* dopad jen tam, kde se hned rozplyne (prach, nota, světlo, lístky, vlnky). Otisky na zemi autorka nechce */PDO=[0,1,1,0,0,0,0,1,1,1,0,1,1,1],
  pd1=(x,y,z=0)=>bodP(x,y+.012,z),
  podK=()=>{const S=Q.pd9??=[],D=Q.pd8??=[],ma=PDT[SW]||5,l=S.at(-1);while(S.length&&(T-S[0][2]>ma||S[0][2]>T||S.length>420))S.shift();while(D.length&&(T-D[0].t>ma||D[0].t>T))D.shift();
   const na=P.gr&&!P.mr&&!P.le&&!L.po.some(p=>!p.d&&P.x>p.x&&P.x<p.X&&P.y-RY<p.y+.2)&&!L.w1.some(w=>w.t==='mis'&&P.x>w.x&&P.x<w.X||w.t==='med'&&P.x>w.x&&P.x<w.X||w.t==='kap'&&P.x>w.x&&P.x<w.X||w.in)&&P.na?.g&&!P.na.dy&&!P.na.vx,v9=P.na;
@@ -42,6 +42,9 @@ function podl9(){podK();{/* krátké útržky mezi skoky se nekreslí */const M=
  else if(SW===10){/* Strojovna: rozžhavené koleje chladnou, od kol lítají jiskry */
   g.globalCompositeOperation='lighter';for(const z of[-PDZ,PDZ]){pdL(z,u*.16,k=>`rgba(255,96,20,${.4*Math.pow(1-k,2)})`);pdL(z,u*.055,k=>k<.25?`rgba(255,240,190,${1-k*2})`:`rgba(255,${Math.round(150*(1-k))},30,${1-k})`)}g.globalCompositeOperation='source-over';
   pdB((q,k,r)=>{const t=T-q[2];if(t>.5)return;const p=pd1(q[0],q[1],(r-.5)*.6),x=p.x-Math.sign(q[3]||1)*t*u*(2+r*3),y=p.y-(t*5*(.6+r)-t*t*14)*u*.5;g.strokeStyle=`rgba(255,214,120,${1-t*2})`;g.lineWidth=2;g.beginPath();g.moveTo(x,y);g.lineTo(x+Math.sign(q[3]||1)*u*.13,y+u*.03);g.stroke()},2);}
+ else if(SW===13){/* Zahrada: tráva se rozhrne a z rosy stoupají jiskřičky */
+  for(const z of[-PDZ,PDZ])pdL(z,u*.12,k=>`rgba(150,255,150,${.3*(1-k)})`);g.globalCompositeOperation='lighter';pdB((q,k,r)=>{const t=T-q[2],p=pd1(q[0],q[1],(r-.5)*1.2),y=p.y-t*u*(.25+r*.5),a=(1-k)*(.5+.5*Math.sin(T*5+r*30));g.fillStyle=rg1(p.x,y,0,p.x,y,u*.11,[0,`rgba(255,244,170,${.9*a})`],[1,'rgba(180,255,160,0)']);g.beginPath();g.arc(p.x,y,u*.11,0,TAU);g.fill()},3);g.globalCompositeOperation='source-over';
+  pdD((d,k,t)=>{for(let i=0;i<9;i++){const a=i*2.4,p=pd1(d.x+Math.cos(a)*(.2+t*1.1),d.y,Math.sin(a)*(.2+t*.8)),h=Math.sin(Math.min(1,t)*Math.PI)*u*.35;g.fillStyle=i%2?`rgba(143,220,106,${1-t})`:`rgba(255,111,159,${1-t})`;g.beginPath();g.ellipse(p.x,p.y-h,u*.06,u*.03,a+t*3,0,TAU);g.fill()}})}
  else if(SW===12){/* Kavárna: mokrá stopa od kávy a kroužky po hrnku */
   for(const z of[-PDZ,PDZ])pdL(z,u*.1,k=>`rgba(70,34,14,${.5*Math.pow(1-k,1.6)})`);if((Q.te13||0)>0){g.globalCompositeOperation='lighter';for(const z of[-PDZ,PDZ])pdL(z,u*.09,k=>`rgba(255,120,30,${.5*Math.pow(1-k,2)})`);g.globalCompositeOperation='source-over'}
   pdD((d,k,t)=>{const e=elp1(d.x,d.y,.3+t*.6,.3+t*.6,0);g.strokeStyle=`rgba(110,58,26,${.6*Math.max(0,1-t)})`;g.lineWidth=4;g.beginPath();g.ellipse(e.x,e.y,e.rx,e.ry,0,0,TAU);g.stroke()})}
