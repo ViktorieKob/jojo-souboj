@@ -7,11 +7,11 @@ with sync_playwright() as p:
         for la in['cs','en']:
             E(f"lset('yoyo-ikonky',{{y:1,s:1}});setLang('{la}');sv.t={{l:1}};shopAll=true;tab='y';stF=-1;go('shop');0")
             r=E("""(()=>{const S=SK_(),q=SBY.bavlna,own=sv.own;sv.own={};const V={};for(const y of Y)V[y.id]=S.vyb(y,q);sv.own=own;const bez=Y.filter(y=>stI(y)<0).map(y=>y.n),spat=Y.filter(y=>{const i=stI(y),k=STI[i]?.[0],A=Y.filter(z=>z.r===y.r).map(z=>V[z.id][k]);return !(V[y.id][k]>A.reduce((a,b)=>a+b,0)/A.length)}).map(y=>y.n);return JSON.stringify([bez,spat])})()""")
-            pr=pg.evaluate("[...document.querySelectorAll('.stf button,.sti,#all .t')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.innerText.slice(0,30))")
+            pr=pg.evaluate("[...document.querySelectorAll('#shf button,.sti,#all .t')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.innerText.slice(0,30))")
             F=[]
             for i in range(4):
                 pg.evaluate(f"document.querySelector('[data-stf=\"{i}\"]').click()");F.append(E(f"JSON.stringify([document.querySelectorAll('#all .t').length,Y.filter(y=>stI(y)==={i}).length,new Set([...document.querySelectorAll('#all .sti')].map(e=>e.innerText)).size,document.querySelector('.stf').getBoundingClientRect().right<=innerWidth+1?0:1])"))
-            pg.evaluate("document.querySelector('[data-stf=\"-1\"]').click()");n=pg.evaluate("document.querySelectorAll('#all .t').length")
+            pg.evaluate("document.querySelector('[data-stf=\"3\"]').click()");n=pg.evaluate("document.querySelectorAll('#all .t').length")
             print(w,la,r,'přetéká',len(pr),pr[:4],F if w==859 else '',n,er)
         pg.close()
     b.close()

@@ -1015,6 +1015,14 @@ Zákon světa: film běží, jak chceš ty.
 - Magnet nejde dát zároveň jako speciál i jako stálou schopnost. Kostka limit dodržuje.
 - Zkouška `testy/editor_body.py`.
 
+## 2026.12.30.79: v obchodě a editoru jsou vidět hlavně produkty
+
+- Seznam v obchodě a v editoru: kategorie jsou v úzkém sloupci vlevo, vzácnosti a výběr v jedné tenké řadě nahoře, zbytek displeje mají kartičky (`.sezn`, `#edp.sez`). Nadpis stránky a velká spodní lišta jsou pryč, Nové a kostka jsou vlevo dole.
+- Přehled ikonek otevírá otazník vpravo nahoře, sám od sebe se neotvírá. Druhé klepnutí na štítek výběr zruší.
+- Balíčky jsou pod sebou na celou šířku.
+- Nic se neposouvá do strany jen o kousek: editor, jeho záložky i ostatní obrazovky. Hlídá `testy/posouvani.py` (projde obrazovky, na každé klepne na všechny druhy tlačítek).
+- Nová obrazovka se seznamem má použít stejné rozložení.
+
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
