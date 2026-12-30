@@ -1086,6 +1086,9 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.108: zadané kódy jdou zase vypnout
+- Nastavení má u odemčeného editoru tlačítko „Vypnout editor", Testování má „Zamknout Testování". Opraveno: s kódem tvůrkyně se Testování z Nastavení podruhé neotevřelo. Zkouška `testy/testovani_kod.py`.
+
 ## 2026.12.30.107: pozvánka rovnou pro existující hráče
 - Nová pozvánka nabízí hráče, kteří už mají účet, jde vybrat i víc najednou. Editor se jim otevře bez kódu a v menu dostanou jednou oznámení. Bez výběru vznikne kód jako dřív. Databáze `supabase/11_yoyo_pozvani.sql`.
 

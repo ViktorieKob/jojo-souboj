@@ -723,4 +723,8 @@ r("const KEYS={","const KEYS={\"fbe02b7b456ad69366e4d42db2f4e006330eaa9bffbd3f10
 r("else if(ok==='e'){","else if(ok==='o'){sv.tu.o=1}else if(ok==='e'){")
 r("${sv.tu.e&&PL()?`<button data-vk=","${sv.tu.o&&PL()?`<button data-vk=")
 r("${TS.some(q=>sv.tu[q[0]])||sv.tu.e?`<button data-a=\"tcard\"","${TS.some(q=>sv.tu[q[0]])||sv.tu.o?`<button data-a=\"tcard\"")
+# zadané kódy jdou zase vypnout: editor přímo v Nastavení, zbytek v Testování
+r("<p id=\"cm\" class=\"sm\" role=\"status\"></p>","<p id=\"cm\" class=\"sm\" role=\"status\"></p>${sv.tu.e?`<button data-dl=\"ve\" style=\"width:100%;margin-top:4px\">${ntx(['Vypnout editor','Turn the editor off'])}</button>`:''}")
+r("if(TS.some(q=>sv.tu[q[0]])||sv.tu.e)testCard()","if(TS.some(q=>sv.tu[q[0]])||sv.tu.o)testCard()")
+r("${tt('Vypnout všechno a hrát normálně')}</button>`:''}","${tt('Vypnout všechno a hrát normálně')}</button>`:''}<button data-dl=\"vt\">${ntx(['Zamknout Testování','Lock Testing'])}</button>")
 open(sys.argv[2],'w',encoding='utf8').write(s)

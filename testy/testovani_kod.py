@@ -16,6 +16,11 @@ with sync_playwright() as p:
         E("settings()");ok(pg.locator('#code').count()==1 and pg.locator('#card [data-a=tcard]').count()==0,'jen políčko na kód',tu)
         pg.fill('#code','spatny');pg.click('#cf button');pg.wait_for_timeout(1500);ok(pg.locator('#card [data-a=tcard]').count()==0,'špatný kód nic neodemkne')
         pg.fill('#code',sys.argv[1]);pg.click('#cf button');pg.wait_for_timeout(1500);ok(pg.locator('[data-vk=otevri],[data-dl=kk]').count()==2,'kód tvůrkyně odemkne obě tlačítka');ok(E("$('#ned').hidden")==(not tu) or not tu,'editor zůstal na svém kódu')
+        E("settings()");pg.click('#card [data-a=tcard]');ok(pg.locator('[data-dl=kk]').count()==1,'Testování jde z Nastavení otevřít znovu')
+        E("sv.tu.c=1;prep('c');testCard()");pg.click('[data-dl=vt]');pg.wait_for_timeout(400);ok(pg.locator('#card [data-a=tcard]').count()==0 and E("sv.coins<9e6&&!sv.bk&&!!sv.tu.e")==bool(tu),'zamknutí schová Testování, půjčené coiny zmizí, editor zůstane jak byl')
+        if tu:
+            pg.screenshot(path='/tmp/w9/vyp.png');pg.click('[data-dl=ve]');pg.wait_for_timeout(400);ok(E("$('#ned').hidden&&!sv.tu.e") and pg.locator('[data-dl=ve]').count()==0,'editor jde vypnout')
+            pg.reload(wait_until='commit');pg.wait_for_function("window.J&&J.G(\"cloud==='ok'\")",timeout=30000);E("go('menu')");ok(E("$('#ned').hidden&&!sv.tu.e"),'a po načtení zůstane vypnutý')
         for e in er:ok(False,e)
         c.close()
     b.close()
