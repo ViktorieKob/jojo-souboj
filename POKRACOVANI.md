@@ -88,7 +88,7 @@ Potřebují Python a Playwright s Chromiem, cesty mají taky napevno.
 **Upřesnění vzhledu:** pozadí smí být 2D, ve všech světech. Ve 3D s efekty mají být herní rekvizity a vše na hracím poli. Nové 3D místnosti pro světy 2 až 17 se NEDĚLAJÍ. Malované (2D) rekvizity jsou hlavně ve světech 1 až 3, částečně 4 až 6.
 
 1. HOTOVO (.96): dort v cíli, mravenci s kostkou, zvonečky, sodovka místo mléka.
-2. **Velká Metla a krabička:** strop ze souboje vyhodit. Metla se roztočí, zamotá se jí hlava a pak se jí skočí na korunu. Má být zábavná, ne těžší. Krabička na pásu: yoyo k ní najede, samo naskočí a víko se zavře. Obojí rovnou ve 3D, vzhled Metly zachovat.
+2. HOTOVO (.97): Velká Metla bez stropu, krabička s nájezdem po zemi, obojí ve 3D.
 3. **Balíčky** (celá hra): balíček se napne, roztrhne, vyletí světlo a věc se roztočí. Vzácnější má větší show.
 4. **Noví nepřátelé ve světě 1:** šnek s donutem místo ulity a želé, které se zásahem rozdělí na dvě. Nejdřív poslat obrázek.
 5. **3D sklenice medu, želé a souflé**, obrázek staré a nové vedle sebe. Zbytek rekvizit až po schválení.

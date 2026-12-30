@@ -1086,6 +1086,12 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.97: Velká Metla a krabička, nové ovládání a 3D (`zdroj/metla.js`)
+- **Metla bez stropu:** karamelový strop i mísy s medem z arény zmizely. První třetina jako dřív (nalákat do karamelu). Potom stav `toci`: roztočí se a skáče za yoyem (3 skoky, v poslední třetině 4 rychlejší), kruh na zemi ukazuje dopad, když je nahoře, jde pod ní projet. Na zemi jen odstrčí. Pak se motá (`lezi`, `B.mo`) a koruna je na dosah. Když skočí do karamelu, přilepí se hned. V poslední třetině střídá kuličky a skoky. Zapíná to `L.bs.tc`.
+- **Metla je 3D** (`mt3*`, `metla3()`), vzhled podle původní malované. Život 110 zůstal.
+- **Krabička je 3D** (`kra9`, `kra9v`, `krab3`): yoyo k ní dojede z kterékoli strany a samo naskočí (`krabN`, `krabK`), víko se zavře, yoyo je vidět okénkem (`krabKl`). Skok ho vymrští. Před koncem pásu krabička varuje.
+- Nový krok v ukázce Metly, krok ukázky může mít vlastní limit `tl`. Zkoušky: `krabice.py`, `metla_robot.py` přepsaný, `metla_spust.py` smazaný (strop už není).
+
 ## 2026.12.30.96: opravy podle zpětné vazby z hraní
 - **Dort v cíli** stojí na podlaze ve všech 170 levelech (`L.cz` v `naZem`, `cilM`); ve 27 levelech s vyvýšeným koncem byl utopený.
 - **Mravenec s kostkou nad hlavou:** první zásah (skok i provázek) roztříští cukr (`kosR`, `m.nk`), mravenec se 0,9 s motá a nezraní, druhý zásah ho rozbije. S kostkou před sebou stačí jeden.
