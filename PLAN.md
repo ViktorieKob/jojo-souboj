@@ -1086,6 +1086,14 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.105: pozvánky do editoru, došlé návrhy a přehled hráčů
+- Kód `zdroj/dilna.js`, databáze `supabase/10_yoyo_pozvanky.sql` (jen nové tabulky a funkce). Obrazovky používají rozložení editoru. `edM`: '' běžný editor, 'h' pozvaný hráč, 's' přehled, 'd' úprava došlého návrhu.
+- **Přístup tvůrkyně je na kód, ne na účet** (její přání): kód nastaví v Nastavení → Testování → Kód k přehledu hráčů, potom ho jde zadat jako Tajný kód na kterémkoliv účtu. Aspoň 10 znaků, v databázi jen otisk (bcrypt), 5 špatných pokusů na účet = čtvrt hodiny pauza, nový kód zruší ostatní přístupy. Nastavit ho může jen účet `tvurce`. Kód nikdy nepsat do repozitáře.
+- **Pozvánka:** kód pro jednoho hráče s účtem, počet yoyí 1 až 50, jde zrušit i obnovit. Hráč ho zadá jako Tajný kód. Vidí jen svoje návrhy, rozdělané jsou v telefonu, poslaný se počítá, vrácený se znovu nepočítá, zamítnutý místo nevrátí. Návrh se nikdy nezapíše do hry ani do sbírky.
+- **Došlé návrhy:** uložit úpravu, vrátit se vzkazem, zamítnout, vydat. U vydaného je „Design: přezdívka" (pole `nvr`). Zdarma ho dostane jen ten, koho tvůrkyně vybere, autor sám nic.
+- **Hráčům se nepíše, že tvůrkyně vidí jejich postup** (její rozhodnutí 30. 12.).
+- Zkoušky: `testy/pozvanky_db.sql` (práva, počty, kód) a `testy/pozvanky.py` (hra proti místní databázi, části 1 a 2). Nikdy je nepouštět na ostrou databázi, mažou účty.
+
 ## 2026.12.30.104: zbytek rekvizit světa 1 ve 3D a dárek k nové Cukrárně
 
 - Nový modul `zdroj/rekv2.js` (`rek4`): cukrářské váhy s řetězy a ciferníkem, konvičky a fontána s polevou, louže polevy, láhve sirupu s pumpičkou, sodovka, mísa se šlehačkou, budík, vosí sklenice, karamel u Metly. Malované verze jsou ze `svet1.js` pryč. Nárazové plochy ani pravidla se nezměnily.

@@ -32,13 +32,13 @@ Autorka schválila tohle pořadí.
 
 ### Potom (autorka schválila 30. 12., až po bodech 4 až 8)
 
-9. **Pozvaný hráč v editoru.** Kód pozvánky pro jednoho hráče s účtem, jde zrušit. Hráč yoyo navrhne se vším všudy a pošle autorce. Nemůže ho vydat ani si žádné přivlastnit, ani svoje. Autorka návrh vydá, upraví, nebo vrátí se vzkazem.
+9. **HOTOVO (.105). Pozvaný hráč v editoru.** Kód pozvánky pro jednoho hráče s účtem, jde zrušit. Hráč yoyo navrhne se vším všudy a pošle autorce. Nemůže ho vydat ani si žádné přivlastnit, ani svoje. Autorka návrh vydá, upraví, nebo vrátí se vzkazem.
    - U vydaného yoya je napsané, kdo ho navrhl.
    - **Zdarma ho nedostane nikdo automaticky, ani autor.** Autorka při vydání sama vybere hráče, kteří ho dostanou, a můžou to být i jiní než autor. Jinak by si někdo navrhl nejlepší yoyo a hned ho měl.
    - Všechno hlídá databáze, ne jen hra.
    - **Počet (autorka, 30. 12.):** u každé pozvánky autorka nastaví, kolik yoyí smí hráč vytvořit. Limit hlídá databáze, ne jen hra.
    - **Cizí yoya nevidí:** pozvaný hráč v editoru nevidí žádná ostatní yoya, jen svoje návrhy. Umí jen vytvořit yoyo a poslat ho autorce na schválení.
-10. **Přehled hráčů jen pro autorku.** Ikona vedle editoru po zadání kódu. Data ale pustí databáze jen účtu s právem tvůrkyně, samotný kód nestačí. Hráčům to napsat u založení účtu.
+10. **HOTOVO (.105). Přehled hráčů jen pro autorku.** Přístup je na její kód na kterémkoliv účtu (změna 30. 12.). Hráčům se to nepíše, tak to rozhodla.
 11. **Nový vzhled levelů a zásahů.** Level 1 HOTOVÝ (.89, autorka schválila), levely 2 až 5 a rozpad mravence a vosy HOTOVÉ (.93, čeká na její názor). levely 6 až 10 a rozpad Velké Metly HOTOVÉ (.95). Dál sladit cukrárnu v menu, na mapě, ve sbírce, po výhře a v Honičce a sladit kreslené kulisy cukrárny v menu, na mapě, ve sbírce a po výhře. Kód `zdroj/kulisy1.js`, zapíná ho `N1()`.
     Potom svět 2, další světy až bude spokojená. Yoya a postavy se nemění, ostatní levely zatím zůstávají.
     Pozadí má světlo předpočítané (`zapec1`) a dostavuje se za jízdy (`kulS`), jinak by se hra sekala.
