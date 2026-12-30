@@ -37,11 +37,13 @@ Autorka schválila tohle pořadí.
    - **Zdarma ho nedostane nikdo automaticky, ani autor.** Autorka při vydání sama vybere hráče, kteří ho dostanou, a můžou to být i jiní než autor. Jinak by si někdo navrhl nejlepší yoyo a hned ho měl.
    - Všechno hlídá databáze, ne jen hra.
 10. **Přehled hráčů jen pro autorku.** Ikona vedle editoru po zadání kódu. Data ale pustí databáze jen účtu s právem tvůrkyně, samotný kód nestačí. Hráčům to napsat u založení účtu.
-11. **Nový vzhled levelů a zásahů.** ZATÍM NEZAČÍNAT, autorka chtěla nejdřív jen návrh. Levely jí přijdou ploché a obyčejné, nesedí k menu, obchodu a yoyím. Totéž animace: poražený nepřítel se jen rozplácne, má se třeba roztříštit na kousky, každý jinak.
-    Pořadí: nejdřív svět 1, pak svět 2, další světy až bude spokojená. Yoya a postavy se nemění.
+11. **Nový vzhled levelů a zásahů.** UKÁZKA levelu 1 je hotová ve větvi `ukazka-level1`, do hry (main) jde až po schválení autorkou. Kód `zdroj/kulisy1.js`, zapíná ho `N1()`.
+    Potom svět 2, další světy až bude spokojená. Yoya a postavy se nemění, ostatní levely zatím zůstávají.
+    Pozadí má světlo předpočítané (`zapec1`) a dostavuje se za jízdy (`kulS`), jinak by se hra sekala.
 
 ## Pravidla autorky
 
+- **Každá změna musí platit VŠUDE, kde se ta věc ukazuje:** level, ukázka před levelem, zkušebna (z menu, obchodu, výstavky i obou editorů), Honička, sbírka. Hlídá to `testy/vsude_stejne.py`, po každé změně vzhledu ji spustit.
 - Odpovídat česky, krátce, bez odborných slov. Hraje se na iPhonu na výšku, hra se sama otočí na šířku.
 - Styl „Reflektor“: tmavé jeviště, světla, lesklý lak, tenké písmo, všechno působí 3D. Nic dětského, žádné napodobování značek.
 - **Neměnit vzhled yoyí ani hotových postav**, dokud si o to neřekne.
