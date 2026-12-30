@@ -1086,6 +1086,16 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.102: propasti nejde přeskočit, šnek a mravenec na dvě trefy, bez stop na zemi
+
+- **Propasti s kroužkem** (levely 2, 15, 17, 20, 34) mají 24 m a tři kroužky za sebou, zbytek levelu je posunutý. Nejsilnější yoyo se všemi dovednostmi doletí nejvýš asi 22 m. Hlídá `testy/propasti.py` (šířky ve všech levelech; s čísly levelů zkouší přeskočení bez kroužků). U vah brání závora.
+- **Mravenec s kostkou** potřebuje vždycky dvě trefy: cukr, potom mravenec (v Honičce stačí jedna, když nese kostku před sebou).
+- **Šnek Donut** potřebuje dvě trefy: první srazí donut (`m.bez`), druhá šneka. Donut už nikoho nezabije, mravence převalí na 2,6 s na záda (`m.ot9`) a rozdrobí se. V Honičce stačí šnekovi jedna.
+- **Stopy po jízdě jsou pryč** ve všech levelech i v Honičce, i medové na podlaze (`podlahy.js`). Zůstal jen krátký efekt dopadu, stopy na stěnách z polevy, barva v Galerii (ukazuje, čím yoyo maluje) a koupené stopy z obchodu.
+- Na dárku je „Převzít dárek“ (z .101, vyšlo spolu).
+
+## 2026.12.30.101: tlačítko u dárku za registraci je „Převzít dárek“
+
 ## 2026.12.30.100: sklenice medu, želé a souflé ve 3D, dárky (`zdroj/rekv1.js`, `zdroj/darky.js`)
 - **Rekvizity ve 3D** (autorka schválila): `rek3()` kreslí `skm`, `zel` a `sou` v GL, nárazové plochy se neměnily. Sklo = položka `dr` s tk -1 (přičítá se jen odlesk). Yoyo je na plátně nad scénou, proto ho uvnitř medu a želé zastírá `zast9` jen v jeho obrysu.
 - **Dárek za registraci:** 500 coinů a 5 diamantů, jednou na účet, i zpětně. Příznak `sv.sk.be.s902`.

@@ -96,3 +96,4 @@ Potřebují Python a Playwright s Chromiem, cesty mají taky napevno.
 **Dárek k novému světu 1 (přání autorky, udělat hned po bodu 5):** každý hráč jednou dostane krabičku s yoyem a balíček zdarma a hezkou tabulku, že svět 1 je nově udělaný, s tlačítkem začít ho znovu. Postup se nemaže.
 
 **Dárek za registraci (přání autorky, spolu s dárkem k světu 1):** kdo si založí účet, dostane jednou 500 coinů a 5 diamantů a hra mu řekne, že jsou za registraci. Kdo už účet měl dřív, dostane je teď také a taky se to dozví.
+- **Pravidla z 30. 12.:** žádné stopy po jízdě na podlaze v žádném levelu. Propast s kroužkem musí mít aspoň 23,5 m (`testy/propasti.py`). Nepřítele nesmí za hráče zabít něco jiného, šnek a mravenec s kostkou jsou na dvě trefy.

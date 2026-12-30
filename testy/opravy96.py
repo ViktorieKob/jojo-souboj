@@ -16,7 +16,7 @@ with sync_playwright() as p:
     r=E(pri+"var n=0;for(;n<200&&!M9.nk;n++){P.x=M9.X;krok(1/120)}[M9.nk,M9.pr,P.vy>5,Q.zi]");ok(f'skok na kostku ji rozbije {r}',r[0]==1 and r[1]==0 and r[2] and r[3]==3);foto(E('P.x'))
     r=E("var n=0;for(;n<500&&!M9.pr;n++){P.x=M9.X;krok(1/120)}[M9.pr>0,Q.zi,P.mr]");ok(f'druhý skok srazí mravence, srdíčko zůstane {r}',r[0] and r[1]==3 and not r[2])
     r=E(pri+"var A=[];zab(M9);A.push(M9.nk,M9.pr);Q.HST1=0;Q.cas+=.1;zab(M9);A.push(M9.pr);Q.cas+=.4;zab(M9);A.push(M9.pr>0);A");ok(f'provázek: cukr, tentýž švih nic, další srazí {r}',r==[1,0,0,True])
-    r=E(pri+"M9.nk=0;while(kos1(M9)>0)Q.cas+=.05;zab(M9);M9.pr>0");ok('kostka před sebou: stačí jeden zásah',r)
+    r=E(pri+"M9.nk=0;while(kos1(M9)>0)Q.cas+=.05;zab(M9);var a=[M9.nk,M9.pr>0];Q.cas+=.4;zab(M9);a.push(M9.pr>0);a");ok(f'kostka před sebou: taky dva zásahy {r}',r==[1,False,True])
     # zvonek
     r=E("hraj(6);window.S9=L.w1.find(w=>w.t==='skl');na(S9.zx);P.x=S9.zx-3;P.y=S9.Y;krok(1/120);P.x=S9.zx;P.y=S9.Y;krok(1/120);[S9.st,T-S9.cin<.1]");ok(f'zvonek dotykem zazvoní, prázdná sklenice se nezavře {r}',r==[0,True])
     r=E("var q=L.w1.find(w=>w.t==='srs');q.X=(S9.x+S9.X)/2;q.Y=1.6;S9.k9=0;S9.dt9=0;P.x=S9.zx;P.y=S9.Y;P.vy=0;krok(1/120);S9.st");ok('se sršněm uvnitř se zavře',r==1)
