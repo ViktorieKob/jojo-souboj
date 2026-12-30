@@ -892,4 +892,14 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
-- Svět 13, Kavárna v kuchyni.
+- Svět 13, Kavárna v kuchyni. Návrh deseti levelů, principy zkontrolované proti všem seznamům „neopakovat“:
+  - 121 Dokud je horká: hrnek horké kávy yoyo zahřeje. Horké je rychlejší a projede máslem, teplo ubývá. Ledová káva zchladí.
+  - 122 Věž z cukru: komín kostek stojí v kávě a rozpouští se odspodu. Celý klesá, kdo zaváhá, nevyleze.
+  - 123 Toustovač: švihy do kolečka natočí budík na 1 až 3 dílky. Čím delší, tím výš toust vystřelí, ale na čas je potřeba na něm stát.
+  - 124 Domino: krabičky čaje. Nejdřív doplnit mezery, pak strčit do první. Spadlá řada je cesta a poslední krabička sepne vypínač.
+  - 125 Páka: švihem se provázek přichytí na páku kávovaru, jízdou pryč se natahuje. Čím dál, tím déle teče káva a zvedá hrnek. Po levelu dovednost Espreso.
+  - 126 Trik s ubrusem: pomalé tažení ubrusu přiveze věci s sebou, prudké trhnutí je nechá stát.
+  - 127 Na pešeka: kapsle dá babu, na yoyu začne tikat. Předat ji dotykem jiné kapsli dřív, než bouchne. Bouchnout má u závory.
+  - 128 První prasknutí: zrnka na plotně hnědnou a při prasknutí vyskočí i s hráčem. Černé se rozpadne.
+  - 129 Poklička: nese se na provázku jako štít proti prskajícímu oleji, směr drží ovladač. Na hrnci s vroucí vodou poskakuje.
+  - 130 Kávovar Barista (110 života): zvonkem na pultu mu hráč přidává objednávky. Každá je jeden útok navíc, tři najednou ho ucpou a dostane 22.
