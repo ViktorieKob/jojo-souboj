@@ -892,6 +892,7 @@ Zásady pro každý level každého světa: jeden vlastní nápad, na který hr�
 ## Další na řadě
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
+- Svět 13 je rozestavěný ve `zdroj/svet13*.js` a ve hře zatím není. Staví se příkazem `W13=1 bash /tmp/w9/buildW.sh`, bez W13 vznikne dnešní hra. Hotové a robotem projeté: 121 až 125. Chybí: ukázky (cukřenka, mlýnek, páka, espreso), levely 126 až 130 a boss.
 - Svět 13, Kavárna v kuchyni. Návrh deseti levelů, principy zkontrolované proti všem seznamům „neopakovat“:
   - 121 Dokud je horká: hrnek horké kávy yoyo zahřeje. Horké je rychlejší a projede máslem, teplo ubývá. Ledová káva zchladí.
   - 122 Věž z cukru: komín kostek stojí v kávě a rozpouští se odspodu. Celý klesá, kdo zaváhá, nevyleze.

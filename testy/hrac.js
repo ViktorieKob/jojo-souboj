@@ -454,6 +454,40 @@ LV[115]=()=>[[0,mj7(11)],[0,bub12x(0,[[23,4],[29.6,5.4],[32.6,3.4],[35.6,2.6],[4
 LV[116]=()=>[[0,mj7(12)],[0,hac12x(0,27.4,9.6)],[0,mj7(43)],[46,mj7(67)],[46,hop12(1)],[46,hop12(2)],[46,hop12(3)],[46,hac12x(3,91.2,0,{p:9})],[92,mj7(105)],[92,mj7(115)],[92,hac12x(4,127.6,9.4)],[92,hac12x(5,139.6,17.6)],[92,sk9(148.6,17.4,{w:1.6})],[148,mj7(161)],[164,mj7(187)]];
 LV[117]=()=>[[0,mj7(11)],[0,pok12x(0)],[0,pl12(47,2)],[0,ven12(55)],[54,mj7(57)],[54,pok12x(1)],[54,pl12(105,2)],[54,ven12(113)],[111,mj7(118)],[111,pok12x(2)],[111,pl12(169,2)],[111,ven12(175)],[111,mj7(185)]];
 LV[118]=()=>[[0,mj7(11)],[0,uhl12x(0,[[0,0,26]],44,{b:14,pr:36})],[0,ven12(51.4)],[51,mj7(54)],[51,uhl12x(1,[[1,1,78],[1,2,79.6]],100,{b:71,pr:89,z:4})],[51,ven12(107.4)],[107,mj7(114)],[107,uhl12x(2,[[2,3,126.4],[3,4,153.6]],165,{b:140,pr:149,z:5})],[107,ven12(173)],[107,mj7(185)]];
+/* ---- Kavárna v kuchyni ---- */
+const stena13=(D)=>L.so.find(q=>!q.vyp&&!q.g&&(D>0?q.x-S.x:S.x-q.X)>-.1&&(D>0?q.x-S.x:S.x-q.X)<1.5&&q.y<S.y+1&&q.Y>S.y+.5&&q.Y<S.y+5),
+ mj13=(X,o={})=>s=>{const d=X-S.x-P.vx*.05,D=Math.sign(d);if(S.gr&&(Math.abs(d)<(o.w||.8)||S.x>X&&S.x<X+4&&!o.p))return 1;A.x=k(d);
+  if(!S.gr){if(s.c){A.x=let1(s.c.X,s.c.y0+1);if(s.c.ml&&S.vy<2&&S.y<s.c.y0+3&&!s.d2){s.d2=1;hj=.4;A.j=1}return}if(s.st&&S.vy<1&&!s.d2&&S.y<s.st.Y+.3){s.d2=1;hj=.4;A.j=1}return}s.d2=0;s.c=null;s.st=null;
+  for(const w of L.wk){if(w.pr&&!w.pb||Math.abs(w.y0-S.y)>1.2)continue;const q=(w.X-S.x)*D;if(q<-.6||q>6)continue;
+   if(w.rb){if(q<5&&q>.9){if(S.c-(s.kt??-9)>.75)s.kt=S.c;if(S.c-(s.kt??-9)<.08){A.x=D;A.y=.1;A.p=1}else A.x=q<3?-D*.8:0;return}}
+   else if(w.kp){if(q<3&&q>.7){A.x=D;skoc(.36);s.c=w;return}}
+   else if(w.ml){const u=w.f%4.4;if(q<4.4){A.x=k((w.X-D*3.9-S.x)*1.2-P.vx*.1);if(q>3&&u>2.45&&u<3.1){A.x=D;skoc(.5);s.c=w}return}}}
+  for(const w of L.m2)if(w.t==='kap13'){const q=(w.x-S.x)*D;if(q>.7&&q<2.6){const u=(w.f+.3)%w.per;if(u>.62&&u<1.3){A.x=q<1.5?-D*.5:0;return}}}
+  const z=stena13(D);if(z){A.x=D;skoc(.5);s.st=z;return}},
+ mas13x=(i,X)=>s=>{const w=N1('mas13',i);if(S.gr&&S.x>X-.8)return 1;if(!w.o&&!((Q.te13||0)>0)&&S.gr&&S.x>w.a-2.4&&S.x<w.b)return -1;return mj13(X)(s.m??={})},
+ vez13x=(i,X,Y)=>s=>{const w=N1('vez13',i);if(S.gr&&P.gr&&S.x>X-1&&S.y>Y-.8)return 1;const na=P.gr&&P.na?.k==='cuk13'?P.na:null;if(na&&!S.gr){A.x=0;s.i=na.i;s.d2=0;return}if(na){s.i=na.i;s.d2=0}else if(P.gr){s.i=-1;s.d2=0}
+  const n=w.Z.find(q=>q.i>(s.i??-1)&&!q.vyp),nX=n?(n.x+n.X)/2:X+.8,nY=n?n.Y:Y,y2=na?.Y>Y-2.4||!n;const tx=y2?X+.8:nX,ty=y2?Y:nY;
+  if(P.gr&&!na){if(P.y-RY>Y-.8&&P.x>X-1.4){A.x=.5;return}if(w.on&&w.u>1.4&&S.x>w.x-2.9){A.x=-1;return}if(w.u>0&&S.x<w.x-2.6){A.x=0;return}A.x=1;if(S.x>w.x-4.9)skoc(P.vx>8.4?.16:.24);return}
+  if(na){A.x=k(tx-S.x);skoc(ty-S.y>2.6?.55:.4)}else{A.x=let1(tx,ty);if(!s.d2&&S.vy<2&&P.vy<3&&S.y<ty+.4&&(ty-S.y>.2||Math.abs(tx-S.x)>3)){s.d2=1;hj=.4;A.j=1}}},
+ cuk13x=(i,X)=>s=>{const w=N1('cuk13',i);if(P.gr&&P.na===w.s){A.x=0;return S.gr?1:0}if(!P.gr){A.x=let1(w.kx,.6);if(!s.d2&&S.vy<0&&S.y<1.6&&Math.abs(w.kx-S.x)>2.2){s.d2=1;hj=.4;A.j=1}return}if(w.pd&&w.z>0&&w.z<4){A.x=1;skoc(.42);return}const na=P.na?.k==='cuk13'?(P.na.x+P.na.X)/2:X;if(!w.z){mir(w,s,na)}else A.x=k((na-S.x)*.8)},
+ tou13x=(i,n,X,Y)=>s=>{const w=N1('tou13',i);if(S.gr&&P.gr&&S.x>X-.5&&S.y>Y-.8)return 1;if(s.le){A.x=P.y-RY>Y-.2||P.vy<6?let1(X+1,Y):0;if(P.gr&&P.y<w.Y9+2&&S.gr)s.le=0;return}if(P.vy>20){s.le=1;return}
+  if(!(P.gr&&P.na&&Math.abs(P.y-RY-w.Y9)<.2)){const z={};if(S.gr&&S.x<w.x-3.6)return mj13(w.x-3.2)(s.m??={}),void 0;if(S.gr){A.x=k(w.x-S.x);skoc(.34)}else A.x=let1(w.x,w.Y9);return}
+  A.x=k((w.x-S.x)*.7-P.vx*.12);if(w.n<n&&S.c-(s.t??-9)>.42)s.t=S.c;if(S.c-(s.t??-9)<.07){A.x=0;A.y=-1;A.p=1}},
+ tlc13=(i,j,sx,D)=>s=>{/* dotlačit plechovku j na místo sx směrem D */const w=N1('dom13',i),v=w.V[j];if(v.ne)return 1;const b=(v.x-S.x)*D;if(!S.gr){if(s.up){A.x=let1(s.up,v.y);if(S.vy<1&&S.y<v.y+1.6&&!s.d2){s.d2=1;hj=.4;A.j=1}}return}s.d2=0;s.up=0;
+  if(b>.4&&Math.abs(v.y-S.y)<.4){A.x=D*(Math.abs(sx-v.x)<1?.4:.8);return}
+  if(v.y>1.5&&S.y<v.y-.5){/* nahoru na poličku */const p=L.so.find(q=>!q.g&&!q.w&&v.x>q.x&&v.x<q.X&&Math.abs(q.Y-v.y)<.2),e=D>0?p.x:p.X,g9=e-D*2.4;if(Math.abs(S.x-g9)>.7)A.x=k(g9-S.x);else{A.x=D;skoc(.5);s.up=e+D*.3}return}
+  if(Math.abs(b)<.4||b<=.4){A.x=-D;if(Math.abs(v.x-S.x)<2.2&&Math.abs(v.y-S.y)<.5){skoc(.5);s.up=v.x-D*2}return}A.x=D},
+ dom13x=(i,X9)=>s=>{const w=N1('dom13',i);if(w.o&&w.u>.8)return 1;if(w.st){A.x=0;return}if(Math.abs(X9-S.x)>1&&!(S.c-(s.t??-9)<.1)){A.x=k((X9-S.x)*.5-P.vx*.12);return}mir(w,s,X9)},
+ pak13x=(i,u,X,Y)=>s=>{const w=N1('pak13',i);if(S.gr&&P.gr&&S.x>X-.4&&S.y>Y-.8)return 1;const D=Math.sign(w.sx-w.x);if(P.gr&&P.na===w.s){A.x=P.y-RY>Y-.15?1:k((w.sx-S.x)*.7-P.vx*.16);if(P.y-RY>Y-.15&&w.sx+1.5-S.x<.9)skoc(.3);s.n=1;return}
+  if(s.n&&!P.gr){A.x=let1(P.y-RY>Y-.2?X+.6:w.sx,Y);return}
+  if(w.fl>0||w.h>.6){const e=w.sx-D*2.9;if(S.gr&&(e-S.x)*D>.5){A.x=D;return}if(S.gr){A.x=D;skoc(.5);s.d2=0;return}A.x=let1(w.sx,w.s.Y);if(S.vy<1&&!s.d2&&S.y<w.s.Y+.3){s.d2=1;hj=.4;A.j=1}return}
+  if(Q.pa13!==w){s.n=0;s.r=0;const z=w.x-D*2.4;if(Math.abs(S.x-z)>1&&!(S.c-(s.t??-9)<.1)){A.x=k((z-S.x)*.6-P.vx*.12);return}mir(w,s,z);return}
+  if(w.u<u){A.x=-D;return}A.x=0;if(S.c-(s.r||-9)>.5)s.r=S.c;if(S.c-s.r<.07){A.x=D;A.p=1}};
+LV[120]=()=>[[0,mj13(11,{p:1})],[0,mas13x(0,20.5)],[0,mj13(33.4,{p:1})],[32,mas13x(1,58)],[62,mj13(66.6,{p:1})],[62,mas13x(2,73.6)],[62,na1(79.4,.8,{br:1})],[62,na1(84,.8,{br:1})],[62,na1(88.6,.8,{br:1})],[62,na1(93.6,0,{br:1})],[92,mj13(112)],[112,mj13(116.6,{p:1})],[112,mas13x(6,130)],[112,mas13x(7,143.4)],[112,mj13(166)]];
+LV[121]=()=>[[0,mj13(12)],[0,vez13x(0,22,9.6)],[22,mj13(38)],[22,mj13(55.4)],[42,cuk13x(0,56.6)],[42,cuk13x(1)],[42,cuk13x(2)],[42,cuk13x(3)],[42,cuk13x(4)],[42,na1(86.4,0)],[86,mj13(97.4)],[86,vez13x(1,107,15)],[107,mj13(124)],[107,mj13(139.4)],[127,vez13x(2,149,13)],[149,mj13(165)]];
+LV[122]=()=>[[0,mj13(16)],[0,tou13x(0,1,25.6,9.4)],[25,mj13(42)],[25,mj13(58.6)],[45,tou13x(1,1,67.6,9.4)],[67,mj13(82)],[67,mj13(100)],[85,tou13x(2,2,109.6,13.4)],[109,mj13(118)],[109,tou13x(3,3,127.8,30.2)],[128,mj13(149)]];
+LV[123]=()=>[[0,mj13(7.6)],[0,dom13x(0,7.6)],[0,mj13(37)],[35,tlc13(1,0,47.6,1)],[35,dom13x(1,41.4)],[35,mj13(62)],[61,mj13(68)],[61,tlc13(2,0,79.4,1)],[61,tlc13(2,1,83,1)],[61,dom13x(2,72.4)],[61,mj13(108)],[105,mj13(118.6)],[117,tlc13(3,0,128.6,1)],[117,tlc13(3,1,132.2,-1)],[117,dom13x(3,136.4)],[117,mj13(161)]];
+LV[124]=()=>[[0,mj13(8)],[0,pak13x(0,.97,28.6,9.4)],[28,mj13(46)],[28,mj13(61)],[49,pak13x(1,.68,81.6,7)],[81,mj13(100)],[81,mj13(107)],[103,mj13(115)],[103,pak13x(2,.97,139,12.4)],[139,mj13(161)]];
 const PG=LV[o.l]();let i=0,s={},zt=[],tkr=0,vrt=0,z0=Q.zi,mrt=0;const cil=L.cil-3.4;
 for(let n=0;n<120*o.t;n++){T+=1/120;BF.push(vid());S={...(BF.length>zpet?BF[BF.length-1-zpet]:BF[0])};if(P.gr)S.na=P.na;{/* vlastní pohyb člověk předvídá */const d=Math.min(ZP,Q.cas)*.9;S.x+=S.vx*d;if(!S.gr&&!S.le&&!S.la){S.y+=S.vy*d-17*d*d;S.vy-=34*d}}if(BF.length>200)BF.splice(0,100);
  A={x:0,y:0,j:0,p:0};if(!P.mr&&i<PG.length){tkr+=1/120;const vy9=PG[i][1](s);if(vy9===-1){/* nevyšlo to: vrátit se o dva kroky a zkusit znovu */i=Math.max(0,i-(i===10&&o.l===1?3:2));s={};vrt++;if(vrt>8)return JSON.stringify({k:'vzdal',krok:i,x:+P.x.toFixed(1),y:+(P.y-RY).toFixed(1),z:zt,t:+Q.cas.toFixed(0)})}else if(vy9){i++;s={};tkr=0}else if(tkr>o.zas){return JSON.stringify({k:'zasekl',krok:i,x:+P.x.toFixed(1),y:+(P.y-RY).toFixed(1),z:zt,t:+Q.cas.toFixed(0)})}}else if(!P.mr)A.x=1;

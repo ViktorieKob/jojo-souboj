@@ -13,6 +13,7 @@ B['SVET9']=['svet9.js','svet9n.js','svet9p.js']
 B['SVET10']=['svet10.js','svet10n.js','svet10p.js']
 B['SVET11']=['svet11.js','svet11n.js','svet11p.js']
 B['SVET12']=['svet12.js','svet12n.js','svet12p.js']
+B['SVET13']=['svet13.js','svet13n.js','svet13u.js','svet13d.js']
 B['SVET5']=['svet5.js','svet5n.js','svet5p.js']
 for k,F in B.items():
     a='/*'+k+'*/\n';e='/*/'+k+'*/\n'
