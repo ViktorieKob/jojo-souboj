@@ -1,6 +1,6 @@
 # Kde se skončilo a jak pokračovat
 
-Stav k 30. 12. 2026, večer. Venku je verze **2026.12.30.90**. Hotové jsou body 1 až 8, pokračuje se bodem 9 nebo 10.
+Stav k 30. 12. 2026, večer. Venku je verze **2026.12.30.91**. Hotové jsou body 1 až 8, pokračuje se bodem 9 nebo 10.
 Plán a historie verzí jsou v `PLAN.md`. Hra je teď plošinovka na šířku, 17 světů po 10 levelech. `README.md` popisuje starší podobu.
 
 ## Požadavky od prvního hráče
@@ -42,6 +42,7 @@ Autorka schválila tohle pořadí.
 11. **Nový vzhled levelů a zásahů.** Level 1 HOTOVÝ (.89, autorka schválila). Dál zbytek světa 1 (levely 2 až 10) a sladit kreslené kulisy cukrárny v menu, na mapě, ve sbírce a po výhře. Kód `zdroj/kulisy1.js`, zapíná ho `N1()`.
     Potom svět 2, další světy až bude spokojená. Yoya a postavy se nemění, ostatní levely zatím zůstávají.
     Pozadí má světlo předpočítané (`zapec1`) a dostavuje se za jízdy (`kulS`), jinak by se hra sekala.
+12. **Tajné sady.** Hotové v .91 (popis v PLAN.md). Zbývá: (a) dát tajné věci na těžší a nebezpečná místa, svět po světě spolu s novým vzhledem, začít Cukrárnou. V 6-2, 6-7 a 7-3 teď visí metr nad zemí, takže jsou moc snadné. Vždycky na ně musí dosáhnout první yoyo (`testy/tajne_dosah.py`). (b) Tajné yoyo za úplně všechny tajné věci navrhne autorka v editoru; ve hře se zatím nikde neslibuje.
 
 ## Pravidla autorky
 

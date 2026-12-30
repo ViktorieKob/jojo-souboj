@@ -1086,6 +1086,14 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.30.91: tajné sady, bedýnky a čtení receptů
+
+- **Nápad autorky.** 5 tajných věcí v jednom světě = Tajná bedýnka (provázek, 60 coinů, občas yoyo). Všech 10 = trofej a balíček jako dřív. Aspoň jedna věc z 5, 10 a 15 různých světů = Velká tajná bedýnka (200 coinů a provázek, který jinde není: Zlatá pečeť, Šifra, Půlnoční klíč). Starší nálezy se počítají, bedýnky za ně přijdou po nejbližší výhře. Vydané bedýnky jsou v `sk.be`.
+- **Donášení:** tajná věc krouží kolem yoya a uloží se až u vlajky nebo v cíli. Ztracené srdíčko ji vrátí na místo. V ukázkách a ve zkušebně se nenosí (`zdroj/tajne_level.js`).
+- **Vidět je to:** ikonka v liště (šedá, při nesení pulzuje, potom svítí), pět teček u bedýnky na mapě, počet na kartě po výhře, bedýnky v obchodě mezi Balíčky a nová záložka **Tajné** ve Sbírce. Tam jde každý nález otevřít a přečíst: 170 textů česky i anglicky (`zdroj/tajne_texty.js`, řádek = svět × 10 + level).
+- **Opravy starších chyb:** ve 23 levelech bylo srdíčko utopené ve vyvýšené podlaze a nešlo sebrat, tamtéž byly schované i vlajky (`naZem()`). Podmořský sál 4 měl lahev zazděnou v podlaze, Cukrárna 4 měla recept moc vysoko. Sbírka u světů 13 až 17 ukazovala u tajné trofeje počet do 30 místo do 10.
+- Zkoušky: `testy/tajne_sady.py`, `testy/tajne_dosah.py [od] [do]` (první yoyo dosáhne na všech 170 věcí).
+
 ## 2026.12.30.90: nový bonbon a ikonky v liště
 
 - **Bonbon (přání autorky, starý byl moc obyčejný):** lesklé tělo se zatočenými pruhy a zlatou linkou, zlaté stažení, nařasené vějíře se zlatým lemem, pět barev (`zdroj/bonbon.js`). Vybírá ho `dr()`, takže platí všude: level, ukázky, zkušebna, scéna po výhře, rozbalení při sběru.

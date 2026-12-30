@@ -1,6 +1,6 @@
 /* rekvizity světů: h = věc, za kterou se chytá provázek, v = kontrolní bod místo vlajky (rozsvítí se), t = místo střepů. Každý svět má vlastní */
 const REK=[];REK[11]={h:'hakm',v:'vlam',t:'trnm',vy:2.2};
-const vlaR=c=>{const r=REK[SW];dr(r.v,mT(c.x,0,-1.35),c.on?BI:[.42,.42,.46],c.on?.16:0);if(c.on)zar(c.x,r.vy||2.4,-1.0,1.6,C.zelS,.6)};
+const vlaR=c=>{const r=REK[SW];dr(r.v,mT(c.x,c.z||0,-1.35),c.on?BI:[.42,.42,.46],c.on?.16:0);if(c.on)zar(c.x,(c.z||0)+(r.vy||2.4),-1.0,1.6,C.zelS,.6)};
 /* závora: cestu dál otevře až splněný úkol, přeskočit ani přeletět ji nejde. W = věci, které musí být hotové (.o) */
 mod('zvrP',g=>{for(let i=0;i<4;i++)g.tor(.2,.055,C5[i%2?'cer':'pap']||C.bi,1,.12,M(mT(0,.13+i*.25,0),mY(i%2?Math.PI/2:0)),14,6)});
 REK[4]={zv:'zvrP'};

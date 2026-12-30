@@ -12,7 +12,7 @@ with sync_playwright() as p:
         pg.evaluate("()=>J.G(\"sv.t={l:1,k:1,e:1};sv.eq='donut';sv.own.donut=1;sv.str??={};sv.str.zkrat=1;sv.es='zkrat';SK_()\")")
         try:
             for k in pr:
-                if k.startswith('#') or k.startswith('['):pg.click(k,timeout=4000)
+                if k.startswith('#') or k.startswith('['):pg.click(k,timeout=15000)
                 else:pg.evaluate("k=>J.G(k)",k)
                 pg.wait_for_timeout(500)
             r=pg.evaluate("()=>{window.ST_=1;PRV9=0;const o=EV(`(()=>{if(DE!==3&&typeof STAV_==='number'&&STAV_>=0&&DE!==4)na(6);cam.x=P.x+2;K.x=K.y=0;for(let i=0;i<30&&!P.gr;i++){T+=1/60;krok(1/60)}K.x=.85;K.y=-.3;K.p=1;K.pt=1;for(let i=0;i<9;i++){T+=1/60;krok(1/60);K.p=K.pt=0;K.x=0}J.G('g.clearRect(0,0,W,H)');kresli(1/60);T+=.05;J.G('g.clearRect(0,0,W,H)');kresli(1/60);return{DE,STAV_,n1:N1(),kul:KU1.length,prov:cur().n+' / '+curS().n}})()`);return{...o,vystreleni:window.PRV9||0}}")
