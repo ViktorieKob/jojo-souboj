@@ -9,7 +9,7 @@ with sync_playwright() as p:
     def kus(jm,pr,svet1=True):
         global ch
         pg=b.new_page(viewport={'width':874,'height':402});er=[];pg.on('pageerror',lambda e:er.append(str(e.stack)[:300]));pg.route('**fonts.g*/**',lambda r:r.abort());pg.goto('file:///home/claude/jt/vs9.html');pg.wait_for_timeout(700)
-        pg.evaluate("()=>J.G(\"sv.t={l:1,k:1,e:1};sv.eq='donut';sv.own.donut=1;sv.str??={};sv.str.zkrat=1;sv.es='zkrat';SK_()\")")
+        pg.evaluate("()=>J.G(\"sv.t={l:1,k:1,e:1};sv.eq='donut';sv.own.donut=1;sv.str??={};sv.str.zkrat=1;sv.es='zkrat';skS().be.y_donut=skS().be.s_zkrat=1;SK_()\")")
         try:
             for k in pr:
                 if k.startswith('#') or k.startswith('['):pg.click(k,timeout=15000)

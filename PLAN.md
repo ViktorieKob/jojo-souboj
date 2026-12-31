@@ -1265,3 +1265,11 @@ Zákon světa: film běží, jak chceš ty.
 - Tvůrkyně dostane jednou Pastelovou duhu zdarma (`darProv` v `zdroj/darky.js`, příznak `s904`). Pozná se podle přístupu k Přehledu, který ověřuje databáze.
 - Oprava: šest zvuků ve hře neexistovalo (třeba zásah šneka) a se zapnutým zvukem to přerušilo snímek hry.
 - Zkouška: `testy/sberac.py`.
+
+## 2026.12.31.115: přílet nové věci a ukázka schopnosti
+
+- Každé nově získané yoyo nebo provázek přiletí shora (tma, stahující se jiskry, dopad, roztočení, oslava podle vzácnosti) a hned potom předvede na skutečném jevišti, co umí. Pak jde rovnou do zkušebny.
+- Pozná se to porovnáním toho, co hráč má, s tím, co už viděl (`sk.be`, klíče `y_id` a `s_id`), takže je jedno, odkud věc přišla. Kdo už věci má, uvidí je po spuštění hry zpětně za sebou v kratší verzi a může je přeskočit. Při testování se nic nepouští.
+- Znovu jde pustit tlačítkem Ukázka v Obchodě a ve Výstavce.
+- Jeviště a scénáře: `zdroj/schopnost.js` (`SLSP` speciály, `SLFX` vlastnosti, `slTy` druh provázku). Obrazovka a přílet: `zdroj/ukazkaveci.js`. Schopnosti dělá herní kód, ukázka je jen řídí. Nový speciál nebo vlastnost potřebuje i svou scénku.
+- Zkouška: `testy/ukazka_veci.py` (y speciály, s provázky, u obrazovky).
