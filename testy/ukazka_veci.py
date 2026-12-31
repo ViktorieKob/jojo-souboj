@@ -46,6 +46,11 @@ with sync_playwright() as p:
         pg.wait_for_timeout(5000);s=st();print(s);ok('1 / 5' in s[1],'zpětné přehrání celé sbírky');ok(len(s[2])>10,'popis schopnosti')
         if KAM!='-':pg.screenshot(path=KAM+'/uk_scena.png')
         pg.click('[data-slb=d]');pg.wait_for_timeout(400);ok('2 / 5' in st()[1],'Další');pg.click('[data-slb=v]');pg.wait_for_timeout(1700);s=st();ok(not s[0] and s[3]=='menu','Přeskočit vše se vrátí do menu a znovu se nepustí');ok(pg.evaluate("G.x('slvNove().length')")==0,'všechno viděné')
+        # úvod smí zmizet, až když je nové jeviště nakreslené, a nesmí zůstat úlomky z minula
+        pg.evaluate("G.x(\"slvPust(['y_'+Y[1].id],{})\")");pg.wait_for_function("document.querySelector('#slv .si.pryc')",timeout=20000,polling=20)
+        r=pg.evaluate("[J.x('SLV&&ST'),J.x('RO1.length'),document.querySelector('#skc').width/document.querySelector('#skc').height]");print(r);ok(r[0]=='hra' and not r[1] and abs(r[2]-844/390)<.06,'pod úvodem už stojí nová scéna')
+        if KAM!='-':pg.screenshot(path=KAM+'/uk_prechod.png')
+        pg.evaluate("G.x('slvKonec()')");pg.wait_for_timeout(300)
         # nákup v obchodě
         pg.evaluate("G.x(\"tab='s';go('shop');const s=STR.find(s=>s.fx&&!sv.str[s.id]);sv.str[s.id]=1;detail('s',s.id);shopView()\")");pg.wait_for_function("!document.querySelector('#slv').hidden",timeout=15000);pg.wait_for_timeout(500);s=st();print(s);ok(' / ' not in s[1],'jedna nová věc se oslaví sama')
         pg.click('[data-slb=d]');pg.wait_for_timeout(1500);s=st();ok(not s[0] and s[3]=='shop','zpátky v obchodě')

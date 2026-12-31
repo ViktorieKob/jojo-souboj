@@ -22,7 +22,7 @@ const sl1=(k,w,t,f)=>{if(t>=w&&!SLV.o[k]){SLV.o[k]=1;f()}},slSv=()=>{P.dir=1;K.y
 const slTy=(ty,r)=>{const a=Math.max(2,Math.min(r-.5,4.6));if(ty==='smy'){slV(1.7,2.7)}else if(ty==='harp'){slM(r*.4);slM(r*.66);slM(r*.92)}else if(ty==='odr'){slM(a*.7);slM(a*.7+2.4);slM(a*.7+4.8)}else if(ty==='bic'||ty==='kruh'){slM(a);slM(a+1.15);slM(a-1.15)}else slM(a)};
 /* druhý švih ukáže vlastnost */
 const SLFX={sbirka:r=>{for(let i=0;i<4;i++)slB(r*(.34+.15*i),RY+.1,i);L.hr.push({x:SLX+r*.62,y:RY+.35,pr:0});L.zl.push({x:SLX+r*.92,y:RY+.35,pr:0})},coin:r=>slM(r*.8),odraz:r=>{for(const k of[.4,.66,.92])L.st.push({x:SLX+r*k,y:0,pr:0})},pali:r=>{const a=r*.7;slM(a);slM(a+1.2);slM(a+2.1)},mraz:r=>{slM(r*.6);for(const d of[4.4,6])slM(d,{a:SLX+3.2,b:SLX+7,v9:4,s:1})},blesk:r=>{slM(r*.7);slM(r*.7+4.4)},oprava:r=>slM(r*.8),toc:r=>slV(Math.min(2.6,r*.6),3.4),treti:r=>{for(let i=0;i<5;i++)slM(r*.45+i*.62)},jiskra:r=>slM(r*.8)};
-function slvSc(){for(const k of['mr','vo','st','bo','hr','zl'])L[k]=[];novy();SLV.o={};SLV.t=SLV.n=SLV.zc=SLV.pu=SLV.zp=0;SLV.b=null;SLV.m=null;SLV.zl9=[0,0,0];FXp=[];SB1=[];cam.x=SLX-1;cam.y=1.2;P.x=SLX-9;for(const o of P.oc)o[0]=o[2]=P.x;const V=vyb();
+function slvSc(){for(const k of['mr','vo','st','bo','hr','zl'])L[k]=[];novy();SLV.o={};SLV.t=SLV.n=SLV.zc=SLV.pu=SLV.zp=0;SLV.b=null;SLV.m=null;SLV.zl9=[0,0,0];FXp=[];RO1=[];SB1=[];cam.x=SLX-1;cam.y=1.2;P.x=SLX-9;for(const o of P.oc)o[0]=o[2]=P.x;const V=vyb();
  if(SLV.typ==='y'){let a=spD(V.ab);SLV.S=SLSP[a]||SLSP._;SLV.S.e()}else{slTy(V.ty,V.sv)}}
 /* vrací, jak rychle má čas běžet (zpomalení ve chvíli, kdy se schopnost ukáže) */
 function slvKrok(dt){const S=SLV,V=vyb();S.t+=dt;P.dir=S.b===null?1:P.dir;if(S.pu>0&&(S.pu-=dt)<=0)K.p=0;S.zp=Math.max(0,S.zp-dt);

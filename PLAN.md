@@ -1278,3 +1278,8 @@ Zákon světa: film běží, jak chceš ty.
 
 - Při cestě z Obchodu do zkušebny se plocha měřila dřív, než se přepnula obrazovka, takže jeviště mělo jen půl šířky a obraz se roztáhl. Měří se teď až po přepnutí v `go()` a znovu při každém spuštění levelu, zkušebny i ukázky.
 - Zkouška: `testy/roztazeni.py`, poměr stran pláten ze všech cest, naležato i nastojato.
+
+## 2026.12.31.117: čistý přechod z příletu do ukázky
+
+- Úvod se ztrácel podle časovače dřív, než bylo jeviště postavené, takže na okamžik prosvitl starý snímek. Teď zmizí, až je nová scéna nakreslená (třída `pryc`).
+- Úlomky z minula (`RO1`) se mažou při každém spuštění levelu, zkušebny i ukázky. Opakování ukázky se prolne.

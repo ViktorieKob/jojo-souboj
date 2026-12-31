@@ -789,4 +789,5 @@ r("`<button class=\"go\" data-a=\"veq\">${tt('Hrát s tímhle')}</button>`}","`<
 # plocha se měří až po přepnutí obrazovky: v Obchodě a ve Výstavce je jeviště jen přes půl displeje a level by se pak roztáhl
 r("$('#skc').hidden=$('#skd').hidden=s!=='sk';orient();size();for(const k of['menu','map','tri','trk','are','shop','lab','ed','vys','ark','sk','sb','svs'])$('#'+k).hidden=k!==s;$('#open').hidden=s!=='open'&&s!=='zisk';","$('#skc').hidden=$('#skd').hidden=s!=='sk';for(const k of['menu','map','tri','trk','are','shop','lab','ed','vys','ark','sk','sb','svs'])$('#'+k).hidden=k!==s;$('#open').hidden=s!=='open'&&s!=='zisk';orient();size();")
 r("const d=ostr();velikost(W*d,H*d);{const x=$('#skk canvas')","size();const d=ostr();velikost(W*d,H*d);{const x=$('#skk canvas')")
+r("function hraj(k=0,de=0){","function hraj(k=0,de=0){RO1=[];/* úlomky z minula */")
 open(sys.argv[2],'w',encoding='utf8').write(s)
