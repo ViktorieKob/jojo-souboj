@@ -519,17 +519,17 @@ r("/*PROVAZ*/\n/*/PROVAZ*/\n","/*KULISY1*/\n/*/KULISY1*/\n/*PROVAZ*/\n/*/PROVAZ*
 r("uniform float e2,T,TK;uniform highp","uniform float e2,T,TK,S1;uniform highp")
 r("float hl=smoothstep(-14.,-1.,w.z);","float hl=S1>.5?.42+.58*smoothstep(-13.5,-2.,w.z):smoothstep(-14.,-1.,w.z);")
 r("K=mix(K,c*1.9,clamp(m.y+e2,0.,1.));K*=smoothstep(-9.5,-1.2,w.y)*.94+.06;","""if(S1>.5){vec3 tl=vec3(1.,.66,.36);float lx=(floor((w.x-1.4)/5.6+.5))*5.6+1.4;for(int i=-1;i<2;i++){vec3 l=vec3(lx+float(i)*5.6,4.3,-7.)-w;float d2=dot(l,l);l/=sqrt(d2);K+=c*mix(tl,vec3(1.,.55,.5),.3)*(max(dot(N,l),0.)*.85+.15)*8./(3.+d2)*(1.-.6*smoothstep(-3.,0.,w.z));K+=tl*m.x*pow(max(dot(N,normalize(l+V)),0.),90.)*2.2/(1.+d2*.03);}
-if(N.y>.9&&R.z<-.05){float t9=(-7.-w.z)/R.z;vec3 h=w+R*t9;float X=mod(h.x-1.4+2.8,5.6)-2.8;if(t9>0.){float a9=exp(-(X*X*1.6+(h.y-4.3)*(h.y-4.3)*.5));K+=tl*a9*.38*m.x;}t9=(-13.-w.z)/R.z;h=w+R*t9;K+=(S1<1.5?vec3(.20,.075,.13):S1<2.5?vec3(.05,.15,.16):S1<3.5?vec3(.22,.115,.03):S1<4.5?vec3(.14,.065,.24):S1<5.5?vec3(.045,.10,.21):S1<6.5?vec3(.24,.05,.10):S1<7.5?vec3(.05,.15,.07):S1<8.5?vec3(.25,.09,.04):S1<9.5?vec3(.13,.14,.18):vec3(.19,.05,.08))*m.x*(.35+.65*smoothstep(9.,1.,h.y))*(.7+.3*sin(h.x*1.1));}}
+if(N.y>.9&&R.z<-.05){float t9=(-7.-w.z)/R.z;vec3 h=w+R*t9;float X=mod(h.x-1.4+2.8,5.6)-2.8;if(t9>0.){float a9=exp(-(X*X*1.6+(h.y-4.3)*(h.y-4.3)*.5));K+=tl*a9*.38*m.x;}t9=(-13.-w.z)/R.z;h=w+R*t9;K+=(S1<1.5?vec3(.20,.075,.13):S1<2.5?vec3(.05,.15,.16):S1<3.5?vec3(.22,.115,.03):S1<4.5?vec3(.14,.065,.24):S1<5.5?vec3(.045,.10,.21):S1<6.5?vec3(.24,.05,.10):S1<7.5?vec3(.05,.15,.07):S1<8.5?vec3(.25,.09,.04):S1<9.5?vec3(.13,.14,.18):S1<10.5?vec3(.19,.05,.08):vec3(.07,.13,.14))*m.x*(.35+.65*smoothstep(9.,1.,h.y))*(.7+.3*sin(h.x*1.1));}}
 if(TK<-.5){float q9=pow(1.-max(dot(N,V),0.),2.5);vec3 G=env(R)*(.10+.55*q9)+vec3(1.,.8,.6)*sp*.7;if(S1>.5){float lx=(floor((w.x-1.4)/5.6+.5))*5.6+1.4;G+=vec3(1.,.7,.4)*pow(max(dot(R,normalize(vec3(lx,4.3,-5.)-w)),0.),60.);}G+=vec3(.5,.55,.65)*q9*.22;o=vec4(pow(G,vec3(.6)),1.);return;}
 K=mix(K,c*1.9,clamp(m.y+e2,0.,1.));if(S1>.5){float z9=smoothstep(-4.6,-6.5,w.z);K=mix(K,vec3(dot(K,vec3(.3,.59,.11))),z9*.16)*(1.-.36*z9)+vec3(.020,.007,.016)*z9;}K*=S1>.5?smoothstep(-10.,-3.2,w.y)*.95+.05:smoothstep(-9.5,-1.2,w.y)*.94+.06;""")
 r("gl.uniform1i(u.Z,0);","gl.uniform1i(u.Z,0);const n1=lv&&N1();gl.uniform1f(u.S1,n1?1+cis1():0);")
 r("if(lv&&ODR9[SW]){","if(lv&&(ODR9[SW]||n1)){")
 r(" gl.enable(gl.BLEND);gl.depthMask(false);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);for(const f of FR)"," if(n1){gl.enable(gl.BLEND);gl.depthMask(false);gl.blendFunc(gl.ONE,gl.ONE);na_(BI,0,1,-1);if(KVA.k>=.7)for(const d of SK1)if(d.X>cam.x-25&&d.x<cam.x+25)kr(u,d.o,J);}for(const f of FR)if(f[4]===.999){na_(f[2],f[3],1,0);gl.disable(gl.BLEND);gl.depthMask(true);kr(u,D3[f[0]],f[1])}\n gl.enable(gl.BLEND);gl.depthMask(false);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);for(const f of FR)if(f[4]!==.999)")
-r("if(s.g&&REK[SW]?.f)REK[SW].f(g,s,a,b,z,Z);","if(s.g&&REK[SW]?.f)(N1()?pod1:REK[SW].f)(g,s,a,b,z,Z);")
+r("if(s.g&&REK[SW]?.f)REK[SW].f(g,s,a,b,z,Z);","if(s.g&&REK[SW]?.f)(N1()?SW?pod2:pod1:REK[SW].f)(g,s,a,b,z,Z);")
 r(" for(let i=-1;i<L.cil/14.5+2;i++){const x=i*14.5+5;"," if(N1()){if(OD<-1e8)kul1()}else for(let i=-1;i<L.cil/14.5+2;i++){const x=i*14.5+5;")
 r("for(const m of L.mr)if(vi(m.X)&&!(m.pr>.45)){","for(const m of L.mr)if(vi(m.X)&&!(m.pr>.45)&&!(m.pr&&!SW)){")
-r("jis(x,y,22,c,7);zvuk('rana',.6);if(!L.st.includes(o))poznam","if(!SW)rozpad(o,x,y);else{jis(x,y,22,c,7);zvuk('rana',.6)}if(!L.st.includes(o))poznam")
-r(" VP0=VP;pozadi();"," if(N1())kuK1(dt);if(!SW)rozKr(dt);VP0=VP;pozadi();")
+r("jis(x,y,22,c,7);zvuk('rana',.6);if(!L.st.includes(o))poznam","if(!SW||N1())rozpad(o,x,y);else{jis(x,y,22,c,7);zvuk('rana',.6)}if(!L.st.includes(o))poznam")
+r(" VP0=VP;pozadi();"," if(N1())kuK1(dt);if(!SW||N1())rozKr(dt);if(SW)praK2(dt);VP0=VP;pozadi();")
 r("if(SCE[sk9])scena(","if(N1()){}else if(SCE[sk9])scena(")
 r("cilTma()}\nlet LM9","cilTma();if(N1()&&ST!=='nic')pre1()}\nlet LM9")
 r("na_(BI,0,1,0);for(const d of D)kr(u,d.o,J);","na_(BI,0,1,0);for(const d of D)kr(u,d.o,J);if(n1){gl.useProgram(PZ4.p);gl.uniformMatrix4fv(PZ4.u.VP,false,VP);for(const d of KU1)if(d.X>cam.x-18&&d.x<cam.x+18){gl.bindVertexArray(d.o.v);gl.drawArrays(gl.TRIANGLES,0,d.o.n)}gl.useProgram(P1.p)}")
@@ -751,4 +751,10 @@ r("LR=[[1,80],[8,200],[25,380],[60,560],[120,780],[250,1000]]","LR=[[1,40],[5,70
 r("function skKonec(r){const o=skS(),","function skKonec(r){const nvP=nvK(),o=skS(),")
 r("if(!free()&&co)sv.coins+=co;save();","if(!free()&&co)sv.coins+=co;nvNa(nvP);save();")
 r("#dar .dy{","#dar .nvb{width:min(90%,340px)!important}#dar .nvp{display:inline-flex;align-items:center;gap:5px;margin-left:14px;color:#fff}#dar .nvc{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}#dar .nvc button{width:58px;min-height:52px;height:52px;padding:2px;margin:0;display:grid;place-items:center}#dar .nvc canvas{width:50px!important;height:44px;margin:0!important;filter:none;animation:none}#dar .dy{")
+r('if(!s.dy)SVK[SW].s(g,s,a,b,z,Z);x=X;continue}','if(!s.dy&&!(s.g&&N1()))SVK[SW].s(g,s,a,b,z,Z);x=X;continue}')
+r("if(L.sv2&&SVK[SW].z(o))return;","if(L.sv2&&SVK[SW].z(o))return;if(SW&&N1()&&!o.bez&&(o.ku||o.n9)){prv2(o);return}")
+r("if(!SW)kro99(dt);for(const m of L.mr){","if(!SW||N1())kro99(dt);for(const m of L.mr){")
+r("{m.pr=0;m.X=m.x;m.v=0;","{m.pr=0;m.X=m.x;m.v=m.bez=m.gr9=m.ot9=0;")
+r("if(vi(m.X)&&!(m.pr>.45)&&!(m.pr&&!SW)){if(m.n9)","if(vi(m.X)&&!(m.pr>.45)&&!(m.pr&&(!SW||m.n9))){if(m.n9)")
+r("met:8,bos:9,kus:10,","met:8,bos:9,kus:10,skb2:10,vaz2:10,")
 open(sys.argv[2],'w',encoding='utf8').write(s)

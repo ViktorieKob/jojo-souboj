@@ -27,7 +27,7 @@ const SBA=[[0,0,'kap1',['#ffffff'],3,.035,3,{g:14,d:.6}],
 [0,0,'kou17',['#fff4d6','#ffe3a0'],7,.12,4.8,{g:16,d:.3}]];
 mod('kou17',g=>{for(const[x,y,z,r]of[[0,0,0,.6],[.5,.2,.1,.45],[-.45,.25,.1,.45],[.05,.55,.1,.42],[.1,-.4,.2,.42]])g.kou(r,BI,.4,.08,mT(x,y,z),8)});
 /* střípky připravené předem, ať se hra při prvním sebrání nezasekne */
-const SBN=w=>w?SVK[w].mo:['bon','zlb','rec'],sbPri=()=>{if(DE===4&&!SW)return;const w=SW,a=SBA[w];if(!a)return;if(a[1])kus1(SBN(w)[0],a[1],C.kre);kus1(SBN(w)[1],w?9:7,w?C.zl:hx('#e2811a'));if(N1()){kus1('mra0',15,C.kre);kus1('sne9',13,SN9.telS);kus1('don9',13,SN9.tes);kus1('zem9',11,SN9.zelS);kus1('kos1',9,C.bi)}};
+const SBN=w=>w?SVK[w].mo:['bon','zlb','rec'],sbPri=()=>{if(DE===4&&!SW)return;const w=SW,a=SBA[w];if(!a)return;if(a[1])kus1(SBN(w)[0],a[1],C.kre);kus1(SBN(w)[1],w?9:7,w?C.zl:hx('#e2811a'));if(N1()&&SW){kusS();kus1('kusS',17,KM.smT);kus1('skb9',9,C.zl);kus1('vaz9',16,hx('#c98a5a'))}else if(N1()){kus1('mra0',15,C.kre);kus1('sne9',13,SN9.telS);kus1('don9',13,SN9.tes);kus1('zem9',11,SN9.zelS);kus1('kos1',9,C.bi)}};
 let SB1=[];const sbC=(q,x,y,z,vx,vy,vz,s,k,o)=>SB1.push({q,x,y,z,vx,vy,vz,s,c:k,t:0,l:.75,g:0,d:0,a:[Math.random()*6,Math.random()*6,Math.random()*6],w:[(Math.random()-.5)*14,(Math.random()-.5)*14,(Math.random()-.5)*14],f:Math.random()*6,...o,kt:o.k,z9:o.z});
 const sbHx={},sbB=c=>sbHx[c]??=hx(c);
 function sbRoz(x,y,i,zl){const w=SW,[cel,ku,id,ba,n,r,v,o]=SBA[w]||SBA[0],R=Math.random;SB1=SB1.slice(-90);

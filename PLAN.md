@@ -1086,6 +1086,14 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.31.110: Muzeum, ukázka nového vzhledu v levelu 1 (Stíny)
+- Jen první level Muzea a jeho ukázka. Zbytek světa 2 čeká, až autorka vzhled schválí. Zapíná se přes `cis1()===10` (tedy `N1()` i pro svět 2), vše nové je v `zdroj/kulisy2.js`.
+- Sál: tapeta, mramorové sloupy, 4 obrazy, prosvětlené vitríny, výklenek s faraonem, kostra po jednotlivých kostech, okno do noci, zelené lampy. Pozadí se počítá předem jako v Cukrárně.
+- Podlaha: leštěný mramor, vínový koberec, lotosová římsa, kazety se zlatými znaky. Lampa na kolejích, exponáty, schody ze stínu, most, loďka a visací lampa jsou skutečná 3D tělesa (`mzKr`).
+- Nepřátelé na dva zásahy (`prv2`, `rozK2`): kustod přijde o čepici a baterku, pak praskne jako sádra. Noví: Skarab Klenot (`skb2`, odletí krovky, pak mozaika a zlatý prach) a Živá váza (`vaz2`, z rozbité vyletí duch, ten skončí ve víru). Po prvním zásahu je každý 1,6 s omráčený (`om2`): stojí, neublíží, jde dorazit.
+- Požadavek autorky pro VŠECHNY světy: víc druhů nepřátel, na víc zásahů, každý s jinou animací zničení. Dělat při předělávce každého světa.
+- Zkouška `testy/nepratele2.py [snimek] [kustod|skarab|váza|zbytek]`.
+
 ## 2026.12.30.109: zadané kódy patří účtu
 - Kód zadaný na účtu platí jen pro něj (`dlTu`, `yoyo-tu-<id>`). Při přepnutí nebo odhlášení se odemčené věci schovají a s účtem se vrátí. Pamatuje se to v zařízení, na jiném telefonu se kód zadá jednou znovu.
 

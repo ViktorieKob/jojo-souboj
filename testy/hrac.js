@@ -58,7 +58,7 @@ const LV=[()=>[[0,jdi(25.8)],[22,na1(25.8,2.1)],[22,na1(29.9,4.2)],[22,sbor(29.9
 const M2=(t,i=0)=>L.m2.filter(w=>w.t===t)[i],
  /* jízda přes hlídače: počkat, až jde ke mně nebo ode mě, a skočit mu na hlavu */
  mjdi=X=>s=>{const d=X-S.x,D=Math.sign(d);if(S.gr&&Math.abs(d)<.6)return 1;s.y0??=S.gr?S.y:undefined;if(o.l===10&&S.gr&&S.y<5&&X>37&&X<52&&S.x>28)return-1;A.x=k(d);if(S.gr&&s.xp!==undefined&&Math.abs(S.x-s.xp)<.01){if((s.st=(s.st||0)+1)>30){s.st=0;skoc(.5)}}else s.st=0;s.xp=S.x;if(S.gr)for(const m of L.ku)if(!m.pr&&(m.X-S.x)*D>4.4&&(m.X-S.x)*D<8.4&&m.s===-D&&Math.abs(m.h-S.y)<1.5){A.x=(m.X-S.x)*D<6?-D:0;return}if(!S.gr){const m=[...L.ku,...L.ry].find(m=>!m.pr&&Math.abs(m.X-S.x)<3.4);if(m&&s.na===m)A.x=let1(m.X+(m.jd||!m.a?0:m.s*.3),m.h+1.3);return}
-   for(const m of[...L.ku,...L.ry])if(!m.pr&&!m.zam&&(m.X-S.x)*D>-.3&&(m.X-S.x)*D<5&&Math.abs(m.h-S.y)<1.2){const q=(m.X-S.x)*D;if(q<3.4+J(.3)&&q>1.2){skoc(.42);s.na=m}else if(q<=1.2)A.x=-D;return}
+   for(const m of[...L.ku,...L.ry,...L.mr])if(!m.pr&&!m.zam&&(m.X-S.x)*D>-.3&&(m.X-S.x)*D<5&&Math.abs(m.h-S.y)<1.2){const q=(m.X-S.x)*D;if(q<3.4+J(.3)&&q>1.2){skoc(.42);s.na=m}else if(q<=1.2)A.x=-D;return}
    for(const m of L.ka)if(!m.pr&&(m.X-S.x)*D>.5&&(m.X-S.x)*D<3.2&&S.c-(s.k9??-9)>.7){s.k9=S.c;const a=Math.atan2(m.Y-S.y-.5,m.X-S.x);A.x=Math.cos(a);A.y=Math.sin(a);A.p=1;return}
    for(const w of L.m2)if(w.t==='sti'&&(w.X-S.x)*D>.4&&(w.X-S.x)*D<2.6)skoc();
    const q=zemPod(S.x);const n=L.so.find(q=>q.g&&(D>0?q.x-S.x:S.x-q.X)>-.05&&(D>0?q.x-S.x:S.x-q.X)<1.5&&q.Y>S.y+.3&&q.Y<S.y+2.8);if(n)skoc();else if(q&&(D>0?q.X-S.x:S.x-q.x)<.9&&Math.abs(d)>1.2)skoc()},
