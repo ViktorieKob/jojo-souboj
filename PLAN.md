@@ -1257,3 +1257,11 @@ Zákon světa: film běží, jak chceš ty.
 - Skarabi a živé vázy jsou i v dalších levelech.
 - Odměna za Cukrárnu: po levelu 10 se odemkne Lízátko a provázek Vlasec.
 - Známé: robot `hrac.py` neumí kruhy v levelech 15 a 17 (stejně dopadl i na staré verzi).
+
+## 2026.12.31.114: Sběrač a dárek pro tvůrkyni
+
+- Vlastnost Sběrač (`fx: sbirka`) chytá švihem drobnosti, srdíčka i zlaté odměny a při návratu je přitáhne navlečené na provázku. Tajné věci ne, ty mají zůstat riskantní. Srdíčko a zlatou odměnu nevezme přes zeď. Kód je v `zdroj/sber.js` (`sbSvih`, `sbDolet`, `sbVrat`), vzhled švihu v `zdroj/provaz.js`.
+- Mají ji: Světluška, Papouščí, Filmový pás, Optické vlákno, Žhavý drát (vzácný), Popínavá réva a Pastelová duha. V editoru ji jde dát i vlastnímu provázku.
+- Tvůrkyně dostane jednou Pastelovou duhu zdarma (`darProv` v `zdroj/darky.js`, příznak `s904`). Pozná se podle přístupu k Přehledu, který ověřuje databáze.
+- Oprava: šest zvuků ve hře neexistovalo (třeba zásah šneka) a se zapnutým zvukem to přerušilo snímek hry.
+- Zkouška: `testy/sberac.py`.

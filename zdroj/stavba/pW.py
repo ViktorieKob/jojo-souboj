@@ -763,4 +763,12 @@ r("j:['Sestřel ji nebo stůj jako socha','Shoot it down or stand like a statue'
 r("j:['Skoč na přilbu, provázek nepomůže','Jump on the helmet, the string will not help']","j:['Skoč na přilbu, pak platí i Provázek','Jump on the helmet, then String works too']")
 # odměna za Cukrárnu: po levelu 10 se v obchodě odemkne Lízátko a provázek Vlasec
 r("*(r?50:10)});set(G0);","*(r?50:10);if(y.n==='Lízátko'||y.n==='Vlasec')y.lvl=11});set(G0);")
+# Sběrač: švih chytá bonbony, srdíčka i pralinky a přitáhne je (sber.js: sbSvih, sbDolet, sbVrat)
+r("if(F9==='sbirka'||F9==='odraz')for(const o of F9==='sbirka'?L.bo:L.st)if(!o.pr&&!o.le9)","if(F9==='sbirka')sbSvih(c,s,d);if(F9==='odraz')for(const o of L.st)if(!o.pr)")
+r("if(F9==='odraz')zab(o,C.lin);else o.le9=1}}","zab(o,C.lin)}}")
+r("for(const b of L.bo)if(b.le9&&!b.pr){const x=P.x-b.x,y=P.y-b.y,l=Math.hypot(x,y)||1,v=Math.min(l,dt*22);b.x+=x/l*v;b.y+=y/l*v}","sbDolet(dt);")
+r("for(const b of L.bo){b.le9=0;b.x=b.X0??=b.x;","sbVrat();for(const b of L.bo){b.x=b.X0??=b.x;")
+r("sbirka:['Bonbony, přes které švihne, ti přiletí samy.','Candies it whips across fly to you.']","sbirka:['Švihem chytí drobnosti, srdíčka i zlaté odměny a přitáhne ti je. Na tajné věci nestačí a přes zeď nedosáhne.','The whip catches small treats, hearts and golden rewards and pulls them to you. Not secret items, and not through walls.']")
+# zvuky, které nikdo nevyrobil (dup, kámen, tryska, bublina, strojek, hrnek), shodily snímek hry; mají nejbližší hotový materiál
+r("if(AZ?.demo)v*=.45;const s=ac.createBufferSource()","if(!ZVD[n])n={dup:'telo',kamen:'rana',trysk:'syc',bublina:'splouch',strojek:'spinac',hrnek:'sklo'}[n]||'cvak';if(AZ?.demo)v*=.45;const s=ac.createBufferSource()")
 open(sys.argv[2],'w',encoding='utf8').write(s)

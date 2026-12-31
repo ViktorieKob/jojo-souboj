@@ -39,8 +39,20 @@ function sbRoz(x,y,i,zl){const w=SW,[cel,ku,id,ba,n,r,v,o]=SBA[w]||SBA[0],R=Math
  if(zl){Q.ZL9=[...(Q.ZL9||[]).slice(-3),{x,y,t:0}]}return cel}
 /* tajný předmět a srdíčko: obletí yoyo po spirále a vletí do něj */
 const sbCel=(n,x,y,k)=>(Q.CE9??=[]).push({n,x,y,k,t:0,a:Math.atan2(y-P.y,x-P.x),r:Math.hypot(x-P.x,y-P.y)});
+/* Sběrač (provázky s fx sbirka): švih chytí bonbony, pralinky a srdíčka, při návratu je přitáhne navlečené na provázku jako korálky. Tajné věci ne, ty mají zůstat riskantní. Přes zeď to nejde.
+   ch9 = kolikátý na provázku (od 1), o9 = kde věc ležela, le9 = doletí k yoyu sama */
+const sbBar=()=>curS().cs||[curS().c,curS().c2||'#ffffff'],
+ sbVid=o=>{const n=Math.ceil(Math.hypot(o.x-P.x,o.y-P.y)/.25);for(let i=1;i<=n;i++){const x=mix(P.x,o.x,i/n),y=mix(P.y,o.y,i/n);if(L.so.some(s=>!s.vyp&&x>s.x&&x<s.X&&y>s.y&&y<s.Y))return 0}return 1};
+function sbSvih(c,s,d){if(P.sv>(Q.cv9??0))Q.cn9=0;Q.cv9=P.sv;
+ for(const[A,z]of[[L.bo,0],[L.hr,1],[L.zl,1]])for(const o of A)if(!o.pr&&!o.ch9&&!o.le9){const dx=o.x-P.x,dy=o.y-P.y,p=dx*c+dy*s;if(p>-.3&&p<d+.5&&Math.abs(dx*s-dy*c)<(z?1.05:.9)&&(!z||sbVid(o))){o.o9=[o.x,o.y];o.ch9=++Q.cn9;o.cp9=p;const b=sbB(sbBar()[o.ch9%sbBar().length]);(Q.CH9??=[]).push({x:o.x,y:o.y,t:0,c:b,z});jis(o.x,o.y,z?7:2,b,z?4.5:2.6,.06);if(z)cink(1046,.05,.5);else huCink([84+SBT[(o.ch9-1)%5]],.02)}}
+ if(P.su>SVK9[1]){const k=1-Math.exp(-.45*34*(P.su-SVK9[1]));for(const A of[L.bo,L.hr,L.zl])for(const o of A)if(o.ch9&&!o.pr){const a=Math.max(0,Math.min(o.cp9,d-(o.ch9-1)*.5)),w=d>.1?vln9(Math.min(1,a/d)):0;o.x=mix(o.x,P.x+c*a-s*w,k);o.y=mix(o.y,P.y+s*a+c*w,k)}}}
+/* co provázek pustil, doletí; když jsem mezitím moc daleko (návrat k vlajce), vrátí se na místo */
+function sbDolet(dt){for(const A of[L.bo,L.hr,L.zl])for(const b of A){if(b.pr)continue;if(b.ch9&&!(P.sv>0)){b.ch9=0;b.le9=1}if(!b.le9)continue;const x=P.x-b.x,y=P.y-b.y,l=Math.hypot(x,y)||1;if(l>14&&b.o9){[b.x,b.y]=b.o9;b.le9=0;continue}const v=Math.min(l,dt*22);b.x+=x/l*v;b.y+=y/l*v}}
+const sbVrat=()=>{for(const A of[L.bo,L.hr,L.zl])for(const b of A){if(b.o9&&A!==L.bo)[b.x,b.y]=b.o9;b.o9=null;b.le9=b.ch9=0}};
 /* kreslí se se scénou */
-function sbKr(dt){if(Q.sb9?.length){const c0=(SBA[SW]||SBA[0])[0];for(const o of Q.sb9){o.t+=dt;const u=Math.min(1,o.t/.42),v=u*u,x=mix(o.x,P.x,v),y=mix(o.y,P.y,v)+Math.sin(u*Math.PI)*.95,s=(1+.45*Math.sin(Math.min(1,u*2.2)*Math.PI))*(1-.75*v);
+function sbKr(dt){if(Q.CH9?.length){for(const o of Q.CH9){o.t+=dt;const u=o.t/.4;if(u<1){zar(o.x,o.y,.2,.4+u*(o.z?2.1:1.2),o.c,(o.z?.7:.4)*(1-u),1);if(o.z)zar(o.x,o.y,.2,1.3*(1-u),o.c,.5*(1-u))}}Q.CH9=Q.CH9.filter(o=>o.t<.4)}
+ if(curS().fx==='sbirka'){const B9=sbBar();for(const[A,z]of[[L.bo,0],[L.hr,1],[L.zl,1]])for(const o of A)if((o.ch9||o.le9)&&!o.pr){const b=sbB(B9[(o.ch9||1)%B9.length]);zar(o.x,o.y,.2,z?1.4:.85,b,z?.45:.22);for(let j=0;j<3;j++){const a=T*11+j*TAU/3;zar(o.x+Math.cos(a)*(z?.8:.5),o.y+Math.sin(a)*(z?.8:.5),.45,.2,sbB(B9[j%B9.length]),.9)}}}
+if(Q.sb9?.length){const c0=(SBA[SW]||SBA[0])[0];for(const o of Q.sb9){o.t+=dt;const u=Math.min(1,o.t/.42),v=u*u,x=mix(o.x,P.x,v),y=mix(o.y,P.y,v)+Math.sin(u*Math.PI)*.95,s=(1+.45*Math.sin(Math.min(1,u*2.2)*Math.PI))*(1-.75*v);
   if(!SW)dr('jad9',M(mT(x,y,.35),mZ(.4),mY(u*11+o.i),mS(1.1*s)),BB[o.i%5],.2,.999);else if(c0===1)dr(SVK[SW].mo[0],M(mT(x,y,.35),mY(u*11+o.i),mS(s)),BI,.35);else if(c0===2)/* jeřáb zamává a odletí nahoru */dr(SVK[SW].mo[0],M(mT(o.x+u*1.5,o.y+u*2.6,.35),mZ(.35+.25*Math.sin(u*26)),mY(.5),mS(1.1*(1-v*v),1.1*(1-v*v)*(1+.35*Math.sin(u*26)),1.1*(1-v*v))),BI,.3);else if(c0===3)/* šroub se vyšroubuje */dr(SVK[SW].mo[0],M(mT(x,y+u*.4,.35),mY(u*34),mS(s)),BI,.35);
   zar(x,y,.2,1.1*(1-v)+.2,BB[o.i%5],.7*(1-v));if(u<.6)zar(o.x,o.y,0,.4+u*2.6,BB[o.i%5],.55*(1-u/.6),1)}Q.sb9=Q.sb9.filter(o=>o.t<.42)}
  if(SB1.length){for(const p of SB1){p.t+=dt;const u=p.t/p.l;if(u>=1)continue;const b=Math.exp(-p.d*dt);p.vx*=b;p.vy=p.vy*b-p.g*dt;p.vz*=b;let kx=0;if(p.o){const a=p.f+p.t*9,r=1.05*(1-u*.8);p.x=mix(p.x,P.x+Math.cos(a)*r,Math.min(1,dt*9*u*2));p.y=mix(p.y,P.y+Math.sin(a)*r,Math.min(1,dt*9*u*2))}
