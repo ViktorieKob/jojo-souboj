@@ -11,7 +11,7 @@ with sync_playwright() as p:
     # umělý postup: hotové levely 0..n-1, dohraje se n
     def hraj(n):E("sv.sk.l={};for(let q=0;q<%d;q++)sv.sk.l[skG(0,q)]=[1,3,1,50];skL=%d;skPr=1;go('sk');$('#skn').hidden=true;skKonec({i:%d,bo:9,vse:30,zl:3,pad:1,cas:70,co:1});0"%(n,n,n))
     E("KOS.st[3].lvl=5;0");hraj(3);n=E("sv.nov.slice()");print(n);ok('st|'+E("KOS.st[3].id") in n and any(q[:2] in('y|','s|') for q in n),'po levelu 4 se odemkne yoyo nebo provázek i stopa')
-    pg.wait_for_selector('#dar .nvb',timeout=20000);ok(E("!$('#card').classList.contains('fin')"),'okénko přijde až po oslavě');pg.wait_for_timeout(900);pg.screenshot(path='/tmp/w9/nov1.png')
+    pg.wait_for_selector('#dar .nvb',timeout=60000);ok(E("!$('#card').classList.contains('fin')"),'okénko přijde až po oslavě');pg.wait_for_timeout(900);pg.screenshot(path='/tmp/w9/nov1.png')
     pg.click('#dar [data-nov=ok]');pg.wait_for_timeout(3200);ok(E("$('#dar').hidden&&!$('#card').hidden"),'Pokračovat vrátí na tabuli a okénko už nepřijde')
     for z in n[:1]+[q for q in n if q[0]=='s' and q[1]=='|'][:1]+[q for q in n if q[:3]=='st|']:
         E("$('#card').hidden=true;go('menu');sv.nov=%s;0"%json.dumps(n));pg.wait_for_selector('#dar .nvb',timeout=9000);pg.click(f'#dar [data-nov="{n.index(z)}"]');pg.click('#dar [data-nov=ob]');pg.wait_for_timeout(500)

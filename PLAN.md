@@ -1283,3 +1283,11 @@ Zákon světa: film běží, jak chceš ty.
 
 - Úvod se ztrácel podle časovače dřív, než bylo jeviště postavené, takže na okamžik prosvitl starý snímek. Teď zmizí, až je nová scéna nakreslená (třída `pryc`).
 - Úlomky z minula (`RO1`) se mažou při každém spuštění levelu, zkušebny i ukázky. Opakování ukázky se prolne.
+
+## 2026.12.31.118: každá vzácnost má svůj přílet, ukázku mají i stopy, světla a zrcadla
+
+- Přílety jsou v `zdroj/prilety.js` (`PRL` časy, `slvPrilet` kreslení). Běžné spadne na provázku, Neobvyklé se přikutálí po světelné dráze a udělá smyčku, Vzácné se vyklube z krystalu, Epické vyletí z portálu, Legendární dopadne jako kometa se sloupem světla a zlatým deštěm, Ultra vznikne z šesti hvězd a vybuchne do duhy. Platí pro všech pět druhů věcí a každá vzácnost má i svůj zvuk.
+- Stopy, světla a zrcadla se hlásí stejně jako yoya (`sk.be`, klíče `st_id`, `sv_id`, `po_id`). Ukázka běží na jevišti z Výstavky (`slvJev`): nejdřív bez nové věci, pak se rozsvítí. `SLK` na tu chvíli přebije nasazenou věc v `kosNa`.
+- Tlačítko Ukázka je u nich v Obchodě i ve Výstavce, po získání jde věc rovnou Použít.
+- Při zpětném přehrání sbírky přiletí naplno první věc z každé vzácnosti, ostatní zkráceně.
+- Zkouška: `testy/ukazka_veci.py <složka|-> k`.

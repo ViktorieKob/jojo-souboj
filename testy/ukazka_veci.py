@@ -1,5 +1,5 @@
 # slavnostní ukázka schopnosti: každý speciál a každá vlastnost provázku musí na jevišti doopravdy zabrat, nic nesmí spadnout
-# python3 ukazka_veci.py <složka|-> <y|s|u> [od] [do]   (y speciály, s provázky, u obrazovka: zpětné přehrání, přeskočit, znovu)
+# python3 ukazka_veci.py <složka|-> <y|s|u> [od] [do]   (y speciály, s provázky, k stopy, světla a zrcadla a přílety všech vzácností, u obrazovka: zpětné přehrání, přeskočit, znovu)
 import sys,json
 from playwright.sync_api import sync_playwright
 KAM=sys.argv[1];CO=sys.argv[2];OD=int(sys.argv[3]) if len(sys.argv)>3 else 0;DO=int(sys.argv[4]) if len(sys.argv)>4 else 99
@@ -37,11 +37,32 @@ with sync_playwright() as p:
             ma={'stit':r['im']>0,'lekarna':r['im']>0,'uskok':r['zab']==0 and r['x']>11,'stopky':r['zab']>0,'magnet':r['bo']>=9,'zlato':r['zc']>4,'odraz':r['mrtvy']==0}.get(fx) if CO=='y' and fx in('stit','lekarna','uskok','stopky','magnet','zlato','odraz') else {'sbirka':r['bo']>=3 and r['hr'] and r['zl'],'odraz':r['st']>0,'coin':r['zc']>0,'treti':r['zab']>=5,'toc':r['zab']>0}.get(fx,r['zab']>=1)
             ok(r['kon'] and not r['mrtvy'] and ma and not er,f"{fx} ({vid}) {r}");
             if er:print(er[:2]);er.clear()
+    elif CO=='k':
+        X=lambda c:pg.evaluate("c=>G.x(c)",c)
+        X("sv.tu.k=1;tut=null;sv.mu=1;sv.own={start:1};sv.str={bavlna:1};sv.nov=[];skS().be={};sv.ar.k={};go('menu')");pg.wait_for_timeout(1400);ok(X("slvNove().length")==0,'základní vzhled se nehlásí')
+        # přílety: každá vzácnost a každý druh věci se nakreslí celý bez chyby
+        n=pg.evaluate("""()=>{const X=G.x,o=[],rO=requestAnimationFrame,nO=performance.now.bind(performance);let F=[],T=0;const L=[];for(let r=0;r<6;r++){for(const k of['st','sv','po']){const q=X('KOS')[k].find(q=>q.id&&q.r===r);if(q)L.push([k+'_'+q.id,r])}const y=X('Y').find(y=>y.r===r&&y.id!=='start'),s=X('STR').find(s=>s.r===r&&s.id!=='bavlna');y&&L.push(['y_'+y.id,r]);s&&L.push(['s_'+s.id,r])}
+          window.requestAnimationFrame=f=>{F.push(f)};performance.now=()=>T;for(const[k,r]of L){const d=document.createElement('div');d.innerHTML='<canvas></canvas>';d.style.cssText='position:fixed;left:0;top:0;width:320px;height:150px';document.body.append(d);T=0;F=[];let e='';try{X('slvPrilet')(d.firstChild,k,X('PRL')[r].D,1);while(T<X('PRL')[r].D*1000){T+=180;const q=F;F=[];q.forEach(f=>f())}const w=d.firstChild,p=w.getContext('2d').getImageData(w.width*.3|0,w.height*.25|0,w.width*.4|0,w.height*.4|0).data;let j=0;for(let i=0;i<p.length;i+=16)j+=p[i]+p[i+1]+p[i+2]>200;if(j<p.length/16*.08)e='prázdno '+j}catch(z){e=String(z)}d.remove();o.push([k,r,e])}
+          window.requestAnimationFrame=rO;performance.now=nO;return o}""")
+        for k,r,e in n:
+            if e:ok(0,f'přílet {k} (vzácnost {r}) {e}')
+        ok(len(n)>=26 and {r for _,r,_ in n}==set(range(6)),f'přílety {len(n)} věcí, všech 6 vzácností')
+        # koupě: ukáže se sama, věc se rozsvítí až po chvíli, Použít ji nasadí
+        for k,pr in(('st','stopa()'),('sv',"svC()"),('po',"poC()")):
+            X(f"tab='{k}';go('shop');shopAll=false;kosV['{k}']=KOS['{k}'][5].id;shopView();sv.ar.k['{k}'+KOS['{k}'][5].id]=1;delete sv.ar.e['{k}']")
+            pg.wait_for_function("G.x('SL9_&&SL9_.jt>.4')",timeout=25000,polling=20);a=pg.evaluate("[!!SLK,SLK?.[1]]");pg.wait_for_function("SLK&&SLK[1]",timeout=9000,polling=20);z=X(f"!!({pr})")
+            if KAM!='-':pg.screenshot(path=f'{KAM}/uk_{k}.png')
+            ok(a==[True,None] and z,k+' nejdřív bez věci, pak s ní');pg.wait_for_function("G.x('SL9_.jt>4.8')",timeout=45000);t9=pg.inner_text('#slv .st');pg.click('[data-slb=n]');pg.wait_for_timeout(900)
+            r=X(f"[scr,sv.ar.e['{k}']===KOS['{k}'][5].id,window.SLK,slvNove().length]");ok(r==['shop',True,None,0] and len(t9)>20,f'{k} Použít {r} {t9!r}')
+            n9=pg.locator('#pan .slb');ok(n9.count()==1 and n9.is_visible(),k+' tlačítko v obchodě')
+            X(f"go('vys');vT='{k}';vW['{k}']=KOS['{k}'][5].id;vUI()");pg.wait_for_timeout(500);n9=pg.locator('#vb .slb');ok(n9.count()==1 and n9.is_visible(),k+' tlačítko ve výstavce');n9.click();pg.wait_for_timeout(400);ok(X("!!SL9_"),k+' z výstavky');pg.click('[data-slb=d]');pg.wait_for_timeout(300);ok(X("scr")=='vys' and pg.evaluate("window.SLK")is None,k+' zpátky')
+        X("sv.ar.k['st'+KOS.st[1].id]=1;skS().be={};go('menu')");pg.wait_for_function("!!G.x('SL9_')",timeout=45000);pg.wait_for_function("G.x('SL9_.i===1')",timeout=45000);ok(1,'zpětné přehrání jde samo dál');pg.click('[data-slb=v]');pg.wait_for_timeout(300)
+        X("save()");ok(X("Object.keys(skS().be).filter(k=>/^(st|sv|po)_/.test(k)).length")==4,'viděné se pamatuje');ok(not er,'bez chyb '+str(er[:3]))
     else:
         def st():return pg.evaluate("[!document.querySelector('#slv').hidden,document.querySelector('#slv .sh')?.innerText,document.querySelector('#slv .st')?.innerText,G.x('scr')]")
         pg.evaluate("G.x(\"sv.tu.k=1;tut=null;sv.own={start:1};sv.str={bavlna:1};sv.nov=[];skS().be={};go('menu')\")");pg.wait_for_timeout(1600);ok(not st()[0],'se základní výbavou se nic nepouští')
         pg.evaluate("G.x(\"Y.filter(y=>y.id!=='start').slice(0,3).forEach(y=>sv.own[y.id]=1);STR.filter(s=>s.fx).slice(0,2).forEach(s=>sv.str[s.id]=1)\")")
-        pg.wait_for_function("!document.querySelector('#slv').hidden",timeout=15000);pg.wait_for_timeout(700)
+        pg.wait_for_function("!document.querySelector('#slv').hidden",timeout=45000);pg.wait_for_timeout(700)
         if KAM!='-':pg.screenshot(path=KAM+'/uk_uvod.png')
         pg.wait_for_timeout(5000);s=st();print(s);ok('1 / 5' in s[1],'zpětné přehrání celé sbírky');ok(len(s[2])>10,'popis schopnosti')
         if KAM!='-':pg.screenshot(path=KAM+'/uk_scena.png')
@@ -52,7 +73,7 @@ with sync_playwright() as p:
         if KAM!='-':pg.screenshot(path=KAM+'/uk_prechod.png')
         pg.evaluate("G.x('slvKonec()')");pg.wait_for_timeout(300)
         # nákup v obchodě
-        pg.evaluate("G.x(\"tab='s';go('shop');const s=STR.find(s=>s.fx&&!sv.str[s.id]);sv.str[s.id]=1;detail('s',s.id);shopView()\")");pg.wait_for_function("!document.querySelector('#slv').hidden",timeout=15000);pg.wait_for_timeout(500);s=st();print(s);ok(' / ' not in s[1],'jedna nová věc se oslaví sama')
+        pg.evaluate("G.x(\"tab='s';go('shop');const s=STR.find(s=>s.fx&&!sv.str[s.id]);sv.str[s.id]=1;detail('s',s.id);shopView()\")");pg.wait_for_function("!document.querySelector('#slv').hidden",timeout=45000);pg.wait_for_timeout(500);s=st();print(s);ok(' / ' not in s[1],'jedna nová věc se oslaví sama')
         pg.click('[data-slb=d]');pg.wait_for_timeout(1500);s=st();ok(not s[0] and s[3]=='shop','zpátky v obchodě')
         n=pg.locator('#pan .slb');ok(n.count()==1 and n.is_visible(),'tlačítko v detailu obchodu')
         if KAM!='-':pg.screenshot(path=KAM+'/uk_obchod.png')
@@ -61,7 +82,7 @@ with sync_playwright() as p:
         if KAM!='-':pg.screenshot(path=KAM+'/uk_vystavka.png')
         n.click();pg.wait_for_timeout(500);ok(st()[0],'z výstavky');pg.click('[data-slb=d]');pg.wait_for_timeout(500);ok(st()[3]=='vys' and not st()[0],'zpátky ve výstavce')
         pg.evaluate("G.x(\"go('menu')\")");pg.wait_for_timeout(500);pg.evaluate("G.x('SK_()').start(0)");ok(pg.evaluate("J.x('SLV===null&&STAV_===0')"),'level po ukázce běží normálně')
-        pg.evaluate("G.x(\"go('menu');sv.own[Y.find(y=>!sv.own[y.id]&&y.r>1).id]=1\")");pg.wait_for_function("!document.querySelector('#slv').hidden",timeout=15000);pg.wait_for_timeout(5500)
+        pg.evaluate("G.x(\"go('menu');sv.own[Y.find(y=>!sv.own[y.id]&&y.r>1).id]=1\")");pg.wait_for_function("!document.querySelector('#slv').hidden",timeout=45000);pg.wait_for_timeout(5500)
         if KAM!='-':pg.screenshot(path=KAM+'/uk_koupene.png')
         pg.click('[data-slb=k]');pg.wait_for_timeout(1300);r=pg.evaluate("[G.x('scr'),G.x('skZ&&skZ.y'),document.querySelector('#zkp').hidden,document.querySelector('#zkp h2')?.textContent,document.querySelector('#slv').hidden]");print(r);ok(r[0]=='sk' and r[1] and not r[2] and r[4],'Do zkušebny otevře přehled nové věci')
         if KAM!='-':pg.screenshot(path=KAM+'/uk_zkusebna.png')
