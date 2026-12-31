@@ -1086,6 +1086,12 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.31.111: oprava, level 11 nešel spustit
+- Po „Dál“ v ukázce levelu 11 se hra zasekla: obrazovka „koho tu potkáš“ neměla radu (`SKNE`) pro Skaraba a Živou vázu. Doplněno. Nepřítel bez rady teď dostane obecnou, takže tohle už obrazovku neshodí.
+- Popisek pod názvem yoya (vzácnost, „s tímhle hraješ“, Design: přezdívka) už neleze do názvu ani se neuřízne: když se nevejde vedle, je pod ním. Zkouška `testy/popisek_vejde.py`.
+- Skarab má ve sbírce a na obrázku krovky (`skc9`), kroky ukázky levelu 11 jsou kratší.
+- NOVÝ NEPŘÍTEL potřebuje i záznam v `SKNE`. Zkouška `testy/pred_levelem.py [od] [do]` projde „Dál“ až do hry u všech 170 levelů.
+
 ## 2026.12.31.110: Muzeum, ukázka nového vzhledu v levelu 1 (Stíny)
 - Jen první level Muzea a jeho ukázka. Zbytek světa 2 čeká, až autorka vzhled schválí. Zapíná se přes `cis1()===10` (tedy `N1()` i pro svět 2), vše nové je v `zdroj/kulisy2.js`.
 - Sál: tapeta, mramorové sloupy, 4 obrazy, prosvětlené vitríny, výklenek s faraonem, kostra po jednotlivých kostech, okno do noci, zelené lampy. Pozadí se počítá předem jako v Cukrárně.
