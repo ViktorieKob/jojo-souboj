@@ -1086,6 +1086,10 @@ Zákon světa: film běží, jak chceš ty.
 - `zdroj/toceni.js`: tichý šum a hukot podle skutečné rychlosti otáčení největšího yoya na obrazovce. Zní v menu, zkušebně, editoru a ve finále, tedy všude, kde se yoyo opravdu rychle točí. V klidu a v levelu mlčí. Kov a sklo zní výš, dřevo, guma a kámen níž.
 - Zkouška `testy/toceni.py`.
 
+## 2026.12.31.112: sál stoupá s patrem
+- Ve vysokém patře visely lampy u podlahy a končila stěna. `salY` (kulisy1.js) teď zvedne celý sál (stěnu, obrazy, sloupy, lampy, páru) na patro, kde hráč stojí. Platí pro Cukrárnu i Muzeum v novém vzhledu. Podlahy pod 3 yo se nepočítají, při skoku a nad dírou se sál nehne.
+- Zkouška `testy/sal_patro.py`.
+
 ## 2026.12.31.111: oprava, level 11 nešel spustit
 - Po „Dál“ v ukázce levelu 11 se hra zasekla: obrazovka „koho tu potkáš“ neměla radu (`SKNE`) pro Skaraba a Živou vázu. Doplněno. Nepřítel bez rady teď dostane obecnou, takže tohle už obrazovku neshodí.
 - Popisek pod názvem yoya (vzácnost, „s tímhle hraješ“, Design: přezdívka) už neleze do názvu ani se neuřízne: když se nevejde vedle, je pod ním. Zkouška `testy/popisek_vejde.py`.
