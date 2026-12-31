@@ -6,19 +6,19 @@ const skb=(a,b,gx,o={})=>{const w=m2('skb',{x:a,X:a,a:o.a??a-3,a0:a,b,gx,v:0,f:0
  tks=(x,X)=>m2('tks',{x,X,x2:X}),
  mu9=(x,a,b,S9,o={})=>{const w=m2('mu9',{x,X:x,a,b,Y:1.7,y0:0,N:o.n||S9.length,n:o.n||S9.length,g:0,o:0,zv:1,pr:0,st:0,f:0,s:-1,v:o.v||2.1});w.S=S9.map(([p,q,Y])=>dyn({k:'obv2',x:p,X:p+.1,X1:q,Y,vyp:1}));return w};
 const mu9P=w=>{const d=w.g*w.S.length/w.N;w.S.forEach((s,i)=>{const u=cl(d-i,0,1);s.X=s.x+Math.max(.1,(s.X1-s.x)*u);s.vyp=u<.12?1:0})};
-function mu2qr(w){if(w.t==='skb'){w.X=w.x=w.a0;w.v=w.f=w.o=w.jel=0;w.s.x=w.X-.8;w.s.X=w.X+.8;w.s.Y=2.16}if(w.t==='mu9'){w.X=w.x=w.xs??=w.x;w.n=w.N;w.g=w.o=w.st=w.pr=0;mu9P(w)}}
+function mu2qr(w){if(w.t==='skb'){w.X=w.x=w.a0;w.v=w.f=w.o=w.jel=0;w.s.x=w.X-.8;w.s.X=w.X+.8;w.s.Y=2.16}if(w.t==='mu9'){w.X=w.x=w.xs??=w.x;w.n=w.N;w.g=w.o=w.st=w.pr=w.kon9=0;mu9P(w)}}
 function mu2qa(w,dt,st){
  if(w.t==='skb'){const s=w.s,na=P.gr&&P.na===s;if(P.mr>0&&!w.o){w.X=w.a0;w.v=0}
   if(!w.o){if(na){w.jel=1;w.v=mix(w.v,(Math.abs(K.x)>.15?-K.x:0)*4.6,Math.min(1,dt*3.2))}else w.v*=Math.exp(-dt*(w.jel?.5:1.6));const x0=w.X;w.X=cl(w.X+w.v*dt*st,w.a,w.b);if(w.X===w.a||w.X===w.b)w.v=0;const d=w.X-x0;w.f+=d/w.r;w.x=w.X;if(Math.abs(w.v)>1&&Math.random()<dt*14)jis(w.X-Math.sign(w.v)*.7,.15,1,C2.pis,2,.1);
    if(na){P.x+=(w.X-P.x)*Math.min(1,dt*14);P.vx=w.v;P.rot-=-(d/w.r)*1.6}else if(w.jel){/* po skoku drží nad koulí, dokud neskočím podruhé */if(P.dj||P.gr||P.la||P.mr>0||Math.abs(P.x-w.X)>2.6)w.jel=0;else P.vx=w.v+(w.X-P.x)*4}
-   for(const m of[...L.ku,...L.ry])if(!m.pr&&Math.abs(m.X-w.X)<1.5&&m.h<1&&Math.abs(w.v)>.6){m.pr=.01;jis(m.X,m.h+1,30,m.ry?C2.oc:C2.mod,7);zvuk('kov',.7);sum(200,1.4,.3,.25,110)}
+   for(const m of[...L.ku,...L.ry])if(!m.pr&&Math.abs(m.X-w.X)<1.5&&m.h<1&&Math.abs(w.v)>.6){m.pr=.01;if(N1())rozK2(m,Math.sign(w.v),w.v*1.2);jis(m.X,m.h+1,30,m.ry?C2.oc:C2.mod,7);zvuk('kov',.7);sum(200,1.4,.3,.25,110)}
    if(Math.abs(w.X-w.gx)<.3){w.o=1;w.X=w.x=w.gx;w.v=0;w.c=0;zvuk('spinac',1);sum(90,2,.5,.4,60);huCink([57,64,69,73]);jis(w.gx,.4,36,C.zl,7,.15);rad(ntx(['Koule sedí v jamce. Mříž je otevřená.','The ball sits in its hollow. The gate is open.']),2.4)}}
   const Y=w.o?1.5:2.16,e=Y-s.Y;if(e){const q=Math.sign(e)*Math.min(Math.abs(e),dt*2);if(P.gr&&P.na===s)P.y+=q;s.Y+=q}s.y=s.Y-.4;s.x=w.X-.8;s.X=w.X+.8}
  else if(w.t==='mu9'){const c=(w.N-w.n);if(w.g<c)w.g=Math.min(c,w.g+dt*1.5);mu9P(w)}}
 function mu2qb(w,dt){const st=Q.cas9>0?0:1;
  if(w.t==='skb'){if(!w.o&&P.y-RY<1.5&&P.y>0){const o={x:w.X};if(tlac2(o,.95,3.2,w.a,w.b,2.16,dt)){w.f+=(o.x-w.X)/w.r;w.X=w.x=o.x;w.v=0}}}
  else if(w.t==='tks'){if(P.gr&&P.na?.g&&P.x>w.x&&P.x<w.x2&&P.y-RY<.3&&!(P.mr>0)){jis(P.x,.2,40,C2.pis,6,.18);sum(140,2,.5,.35,70);pad(C2.pis,'tks')}}
- else if(w.t==='mu9'){if(w.pr>0){w.pr+=dt;if(w.g>=w.N&&!w.o){w.o=1;zvuk('spinac',.8);huCink([60,64,67,72]);rad(ntx(['Obvaz je napnutý. Přejeď!','The bandage is stretched tight. Roll across!']),2.2)}return}w.st=Math.max(0,w.st-dt);const k=.5+.5*w.n/w.N;w.Y=w.y0+1.7*k;if(w.n<=0){w.pr=.01;return}
+ else if(w.t==='mu9'){if(w.pr>0){w.pr+=dt;if(w.g>=w.N&&!w.o){w.o=1;zvuk('spinac',.8);huCink([60,64,67,72]);rad(ntx(['Obvaz je napnutý. Přejeď!','The bandage is stretched tight. Roll across!']),2.2)}return}w.st=Math.max(0,w.st-dt);const k=.5+.5*w.n/w.N;w.Y=w.y0+1.7*k;if(w.n<=0){w.pr=.01;konM2(w);return}
   const d=P.x-w.X;if(!(w.st>0)&&st&&Math.abs(d)<11){w.s=Math.sign(d)||1;w.f+=dt*(5+2*(1-k));w.X=cl(w.X+w.s*w.v*(1.25-.25*k)*dt*Math.max(0,Math.sin(w.f))*1.6*pomal(w.X),w.a,w.b)}w.x=w.X;
   if(!(w.st>0)&&Math.abs(d)<.45+.5*k&&P.y-RY<w.y0+3*k&&P.y>w.y0)pad(null,'mum')}}
 const zab2q=o=>{/* odmotat kus */if(o.st>0||o.n<=0)return 1;o.k9=Q.cas+.5;o.n--;o.st=1.15;o.cin=T;zvuk('nit',.8);cink([523,587,659,784,880][Math.min(4,o.N-o.n-1)],.07,.6);jis(o.X,o.Y,26,C2.obv,6,.16);return 1};
@@ -50,16 +50,16 @@ function sipka2(x,y){const p=mp(x,y+.18*Math.sin(T*5),.3),u=px1(x,y)*.42,v9=p.x<
 function sipFar(){if(L.bs?.typ!=='far'||!B?.dz||B.hp<=0||B.st==='cek'||B.st==='kon')return;if(B.st==='posl'&&!B.dz.some(d=>d.zv>0)){const d=B.dz.filter(d=>d.ok).sort((a,b)=>Math.abs(a.X-P.x)-Math.abs(b.X-P.x))[0];if(d)sipka2(d.X,3.1)}else if(B.st==='klon'&&FAZ()>1&&!(P.gr&&P.na?.k==='pes2')&&B.t<3){const p=B.p[B.ip||0];sipka2(p.x,3.1)}}
 /* ---- levely ---- */
 lv2(17,['Skarabova koule','The Scarab\'s Ball'],['Dovez kouli do jamky, i když se kutálí obráceně','Ride the ball into its hollow, though it rolls the other way'],[],()=>{
- zem(-14,60);rada(3,8,3);const A=skb(13,41,40.4,{a:9});kusd(21,18.4,24.6);tks(26,37);bon(28,3.4,31.5,3.4,35,3.4);zlat(31.5,6);zavR(44.6,0,A);ck(46);rada(48,54,3);srd(56);
+ zem(-14,60);rada(3,8,3);const A=skb(13,41,40.4,{a:9});kusd(21,18.4,24.6);tks(26,37);bon(28,3.4,31.5,3.4,35,3.4);zlat(31.5,6);zavR(44.6,0,A);ck(46);vaz2(52,50,54.6);rada(48,54,3);srd(56);
  zem(60,104);ck(58.4);const B9=skb(64,98.4,97.8,{a:62});tks(68,94);las(74,9,0,{dc:1,y0:2.5,y1:3.7});las(81,2.6,0,{y0:2.4,y1:9,dc:.45});las(88,9,0,{dc:1,y0:2.5,y1:3.5});bon(71,3.4,74,5.2,77.6,3.4,84.4,3.4,88,5.4,91.6,3.4);zlat(88,6.3);zavR(101.6,0,B9);
- zem(104,168);ck(103.4);rec(106);const D9=skb(110,140.4,139.8,{a:107});ryt(117,114.6,120);ryt(122.4,120.6,125);kusd(127,125.6,129.4);tks(130.4,136.6);kma(133.4,6.4);bon(114,3.4,119,3.4,124,3.4,133.4,3.4);zlat(120.4,6.2);zavR(143.6,0,D9);ck(145);rada(147,152,3);L.cil=157});
+ zem(104,168);ck(103.4);rec(106);const D9=skb(110,140.4,139.8,{a:107});ryt(117,114.6,120);ryt(122.4,120.6,125);kusd(127,125.6,129.4);tks(130.4,136.6);kma(133.4,6.4);bon(114,3.4,119,3.4,124,3.4,133.4,3.4);zlat(120.4,6.2);zavR(143.6,0,D9);ck(145);skb2(151.4,149,154);rada(147,152,3);L.cil=157});
 const sch9=(x,n,w,Y,h)=>Array.from({length:n},(_,i)=>[x+i*w,x+i*w+w-.5,Y+i*h]);
 lv2(18,['Mumie na nitce','The Unravelling Mummy'],['Odmotej mumii a udělej si z obvazu most','Unwind the mummy and make a bridge of her bandage'],[],()=>{
  zem(-14,30);rada(3,8,3);const A=mu9(20,14,27.6,[[30,36,0],[36,42,0],[42,48,0]]);prop(30,48,1);bon(33,1,36,1,39,1,42,1,45,1);zlat(39,4.4);zem(48,78);ck(49.6);zavR(52,0,A);kusd(58,55,62);srd(64);
- const B9=mu9(71,66,75.4,sch9(75.6,4,3,1.9,1.9),{v:2.3});bon(77,3.2,80,5,83,7,86,8.8);zem(78,112,-9);zem(87.6,110,9.4);ck(89);zavR(91,9.4,B9);zlat(82.4,10.2);kma(97,14);rada(94,106,5,10.2);rec(100,15);
- zem(110,132);ck(114);const C9=mu9(121,115.4,125,[[132,138,0],[138,144,0]],{n:2,v:2.5}),D9=mu9(127.4,117,130.6,[[144,150,0],[150,156,0]],{n:2,v:1.8});prop(132,156,1);bon(135,1,139,1,143,1,147,1,151,1);zlat(144,4.6);las(141,2.6,0,{y0:-2,y1:7,dc:.4});zem(156,200);ck(158);zavR(161,0,C9,D9);ryt(168,164,173);rada(163,175,4);L.cil=180});
+ const B9=mu9(71,66,75.4,sch9(75.6,4,3,1.9,1.9),{v:2.3});bon(77,3.2,80,5,83,7,86,8.8);zem(78,112,-9);zem(87.6,110,9.4);ck(89);zavR(91,9.4,B9);zlat(82.4,10.2);kma(97,14);skb2(103.6,100,107.4,9.4);rada(94,106,5,10.2);rec(100,15);
+ zem(110,132);ck(114);const C9=mu9(121,115.4,125,[[132,138,0],[138,144,0]],{n:2,v:2.5}),D9=mu9(127.4,117,130.6,[[144,150,0],[150,156,0]],{n:2,v:1.8});prop(132,156,1);bon(135,1,139,1,143,1,147,1,151,1);zlat(144,4.6);las(141,2.6,0,{y0:-2,y1:7,dc:.4});zem(156,200);ck(158);zavR(161,0,C9,D9);ryt(168,164,173);vaz2(176,174.4,177.8);rada(163,175,4);L.cil=180});
 lv2(19,['Faraon Ticho','Pharaoh Silence'],['Poraz vládce, který slyší každý krok','Beat the ruler who hears every step'],[],()=>{
- zem(-14,34);rada(3,8,4);kusd(15,11,20);schod(23);prop(34,58,1);hak(38.4,5.8);hak(46,5.8);hak(53.6,5.8);bon(38.4,2.6,42.2,4.8,49.8,4.8,53.6,2.6);zlat(46,2.6);zem(58,138);ck(60);{const A=vaz(66,[61.4,1],[70.4,3.4],[63,4.8]);A.K.length=3;pol(69,71.8,2.3);zavR(73,0,A)}ck(74);srd(75.6);rec(16);L.bs={typ:'far',a:78,b:102,mx:110};dyn({k:'pes2',x:-90,X:-88,Y:1.9,vyp:1});schod(107);rada(106,118,5);L.cil=126});
+ zem(-14,34);rada(3,8,4);kusd(15,11,20);schod(23);skb2(28,25.6,31.4);prop(34,58,1);hak(38.4,5.8);hak(46,5.8);hak(53.6,5.8);bon(38.4,2.6,42.2,4.8,49.8,4.8,53.6,2.6);zlat(46,2.6);zem(58,138);ck(60);{const A=vaz(66,[61.4,1],[70.4,3.4],[63,4.8]);A.K.length=3;pol(69,71.8,2.3);zavR(73,0,A)}ck(74);srd(75.6);rec(16);L.bs={typ:'far',a:78,b:102,mx:110};dyn({k:'pes2',x:-90,X:-88,Y:1.9,vyp:1});schod(107);rada(106,118,5);L.cil=126});
 Object.assign(RA2,{17:['Vyskoč na kouli. Běžíš na ní doleva a ona se kutálí doprava. Skoč a zase na ni dopadneš.','Jump on the ball. Run left on it and it rolls right. Jump and you land on it again.'],
 18:['Švihni do mumie. Pokaždé se kus obvazu odmotá a napne jako most. Nenech ji k sobě.','Whip the mummy. Each time a piece of bandage unwinds and stretches into a bridge. Keep away from her.']});
 /* ---- ukázky ---- */

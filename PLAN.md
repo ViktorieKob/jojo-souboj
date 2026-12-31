@@ -1247,3 +1247,13 @@ Zákon světa: film běží, jak chceš ty.
 
 - Techniky přidávat průběžně, ne v každém levelu, a vracet je. Principy se můžou inspirovat plošinovkou Mourka, věci a podoba jsou vlastní.
 - Svět 18: návrh deseti úplně nových úkolů, pak stavba (téma podle rozpisu světů).
+
+## 2026.12.31.113: celé Muzeum v novém
+
+- Nový sál mají všechny levely Muzea i jejich ukázky (`cis1()` vrací 10 pro celý svět 2). Každá místnost začíná jiným kusem výstavy.
+- Všechny rekvizity jsou ve 3D (`zdroj/kulisy2v.js`): urna, zrcadlo na vozíku, fotoaparát a fotky, deska, násypka a duna, skládaná váza, kostra dinosaura, skarabova koule, tekutý písek, mumie a most z obvazu. Na plátně zůstává prach, obrázek uvnitř fotky, šipky a vodítko mostu.
+- Kamera a rytíř na dva zásahy. Kamera praskne, jiskří a chvíli nehlídá, pak vidí jen kousek. Rytíři odletí přilba a teprve potom na něj platí provázek. Rytíř jde za hráčem i z větší dálky, aby nezůstal stát mimo obraz.
+- Mumie se na konci rozmotá ve víru. Faraonovi odlétají při ráně kousky a na konci se rozpadne. Hlavu nechá dole o necelou vteřinu déle.
+- Skarabi a živé vázy jsou i v dalších levelech.
+- Odměna za Cukrárnu: po levelu 10 se odemkne Lízátko a provázek Vlasec.
+- Známé: robot `hrac.py` neumí kruhy v levelech 15 a 17 (stejně dopadl i na staré verzi).

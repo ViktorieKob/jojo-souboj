@@ -752,10 +752,15 @@ r("function skKonec(r){const o=skS(),","function skKonec(r){const nvP=nvK(),o=sk
 r("if(!free()&&co)sv.coins+=co;save();","if(!free()&&co)sv.coins+=co;nvNa(nvP);save();")
 r("#dar .dy{","#dar .nvb{width:min(90%,340px)!important}#dar .nvp{display:inline-flex;align-items:center;gap:5px;margin-left:14px;color:#fff}#dar .nvc{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}#dar .nvc button{width:58px;min-height:52px;height:52px;padding:2px;margin:0;display:grid;place-items:center}#dar .nvc canvas{width:50px!important;height:44px;margin:0!important;filter:none;animation:none}#dar .dy{")
 r('if(!s.dy)SVK[SW].s(g,s,a,b,z,Z);x=X;continue}','if(!s.dy&&!(s.g&&N1()))SVK[SW].s(g,s,a,b,z,Z);x=X;continue}')
-r("if(L.sv2&&SVK[SW].z(o))return;","if(L.sv2&&SVK[SW].z(o))return;if(SW&&N1()&&!o.bez&&(o.ku||o.n9)){prv2(o);return}")
+r("if(L.sv2&&SVK[SW].z(o))return;","if(L.sv2&&SVK[SW].z(o))return;if(SW&&N1()&&!o.bez&&(o.ku||o.n9||o.ka||o.ry)){prv2(o);return}")
 r("if(!SW)kro99(dt);for(const m of L.mr){","if(!SW||N1())kro99(dt);for(const m of L.mr){")
 r("{m.pr=0;m.X=m.x;m.v=0;","{m.pr=0;m.X=m.x;m.v=m.bez=m.gr9=m.ot9=0;")
 r("if(vi(m.X)&&!(m.pr>.45)&&!(m.pr&&!SW)){if(m.n9)","if(vi(m.X)&&!(m.pr>.45)&&!(m.pr&&(!SW||m.n9))){if(m.n9)")
 r("met:8,bos:9,kus:10,","met:8,bos:9,kus:10,skb2:10,vaz2:10,")
 r("#vp .vh1{white-space:nowrap}","#vp .vh1{white-space:nowrap;flex-wrap:wrap;gap:0 10px}#vp .vh1 b{max-width:100%;overflow:hidden;text-overflow:ellipsis}#vp .vh1 span{max-width:100%;white-space:normal;text-align:left;line-height:1.2}@media(max-height:340px){#vp .vh1 b{font-size:18px}#vp .vh1 span{font-size:11.5px;line-height:1.1}#vp .sk9.m2 .skd p{font-size:11px;line-height:1.05}#vp .sk9.m2 .skh span{font-size:12px;line-height:1}}")
+# Muzeum: kamera a rytíř na dva zásahy
+r("j:['Sestřel ji nebo stůj jako socha','Shoot it down or stand like a statue']","j:['Dvě rány, nebo stůj jako socha','Two hits, or stand like a statue']")
+r("j:['Skoč na přilbu, provázek nepomůže','Jump on the helmet, the string will not help']","j:['Skoč na přilbu, pak platí i Provázek','Jump on the helmet, then String works too']")
+# odměna za Cukrárnu: po levelu 10 se v obchodě odemkne Lízátko a provázek Vlasec
+r("*(r?50:10)});set(G0);","*(r?50:10);if(y.n==='Lízátko'||y.n==='Vlasec')y.lvl=11});set(G0);")
 open(sys.argv[2],'w',encoding='utf8').write(s)

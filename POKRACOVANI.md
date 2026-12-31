@@ -100,7 +100,7 @@ Potřebují Python a Playwright s Chromiem, cesty mají taky napevno.
 - **Švih provázkem** letí vždycky rovně ven a zpátky a vlní se jako lano, nikdy obloukem ani dokola. Provázky se liší efektem okolo. Barva na podlaze v Galerii může zůstat.
 
 ## Přestavba světů: stav a pravidla (od .110)
-- Cukrárna je hotová celá. Z Muzea je předělaný jen první level (Stíny) jako ukázka; levely 2 až 10 a boss až po schválení autorkou.
+- Cukrárna je hotová celá. Muzeum je hotové celé (.113): 3D rekvizity levelů 2 až 10 jsou v `zdroj/kulisy2v.js` (`V2K` kreslí ve 3D, `V2D` zbytek na plátně). Další světy až na pokyn autorky.
 - Požadavek autorky: v KAŽDÉM světě víc druhů nepřátel, na víc zásahů a každý se ničí jinou animací. Po prvním zásahu je nepřítel chvíli omráčený, aby šel dorazit.
 - Nepřátelé Muzea a jejich rozpad: `zdroj/kulisy2.js` (`prv2`, `rozK2`, `nar2`), zkouška `testy/nepratele2.py`.
-- Po předělání Muzea: odměna v obchodě po levelu 10 (teď se tam nic neodemkne).
+- Po levelu 10 se v obchodě odemkne Lízátko a provázek Vlasec (konec `pW.py`).

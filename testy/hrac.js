@@ -18,7 +18,7 @@ const jdi=X=>s=>{const d=X-S.x;s.c??=J(.35);if(S.gr&&Math.abs(d+s.c)<.5)return 1
 ,cek=(f,t=20)=>s=>{s.t??=S.c;if(f()){s.r??=S.c+R()*.15;if(S.c>=s.r)return 1}}
 ,sbor=(X,Y)=>s=>{/* vyskočit pro pralinku nad sebou */const z=L.zl.find(z=>Math.abs(z.x-X)<1.5&&Math.abs(z.y-Y)<1.6);if(!z||z.pr||(s.n||0)>4)return S.gr?1:0;const d=z.x-S.x;if(S.gr){A.x=Math.abs(d)>.7?k(d):0;if(Math.abs(d)<1&&S.c-(s.t??-9)>.6){skoc();s.t=S.c;s.n=(s.n||0)+1}}else A.x=k(d-S.vx*.15)}
 ,zas1=(X,Y,o)=>{const w=L.w1.find(w=>w.t==='zas'&&w.x===X);let od=null;return na1(X,Y,{...o,kdy:()=>{const v=jeW(w);if(v.vyp){od=null;return 0}od??=S.c;return S.c-od<w.on-1.2&&!v.tr}})}
-,kruh=(hx,D=1,po)=>s=>{const h=L.hk.find(h=>Math.abs(h.x-hx)<.2),w=L.w1.find(w=>w.h===h);if(s.v&&S.la!=='hk')return 1;if(S.la==='hk'){A.p=1;if(P.gr||P.la?.L>4.6)A.y=.9;if(w&&jeW(w).u<.97){A.x=0;return}s.f??=S.c;A.x=S.c-s.f<.1?-D:Math.sign(S.vx||D);if((S.x-h.x)*D>1.7+J(.3)&&S.vx*D>3&&S.y>h.y-4.6){A.p=0;s.v=1}return}
+,kruh=(hx,D=1,po)=>s=>{const h=[...L.hk].sort((a,b)=>Math.abs(a.x-hx)-Math.abs(b.x-hx))[0],w=L.w1.find(w=>w.h===h);if(s.v&&S.la!=='hk')return 1;if(S.la==='hk'){A.p=1;if(P.gr||P.la?.L>4.6)A.y=.9;if(w&&jeW(w).u<.97){A.x=0;return}s.f??=S.c;A.x=S.c-s.f<.1?-D:Math.sign(S.vx||D);if((S.x-h.x)*D>1.7+J(.3)&&S.vx*D>3&&S.y>h.y-4.6){A.p=0;s.v=1}return}
    if(S.gr){const d=h.x-S.x,q=S.na,kr=q?(D>0?q.X-S.x:S.x-q.x):9;if(d*D>3.8&&kr>.7){A.x=D;return}A.x=D;skoc()}else{A.x=k(h.x-S.x+.3);if(P.cil?.h===h&&(S.vy<6||S.y>1.4))s.p=S.c;if(s.p)A.p=1}}
 ,pust=(X,Y)=>na1(X,Y,{w:2.2})
 ,otev=X=>s=>{const w=L.w1.find(w=>w.t==='skm'&&w.x===X);if(w.st===2)return 1;if(w.st===1)return;if(!s.p){const d=X-1.3-S.x;A.x=k(d);if(Math.abs(d)<.5)s.p=1;return}A.p=1;A.x=P.la?.t==='vk'?-1:0}
