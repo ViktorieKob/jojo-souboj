@@ -786,4 +786,7 @@ r("DE===3?P.x+6.2:DE===4?","DE===3?P.x+6.2:SLV?P.x+(SLV.S?.kx??3.3):DE===4?")
 r("if(/^[sv]\\d{1,3}$/.test(q))","if(/^[sv]\\d{1,3}$|^[ys]_\\w{1,24}$/.test(q))")
 r("$('#vb').innerHTML=same?`<button class=\"go\" disabled>${tt('S tímhle hraješ')}</button>`","$('#vb').innerHTML=slvTl(vT,z.id)+(same?`<button class=\"go\" disabled>${tt('S tímhle hraješ')}</button>`")
 r("`<button class=\"go\" data-a=\"veq\">${tt('Hrát s tímhle')}</button>`}","`<button class=\"go\" data-a=\"veq\">${tt('Hrát s tímhle')}</button>`)}")
+# plocha se měří až po přepnutí obrazovky: v Obchodě a ve Výstavce je jeviště jen přes půl displeje a level by se pak roztáhl
+r("$('#skc').hidden=$('#skd').hidden=s!=='sk';orient();size();for(const k of['menu','map','tri','trk','are','shop','lab','ed','vys','ark','sk','sb','svs'])$('#'+k).hidden=k!==s;$('#open').hidden=s!=='open'&&s!=='zisk';","$('#skc').hidden=$('#skd').hidden=s!=='sk';for(const k of['menu','map','tri','trk','are','shop','lab','ed','vys','ark','sk','sb','svs'])$('#'+k).hidden=k!==s;$('#open').hidden=s!=='open'&&s!=='zisk';orient();size();")
+r("const d=ostr();velikost(W*d,H*d);{const x=$('#skk canvas')","size();const d=ostr();velikost(W*d,H*d);{const x=$('#skk canvas')")
 open(sys.argv[2],'w',encoding='utf8').write(s)

@@ -1273,3 +1273,8 @@ Zákon světa: film běží, jak chceš ty.
 - Znovu jde pustit tlačítkem Ukázka v Obchodě a ve Výstavce.
 - Jeviště a scénáře: `zdroj/schopnost.js` (`SLSP` speciály, `SLFX` vlastnosti, `slTy` druh provázku). Obrazovka a přílet: `zdroj/ukazkaveci.js`. Schopnosti dělá herní kód, ukázka je jen řídí. Nový speciál nebo vlastnost potřebuje i svou scénku.
 - Zkouška: `testy/ukazka_veci.py` (y speciály, s provázky, u obrazovky).
+
+## 2026.12.31.116: zkušebna se už neroztahuje
+
+- Při cestě z Obchodu do zkušebny se plocha měřila dřív, než se přepnula obrazovka, takže jeviště mělo jen půl šířky a obraz se roztáhl. Měří se teď až po přepnutí v `go()` a znovu při každém spuštění levelu, zkušebny i ukázky.
+- Zkouška: `testy/roztazeni.py`, poměr stran pláten ze všech cest, naležato i nastojato.
