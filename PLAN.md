@@ -1291,3 +1291,9 @@ Zákon světa: film běží, jak chceš ty.
 - Tlačítko Ukázka je u nich v Obchodě i ve Výstavce, po získání jde věc rovnou Použít.
 - Při zpětném přehrání sbírky přiletí naplno první věc z každé vzácnosti, ostatní zkráceně.
 - Zkouška: `testy/ukazka_veci.py <složka|-> k`.
+
+## 2026.12.31.119: Vzácné má gejzír, zrcadla přiletí rovnou na jeviště
+
+- Vzácné (modrá) místo krystalu: kapky padají do temné hladiny, voda se vzdouvá, vytryskne gejzír s vodní korunou a věc vynese nahoru (`pramen`, `koruna`, `kapka` v `zdroj/prilety.js`).
+- Zrcadla už nemají plochý obrázek na černém pozadí. Přílet se kreslí průhledně přes živé jeviště (`na`) a zrcadlo se ve velkém okamžiku objeví rovnou pod yoyem (`S.od`).
+- Nadpis ukázky stop, světel a zrcadel je vlevo, ať přes něj nevede provázek.
