@@ -1306,3 +1306,10 @@ Zákon světa: film běží, jak chceš ty.
 - Oprava: stopy, světla a zrcadla z editoru (jméno `n_…`) po uložení mizely ze sbírky, `cistAr` je teď nechá.
 - Oprava: když telefon stojí na výšku a hra se otočí sama, ukázka i okna dárků počítají odsazení od lišty telefonu na správné straně (`--il`, `--ir`, `--it`).
 - Zkouška: `testy/posta.py` proti místní databázi (09 až 12).
+
+## 2026.12.31.121: svět 3 Hudba, ukázka nového vzhledu v levelu 1
+- Nový sál jen pro level 1 světa 3 a jeho ukázku (`zdroj/kulisy3.js`, `cis1()` = 20): noční opera s lóžemi, varhanami, harfou, křídlem a gramofonem, lustry, podlaha z kláves. Levely 2 až 10 čekají na schválení autorky.
+- Ve 3D: pozoun se snižcem, měch, notová osnova, plošiny na dobu. Pravidla ani nárazové plochy se nezměnily.
+- Nepřátelé na dva zásahy, každý se rozpadne jinak: falešná nota (praporek, pak se rozlije do osnovy), palička (plst, pak třísky), noví Bubínek Virbl (blána, pak dužiny a obruče) a Činel Chramst (horní talíř, pak se spodní dotočí jako mince). Noví jsou i ve Sbírce a na obrazovce před levelem.
+- Omráčená palička visí nahoře a dolů se vrátí až ve své době.
+- Zkoušky: nová `testy/nepratele3.py`, `mistnosti.py` hlídá i svět 3, robot `hrac.js` v Hudbě vidí i chodící nepřátele.

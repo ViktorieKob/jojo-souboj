@@ -18,7 +18,8 @@ MUX.poz={r(w){w.n=w.g=w.o=w.ta=w.c=0;w.S.X=w.x0;w.S.vyp=1},
  a(w,dt,st){const na=P.gr&&P.na===w.S;if(!w.o&&!na)w.n=Math.max(0,w.n-dt*st*.36*pomal(w.x));w.g=mix(w.g,w.n,Math.min(1,dt*7));const l=w.sp*w.g/w.cil;w.S.X=w.x0+l+(w.g>.15?.9:0);w.S.vyp=w.g>.15?0:1;w.s9=Math.max(0,w.s9-dt*4)},
  b(w,dt){const V=P.vy,na=Math.abs(P.x-w.x)<1.15&&P.y-RY-w.ym-.62<.32&&P.y-RY-w.ym-.62>-.6&&V<=0&&!(P.mr>0);if(na&&!w.o){w.n=Math.min(7.4,Math.floor(w.n+.62)+1);w.s9=1;P.vy=K.j?11.5:8.6;P.gr=0;P.sk=0;P.dj=0;P.co=0;const i=Math.min(7,Math.round(w.n));ton('hit',w.mi+stu3[i],.6);sum(200+i*40,1.4,.25,.2,120);jis(w.x,w.ym+.7,14,C3.kuz,5);w.ta=0}else if(na&&w.o){P.vy=K.j?11.5:8.6;P.gr=0;P.sk=0;P.dj=0;w.s9=1}
   if(!w.o){if(Math.abs(w.n-w.cil)<.5&&Math.round(w.n)===w.cil){w.ta+=dt;if(w.ta>.55){w.o=1;w.n=w.cil;huCink([60,64,67,72]);ton('hit',w.mi+stu3[w.cil],.9,2);jis(w.x0+w.sp,w.y+.4,26,C.zl,6);rad(ntx(['Čistý tón! Snižec drží jako most.','A clean note! The slide holds as a bridge.']),2.4)}}else w.ta=0}},
- s(w){kresPoz(w)}};
+ k(w,vi){if(N1())poz3(w,vi)},
+ s(w){if(!N1())kresPoz(w)}};
 /* ---- akord ---- */
 MUX.aku={r(w){w.j=w.o=w.c=0;for(const b of w.B)b.x=b.x0;for(const s of w.K9)s.st=0},
  a(w,dt){for(const s of w.K9){const on=P.gr&&P.na===s||w.B.some(b=>b.x>s.x&&b.x<s.X);if(on&&!s.on&&Math.abs(P.x-s.x)<14)ton('kla',60+stu3[s.i%8]+(s.i>7?12:0),.7);s.on=on?1:0;s.st=mix(s.st,s.on,Math.min(1,dt*14))}},
@@ -70,9 +71,9 @@ function kresVln(w){const u=px1(cl(cam.x,w.a,w.b),w.y),N=70,on=w.A>.04,A9=on?1.1
 function kresTrm(w){const a=mp(w.x,w.y,1.2),b=mp(w.X,w.y,1.2),c=mp(w.X,w.y+.6,1.2),d=mp(w.x,w.y+.6,1.2),e=mp(w.X,w.y+.6,-1.2),f=mp(w.x,w.y+.6,-1.2),u=px1((w.x+w.X)/2,w.y);g.save();const F=(A,s)=>{g.fillStyle=s;g.beginPath();A.forEach((q,i)=>i?g.lineTo(q.x,q.y):g.moveTo(q.x,q.y));g.closePath();g.fill()};F([d,c,e,f],lg1(0,f.y,0,d.y,[0,'#6b3518'],[1,'#c8733a']));F([a,b,c,d],lg1(0,d.y,0,a.y,[0,'#a45a28'],[1,'#3a1a0c']));g.strokeStyle='rgba(255,220,170,.55)';g.lineWidth=1.4;g.beginPath();g.moveTo(d.x,d.y);g.lineTo(c.x,c.y);g.stroke();g.strokeStyle='#e2ab4c';g.lineWidth=2.4;g.beginPath();g.moveTo(a.x+4,(a.y+d.y)/2);g.lineTo(b.x-4,(b.y+c.y)/2);g.stroke();g.strokeStyle='#8a5a1c';g.lineWidth=u*.05;for(const x of[w.x+.5,w.X-.5]){const p=mp(x,w.y+.6,0);g.beginPath();g.moveTo(p.x,p.y);g.lineTo(p.x,p.y-u*9);g.stroke()}g.restore()}
 /* ---------- levely ---------- */
 lv2(20,['Ladění','Tuning Up'],['Trefuj tóny na pozounu, ze snižce bude most','Hit the notes on the trombone, its slide becomes a bridge'],[[4,['Falešnou notu srazíš, jen když se rozsvítí.','You can knock out the false note only while it glows.']]],()=>{
- zem(-14,26);rada(3,7,3);not(10.4,1.2);pozN(16.4,26,15.4,3);prop(26,41,0);bon(29,1,32,1,35,1,38,1);zlat(33.6,4.2);zem(41,72);ck(43);pol(47,50,2.5);bon(48.5,3.3);pol(51.6,54.6,4.6);zlat(53.1,5.5);not(59,1.4);srd(62);
- pal(64.4,0);pozN(67.6,76,18.4,5,{mi:53});zem(72,76);prop(76,94,0);bon(79,1,83,1,87,1,91,1);for(let i=0;i<3;i++)bli(79.6+i*5.2,3.4,i%2);zem(94,130);ck(96);rec(99);not(103,1.2);
- const C=pozN(110,122,6,2,{mi:60}),D=pozN(115,122,6,6,{mi:48,y:3.4,ym:0});zavR(126.4,0,C,D);bon(106,1,112.6,2.4);zlat(125.6,5.6);zem(130,170);ck(129);pal(135,0);pal(138.4,1);not(144,1.4);rada(132,150,5);L.cil=158});
+ zem(-14,26);rada(3,7,3);not(10.4,1.2);pozN(16.4,26,15.4,3);prop(26,41,0);bon(29,1,32,1,35,1,38,1);zlat(33.6,4.2);zem(41,72);ck(43);pol(47,50,2.5);bon(48.5,3.3);pol(51.6,54.6,4.6);zlat(53.1,5.5);vrb3(56,54.6,57.4);not(60.4,1.4);srd(62);
+ pal(64.4,0);pozN(67.6,76,18.4,5,{mi:53});zem(72,76);prop(76,94,0);bon(79,1,83,1,87,1,91,1);for(let i=0;i<3;i++)bli(79.6+i*5.2,3.4,i%2);zem(94,130);ck(96);rec(99);cin3(103.4,102,105.4);
+ const C=pozN(110,122,6,2,{mi:60}),D=pozN(115,122,6,6,{mi:48,y:3.4,ym:0});zavR(126.4,0,C,D);bon(106,1,112.6,2.4);zlat(125.6,5.6);zem(130,170);ck(129);pal(135,0);pal(138.4,1);not(144,1.4);vrb3(149,147,152);rada(132,150,5);L.cil=158});
 lv2(21,['Obří klavír','The Giant Piano'],['Zahraj akordy, stolička podrží klávesu','Play chords, the stool holds a key for you'],[],()=>{
  zem(-14,16);rada(3,7,3);const A=aku(16,6,[[1,4],[3,5]],[13]);bon(18,1.4,21,1.4,24,1.4);zem(25,46);zavR(27.4,0,A);ck(29);not(35,1.3);pal(40,0);rada(31,43,4);zem(46,52);ck(47);srd(49.4);
  const B9=aku(52,8,[[0,3],[2,5],[4,7]],[50]);pol(58,61,3.4);zlat(59.5,4.4);bon(55,1.4,59,1.4,63,1.4);zem(64,86);zavR(66.4,0,B9);ck(68);rec(71);not(76,1.6);pol(79,82,2.6);zlat(80.5,5.2);zem(86,92);ck(87);

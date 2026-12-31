@@ -525,7 +525,7 @@ K=mix(K,c*1.9,clamp(m.y+e2,0.,1.));if(S1>.5){float z9=smoothstep(-4.6,-6.5,w.z);
 r("gl.uniform1i(u.Z,0);","gl.uniform1i(u.Z,0);const n1=lv&&N1();gl.uniform1f(u.S1,n1?1+cis1():0);")
 r("if(lv&&ODR9[SW]){","if(lv&&(ODR9[SW]||n1)){")
 r(" gl.enable(gl.BLEND);gl.depthMask(false);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);for(const f of FR)"," if(n1){gl.enable(gl.BLEND);gl.depthMask(false);gl.blendFunc(gl.ONE,gl.ONE);na_(BI,0,1,-1);if(KVA.k>=.7)for(const d of SK1)if(d.X>cam.x-25&&d.x<cam.x+25)kr(u,d.o,HL1.y?mT(0,HL1.y,0):J);}for(const f of FR)if(f[4]===.999){na_(f[2],f[3],1,0);gl.disable(gl.BLEND);gl.depthMask(true);kr(u,D3[f[0]],f[1])}\n gl.enable(gl.BLEND);gl.depthMask(false);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);for(const f of FR)if(f[4]!==.999)")
-r("if(s.g&&REK[SW]?.f)REK[SW].f(g,s,a,b,z,Z);","if(s.g&&REK[SW]?.f)(N1()?SW?pod2:pod1:REK[SW].f)(g,s,a,b,z,Z);")
+r("if(s.g&&REK[SW]?.f)REK[SW].f(g,s,a,b,z,Z);","if(s.g&&REK[SW]?.f)(N1()?SW===2?pod3:SW?pod2:pod1:REK[SW].f)(g,s,a,b,z,Z);")
 r(" for(let i=-1;i<L.cil/14.5+2;i++){const x=i*14.5+5;"," if(N1()){if(OD<-1e8)kul1()}else for(let i=-1;i<L.cil/14.5+2;i++){const x=i*14.5+5;")
 r("for(const m of L.mr)if(vi(m.X)&&!(m.pr>.45)){","for(const m of L.mr)if(vi(m.X)&&!(m.pr>.45)&&!(m.pr&&!SW)){")
 r("jis(x,y,22,c,7);zvuk('rana',.6);if(!L.st.includes(o))poznam","if(!SW||N1())rozpad(o,x,y);else{jis(x,y,22,c,7);zvuk('rana',.6)}if(!L.st.includes(o))poznam")
@@ -664,7 +664,7 @@ r(" for(const m of L.mr)if(vi(m.X)&&!(m.pr>.45)&&!(m.pr&&!SW)){"," if(!SW)don9Kr
 r("for(const m of L.mr)m.X=m.x,m.s=1,m.nk=0;","for(const m of L.mr)m.X=m.x,m.s=1,m.nk=m.gr9=m.ot9=0,m.le9=null,m.bez&&(m.bez=0,m.v9=.8);")
 r(" if(q.m==='mra'){d('mra',mS(1.15));"," if(q.m==='sne9'){d('sne9',M(mT(0,.05,0),mS(1.25)));d('don9',M(mT(-.17,.95,0),mZ(.12),mS(1.25)))}else if(q.m==='zem9'){d('zem9',M(mT(-.35,.05,0),mY(.3),mS(1.2)),BI,.02);d('zem9',M(mT(.62,.05,.25),mY(-.3),mS(.7)),BI,.02)}else if(q.m==='mra'){d('mra',mS(1.15));")
 r("{k:'vos',m:'vosa',","{k:'sne',m:'sne9',n:['Šnek Donut','Donut the Snail'],p:['Ulitu vyměnil za donut. Prý se v ní líp spí a ráno je co snídat.','He swapped his shell for a donut. Better to sleep in, and breakfast is sorted.'],z:['Trefit ho musíš dvakrát. Nejdřív přijde o donut a teprve pak na něj dojde. Donut cestou převalí mravence na záda.','Hit him twice. First he loses the donut, then it is his turn. The donut flips ants on their backs on its way.']},\n{k:'zem',m:'zem9',n:['Želíčko Hopík','Hoppy the Gumdrop'],p:['Utekl z bonboniéry a od té doby neposedí.','Escaped from a box of sweets and has not sat still since.'],z:['Po zásahu se rozdělí na dvě menší. Ta stačí trefit jednou.','One hit splits it into two smaller ones. Those take one hit each.']},\n{k:'vos',m:'vosa',")
-r("const SKNE={","const SKNE={skb2:{y:'j',s:'R',sp:['laso','roj'],j:['Dvě trefy: nejdřív krovky, pak on','Two hits: first the wing cases, then him']},\nvaz2:{y:'j',s:'R',sp:['laso','roj'],j:['Rozbij vázu a pak chyť ducha','Break the vase, then get the ghost']},\nsne:{y:'j',s:'R',sp:['laso','roj'],j:['Nejdřív donut, potom šnek','First the donut, then the snail']},\nzem:{y:'j',s:'R',sp:['laso','roj'],j:['Rozdělí se na dvě malá, trefíš je pak znovu','It splits in two, then hit those as well']},\n")
+r("const SKNE={","const SKNE={vrb3:{y:'j',s:'R',sp:['laso','roj'],j:['Dvě trefy: nejdřív blána, pak buben','Two hits: first the skin, then the drum']},\ncin3:{y:'j',s:'R',sp:['laso','roj'],j:['Dvě trefy: horní talíř a pak spodní','Two hits: the top plate, then the bottom one']},\nskb2:{y:'j',s:'R',sp:['laso','roj'],j:['Dvě trefy: nejdřív krovky, pak on','Two hits: first the wing cases, then him']},\nvaz2:{y:'j',s:'R',sp:['laso','roj'],j:['Rozbij vázu a pak chyť ducha','Break the vase, then get the ghost']},\nsne:{y:'j',s:'R',sp:['laso','roj'],j:['Nejdřív donut, potom šnek','First the donut, then the snail']},\nzem:{y:'j',s:'R',sp:['laso','roj'],j:['Rozdělí se na dvě malá, trefíš je pak znovu','It splits in two, then hit those as well']},\n")
 s2=s.count(' <span class="tjm">${ikIm(ikSb(mW)[2],ntx(VO(mW).re))} ${skRe(mW)} / 10</span> ${tjMapa(mW)}');assert s2==1,s2
 s=s.replace(' <span class="tjm">${ikIm(ikSb(mW)[2],ntx(VO(mW).re))} ${skRe(mW)} / 10</span> ${tjMapa(mW)}','${tjMapa(mW)}')
 # .100 sklo ve 3D: položky s tk -1 se přičítají jako odlesk
@@ -752,11 +752,11 @@ r("function skKonec(r){const o=skS(),","function skKonec(r){const nvP=nvK(),o=sk
 r("if(!free()&&co)sv.coins+=co;save();","if(!free()&&co)sv.coins+=co;nvNa(nvP);save();")
 r("#dar .dy{","#dar .nvb{width:min(90%,340px)!important}#dar .nvp{display:inline-flex;align-items:center;gap:5px;margin-left:14px;color:#fff}#dar .nvc{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}#dar .nvc button{width:58px;min-height:52px;height:52px;padding:2px;margin:0;display:grid;place-items:center}#dar .nvc canvas{width:50px!important;height:44px;margin:0!important;filter:none;animation:none}#dar .dy{")
 r('if(!s.dy)SVK[SW].s(g,s,a,b,z,Z);x=X;continue}','if(!s.dy&&!(s.g&&N1()))SVK[SW].s(g,s,a,b,z,Z);x=X;continue}')
-r("if(L.sv2&&SVK[SW].z(o))return;","if(L.sv2&&SVK[SW].z(o))return;if(SW&&N1()&&!o.bez&&(o.ku||o.n9||o.ka||o.ry)){prv2(o);return}")
+r("if(L.sv2&&SVK[SW].z(o))return;","if(L.sv2&&SVK[SW].z(o))return;if(SW&&N1()&&!o.bez&&(o.ku||o.n9||o.ka||o.ry||o.nt||o.pl)){prv2(o);return}")
 r("if(!SW)kro99(dt);for(const m of L.mr){","if(!SW||N1())kro99(dt);for(const m of L.mr){")
 r("{m.pr=0;m.X=m.x;m.v=0;","{m.pr=0;m.X=m.x;m.v=m.bez=m.gr9=m.ot9=0;")
 r("if(vi(m.X)&&!(m.pr>.45)&&!(m.pr&&!SW)){if(m.n9)","if(vi(m.X)&&!(m.pr>.45)&&!(m.pr&&(!SW||m.n9))){if(m.n9)")
-r("met:8,bos:9,kus:10,","met:8,bos:9,kus:10,skb2:10,vaz2:10,")
+r("met:8,bos:9,kus:10,","met:8,bos:9,kus:10,skb2:10,vaz2:10,vrb3:20,cin3:20,")
 r("#vp .vh1{white-space:nowrap}","#vp .vh1{white-space:nowrap;flex-wrap:wrap;gap:0 10px}#vp .vh1 b{max-width:100%;overflow:hidden;text-overflow:ellipsis}#vp .vh1 span{max-width:100%;white-space:normal;text-align:left;line-height:1.2}@media(max-height:340px){#vp .vh1 b{font-size:18px}#vp .vh1 span{font-size:11.5px;line-height:1.1}#vp .sk9.m2 .skd p{font-size:11px;line-height:1.05}#vp .sk9.m2 .skh span{font-size:12px;line-height:1}}")
 # Muzeum: kamera a rytíř na dva zásahy
 r("j:['Sestřel ji nebo stůj jako socha','Shoot it down or stand like a statue']","j:['Dvě rány, nebo stůj jako socha','Two hits, or stand like a statue']")
@@ -810,4 +810,7 @@ r("x.fillRect(512,600,512,80);x.globalAlpha=1;","x.fillRect(512,600,512,80);x.gl
 r("|^(?:y|s|st|sv|po)_\\w{1,24}$/","|^(?:y|s|st|sv|po)_\\w{1,24}$|^g_[0-9a-f]{12}$/")
 # věci navržené v editoru mají jméno n_…, jinak by po uložení ze sbírky zmizely
 r("if(/^(st|sv|po|y)[a-z]{2,20}$/.test(k))b.k[k]=1;","if(/^(st|sv|po|y)(?:[a-z]{2,20}|n_[a-z0-9]{6,20})$/.test(k))b.k[k]=1;")
+# .121 svět 3: barva sálu ve stínu a odlescích
+r(":vec3(.07,.13,.14))*m.x",":S1<20.5?vec3(.07,.13,.14):vec3(.17,.075,.21))*m.x")
+r("KBX=i=>SW?SVK[SW].kb[i]","KBX=i=>SW===2&&!i&&N1()?hx('#1d0f33'):SW?SVK[SW].kb[i]")
 open(sys.argv[2],'w',encoding='utf8').write(s)
