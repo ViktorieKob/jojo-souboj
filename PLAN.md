@@ -1297,3 +1297,12 @@ Zákon světa: film běží, jak chceš ty.
 - Vzácné (modrá) místo krystalu: kapky padají do temné hladiny, voda se vzdouvá, vytryskne gejzír s vodní korunou a věc vynese nahoru (`pramen`, `koruna`, `kapka` v `zdroj/prilety.js`).
 - Zrcadla už nemají plochý obrázek na černém pozadí. Přílet se kreslí průhledně přes živé jeviště (`na`) a zrcadlo se ve velkém okamžiku objeví rovnou pod yoyem (`S.od`).
 - Nadpis ukázky stop, světel a zrcadel je vlevo, ať přes něj nevede provázek.
+
+## 2026.12.31.120: dárky od tvůrkyně a ikona ukázky pod lištou telefonu
+
+- V Přehledu je záložka Dárky a tlačítko Poslat dárek i na kartě hráče. Poslat jde yoyo, provázek, stopa, světlo, zrcadlo, diamanty (nejvýš 5 000) a coiny (nejvýš 100 000), jednomu nebo víc hráčům, i se vzkazem. Seznam ukazuje, co je převzaté, nepřevzaté jde vzít zpět.
+- Hráč dostane v menu 3D krabici s mašlí (`PST.darek`), rozbalí ji a věc přejde do příletu a ukázky. Coiny a diamanty se vysypou. Vše v `zdroj/posta.js`.
+- Databáze: `supabase/12_yoyo_posta.sql`. Posílat smí jen účet se zadaným kódem přehledu, hlídá to server. Převzetí se značí v `sk.be` klíčem `g_…`, takže se dárek nepřipíše dvakrát ani neztratí.
+- Oprava: stopy, světla a zrcadla z editoru (jméno `n_…`) po uložení mizely ze sbírky, `cistAr` je teď nechá.
+- Oprava: když telefon stojí na výšku a hra se otočí sama, ukázka i okna dárků počítají odsazení od lišty telefonu na správné straně (`--il`, `--ir`, `--it`).
+- Zkouška: `testy/posta.py` proti místní databázi (09 až 12).

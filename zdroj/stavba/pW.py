@@ -797,4 +797,17 @@ r("else if(scr==='sk'){if(skK)","else if(scr==='sk'){if(SL9_?.jev)slvJev(dt);els
 r("<span>${emb(q.r,16)} ${RAR[q.r][0]}</span></div></div><p class=\"kd\">","<span>${emb(q.r,16)} ${RAR[q.r][0]}</span></div>${q.id?slvTl(k,q.id):''}</div><p class=\"kd\">")
 r("$('#vb').innerHTML=na?`<button class=\"go\" disabled>${tt('Používáš')}</button>`:vMa(vT,q)?","$('#vb').innerHTML=(q.id?slvTl(vT,q.id):'')+(na?`<button class=\"go\" disabled>${tt('Používáš')}</button>`:vMa(vT,q)?")
 r("data-tab=\"${vT}\">${tt('Do obchodu')}</button>`}","data-tab=\"${vT}\">${tt('Do obchodu')}</button>`)}")
+# odsazení od lišty telefonu: když hra stojí na výšku a otočí se sama, je lišta vlevo (--il), ne nahoře
+r("#a.sir.otc{--il:env(safe-area-inset-top,0px);","#a{--sL:calc(22px + var(--il,env(safe-area-inset-left,0px)));--sR:calc(22px + var(--ir,env(safe-area-inset-right,0px)))}#a.sir.otc{--it:0px;--il:env(safe-area-inset-top,0px);")
+r("padding:14px calc(26px + env(safe-area-inset-right,0px)) 14px calc(20px + env(safe-area-inset-left,0px));","padding:14px var(--sR) 14px var(--sL);")
+# dárky od tvůrkyně: krabice s mašlí, značka převzetí v postupu
+r("krabicka:{a:'#27756a'","darek:{a:'#b3245c',b:'#3a0a22',e:'#ffd98a',box:1,mt:.42,dar:1},krabicka:{a:'#27756a'")
+r("x.lineTo(234,340);x.fill()}else{const o=sv.es;","x.lineTo(234,340);x.fill()}else if(!q.dar){const o=sv.es;")
+r("}ft(S?'SECRET':q.zm?","}if(q.dar){const st=(X,Y,w,h,sv9)=>{x.fillStyle=sv9?lg(X,0,X+w,0,'#7a4a0a','#ffe9a8','#e0a02c','#fff3c4','#7a4a0a'):lg(0,Y,0,Y+h,'#7a4a0a','#ffe9a8','#e0a02c','#fff3c4','#7a4a0a');x.fillRect(X,Y,w,h)};q.st9=st;st(208,0,96,512,1)}else ft(S?'SECRET':q.zm?")
+r("P4x(x,818,206,30)}edge(512,0,512,512);","P4x(x,818,206,30)}if(q.dar)q.st9(720,0,96,512,1);edge(512,0,512,512);")
+r("if(EMC[S?5:1])x.drawImage(EMC[S?5:1]","if(q.dar){x.fillStyle=lg(0,512,512,1024,q.a,q.b);x.fillRect(0,512,512,512);q.st9(0,720,512,96,0);q.st9(208,512,96,512,1)}else if(EMC[S?5:1])x.drawImage(EMC[S?5:1]")
+r("x.fillRect(512,600,512,80);x.globalAlpha=1;","x.fillRect(512,600,512,80);x.globalAlpha=1;if(q.dar)q.st9(720,512,96,256,1);")
+r("|^(?:y|s|st|sv|po)_\\w{1,24}$/","|^(?:y|s|st|sv|po)_\\w{1,24}$|^g_[0-9a-f]{12}$/")
+# věci navržené v editoru mají jméno n_…, jinak by po uložení ze sbírky zmizely
+r("if(/^(st|sv|po|y)[a-z]{2,20}$/.test(k))b.k[k]=1;","if(/^(st|sv|po|y)(?:[a-z]{2,20}|n_[a-z0-9]{6,20})$/.test(k))b.k[k]=1;")
 open(sys.argv[2],'w',encoding='utf8').write(s)
